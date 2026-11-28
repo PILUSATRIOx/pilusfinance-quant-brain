@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1795890234010,
+  "updatedAt": 1795891131964,
   "brain": {
     "v": 1,
-    "gen": 102,
-    "cycles": 617,
+    "gen": 103,
+    "cycles": 618,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1795885723348,
+    "lastOptAt": 1795891129251,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -36,15 +36,15 @@
     },
     "weights": {
       "elder": 0.58,
-      "donchian": 0.52,
-      "bbrev": 0.82,
+      "donchian": 0.53,
+      "bbrev": 0.83,
       "wyckoff": 0.77,
-      "rsidiv": 0.47,
+      "rsidiv": 0.48,
       "macdm": 0.54,
-      "smc": 0.5,
-      "statarb": 0.59,
+      "smc": 0.51,
+      "statarb": 0.61,
       "tsmom": 1,
-      "emax": 0.58
+      "emax": 0.56
     },
     "bayesian": {
       "elder": {
@@ -3691,9 +3691,9 @@
         "tp1Hit": false,
         "beActive": false,
         "lockedR": 0,
-        "mfe": 0.4930822061329031,
+        "mfe": 0.7138652835058394,
         "mae": 0,
-        "lastBarT": 1795890000000
+        "lastBarT": 1795890900000
       },
       {
         "id": "sig_ADAUSDT_1795795727281",
@@ -4982,6 +4982,26 @@
       }
     ],
     "journal": [
+      {
+        "t": 1795891131898,
+        "type": "CYCLE",
+        "text": "[CYCLE #618] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1795891129252,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (69 trade OOS, -0.094R/trade, win 59.4%, t=-0.78) | Meta-model belum aktif (1346 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.29R)"
+      },
+      {
+        "t": 1795891129252,
+        "type": "GEN",
+        "text": "[GEN #103] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Bollinger Mean Reversion (BELUM SIGNIFIKAN) (-69.43R, 548 trade, Win 58.9%, t=-3.09 vs hurdle 2.15)"
+      },
+      {
+        "t": 1795891127971,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
+      },
       {
         "t": 1795890233880,
         "type": "CYCLE",
@@ -6461,26 +6481,6 @@
         "t": 1795706489545,
         "type": "CYCLE",
         "text": "[CYCLE #490] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795706441042,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 11 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795673335791,
-        "type": "CYCLE",
-        "text": "[CYCLE #489] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795672431541,
-        "type": "CYCLE",
-        "text": "[CYCLE #488] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795672425054,
-        "type": "CB",
-        "text": "[CIRCUIT BREAKER] AKTIF: XRP — Long baru diblokir (Ripple is worth $90 a share to one fund and $300 to another, SEC filings show)"
       }
     ],
     "accuracyHistory": [
@@ -6577,9 +6577,9 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 12,
-      "newsIngested": 16930,
+      "newsIngested": 16960,
       "lessons": 1,
-      "backtests": 16750,
+      "backtests": 16780,
       "netR": -2.89,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6592,7 +6592,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1795890229121,
+      "fetchedAt": 1795891127971,
       "items": [
         {
           "source": "CoinDesk",
@@ -6915,23 +6915,23 @@
       "fearGreed": {
         "value": 10,
         "classification": "Extreme Fear",
-        "t": 1795890229121
+        "t": 1795891127970
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1795889323556,
+      "fetchedAt": 1795891128714,
       "bias": {
         "BTC": -20,
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 17.2,
+        "ARB": 17,
         "LDO": 20,
         "AAVE": 20,
         "ZRO": 5,
         "ETHFI": 20,
-        "ENA": 3.38,
+        "ENA": 3.57,
         "EIGEN": 20,
         "WLFI": -20,
         "MEGA": 20,
@@ -6943,112 +6943,112 @@
           "whale": "0x37b81a",
           "coin": "BTC",
           "side": "SHORT",
-          "pct": 89.51,
+          "pct": 91.55,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 489.04,
+          "pct": 500.18,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 443.76,
+          "pct": 453.87,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 17.2,
+          "pct": 17,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 61.44,
+          "pct": 60.74,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 306.53,
+          "pct": 303.08,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 4.51,
+          "pct": 4.46,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 36.56,
+          "pct": 36.15,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 16.62,
+          "pct": 16.43,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 53.5,
+          "pct": 52.89,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "WLFI",
           "side": "SHORT",
-          "pct": 166.5,
+          "pct": 164.62,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 85,
+          "pct": 84.05,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "ENA",
           "side": "LONG",
-          "pct": 139.83,
+          "pct": 136.01,
           "lev": 10
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 328.39,
+          "pct": 319.42,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "AERO",
           "side": "LONG",
-          "pct": 43.4,
+          "pct": 42.21,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1313.82,
+          "pct": 1352.62,
           "lev": 10
         }
       ]
@@ -11103,7 +11103,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1346,
-        "updatedAt": 1795890230081
+        "updatedAt": 1795891129252
       }
     },
     "champion": {
@@ -11119,8 +11119,8 @@
       "deflatedT": -5.24,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1795890230078,
-      "gen": 102
+      "updatedAt": 1795891129252,
+      "gen": 103
     },
     "factory": {
       "updatedAt": 1795825425718,
