@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1795883028906,
+  "updatedAt": 1795883928009,
   "brain": {
     "v": 1,
     "gen": 101,
-    "cycles": 609,
+    "cycles": 610,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1795880324296,
     "autoExecBursa": false,
@@ -196,18 +196,18 @@
           "wins": 40,
           "losses": 36,
           "winRate": 52.63157894736842,
-          "pf": 0.7031766359004442,
-          "exp": -0.15774065461704181,
-          "netR": -11.988289750895177,
+          "pf": 0.7031881745391627,
+          "exp": -0.1577319343743318,
+          "netR": -11.987627012449217,
           "maxDD": 14.669311479866998,
-          "sumR2": 76.04555094556088,
+          "sumR2": 76.04411170129877,
           "grossW": 28.400342684637266,
-          "grossL": 40.38863243553244,
-          "sd": 0.9943474260204757,
-          "tStat": -1.3829684771557489,
+          "grossL": 40.38796969708648,
+          "sd": 0.9943391782422948,
+          "tStat": -1.3829034944037308,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -551,7 +551,7 @@
           "tStat": -2.422616035173305,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -895,7 +895,7 @@
           "tStat": 1.033859350771187,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -1239,7 +1239,7 @@
           "tStat": -0.2387989700953534,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -1583,7 +1583,7 @@
           "tStat": -0.389161082622732,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -1927,7 +1927,7 @@
           "tStat": -0.9768267543758847,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -2271,7 +2271,7 @@
           "tStat": 0.619298825788304,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -2615,7 +2615,7 @@
           "tStat": -1.431457790175018,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -2959,7 +2959,7 @@
           "tStat": 0,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -3303,7 +3303,7 @@
           "tStat": -1.6010597504545372,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -3691,9 +3691,9 @@
         "tp1Hit": false,
         "beActive": false,
         "lockedR": 0,
-        "mfe": 0.3606123597091334,
+        "mfe": 0.47100389839560813,
         "mae": 0,
-        "lastBarT": 1795882800000
+        "lastBarT": 1795883700000
       },
       {
         "id": "sig_ADAUSDT_1795795727281",
@@ -4982,6 +4982,16 @@
       }
     ],
     "journal": [
+      {
+        "t": 1795883927990,
+        "type": "CYCLE",
+        "text": "[CYCLE #610] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1795883923645,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
+      },
       {
         "t": 1795883028879,
         "type": "CYCLE",
@@ -6471,16 +6481,6 @@
         "t": 1795645425272,
         "type": "CYCLE",
         "text": "[CYCLE #480] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795645423010,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (75 trade OOS, -0.123R/trade, win 58.7%, t=-1.08) | Meta-model belum aktif (1294 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.289R)"
-      },
-      {
-        "t": 1795645423010,
-        "type": "GEN",
-        "text": "[GEN #80] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-88.55R, 555 trade, Win 57.7%, t=-3.84 vs hurdle 2.15)"
       }
     ],
     "accuracyHistory": [
@@ -6577,9 +6577,9 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 12,
-      "newsIngested": 16690,
+      "newsIngested": 16720,
       "lessons": 1,
-      "backtests": 16510,
+      "backtests": 16540,
       "netR": -2.89,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6592,7 +6592,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1795883023524,
+      "fetchedAt": 1795883923645,
       "items": [
         {
           "source": "CoinDesk",
@@ -6916,7 +6916,7 @@
       "fearGreed": {
         "value": 10,
         "classification": "Extreme Fear",
-        "t": 1795883023524
+        "t": 1795883923645
       },
       "lastErrors": []
     },
@@ -7203,257 +7203,257 @@
       "oosBySym": {
         "SUIUSDT": [
           [
-            0.521,
+            0.54,
             0.316,
             35
           ],
           [
-            0.513,
+            0.532,
             -1.078,
             46
           ],
           [
-            0.544,
+            0.562,
             0.541,
             10
           ],
           [
-            0.526,
+            0.542,
             -1.078,
             94
           ],
           [
-            0.544,
+            0.562,
             0.284,
             2
           ],
           [
-            0.599,
+            0.615,
             -1.13,
             35
           ],
           [
-            0.645,
+            0.663,
             -1.121,
             10
           ],
           [
-            0.492,
+            0.5,
             -1.126,
             69
           ],
           [
-            0.603,
+            0.621,
             0.582,
             35
           ],
           [
-            0.574,
+            0.593,
             -1.134,
             35
           ],
           [
-            0.587,
+            0.606,
             -1.121,
             10
           ],
           [
-            0.599,
+            0.618,
             0.302,
             10
           ],
           [
-            0.485,
+            0.495,
             0.399,
             61
           ],
           [
-            0.572,
+            0.592,
             0.505,
             34
           ],
           [
-            0.456,
+            0.469,
             1.004,
             94
           ],
           [
-            0.617,
+            0.637,
             1.514,
             10
           ],
           [
-            0.524,
+            0.542,
             -1.107,
             27
           ],
           [
-            0.532,
+            0.552,
             1.508,
             35
           ],
           [
-            0.607,
+            0.623,
             0.315,
             10
           ],
           [
-            0.642,
+            0.663,
             0.273,
             2
           ],
           [
-            0.593,
+            0.612,
             -1.129,
             16
           ],
           [
-            0.457,
+            0.465,
             -1.159,
             61
           ],
           [
-            0.621,
+            0.643,
             0.256,
             10
           ],
           [
-            0.566,
+            0.584,
             -1.167,
             10
           ],
           [
-            0.525,
+            0.543,
             0.447,
             10
           ],
           [
-            0.474,
+            0.489,
             0.159,
             90
           ],
           [
-            0.554,
+            0.573,
             -1.196,
             35
           ],
           [
-            0.6,
+            0.619,
             -1.155,
             41
           ],
           [
-            0.628,
+            0.647,
             0.85,
             10
           ],
           [
-            0.611,
+            0.632,
             0.927,
             15
           ],
           [
-            0.502,
+            0.512,
             0.167,
             69
           ],
           [
-            0.586,
+            0.605,
             0.18,
             10
           ],
           [
-            0.476,
+            0.488,
             -1.145,
             56
           ],
           [
-            0.483,
+            0.493,
             -1.129,
             61
           ],
           [
-            0.532,
+            0.548,
             0.741,
             2
           ],
           [
-            0.556,
+            0.575,
             -1.134,
             41
           ],
           [
-            0.59,
+            0.609,
             0.62,
             10
           ],
           [
-            0.623,
+            0.644,
             -1.129,
             35
           ],
           [
-            0.499,
+            0.512,
             -1.12,
             69
           ],
           [
-            0.59,
+            0.61,
             0.511,
             41
           ],
           [
-            0.458,
+            0.47,
             1.539,
             90
           ],
           [
-            0.556,
+            0.576,
             -1.111,
             46
           ],
           [
-            0.439,
+            0.453,
             -1.113,
             73
           ],
           [
-            0.59,
+            0.61,
             0.272,
             10
           ],
           [
-            0.582,
+            0.602,
             0.277,
             35
           ],
           [
-            0.612,
+            0.634,
             -1.119,
             35
           ],
           [
-            0.437,
+            0.442,
             0.307,
             69
           ],
           [
-            0.572,
+            0.592,
             1.578,
             33
           ],
           [
-            0.602,
+            0.622,
             -1.131,
             2
           ],
           [
-            0.446,
+            0.453,
             -1.124,
             69
           ],
           [
-            0.576,
+            0.595,
             0.236,
             10
           ]
@@ -11104,7 +11104,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1346,
-        "updatedAt": 1795883025884
+        "updatedAt": 1795883924845
       }
     },
     "champion": {
@@ -11120,7 +11120,7 @@
       "deflatedT": -5.24,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1795883025882,
+      "updatedAt": 1795883924844,
       "gen": 101
     },
     "factory": {
