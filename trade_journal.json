@@ -1,6 +1,72 @@
 {
   "trades": [
     {
+      "id": "sig_LINKUSDT_1795879591751",
+      "sym": "LINKUSDT",
+      "side": "SHORT",
+      "entry": 9.161,
+      "sl": 9.136215578955555,
+      "slInit": 9.296879979375976,
+      "risk": 0.13587997937597712,
+      "rsiAtEntry": 41,
+      "tp1": 9.052296016499218,
+      "tp2": 8.943592032998437,
+      "tp3": 8.821300051560057,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 86,
+      "techScore": 86,
+      "extScore": 0,
+      "regime": "TREND_DOWN",
+      "hurst": 0.55,
+      "kalmanPrice": 9.161,
+      "kalmanVelZ": -0.0032,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 41 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.85x ATR",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.55)",
+        "[INFO] Screen6: berita netral",
+        "[OK] Screen9 (VPIN+OBI): Order-Flow Imbalance -25.1% · VPIN 0.589",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "elder",
+          "side": "SHORT",
+          "note": "Pullback rally ke EMA20 melawan tren 4H bearish, RSI 41",
+          "w": 0.59,
+          "barAge": 0
+        },
+        {
+          "strat": "statarb",
+          "side": "LONG",
+          "note": "D.E. Shaw Z-Score (-1.14 sigma) mean-reversion deceleration (RSI 38)",
+          "w": 0.39,
+          "barAge": 2
+        }
+      ],
+      "atr": 0.07360778947777742,
+      "volPct": 0.803490770415647,
+      "metaP": 0.449,
+      "metaEV": -0.415,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1795879591753,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.3999999999999992,
+      "mfe": 1.265822976938187,
+      "mae": 0,
+      "lastBarT": 1795925100000,
+      "closedAt": 1795970145399,
+      "netR": 0.29,
+      "closeReason": "Trail/BE exit di 9.1362"
+    },
+    {
       "id": "sig_ADAUSDT_1795795727281",
       "sym": "ADAUSDT",
       "side": "LONG",
@@ -1224,5 +1290,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1795964975709
+  "updatedAt": 1795970205890
 }
