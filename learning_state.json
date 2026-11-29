@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1795984726029,
+  "updatedAt": 1795985627494,
   "brain": {
     "v": 1,
-    "gen": 111,
-    "cycles": 671,
+    "gen": 112,
+    "cycles": 672,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1795980227212,
+    "lastOptAt": 1795985625193,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -37,14 +37,14 @@
     "weights": {
       "elder": 0.59,
       "donchian": 0.53,
-      "bbrev": 0.83,
+      "bbrev": 0.82,
       "wyckoff": 0.73,
-      "rsidiv": 0.42,
+      "rsidiv": 0.43,
       "macdm": 0.56,
-      "smc": 0.46,
-      "statarb": 0.59,
+      "smc": 0.48,
+      "statarb": 0.6,
       "tsmom": 1,
-      "emax": 0.63
+      "emax": 0.62
     },
     "bayesian": {
       "elder": {
@@ -4986,6 +4986,26 @@
     ],
     "journal": [
       {
+        "t": 1795985627453,
+        "type": "CYCLE",
+        "text": "[CYCLE #672] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1795985625193,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (66 trade OOS, -0.046R/trade, win 62.1%, t=-0.38) | Meta-model belum aktif (1365 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.284R)"
+      },
+      {
+        "t": 1795985625193,
+        "type": "GEN",
+        "text": "[GEN #112] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Bollinger Mean Reversion (BELUM SIGNIFIKAN) (-78.26R, 548 trade, Win 58.6%, t=-3.52 vs hurdle 2.15)"
+      },
+      {
+        "t": 1795985624282,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 11 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1795984726010,
         "type": "CYCLE",
         "text": "[CYCLE #671] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6464,26 +6484,6 @@
         "t": 1795802028901,
         "type": "CYCLE",
         "text": "[CYCLE #542] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795802023656,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795801127731,
-        "type": "CYCLE",
-        "text": "[CYCLE #541] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795801122808,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795800227045,
-        "type": "CYCLE",
-        "text": "[CYCLE #540] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -6585,9 +6585,9 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 13,
-      "newsIngested": 18360,
+      "newsIngested": 18390,
       "lessons": 1,
-      "backtests": 17860,
+      "backtests": 17890,
       "netR": -2.6,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6600,7 +6600,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1795984145246,
+      "fetchedAt": 1795985624282,
       "items": [
         {
           "source": "CoinDesk",
@@ -6928,23 +6928,23 @@
       "fearGreed": {
         "value": 11,
         "classification": "Extreme Fear",
-        "t": 1795984145245
+        "t": 1795985624282
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1795982941760,
+      "fetchedAt": 1795985624890,
       "bias": {
         "BTC": -20,
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 16.45,
+        "ARB": 16.69,
         "LDO": 20,
         "AAVE": 20,
         "ZRO": 5,
         "ETHFI": 20,
-        "ENA": 4.1,
+        "ENA": 3.87,
         "EIGEN": 20,
         "WLFI": -20,
         "MEGA": 20,
@@ -6956,112 +6956,112 @@
           "whale": "0x37b81a",
           "coin": "BTC",
           "side": "SHORT",
-          "pct": 87.3,
+          "pct": 88.2,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 476.96,
+          "pct": 481.86,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 432.8,
+          "pct": 437.25,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 16.45,
+          "pct": 16.69,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 58.78,
+          "pct": 59.63,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 293.28,
+          "pct": 297.51,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 4.32,
+          "pct": 4.38,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 34.98,
+          "pct": 35.49,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 15.9,
+          "pct": 16.13,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 51.19,
+          "pct": 51.92,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "WLFI",
           "side": "SHORT",
-          "pct": 159.3,
+          "pct": 161.6,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 81.33,
+          "pct": 82.5,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "ENA",
           "side": "LONG",
-          "pct": 134.81,
+          "pct": 136.8,
           "lev": 10
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 316.6,
+          "pct": 321.28,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "AERO",
           "side": "LONG",
-          "pct": 41.84,
+          "pct": 42.46,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1249.3,
+          "pct": 1275.43,
           "lev": 10
         }
       ]
@@ -7694,196 +7694,196 @@
         ],
         "MSFT": [
           [
-            0.55,
+            0.547,
             -1.188,
             40
           ],
           [
-            0.577,
+            0.575,
             -1.202,
             2
           ],
           [
-            0.562,
+            0.557,
             1.414,
             90
           ],
           [
-            0.571,
+            0.569,
             -1.251,
             10
           ],
           [
-            0.465,
+            0.459,
             -1.251,
             69
           ],
           [
-            0.466,
+            0.461,
             0.151,
             64
           ],
           [
-            0.607,
+            0.604,
             0.155,
             2
           ],
           [
-            0.579,
+            0.577,
             0.115,
             35
           ],
           [
-            0.622,
+            0.619,
             -1.207,
             27
           ],
           [
-            0.62,
+            0.617,
             0.231,
             10
           ],
           [
-            0.61,
+            0.605,
             1.492,
             35
           ],
           [
-            0.612,
+            0.608,
             -1.167,
             10
           ],
           [
-            0.46,
+            0.456,
             0.228,
             69
           ],
           [
-            0.446,
+            0.442,
             -1.158,
             69
           ],
           [
-            0.619,
+            0.616,
             -1.133,
             10
           ]
         ],
         "SPY": [
           [
-            0.626,
+            0.623,
             1.158,
             2
           ],
           [
-            0.543,
+            0.54,
             -1.395,
             40
           ],
           [
-            0.623,
+            0.621,
             -1.709,
             10
           ],
           [
-            0.413,
+            0.408,
             -0.258,
             61
           ],
           [
-            0.581,
+            0.576,
             -1.557,
             46
           ],
           [
-            0.433,
+            0.429,
             -1.476,
             48
           ],
           [
-            0.579,
+            0.574,
             -0.219,
             41
           ],
           [
-            0.439,
+            0.434,
             -0.026,
             56
           ],
           [
-            0.563,
+            0.561,
             1.096,
             35
           ],
           [
-            0.616,
+            0.613,
             -1.415,
             10
           ],
           [
-            0.57,
+            0.567,
             1.346,
             2
           ],
           [
-            0.492,
+            0.488,
             -1.349,
             61
           ],
           [
-            0.458,
+            0.454,
             -1.22,
             61
           ]
         ],
         "QQQ": [
           [
-            0.554,
+            0.552,
             -1.749,
             10
           ],
           [
-            0.457,
+            0.454,
             1.175,
             48
           ],
           [
-            0.436,
+            0.432,
             1.599,
             69
           ],
           [
-            0.432,
+            0.429,
             -1.363,
             61
           ],
           [
-            0.582,
+            0.577,
             -1.245,
             41
           ],
           [
-            0.634,
+            0.63,
             0.662,
             10
           ],
           [
-            0.439,
+            0.434,
             1.353,
             96
           ],
           [
-            0.437,
+            0.432,
             0.243,
             56
           ],
           [
-            0.474,
+            0.469,
             0.339,
             56
           ],
           [
-            0.433,
+            0.429,
             -0.524,
             61
           ]
@@ -11160,7 +11160,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1365,
-        "updatedAt": 1795984723400
+        "updatedAt": 1795985625193
       }
     },
     "champion": {
@@ -11176,8 +11176,8 @@
       "deflatedT": -5.66,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1795984723398,
-      "gen": 111
+      "updatedAt": 1795985625193,
+      "gen": 112
     },
     "factory": {
       "updatedAt": 1795970151814,
