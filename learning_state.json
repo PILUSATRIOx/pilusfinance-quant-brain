@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1795981131626,
+  "updatedAt": 1795982028657,
   "brain": {
     "v": 1,
     "gen": 111,
-    "cycles": 667,
+    "cycles": 668,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 3,
+    "optCursor": 6,
     "scanCursor": 0,
     "lastOptAt": 1795980227212,
     "autoExecBursa": false,
@@ -458,19 +458,19 @@
           "dataStatus": "LIVE"
         },
         "BNBUSDT": {
-          "trades": 90,
+          "trades": 88,
           "wins": 54,
-          "losses": 36,
-          "winRate": 60,
-          "pf": 0.6745646483858625,
-          "exp": -0.15090190729340097,
-          "netR": -13.581171656406088,
-          "maxDD": 17.344181069723238,
-          "sumR2": 79.54809222381122,
-          "grossW": 28.151146572220217,
-          "grossL": 41.7323182286263,
-          "sd": 0.933151405261415,
-          "tStat": -1.5341360285806127,
+          "losses": 34,
+          "winRate": 61.36363636363637,
+          "pf": 0.7173083684599622,
+          "exp": -0.1261151355278767,
+          "netR": -11.09813192645315,
+          "maxDD": 14.8611413397703,
+          "sumR2": 76.49115242692808,
+          "grossW": 28.16065994507527,
+          "grossL": 39.258791871528416,
+          "sd": 0.9290429509819033,
+          "tStat": -1.2734231901916515,
           "atrMult": 1.844,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -4986,6 +4986,16 @@
     ],
     "journal": [
       {
+        "t": 1795982028642,
+        "type": "CYCLE",
+        "text": "[CYCLE #668] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1795982023984,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 11 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1795981131590,
         "type": "CYCLE",
         "text": "[CYCLE #667] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6474,16 +6484,6 @@
         "t": 1795799322865,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795798427124,
-        "type": "CYCLE",
-        "text": "[CYCLE #538] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795798422486,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -6585,9 +6585,9 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 13,
-      "newsIngested": 18270,
+      "newsIngested": 18300,
       "lessons": 1,
-      "backtests": 17740,
+      "backtests": 17770,
       "netR": -2.6,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6600,7 +6600,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1795981126022,
+      "fetchedAt": 1795982023984,
       "items": [
         {
           "source": "CoinDesk",
@@ -6928,7 +6928,7 @@
       "fearGreed": {
         "value": 11,
         "classification": "Extreme Fear",
-        "t": 1795981126022
+        "t": 1795982023984
       },
       "lastErrors": []
     },
@@ -9394,6 +9394,11 @@
             0.609,
             0.165,
             41
+          ],
+          [
+            0.549,
+            -1.202,
+            35
           ]
         ],
         "DOGEUSDT": [
@@ -10123,6 +10128,11 @@
             0.601,
             0.106,
             41
+          ],
+          [
+            0.555,
+            -1.255,
+            40
           ]
         ],
         "ADAUSDT": [
@@ -11114,12 +11124,12 @@
       },
       "status": {
         "all": {
-          "n": 772,
-          "mean": -0.282,
+          "n": 774,
+          "mean": -0.284,
           "sd": 0.953,
-          "t": -8.21,
-          "winRate": 52.3,
-          "sum": -217.37
+          "t": -8.3,
+          "winRate": 52.2,
+          "sum": -219.83
         },
         "base": {
           "n": 66,
@@ -11150,7 +11160,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1364,
-        "updatedAt": 1795981128956
+        "updatedAt": 1795982026196
       }
     },
     "champion": {
@@ -11166,7 +11176,7 @@
       "deflatedT": -5.66,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1795981128955,
+      "updatedAt": 1795982026195,
       "gen": 111
     },
     "factory": {
