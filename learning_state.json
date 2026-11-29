@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1795948734587,
+  "updatedAt": 1795950536818,
   "brain": {
     "v": 1,
-    "gen": 105,
-    "cycles": 634,
+    "gen": 106,
+    "cycles": 636,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1795945123435,
+    "lastOptAt": 1795950528457,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -35,16 +35,16 @@
       "volConfirmMult": 1.178
     },
     "weights": {
-      "elder": 0.58,
-      "donchian": 0.53,
-      "bbrev": 0.82,
-      "wyckoff": 0.76,
-      "rsidiv": 0.49,
-      "macdm": 0.54,
-      "smc": 0.49,
-      "statarb": 0.62,
+      "elder": 0.57,
+      "donchian": 0.51,
+      "bbrev": 0.84,
+      "wyckoff": 0.74,
+      "rsidiv": 0.43,
+      "macdm": 0.55,
+      "smc": 0.43,
+      "statarb": 0.59,
       "tsmom": 1,
-      "emax": 0.55
+      "emax": 0.61
     },
     "bayesian": {
       "elder": {
@@ -3783,6 +3783,41 @@
     ],
     "journal": [
       {
+        "t": 1795950529332,
+        "type": "CYCLE",
+        "text": "[CYCLE #636] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1795950528457,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (69 trade OOS, -0.094R/trade, win 59.4%, t=-0.78) | Meta-model belum aktif (1346 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.291R)"
+      },
+      {
+        "t": 1795950528457,
+        "type": "GEN",
+        "text": "[GEN #106] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-6.15R, 38 trade, Win 55.3%, t=-1.01 vs hurdle 2.15)"
+      },
+      {
+        "t": 1795950527588,
+        "type": "CB",
+        "text": "[CIRCUIT BREAKER] AKTIF: BNB — Long baru diblokir (Pots Money IBS exploit drains $5.71M in USDT on BNB Chain)"
+      },
+      {
+        "t": 1795950527585,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 11 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1795949626051,
+        "type": "CYCLE",
+        "text": "[CYCLE #635] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1795949624817,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 11 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1795948727188,
         "type": "CYCLE",
         "text": "[CYCLE #634] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -5246,41 +5281,6 @@
         "t": 1795752531520,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795751715728,
-        "type": "CYCLE",
-        "text": "[CYCLE #508] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795751633847,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795750727196,
-        "type": "CYCLE",
-        "text": "[CYCLE #507] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795750446319,
-        "type": "CYCLE",
-        "text": "[CYCLE #506] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795750408024,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795745098605,
-        "type": "CYCLE",
-        "text": "[CYCLE #505] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795745033997,
-        "type": "CB",
-        "text": "[CIRCUIT BREAKER] AKTIF: BTC — Long baru diblokir (Binance completes withdrawal recovery four weeks after $6.3B hack)"
       }
     ],
     "accuracyHistory": [
@@ -5377,9 +5377,9 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 13,
-      "newsIngested": 17410,
+      "newsIngested": 17470,
       "lessons": 1,
-      "backtests": 17110,
+      "backtests": 17170,
       "netR": -2.89,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -5392,7 +5392,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1795948725069,
+      "fetchedAt": 1795950527585,
       "items": [
         {
           "source": "CoinDesk",
@@ -5466,6 +5466,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
+          "link": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-11-29 10:38:00",
+          "summary": "    PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
           "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-11-29 07:55:00",
@@ -5526,13 +5533,6 @@
           "link": "https://cointelegraph.com/markets/bitcoin-price-below-59k-anthropic-tech-stock-rebound?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-11-27 16:48:51",
           "summary": "    Bitcoin price volatility returned at the Wall Street open as BTC/USD dropped to local lows of $58,700 while stocks and gold headed higher. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "What was Coinbase worth while Nasdaq was closed?",
-          "link": "https://cointelegraph.com/news/what-was-coinbase-worth-while-nasdaq-was-closed?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-11-27 14:40:54",
-          "summary": "    A Thanksgiving buyer paid 106.24 USDC per Coinbase share. Whether that looked like a holiday rally depended on when you’d last checked the stock. "
         },
         {
           "source": "Decrypt",
@@ -5653,12 +5653,14 @@
           "critHead": ""
         },
         "BNB": {
-          "sentiment": "NEUTRAL",
-          "impact": 0,
-          "sources": [],
+          "sentiment": "BEARISH",
+          "impact": -0.5,
+          "sources": [
+            "CoinTelegraph"
+          ],
           "multiSourced": false,
-          "critical": false,
-          "critHead": ""
+          "critical": true,
+          "critHead": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain"
         },
         "ADA": {
           "sentiment": "NEUTRAL",
@@ -5711,27 +5713,32 @@
           "critHead": ""
         }
       },
-      "breaker": [],
+      "breaker": [
+        {
+          "coin": "BNB",
+          "head": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain"
+        }
+      ],
       "fearGreed": {
         "value": 11,
         "classification": "Extreme Fear",
-        "t": 1795948725069
+        "t": 1795950527585
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1795948725855,
+      "fetchedAt": 1795950528179,
       "bias": {
         "BTC": -20,
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 19.44,
+        "ARB": 19.1,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 5.1,
+        "ZRO": 5.02,
         "ETHFI": 20,
-        "ENA": 1.21,
+        "ENA": 1.53,
         "EIGEN": 20,
         "WLFI": -20,
         "MEGA": 20,
@@ -5743,112 +5750,112 @@
           "whale": "0x37b81a",
           "coin": "BTC",
           "side": "SHORT",
-          "pct": 92.99,
+          "pct": 93.25,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 508.05,
+          "pct": 509.48,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 461.01,
+          "pct": 462.31,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 19.44,
+          "pct": 19.1,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 69.44,
+          "pct": 68.26,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 346.45,
+          "pct": 340.56,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 5.1,
+          "pct": 5.02,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 41.33,
+          "pct": 40.62,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 18.79,
+          "pct": 18.47,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 60.46,
+          "pct": 59.44,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "WLFI",
           "side": "SHORT",
-          "pct": 188.18,
+          "pct": 184.98,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 96.07,
+          "pct": 94.44,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "ENA",
           "side": "LONG",
-          "pct": 164.2,
+          "pct": 166.1,
           "lev": 10
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 385.61,
+          "pct": 390.07,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "AERO",
           "side": "LONG",
-          "pct": 50.96,
+          "pct": 51.55,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1333.55,
+          "pct": 1341.09,
           "lev": 10
         }
       ]
@@ -9908,7 +9915,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1346,
-        "updatedAt": 1795948726178
+        "updatedAt": 1795950528457
       }
     },
     "champion": {
@@ -9924,8 +9931,8 @@
       "deflatedT": -3.16,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1795948726177,
-      "gen": 105
+      "updatedAt": 1795950528457,
+      "gen": 106
     },
     "factory": {
       "updatedAt": 1795825425718,
@@ -10160,7 +10167,7 @@
         }
       ],
       "lastError": {
-        "at": 1795948734584,
+        "at": 1795950536815,
         "message": "gagal mengambil https://fapi.binance.com/fapi/v1/klines"
       }
     }
