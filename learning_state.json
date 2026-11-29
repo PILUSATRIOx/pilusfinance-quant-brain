@@ -1,6 +1,6 @@
 {
   "version": "2.5",
-  "updatedAt": 1795970170607,
+  "updatedAt": 1795970205890,
   "brain": {
     "v": 1,
     "gen": 108,
@@ -9940,12 +9940,12 @@
       "gen": 108
     },
     "factory": {
-      "updatedAt": 1795825425718,
-      "day": "2026-11-28",
-      "dataUntil": "2026-11-27",
+      "updatedAt": 1795970151814,
+      "day": "2026-11-29",
+      "dataUntil": "2026-11-28",
       "universe": 20,
-      "nTrials": 91,
-      "hurdleSharpe": 2.93,
+      "nTrials": 95,
+      "hurdleSharpe": 2.89,
       "pbo": 0.186,
       "top": [
         {
@@ -9977,9 +9977,9 @@
           "label": "Carry funding > 2%/th (long spot + short perpetual)",
           "family": "CARRY",
           "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
-          "sharpe": 4.43,
+          "sharpe": 4.42,
           "cagr": 0.063,
-          "mdd": -0.0717,
+          "mdd": -0.0719,
           "dsr": 1,
           "years": 6.93,
           "status": "KANDIDAT"
@@ -10002,9 +10002,9 @@
           "family": "CARRY",
           "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
           "sharpe": 4.21,
-          "cagr": 0.0536,
+          "cagr": 0.0535,
           "mdd": -0.0087,
-          "dsr": 0.9999,
+          "dsr": 1,
           "years": 6.93,
           "status": "KANDIDAT"
         },
@@ -10016,7 +10016,7 @@
           "sharpe": 4.05,
           "cagr": 0.0507,
           "mdd": -0.0083,
-          "dsr": 0.9998,
+          "dsr": 0.9999,
           "years": 6.93,
           "status": "KANDIDAT"
         },
@@ -10028,7 +10028,7 @@
           "sharpe": 4.01,
           "cagr": 0.0498,
           "mdd": -0.0082,
-          "dsr": 0.9998,
+          "dsr": 0.9999,
           "years": 6.93,
           "status": "KANDIDAT"
         },
@@ -10038,9 +10038,9 @@
           "family": "CARRY",
           "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
           "sharpe": 4.02,
-          "cagr": 0.0569,
+          "cagr": 0.0568,
           "mdd": -0.0761,
-          "dsr": 0.9996,
+          "dsr": 0.9997,
           "years": 6.93,
           "status": "KANDIDAT"
         },
@@ -10052,7 +10052,7 @@
           "sharpe": 3.68,
           "cagr": 0.0441,
           "mdd": -0.008,
-          "dsr": 0.9934,
+          "dsr": 0.9951,
           "years": 6.93,
           "status": "KANDIDAT"
         },
@@ -10064,7 +10064,7 @@
           "sharpe": 3.33,
           "cagr": 0.0383,
           "mdd": -0.008,
-          "dsr": 0.9063,
+          "dsr": 0.923,
           "years": 6.93,
           "status": "KANDIDAT"
         }
@@ -10077,11 +10077,11 @@
           "btSharpe": 4.67,
           "dsr": 1,
           "fwd": {
-            "days": 11,
+            "days": 12,
             "sharpe": 0,
             "ret": 0,
             "mdd": 0,
-            "z": -0.8
+            "z": -0.84
           }
         }
       ],
@@ -10105,6 +10105,11 @@
         "maxAssetPct": 25
       },
       "log": [
+        {
+          "t": 1795970151814,
+          "type": "EXPLORE",
+          "text": "4 kandidat baru diuji: Persilangan SMA 56/224 (long/short); Harga vs SMA 55 hari (long/short); Trend TSMOM 196 hari (long/short); Trend TSMOM 213 hari (long/flat)"
+        },
         {
           "t": 1795825425718,
           "type": "EXPLORE",
@@ -10171,10 +10176,7 @@
           "text": "4 kandidat baru diuji: Breakout Donchian 49 hari (long/short); Trend TSMOM 202 hari (long/flat); Momentum lintas koin 66 hari, 33% teratas vs terbawah (netral pasar); Carry funding > 24%/th (long spot + short perpetual)"
         }
       ],
-      "lastError": {
-        "at": 1795965874174,
-        "message": "gagal mengambil https://fapi.binance.com/fapi/v1/klines"
-      }
+      "lastError": null
     }
   }
 }
