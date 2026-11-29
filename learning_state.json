@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1795951433234,
+  "updatedAt": 1795952333279,
   "brain": {
     "v": 1,
     "gen": 106,
-    "cycles": 637,
+    "cycles": 638,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 3,
+    "optCursor": 6,
     "scanCursor": 0,
     "lastOptAt": 1795950528457,
     "autoExecBursa": false,
@@ -3783,6 +3783,16 @@
     ],
     "journal": [
       {
+        "t": 1795952325941,
+        "type": "CYCLE",
+        "text": "[CYCLE #638] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1795952324805,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 11 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1795951425865,
         "type": "CYCLE",
         "text": "[CYCLE #637] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -5271,16 +5281,6 @@
         "t": 1795767577140,
         "type": "GEN",
         "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (74 trade OOS, -0.135R/trade, win 58.1%, t=-1.17) | Meta-model belum aktif (1306 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.276R)"
-      },
-      {
-        "t": 1795767577140,
-        "type": "GEN",
-        "text": "[GEN #85] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-71.64R, 261 trade, Win 54.4%, t=-4.57 vs hurdle 2.15)"
-      },
-      {
-        "t": 1795767575129,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -5377,7 +5377,7 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 13,
-      "newsIngested": 17500,
+      "newsIngested": 17530,
       "lessons": 1,
       "backtests": 17170,
       "netR": -2.89,
@@ -5392,7 +5392,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1795951424747,
+      "fetchedAt": 1795952324805,
       "items": [
         {
           "source": "CoinDesk",
@@ -5722,7 +5722,7 @@
       "fearGreed": {
         "value": 11,
         "classification": "Extreme Fear",
-        "t": 1795951424747
+        "t": 1795952324805
       },
       "lastErrors": []
     },
@@ -9915,7 +9915,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1346,
-        "updatedAt": 1795951424908
+        "updatedAt": 1795952324976
       }
     },
     "champion": {
@@ -9931,7 +9931,7 @@
       "deflatedT": -3.16,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1795951424907,
+      "updatedAt": 1795952324975,
       "gen": 106
     },
     "factory": {
@@ -10167,7 +10167,7 @@
         }
       ],
       "lastError": {
-        "at": 1795951433178,
+        "at": 1795952333275,
         "message": "gagal mengambil https://fapi.binance.com/fapi/v1/klines"
       }
     }
