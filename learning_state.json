@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1795943962231,
+  "updatedAt": 1795945131652,
   "brain": {
     "v": 1,
-    "gen": 104,
-    "cycles": 628,
+    "gen": 105,
+    "cycles": 630,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1795896526836,
+    "lastOptAt": 1795945123435,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -37,11 +37,11 @@
     "weights": {
       "elder": 0.58,
       "donchian": 0.53,
-      "bbrev": 0.83,
-      "wyckoff": 0.77,
+      "bbrev": 0.82,
+      "wyckoff": 0.76,
       "rsidiv": 0.49,
       "macdm": 0.54,
-      "smc": 0.51,
+      "smc": 0.49,
       "statarb": 0.62,
       "tsmom": 1,
       "emax": 0.55
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.48,
+    "lastHurst": 0.45,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -4683,6 +4683,31 @@
     ],
     "journal": [
       {
+        "t": 1795945124322,
+        "type": "CYCLE",
+        "text": "[CYCLE #630] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1795945123436,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (69 trade OOS, -0.094R/trade, win 59.4%, t=-0.78) | Meta-model belum aktif (1346 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.291R)"
+      },
+      {
+        "t": 1795945123435,
+        "type": "GEN",
+        "text": "[GEN #105] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-82.78R, 508 trade, Win 57.3%, t=-3.7 vs hurdle 2.15)"
+      },
+      {
+        "t": 1795945123035,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 11 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1795944313755,
+        "type": "CYCLE",
+        "text": "[CYCLE #629] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
         "t": 1795943954801,
         "type": "CYCLE",
         "text": "[CYCLE #628] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6156,31 +6181,6 @@
         "t": 1795741488719,
         "type": "CYCLE",
         "text": "[CYCLE #501] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795741485984,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795740264459,
-        "type": "CYCLE",
-        "text": "[CYCLE #500] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795740260701,
-        "type": "CB",
-        "text": "[CIRCUIT BREAKER] AKTIF: BTC — Long baru diblokir (Binance completes withdrawal recovery four weeks after $6.3B hack)"
-      },
-      {
-        "t": 1795740260693,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795713827771,
-        "type": "CYCLE",
-        "text": "[CYCLE #499] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -6277,9 +6277,9 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 13,
-      "newsIngested": 17260,
+      "newsIngested": 17290,
       "lessons": 1,
-      "backtests": 17050,
+      "backtests": 17110,
       "netR": -2.89,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6292,7 +6292,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1795943950845,
+      "fetchedAt": 1795945123035,
       "items": [
         {
           "source": "CoinDesk",
@@ -6615,7 +6615,7 @@
       "fearGreed": {
         "value": 11,
         "classification": "Extreme Fear",
-        "t": 1795943950844
+        "t": 1795945123034
       },
       "lastErrors": []
     },
@@ -10808,7 +10808,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1346,
-        "updatedAt": 1795943952860
+        "updatedAt": 1795945123436
       }
     },
     "champion": {
@@ -10824,8 +10824,8 @@
       "deflatedT": -5.85,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1795943952848,
-      "gen": 104
+      "updatedAt": 1795945123435,
+      "gen": 105
     },
     "factory": {
       "updatedAt": 1795825425718,
@@ -11060,7 +11060,7 @@
         }
       ],
       "lastError": {
-        "at": 1795943962218,
+        "at": 1795945131645,
         "message": "gagal mengambil https://fapi.binance.com/fapi/v1/klines"
       }
     }
