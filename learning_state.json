@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1795990126310,
+  "updatedAt": 1795991024411,
   "brain": {
     "v": 1,
-    "gen": 112,
-    "cycles": 677,
+    "gen": 113,
+    "cycles": 678,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1795985625193,
+    "lastOptAt": 1795991022617,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -39,12 +39,12 @@
       "donchian": 0.53,
       "bbrev": 0.82,
       "wyckoff": 0.73,
-      "rsidiv": 0.43,
+      "rsidiv": 0.44,
       "macdm": 0.56,
-      "smc": 0.48,
-      "statarb": 0.6,
+      "smc": 0.49,
+      "statarb": 0.61,
       "tsmom": 1,
-      "emax": 0.62
+      "emax": 0.61
     },
     "bayesian": {
       "elder": {
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.46,
+    "lastHurst": 0.45,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -3637,7 +3637,7 @@
         "sym": "SUIUSDT",
         "side": "SHORT",
         "entry": 0.6607,
-        "sl": 0.6590533153684613,
+        "sl": 0.6560533153684613,
         "slInit": 0.6724585567697213,
         "risk": 0.011758556769721422,
         "rsiAtEntry": 55,
@@ -3690,9 +3690,9 @@
         "tp1Hit": true,
         "beActive": true,
         "lockedR": 0.40000000000000213,
-        "mfe": 1.2246400882360264,
+        "mfe": 1.479773439951866,
         "mae": 0,
-        "lastBarT": 1795989900000
+        "lastBarT": 1795990800000
       },
       {
         "id": "sig_LINKUSDT_1795879591751",
@@ -5047,6 +5047,26 @@
       }
     ],
     "journal": [
+      {
+        "t": 1795991024398,
+        "type": "CYCLE",
+        "text": "[CYCLE #678] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1795991022618,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (66 trade OOS, -0.046R/trade, win 62.1%, t=-0.38) | Meta-model belum aktif (1365 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.282R)"
+      },
+      {
+        "t": 1795991022617,
+        "type": "GEN",
+        "text": "[GEN #113] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Bollinger Mean Reversion (BELUM SIGNIFIKAN) (-78.26R, 548 trade, Win 58.6%, t=-3.52 vs hurdle 2.15)"
+      },
+      {
+        "t": 1795991022323,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 11 (Extreme Fear) — makro sentiment riil."
+      },
       {
         "t": 1795990126273,
         "type": "CYCLE",
@@ -6526,26 +6546,6 @@
         "t": 1795808330260,
         "type": "CYCLE",
         "text": "[CYCLE #549] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795808324043,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795807427588,
-        "type": "CYCLE",
-        "text": "[CYCLE #548] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795807422970,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795806527363,
-        "type": "CYCLE",
-        "text": "[CYCLE #547] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -6647,9 +6647,9 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 14,
-      "newsIngested": 18540,
+      "newsIngested": 18570,
       "lessons": 1,
-      "backtests": 18040,
+      "backtests": 18070,
       "netR": -2.6,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6662,7 +6662,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1795990123353,
+      "fetchedAt": 1795991022323,
       "items": [
         {
           "source": "CoinDesk",
@@ -6990,7 +6990,7 @@
       "fearGreed": {
         "value": 11,
         "classification": "Extreme Fear",
-        "t": 1795990123353
+        "t": 1795991022323
       },
       "lastErrors": []
     },
@@ -11232,7 +11232,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1365,
-        "updatedAt": 1795990124291
+        "updatedAt": 1795991022618
       }
     },
     "champion": {
@@ -11248,8 +11248,8 @@
       "deflatedT": -5.66,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1795990124290,
-      "gen": 112
+      "updatedAt": 1795991022617,
+      "gen": 113
     },
     "factory": {
       "updatedAt": 1795970151814,
