@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1795947833010,
+  "updatedAt": 1795948734587,
   "brain": {
     "v": 1,
     "gen": 105,
-    "cycles": 633,
+    "cycles": 634,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1795945123435,
     "autoExecBursa": false,
@@ -3783,6 +3783,16 @@
     ],
     "journal": [
       {
+        "t": 1795948727188,
+        "type": "CYCLE",
+        "text": "[CYCLE #634] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1795948725069,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 11 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1795947825736,
         "type": "CYCLE",
         "text": "[CYCLE #633] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -5271,16 +5281,6 @@
         "t": 1795745033997,
         "type": "CB",
         "text": "[CIRCUIT BREAKER] AKTIF: BTC — Long baru diblokir (Binance completes withdrawal recovery four weeks after $6.3B hack)"
-      },
-      {
-        "t": 1795745033992,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795744675027,
-        "type": "CYCLE",
-        "text": "[CYCLE #504] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -5377,7 +5377,7 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 13,
-      "newsIngested": 17380,
+      "newsIngested": 17410,
       "lessons": 1,
       "backtests": 17110,
       "netR": -2.89,
@@ -5392,7 +5392,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1795947824576,
+      "fetchedAt": 1795948725069,
       "items": [
         {
           "source": "CoinDesk",
@@ -5715,23 +5715,23 @@
       "fearGreed": {
         "value": 11,
         "classification": "Extreme Fear",
-        "t": 1795947824576
+        "t": 1795948725069
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1795946040691,
+      "fetchedAt": 1795948725855,
       "bias": {
         "BTC": -20,
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 19,
+        "ARB": 19.44,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 5,
+        "ZRO": 5.1,
         "ETHFI": 20,
-        "ENA": 1.63,
+        "ENA": 1.21,
         "EIGEN": 20,
         "WLFI": -20,
         "MEGA": 20,
@@ -5743,112 +5743,112 @@
           "whale": "0x37b81a",
           "coin": "BTC",
           "side": "SHORT",
-          "pct": 94.52,
+          "pct": 92.99,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 516.41,
+          "pct": 508.05,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 468.6,
+          "pct": 461.01,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 19,
+          "pct": 19.44,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 67.88,
+          "pct": 69.44,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 338.68,
+          "pct": 346.45,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 4.99,
+          "pct": 5.1,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 40.4,
+          "pct": 41.33,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 18.37,
+          "pct": 18.79,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 59.11,
+          "pct": 60.46,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "WLFI",
           "side": "SHORT",
-          "pct": 183.96,
+          "pct": 188.18,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 93.92,
+          "pct": 96.07,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "ENA",
           "side": "LONG",
-          "pct": 156.67,
+          "pct": 164.2,
           "lev": 10
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 367.94,
+          "pct": 385.61,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "AERO",
           "side": "LONG",
-          "pct": 48.62,
+          "pct": 50.96,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1380.39,
+          "pct": 1333.55,
           "lev": 10
         }
       ]
@@ -9908,7 +9908,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1346,
-        "updatedAt": 1795947824742
+        "updatedAt": 1795948726178
       }
     },
     "champion": {
@@ -9924,7 +9924,7 @@
       "deflatedT": -3.16,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1795947824741,
+      "updatedAt": 1795948726177,
       "gen": 105
     },
     "factory": {
@@ -10160,7 +10160,7 @@
         }
       ],
       "lastError": {
-        "at": 1795947833007,
+        "at": 1795948734584,
         "message": "gagal mengambil https://fapi.binance.com/fapi/v1/klines"
       }
     }
