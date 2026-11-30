@@ -1,6 +1,71 @@
 {
   "trades": [
     {
+      "id": "sig_SUIUSDT_1795986526052",
+      "sym": "SUIUSDT",
+      "side": "SHORT",
+      "entry": 0.6607,
+      "sl": 0.6530533153684613,
+      "slInit": 0.6724585567697213,
+      "risk": 0.011758556769721422,
+      "rsiAtEntry": 55,
+      "tp1": 0.6512931545842228,
+      "tp2": 0.6418863091684457,
+      "tp3": 0.6313036080756964,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 90,
+      "techScore": 90,
+      "extScore": 0,
+      "regime": "RANGING",
+      "hurst": 0.48,
+      "kalmanPrice": 0.6607,
+      "kalmanVelZ": 0.018,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 55 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.84x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[INFO] Screen6: berita netral",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "wyckoff",
+          "side": "SHORT",
+          "note": "WYCKOFF UPTHRUST: sweep atas range lalu reject + volume",
+          "w": 0.55,
+          "barAge": 2
+        },
+        {
+          "strat": "smc",
+          "side": "SHORT",
+          "note": "SMC Swing-Failure Pattern: sweep liquidity atas, wick reject + volume",
+          "w": 0.35,
+          "barAge": 2
+        }
+      ],
+      "atr": 0.006376657684230706,
+      "volPct": 0.9651366254322243,
+      "metaP": 0.508,
+      "metaEV": -0.315,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1795986526052,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.40000000000000213,
+      "mfe": 1.7349067916677057,
+      "mae": 0,
+      "lastBarT": 1795995600000,
+      "closedAt": 1796013356822,
+      "netR": 0.56,
+      "closeReason": "Trail/BE exit di 0.6531"
+    },
+    {
       "id": "sig_LINKUSDT_1795879591751",
       "sym": "LINKUSDT",
       "side": "SHORT",
@@ -1290,5 +1355,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1796006334068
+  "updatedAt": 1796013382066
 }
