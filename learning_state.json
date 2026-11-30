@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796033325700,
+  "updatedAt": 1796036164982,
   "brain": {
     "v": 1,
     "gen": 117,
-    "cycles": 705,
+    "cycles": 706,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1796031073269,
     "autoExecBursa": false,
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.45,
+    "lastHurst": 0.5,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -954,19 +954,19 @@
       },
       "wyckoff": {
         "SUIUSDT": {
-          "trades": 39,
+          "trades": 38,
           "wins": 25,
-          "losses": 14,
-          "winRate": 64.1025641025641,
-          "pf": 0.9284077196852617,
-          "exp": -0.029152825973508933,
-          "netR": -1.1369602129668483,
-          "maxDD": 3.21679862907099,
-          "sumR2": 32.02859934684649,
+          "losses": 13,
+          "winRate": 65.78947368421053,
+          "pf": 0.9963603299605528,
+          "exp": -0.0014173587980856146,
+          "netR": -0.05385963432725335,
+          "maxDD": 3.2167986290709902,
+          "sumR2": 30.855492483397068,
           "grossW": 14.744084614331253,
-          "grossL": 15.881044827298105,
-          "sd": 0.9175977467453158,
-          "tStat": -0.19840866054649509,
+          "grossL": 14.797944248658506,
+          "sd": 0.9131977694236246,
+          "tStat": -0.009567682614539035,
           "atrMult": 1.842,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -1970,19 +1970,19 @@
       },
       "statarb": {
         "SUIUSDT": {
-          "trades": 101,
+          "trades": 100,
           "wins": 55,
-          "losses": 46,
-          "winRate": 54.45544554455446,
-          "pf": 0.654673863949983,
-          "exp": -0.17629631177634708,
-          "netR": -17.805927489411054,
-          "maxDD": 19.267129779883504,
-          "sumR2": 90.49453291139196,
+          "losses": 45,
+          "winRate": 55.00000000000001,
+          "pf": 0.6687206963631515,
+          "exp": -0.1672282691077146,
+          "netR": -16.72282691077146,
+          "maxDD": 18.18402920124391,
+          "sumR2": 89.32142604794254,
           "grossW": 33.756713245178574,
-          "grossL": 51.56264073458962,
-          "sd": 0.9346411801715764,
-          "tStat": -1.8956536940619166,
+          "grossL": 50.47954015595003,
+          "sd": 0.9348737107444374,
+          "tStat": -1.7887792456432559,
           "atrMult": 1.842,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -4151,6 +4151,16 @@
     ],
     "journal": [
       {
+        "t": 1796036164922,
+        "type": "CYCLE",
+        "text": "[CYCLE #706] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796036160628,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796033325644,
         "type": "CYCLE",
         "text": "[CYCLE #705] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -5639,16 +5649,6 @@
         "t": 1795831722264,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795830825357,
-        "type": "CYCLE",
-        "text": "[CYCLE #574] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795830822273,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -5755,9 +5755,9 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 14,
-      "newsIngested": 19170,
+      "newsIngested": 19200,
       "lessons": 1,
-      "backtests": 18520,
+      "backtests": 18550,
       "netR": -2.04,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -5770,8 +5770,15 @@
       }
     },
     "news": {
-      "fetchedAt": 1796033323847,
+      "fetchedAt": 1796036160628,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+          "link": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+          "pubDate": "2026-11-30 09:59:46",
+          "summary": "Your look at what’s coming in the week starting Nov. 30."
+        },
         {
           "source": "CoinDesk",
           "title": "Ripple&#39;s lending system wins enough votes to bring interest payments to XRP Ledger",
@@ -5836,11 +5843,11 @@
           "summary": "Bybit’s public account still rests on preliminary 2025 forensic reports. Chief Technology Officer Rockman Zhang said more detail could help attackers like those who hit Binance."
         },
         {
-          "source": "CoinDesk",
-          "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC&#39;s value",
-          "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-          "pubDate": "2026-11-28 13:02:18",
-          "summary": "There&#39;s rock bottom, and then there&#39;s something many layers below that, and that&#39;s where bitcoin sentiment is right now."
+          "source": "CoinTelegraph",
+          "title": "Worst November since 2018: Three things to know in Bitcoin this week",
+          "link": "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-11-30 10:19:57",
+          "summary": "    Bitcoin was down 23% in November ahead of Monday’s close, with US jobs data and Jensen Huang’s congressional appearances due this week. "
         },
         {
           "source": "CoinTelegraph",
@@ -5906,11 +5913,11 @@
           "summary": "    PeckShieldAlert said the stolen funds remained in an identified wallet while IBS had dropped 100%. "
         },
         {
-          "source": "CoinTelegraph",
-          "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-          "link": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-11-29 07:55:00",
-          "summary": "    Demand has ​increased with the growth of AI companies, spurring massive investment in data centers. "
+          "source": "Decrypt",
+          "title": "What Happened to WLFI? Trump-Backed Token Halves in Weekend Plunge",
+          "link": "https://decrypt.co/384236/what-happened-to-wlfi-trump-backed-token-halves-in-weekend-plunge",
+          "pubDate": "2026-11-30 10:29:56",
+          "summary": "World Liberty blamed Binance&#39;s automatic closure of WLFI futures positions for the crash, while Justin Sun accused insiders of cashing out."
         },
         {
           "source": "Decrypt",
@@ -5974,13 +5981,6 @@
           "link": "https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
           "pubDate": "2026-11-27 18:16:03",
           "summary": "Bitcoin’s largest options expiry this month comes as traders increasingly seek protection against further losses, with some hedging against a potential drop to $40,000 before the end of the year."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Hackers Hit US Air Force Cloud System Running Air-Defense and Munitions Data",
-          "link": "https://decrypt.co/384174/us-air-force-hack-cloud-system-air-defense-munitions-data",
-          "pubDate": "2026-11-27 17:43:29",
-          "summary": "The intrusion at Cloud One, discovered during a system upgrade, has prompted a Cyber Command damage assessment and disrupted the platform that runs air-defense radar feeds, munitions tracking and personnel data."
         }
       ],
       "perCoin": {
@@ -6100,23 +6100,23 @@
       "fearGreed": {
         "value": 19,
         "classification": "Extreme Fear",
-        "t": 1796033323847
+        "t": 1796036160628
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1796033324444,
+      "fetchedAt": 1796036161384,
       "bias": {
         "BTC": -20,
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 17.2,
+        "ARB": 16.34,
         "LDO": 20,
         "AAVE": 20,
         "ZRO": 5,
         "ETHFI": 20,
-        "ENA": 3.37,
+        "ENA": 4.2,
         "EIGEN": 20,
         "WLFI": -20,
         "MEGA": 20,
@@ -6128,112 +6128,112 @@
           "whale": "0x37b81a",
           "coin": "BTC",
           "side": "SHORT",
-          "pct": 89.44,
+          "pct": 87.49,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 488.67,
+          "pct": 478.03,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 443.43,
+          "pct": 433.77,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 17.2,
+          "pct": 16.34,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 61.47,
+          "pct": 58.39,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 306.68,
+          "pct": 291.31,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 4.52,
+          "pct": 4.29,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 36.58,
+          "pct": 34.75,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 16.63,
+          "pct": 15.8,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 53.52,
+          "pct": 50.84,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "WLFI",
           "side": "SHORT",
-          "pct": 166.58,
+          "pct": 158.23,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 85.04,
+          "pct": 80.78,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "ENA",
           "side": "LONG",
-          "pct": 138.88,
+          "pct": 131.89,
           "lev": 10
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 326.16,
+          "pct": 309.74,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "AERO",
           "side": "LONG",
-          "pct": 43.1,
+          "pct": 40.93,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1207.39,
+          "pct": 1242.15,
           "lev": 10
         }
       ]
@@ -10391,7 +10391,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1366,
-        "updatedAt": 1796033324631
+        "updatedAt": 1796036162534
       }
     },
     "champion": {
@@ -10407,7 +10407,7 @@
       "deflatedT": -2.68,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796033324630,
+      "updatedAt": 1796036162533,
       "gen": 117
     },
     "factory": {
