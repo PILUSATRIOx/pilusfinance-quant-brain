@@ -476,6 +476,71 @@
       "lossCause": "REGIME_FLIP"
     },
     {
+      "id": "sig_AAPL_1795447429924",
+      "sym": "AAPL",
+      "side": "LONG",
+      "entry": 350.7099914550781,
+      "sl": 353.34572796523736,
+      "slInit": 345.01728982292263,
+      "risk": 5.692701632155465,
+      "rsiAtEntry": 55,
+      "tp1": 355.2641527608025,
+      "tp2": 359.81831406652685,
+      "tp3": 364.9417455354668,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 81,
+      "techScore": 81,
+      "extScore": 0,
+      "regime": "RANGING",
+      "hurst": 0.55,
+      "kalmanPrice": 350.7099914550781,
+      "kalmanVelZ": 0.3951,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah LONG",
+        "[OK] Screen2: RSI 55 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.85x ATR",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.55)",
+        "[INFO] Screen6: berita netral",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "bbrev",
+          "side": "LONG",
+          "note": "Touch Lower BB + RSI 25 oversold (mean reversion)",
+          "w": 0.49,
+          "barAge": 2
+        },
+        {
+          "strat": "statarb",
+          "side": "LONG",
+          "note": "D.E. Shaw Z-Score (-1.93 sigma) mean-reversion deceleration (RSI 25)",
+          "w": 0.41,
+          "barAge": 2
+        }
+      ],
+      "atr": 3.0771360173813322,
+      "volPct": 0.8774018683113217,
+      "metaP": 0.485,
+      "metaEV": -0.356,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1795447429924,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.40000000000000174,
+      "mfe": 1.5440838310005818,
+      "mae": -0.98020007596162,
+      "lastBarT": 1796059800000,
+      "closedAt": 1796060320937,
+      "netR": 0.45,
+      "closeReason": "Trail/BE exit di 353.3457"
+    },
+    {
       "id": "sig_ETHUSDT_1795444726674",
       "sym": "ETHUSDT",
       "side": "LONG",
@@ -1355,5 +1420,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1796059427907
+  "updatedAt": 1796060327711
 }
