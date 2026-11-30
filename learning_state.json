@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1796038728135,
+  "updatedAt": 1796042323817,
   "brain": {
     "v": 1,
-    "gen": 118,
-    "cycles": 710,
+    "gen": 119,
+    "cycles": 714,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 6,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1796036923933,
+    "lastOptAt": 1796042321658,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -35,16 +35,16 @@
       "volConfirmMult": 1.176
     },
     "weights": {
-      "elder": 0.57,
-      "donchian": 0.5,
-      "bbrev": 0.86,
-      "wyckoff": 0.77,
-      "rsidiv": 0.39,
+      "elder": 0.58,
+      "donchian": 0.51,
+      "bbrev": 0.84,
+      "wyckoff": 0.75,
+      "rsidiv": 0.42,
       "macdm": 0.55,
-      "smc": 0.42,
-      "statarb": 0.56,
+      "smc": 0.46,
+      "statarb": 0.58,
       "tsmom": 1,
-      "emax": 0.68
+      "emax": 0.64
     },
     "bayesian": {
       "elder": {
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.5,
+    "lastHurst": 0.45,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -477,31 +477,61 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 83,
+          "wins": 45,
+          "losses": 38,
+          "winRate": 54.21686746987952,
+          "pf": 0.6262646160503389,
+          "exp": -0.1931943782338805,
+          "netR": -16.03513339341208,
+          "maxDD": 17.697463946287975,
+          "sumR2": 73.1788952904977,
+          "grossW": 26.869911411154437,
+          "grossL": 42.905044804566515,
+          "sd": 0.92447082862774,
+          "tStat": -1.903883277070486,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "AVAXUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 89,
+          "wins": 38,
+          "losses": 51,
+          "winRate": 42.69662921348314,
+          "pf": 0.45332400608838325,
+          "exp": -0.356325419798489,
+          "netR": -31.712962362065518,
+          "maxDD": 32.564477437889366,
+          "sumR2": 94.40350450516253,
+          "grossW": 26.297564376360604,
+          "grossL": 58.01052673842613,
+          "sd": 0.9717800553064619,
+          "tStat": -3.4591853052499464,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "LINKUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 86,
+          "wins": 42,
+          "losses": 44,
+          "winRate": 48.837209302325576,
+          "pf": 0.537723208440968,
+          "exp": -0.2725021120192549,
+          "netR": -23.435181633655922,
+          "maxDD": 27.001818115635743,
+          "sumR2": 88.39072449239085,
+          "grossW": 27.259947478538077,
+          "grossL": 50.695129112193996,
+          "sd": 0.9822218989836842,
+          "tStat": -2.5728204886270634,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         }
       },
       "donchian": {
@@ -791,31 +821,61 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 62,
+          "wins": 33,
+          "losses": 29,
+          "winRate": 53.2258064516129,
+          "pf": 0.5302596605735036,
+          "exp": -0.25024029962718014,
+          "netR": -15.51489857688517,
+          "maxDD": 16.31820682368211,
+          "sumR2": 53.98430052958817,
+          "grossW": 17.513771253402826,
+          "grossL": 33.02866983028799,
+          "sd": 0.9062790767389508,
+          "tStat": -2.174158203838853,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "AVAXUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 69,
+          "wins": 35,
+          "losses": 34,
+          "winRate": 50.72463768115942,
+          "pf": 0.46014189273124095,
+          "exp": -0.30193166995350607,
+          "netR": -20.83328522679192,
+          "maxDD": 23.60285003082847,
+          "sumR2": 59.308430875661635,
+          "grossW": 17.75701275389661,
+          "grossL": 38.59029798068854,
+          "sd": 0.8829945895887025,
+          "tStat": -2.8403716672541965,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "LINKUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 68,
+          "wins": 36,
+          "losses": 32,
+          "winRate": 52.94117647058824,
+          "pf": 0.43011940489467215,
+          "exp": -0.3079101177987492,
+          "netR": -20.937888010314946,
+          "maxDD": 21.745991699425094,
+          "sumR2": 54.23528867778418,
+          "grossW": 15.802945403121633,
+          "grossL": 36.74083341343659,
+          "sd": 0.8445461654540565,
+          "tStat": -3.006457173831507,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         }
       },
       "bbrev": {
@@ -1105,31 +1165,61 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 44,
+          "wins": 27,
+          "losses": 17,
+          "winRate": 61.36363636363637,
+          "pf": 0.7867043795886609,
+          "exp": -0.09394445739425294,
+          "netR": -4.13355612534713,
+          "maxDD": 6.960439886718274,
+          "sumR2": 35.70947129928226,
+          "grossW": 15.245914101822068,
+          "grossL": 19.379470227169197,
+          "sd": 0.9063233497113723,
+          "tStat": -0.6875659032937665,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "AVAXUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 43,
+          "wins": 26,
+          "losses": 17,
+          "winRate": 60.46511627906976,
+          "pf": 1.0564435348423524,
+          "exp": 0.025259924200140667,
+          "netR": 1.0861767406060487,
+          "maxDD": 4.730790564119027,
+          "sumR2": 44.61737119134476,
+          "grossW": 20.32977556268111,
+          "grossL": 19.243598822075064,
+          "sd": 1.0303713437074762,
+          "tStat": 0.16075796467217776,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "LINKUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 45,
+          "wins": 29,
+          "losses": 16,
+          "winRate": 64.44444444444444,
+          "pf": 0.9235172218632195,
+          "exp": -0.031208148578540963,
+          "netR": -1.4043666860343433,
+          "maxDD": 4.756303437043245,
+          "sumR2": 37.85636840749375,
+          "grossW": 16.95750143966046,
+          "grossL": 18.361868125694798,
+          "sd": 0.9270253100803033,
+          "tStat": -0.2258305385453372,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         }
       },
       "wyckoff": {
@@ -1419,31 +1509,61 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 48,
+          "wins": 34,
+          "losses": 14,
+          "winRate": 70.83333333333334,
+          "pf": 1.4939550234517471,
+          "exp": 0.16520246438171007,
+          "netR": 7.929718290322083,
+          "maxDD": 4.600102400157034,
+          "sumR2": 43.362693136123255,
+          "grossW": 23.983241210100054,
+          "grossL": 16.05352291977797,
+          "sd": 0.9459058939822773,
+          "tStat": 1.2100106941508104,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "AVAXUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 47,
+          "wins": 26,
+          "losses": 21,
+          "winRate": 55.319148936170215,
+          "pf": 0.7123961753574706,
+          "exp": -0.14823961827735443,
+          "netR": -6.967262059035658,
+          "maxDD": 11.626943362053638,
+          "sumR2": 46.12130080157949,
+          "grossW": 17.25794449965825,
+          "grossL": 24.22520655869391,
+          "sd": 0.9900425609374595,
+          "tStat": -1.0265009415782456,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "LINKUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 49,
+          "wins": 31,
+          "losses": 18,
+          "winRate": 63.26530612244898,
+          "pf": 1.0401751665753545,
+          "exp": 0.01715909457696199,
+          "netR": 0.8407956342711373,
+          "maxDD": 3.694773089021,
+          "sumR2": 48.73545765157163,
+          "grossW": 21.769038276255067,
+          "grossL": 20.92824264198393,
+          "sd": 1.0074827372359298,
+          "tStat": 0.11922155844403912,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         }
       },
       "rsidiv": {
@@ -1733,31 +1853,61 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 15,
+          "wins": 9,
+          "losses": 6,
+          "winRate": 60,
+          "pf": 0.935724657731323,
+          "exp": -0.028563656346348883,
+          "netR": -0.42845484519523325,
+          "maxDD": 5.547447990113709,
+          "sumR2": 14.962940326115616,
+          "grossW": 6.237473799793574,
+          "grossL": 6.665928644988808,
+          "sd": 1.0333959996451896,
+          "tStat": -0.10705147433721826,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "AVAXUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 24,
+          "wins": 12,
+          "losses": 12,
+          "winRate": 50,
+          "pf": 0.8387231557167175,
+          "exp": -0.09412920878864435,
+          "netR": -2.2591010109274645,
+          "maxDD": 7.298635391363517,
+          "sumR2": 31.641892250023943,
+          "grossW": 11.748495807865433,
+          "grossL": 14.0075968187929,
+          "sd": 1.1689691642321993,
+          "tStat": -0.39448180239300357,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "LINKUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 21,
+          "wins": 9,
+          "losses": 12,
+          "winRate": 42.857142857142854,
+          "pf": 0.5393325799475337,
+          "exp": -0.30059999540621446,
+          "netR": -6.312599903530503,
+          "maxDD": 7.8077582312659475,
+          "sumR2": 24.172955639843945,
+          "grossW": 7.390561268170221,
+          "grossL": 13.703161171700724,
+          "sd": 1.055352740505311,
+          "tStat": -1.3052718583862182,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         }
       },
       "macdm": {
@@ -2047,31 +2197,61 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 47,
+          "wins": 24,
+          "losses": 23,
+          "winRate": 51.06382978723404,
+          "pf": 0.4919498707431146,
+          "exp": -0.28089763058171136,
+          "netR": -13.202188637340434,
+          "maxDD": 14.267863652484003,
+          "sumR2": 41.34310079751419,
+          "grossW": 12.783807383664431,
+          "grossL": 25.985996021004862,
+          "sd": 0.9045132884210553,
+          "tStat": -2.1290313343001133,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "AVAXUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 44,
+          "wins": 24,
+          "losses": 20,
+          "winRate": 54.54545454545454,
+          "pf": 0.4474083829790313,
+          "exp": -0.28625833738836093,
+          "netR": -12.59536684508788,
+          "maxDD": 12.59536684508788,
+          "sumR2": 33.42261710347329,
+          "grossW": 10.19789757862837,
+          "grossL": 22.793264423716252,
+          "sd": 0.8327188354267387,
+          "tStat": -2.280269060424503,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "LINKUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 36,
+          "wins": 21,
+          "losses": 15,
+          "winRate": 58.333333333333336,
+          "pf": 0.4990065390440665,
+          "exp": -0.23680562503889327,
+          "netR": -8.525002501400158,
+          "maxDD": 9.616829466313668,
+          "sumR2": 25.697871767017926,
+          "grossW": 8.49119265039645,
+          "grossL": 17.01619515179661,
+          "sd": 0.8225240460439133,
+          "tStat": -1.7274069458116528,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         }
       },
       "smc": {
@@ -2361,48 +2541,78 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 30,
+          "wins": 21,
+          "losses": 9,
+          "winRate": 70,
+          "pf": 1.3783367059235794,
+          "exp": 0.12955348917279114,
+          "netR": 3.886604675183734,
+          "maxDD": 3.3127773327096612,
+          "sumR2": 25.3094407717132,
+          "grossW": 14.159476998517858,
+          "grossL": 10.27287232333412,
+          "sd": 0.9248656486775361,
+          "tStat": 0.7672397447662123,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "AVAXUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 28,
+          "wins": 20,
+          "losses": 8,
+          "winRate": 71.42857142857143,
+          "pf": 1.446623027480088,
+          "exp": 0.14718949441650686,
+          "netR": 4.121305843662192,
+          "maxDD": 3.475815867218846,
+          "sumR2": 24.89624012873654,
+          "grossW": 13.349011515076413,
+          "grossL": 9.227705671414217,
+          "sd": 0.9484807970736601,
+          "tStat": 0.8211590556791504,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "LINKUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 29,
+          "wins": 13,
+          "losses": 16,
+          "winRate": 44.827586206896555,
+          "pf": 0.4108901466503232,
+          "exp": -0.37971346046221877,
+          "netR": -11.011690353404344,
+          "maxDD": 11.96933238370013,
+          "sumR2": 28.9337952923962,
+          "grossW": 7.6803927798040155,
+          "grossL": 18.69208313320836,
+          "sd": 0.9402223947170045,
+          "tStat": -2.1748254195666816,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         }
       },
       "statarb": {
         "SUIUSDT": {
           "trades": 100,
-          "wins": 55,
-          "losses": 45,
-          "winRate": 55.00000000000001,
-          "pf": 0.6687206963631515,
-          "exp": -0.1672282691077146,
-          "netR": -16.72282691077146,
-          "maxDD": 18.18402920124391,
-          "sumR2": 89.32142604794254,
-          "grossW": 33.756713245178574,
-          "grossL": 50.47954015595003,
-          "sd": 0.9348737107444374,
-          "tStat": -1.7887792456432559,
+          "wins": 56,
+          "losses": 44,
+          "winRate": 56.00000000000001,
+          "pf": 0.6887184544374524,
+          "exp": -0.1537652705361918,
+          "netR": -15.37652705361918,
+          "maxDD": 17.10197910796606,
+          "sumR2": 88.22042158128762,
+          "grossW": 34.020963009053006,
+          "grossL": 49.39749006267219,
+          "sd": 0.9312533410636604,
+          "tStat": -1.6511647664057123,
           "atrMult": 1.842,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -2675,31 +2885,61 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 92,
+          "wins": 53,
+          "losses": 39,
+          "winRate": 57.608695652173914,
+          "pf": 0.7027682002957438,
+          "exp": -0.14332278261549097,
+          "netR": -13.18569600062517,
+          "maxDD": 16.859109891118585,
+          "sumR2": 78.83403902383763,
+          "grossW": 31.175963868018965,
+          "grossL": 44.36165986864414,
+          "sd": 0.9195330180228074,
+          "tStat": -1.495002148708529,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "AVAXUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 91,
+          "wins": 55,
+          "losses": 36,
+          "winRate": 60.43956043956044,
+          "pf": 0.945932031129953,
+          "exp": -0.024113896101829915,
+          "netR": -2.1943645452665224,
+          "maxDD": 10.076171288991858,
+          "sumR2": 87.20555361904795,
+          "grossW": 38.390931908919356,
+          "grossL": 40.58529645418591,
+          "sd": 0.9840541930672645,
+          "tStat": -0.23375939000605891,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "LINKUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 101,
+          "wins": 59,
+          "losses": 42,
+          "winRate": 58.415841584158414,
+          "pf": 0.8742988331445073,
+          "exp": -0.05975183199117353,
+          "netR": -6.034935031108526,
+          "maxDD": 11.100386268698873,
+          "sumR2": 99.85827334335892,
+          "grossW": 41.975240069702934,
+          "grossL": 48.01017510081146,
+          "sd": 0.9974852125184738,
+          "tStat": -0.6020124129251537,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         }
       },
       "tsmom": {
@@ -2989,48 +3229,78 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "dataStatus": "OFFLINE",
           "trades": 0,
+          "wins": 0,
+          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0
+          "maxDD": 0,
+          "sumR2": 0,
+          "grossW": 0,
+          "grossL": 0,
+          "sd": 0,
+          "tStat": 0,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "AVAXUSDT": {
-          "dataStatus": "OFFLINE",
           "trades": 0,
+          "wins": 0,
+          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0
+          "maxDD": 0,
+          "sumR2": 0,
+          "grossW": 0,
+          "grossL": 0,
+          "sd": 0,
+          "tStat": 0,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "LINKUSDT": {
-          "dataStatus": "OFFLINE",
           "trades": 0,
+          "wins": 0,
+          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0
+          "maxDD": 0,
+          "sumR2": 0,
+          "grossW": 0,
+          "grossL": 0,
+          "sd": 0,
+          "tStat": 0,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         }
       },
       "emax": {
         "SUIUSDT": {
-          "trades": 33,
-          "wins": 17,
+          "trades": 32,
+          "wins": 16,
           "losses": 16,
-          "winRate": 51.515151515151516,
-          "pf": 0.6212703070261856,
-          "exp": -0.20918160373988323,
-          "netR": -6.9029929234161465,
-          "maxDD": 9.851580765024368,
-          "sumR2": 31.69427783371742,
-          "grossW": 11.323708207972098,
+          "winRate": 50,
+          "pf": 0.6037755425571284,
+          "exp": -0.22568327396117752,
+          "netR": -7.2218647667576805,
+          "maxDD": 9.851580765024366,
+          "sumR2": 31.592598581241386,
+          "grossW": 11.004836364630561,
           "grossL": 18.226701131388243,
-          "sd": 0.9722766244649745,
-          "tStat": -1.235920721480167,
+          "sd": 0.9831277358770806,
+          "tStat": -1.298567155373449,
           "atrMult": 1.842,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -3303,31 +3573,61 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 25,
+          "wins": 15,
+          "losses": 10,
+          "winRate": 60,
+          "pf": 0.8163174078386798,
+          "exp": -0.08277358307927737,
+          "netR": -2.0693395769819345,
+          "maxDD": 5.626240434830818,
+          "sumR2": 20.95460716232165,
+          "grossW": 9.196505229718767,
+          "grossL": 11.265844806700699,
+          "sd": 0.9305759979471294,
+          "tStat": -0.4447438106177124,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "AVAXUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 30,
+          "wins": 18,
+          "losses": 12,
+          "winRate": 60,
+          "pf": 0.6324221902877276,
+          "exp": -0.16660859246594045,
+          "netR": -4.998257773978214,
+          "maxDD": 6.761952151164849,
+          "sumR2": 21.125792751794013,
+          "grossW": 8.599564624198326,
+          "grossL": 13.597822398176536,
+          "sd": 0.83651658802708,
+          "tStat": -1.0908962915249054,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "LINKUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 29,
+          "wins": 14,
+          "losses": 15,
+          "winRate": 48.275862068965516,
+          "pf": 0.3557444943859161,
+          "exp": -0.3855331802614633,
+          "netR": -11.180462227582437,
+          "maxDD": 13.019519620675903,
+          "sumR2": 24.467216031800955,
+          "grossW": 6.173618770026693,
+          "grossL": 17.354080997609127,
+          "sd": 0.8484603044929583,
+          "tStat": -2.4469733036802386,
+          "atrMult": 1.842,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         }
       }
     },
@@ -4750,6 +5050,51 @@
       }
     ],
     "journal": [
+      {
+        "t": 1796042323801,
+        "type": "CYCLE",
+        "text": "[CYCLE #714] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796042321659,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (67 trade OOS, -0.042R/trade, win 62.7%, t=-0.35) | Meta-model belum aktif (1366 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.273R)"
+      },
+      {
+        "t": 1796042321658,
+        "type": "GEN",
+        "text": "[GEN #119] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Bollinger Mean Reversion (BELUM SIGNIFIKAN) (-78.65R, 547 trade, Win 58.5%, t=-3.53 vs hurdle 2.15)"
+      },
+      {
+        "t": 1796042321346,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1796042039304,
+        "type": "CYCLE",
+        "text": "[CYCLE #713] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796041699601,
+        "type": "CYCLE",
+        "text": "[CYCLE #712] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796041693994,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1796039627629,
+        "type": "CYCLE",
+        "text": "[CYCLE #711] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796039623284,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
+      },
       {
         "t": 1796038728118,
         "type": "CYCLE",
@@ -6204,51 +6549,6 @@
         "t": 1795838022681,
         "type": "GEN",
         "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (70 trade OOS, -0.111R/trade, win 58.6%, t=-0.92) | Meta-model belum aktif (1337 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.284R)"
-      },
-      {
-        "t": 1795838022680,
-        "type": "GEN",
-        "text": "[GEN #97] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Bollinger Mean Reversion (BELUM SIGNIFIKAN) (-69.13R, 549 trade, Win 59%, t=-3.08 vs hurdle 2.15)"
-      },
-      {
-        "t": 1795838022371,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795837124177,
-        "type": "CYCLE",
-        "text": "[CYCLE #581] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795837121386,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795836224235,
-        "type": "CYCLE",
-        "text": "[CYCLE #580] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795836221353,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795835325401,
-        "type": "CYCLE",
-        "text": "[CYCLE #579] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795835321326,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795834427801,
-        "type": "CYCLE",
-        "text": "[CYCLE #578] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -6355,9 +6655,9 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 14,
-      "newsIngested": 19290,
+      "newsIngested": 19380,
       "lessons": 1,
-      "backtests": 18670,
+      "backtests": 18790,
       "netR": -2.04,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6370,14 +6670,21 @@
       }
     },
     "news": {
-      "fetchedAt": 1796038722865,
+      "fetchedAt": 1796042321346,
       "items": [
         {
           "source": "CoinDesk",
-          "title": "Bitcoin set for November drop as stocks rebound, options traders turn to puts",
+          "title": "Live updates: Bitcoin holding near $59,000, with stocks set to open higher",
+          "link": "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
+          "pubDate": "2026-11-30 12:10:44",
+          "summary": "CoreWeave, Cipher Digital and IREN each rose about 2% ahead of the U.S. open, while Nvidia fell 2%."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Bitcoin on course to close worst month since June 2022",
           "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
           "pubDate": "2026-11-30 11:30:00",
-          "summary": "Bitcoin (BTC) started the week lower, and is on course for its worst month since June 2022 with the price stuck in a range as stocks rebound."
+          "summary": "Stocks continue to rebound from their plunge earlier in November, but crypto remains near its lows."
         },
         {
           "source": "CoinDesk",
@@ -6436,11 +6743,11 @@
           "summary": "Latvia&#39;s FIU backed a 10% crypto tax declaration window even as it raised crypto firms&#39; risk rating to medium-high."
         },
         {
-          "source": "CoinDesk",
-          "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-          "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
-          "pubDate": "2026-11-28 16:01:54",
-          "summary": "The purchase increased Tether&#39;s total holdings by nearly 10% to 41.45 million shares, while its Class A voting stake dropped to 17.9% due to share dilution."
+          "source": "CoinTelegraph",
+          "title": "WLFI crash puts World Liberty’s Dolomite borrowing under scrutiny",
+          "link": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-11-30 12:02:54",
+          "summary": "    World Liberty owed $31.2 million to a Dolomite USD1 pool with almost no funds available for withdrawals on Sunday, according to Bitquery. "
         },
         {
           "source": "CoinTelegraph",
@@ -6506,11 +6813,11 @@
           "summary": "    States and municipalities have been cracking down on crypto ATM operators in response to incidents of residents being conned into sending funds to scammers. "
         },
         {
-          "source": "CoinTelegraph",
-          "title": "AI agents can already move money — who is accountable when they get it wrong?",
-          "link": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-11-29 11:30:00",
-          "summary": "    As AI agents take on more financial decisions, firms need safeguards to ensure humans remain accountable for their actions and the risks they create. "
+          "source": "Decrypt",
+          "title": "Lagging Governments Risk Becoming &#39;Part of the Threat&#39; on Crypto Crime: RUSI",
+          "link": "https://decrypt.co/384239/lagging-governments-risk-becoming-part-of-the-threat-on-crypto-crime-rusi",
+          "pubDate": "2026-11-30 11:34:13",
+          "summary": "A RUSI paper warns that drug dealers, sanctions evaders and spies increasingly rely on the same crypto infrastructure to move money."
         },
         {
           "source": "Decrypt",
@@ -6574,13 +6881,6 @@
           "link": "https://decrypt.co/384177/bitcoin-4-scary-charts-crypto-winter-bear-market",
           "pubDate": "2026-11-27 19:46:02",
           "summary": "Bitcoin is trading below several of its most popular long-term price models, breaking historical support levels that previously helped investors anticipate the cryptocurrency&#39;s eventual recovery from prolonged, painful b"
-        },
-        {
-          "source": "Decrypt",
-          "title": "$7 Billion in Bitcoin Options Just Expired: Here’s What It Means",
-          "link": "https://decrypt.co/384154/7-billion-bitcoin-options-just-expired-what-it-means",
-          "pubDate": "2026-11-27 18:16:03",
-          "summary": "Bitcoin’s largest options expiry this month comes as traders increasingly seek protection against further losses, with some hedging against a potential drop to $40,000 before the end of the year."
         }
       ],
       "perCoin": {
@@ -6693,23 +6993,23 @@
       "fearGreed": {
         "value": 19,
         "classification": "Extreme Fear",
-        "t": 1796038722864
+        "t": 1796042321346
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1796038723484,
+      "fetchedAt": 1796041694641,
       "bias": {
         "BTC": -20,
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 16.53,
+        "ARB": 16.86,
         "LDO": 20,
         "AAVE": 20,
         "ZRO": 5,
         "ETHFI": 20,
-        "ENA": 4.02,
+        "ENA": 3.71,
         "EIGEN": 20,
         "WLFI": -20,
         "MEGA": 20,
@@ -6721,112 +7021,112 @@
           "whale": "0x37b81a",
           "coin": "BTC",
           "side": "SHORT",
-          "pct": 86.2,
+          "pct": 89.52,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 470.98,
+          "pct": 489.1,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 427.37,
+          "pct": 443.82,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 16.53,
+          "pct": 16.86,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 59.04,
+          "pct": 60.22,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 294.6,
+          "pct": 300.46,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 4.34,
+          "pct": 4.43,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 35.14,
+          "pct": 35.84,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 15.98,
+          "pct": 16.29,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 51.41,
+          "pct": 52.44,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "WLFI",
           "side": "SHORT",
-          "pct": 160.02,
+          "pct": 163.2,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 81.69,
+          "pct": 83.32,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "ENA",
           "side": "LONG",
-          "pct": 135.93,
+          "pct": 127.41,
           "lev": 10
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 319.24,
+          "pct": 299.21,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "AERO",
           "side": "LONG",
-          "pct": 42.19,
+          "pct": 39.54,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1240.47,
+          "pct": 1231.76,
           "lev": 10
         }
       ]
@@ -9936,212 +10236,212 @@
         ],
         "ADAUSDT": [
           [
-            0.601,
+            0.599,
             0.904,
             10
           ],
           [
-            0.602,
+            0.599,
             -1.214,
             10
           ],
           [
-            0.493,
+            0.489,
             1.474,
             61
           ],
           [
-            0.59,
+            0.587,
             -1.117,
             2
           ],
           [
-            0.586,
+            0.582,
             1.542,
             10
           ],
           [
-            0.634,
+            0.632,
             -1.125,
             35
           ],
           [
-            0.632,
+            0.63,
             -1.12,
             10
           ],
           [
-            0.431,
+            0.425,
             0.313,
             69
           ],
           [
-            0.626,
+            0.624,
             -1.108,
             10
           ],
           [
-            0.575,
+            0.572,
             0.675,
             10
           ],
           [
-            0.599,
+            0.595,
             0.458,
             2
           ],
           [
-            0.621,
+            0.618,
             -1.149,
             10
           ],
           [
-            0.644,
+            0.642,
             -1.13,
             10
           ],
           [
-            0.496,
+            0.492,
             1.058,
             69
           ],
           [
-            0.635,
+            0.632,
             -1.123,
             10
           ],
           [
-            0.501,
+            0.496,
             0.293,
             61
           ],
           [
-            0.484,
+            0.478,
             0.942,
             95
           ],
           [
-            0.641,
+            0.64,
             0.248,
             41
           ],
           [
-            0.574,
+            0.569,
             -1.131,
             27
           ],
           [
-            0.551,
+            0.547,
             -1.176,
             35
           ],
           [
-            0.584,
+            0.581,
             1.489,
             10
           ],
           [
-            0.68,
+            0.678,
             0.269,
             10
           ],
           [
-            0.44,
+            0.434,
             0.251,
             48
           ],
           [
-            0.667,
+            0.666,
             0.24,
             10
           ],
           [
-            0.48,
+            0.473,
             0.344,
             95
           ],
           [
-            0.587,
+            0.584,
             0.238,
             41
           ],
           [
-            0.622,
+            0.62,
             0.224,
             10
           ],
           [
-            0.608,
+            0.605,
             0.237,
             41
           ],
           [
-            0.51,
+            0.505,
             1.409,
             95
           ],
           [
-            0.633,
+            0.631,
             0.354,
             10
           ],
           [
-            0.654,
+            0.653,
             0.248,
             10
           ],
           [
-            0.624,
+            0.622,
             1.505,
             46
           ],
           [
-            0.598,
+            0.594,
             0.276,
             10
           ],
           [
-            0.643,
+            0.642,
             -1.226,
             41
           ],
           [
-            0.616,
+            0.614,
             -1.256,
             10
           ],
           [
-            0.481,
+            0.476,
             -1.157,
             56
           ],
           [
-            0.67,
+            0.669,
             0.26,
             2
           ],
           [
-            0.587,
+            0.583,
             0.799,
             2
           ],
           [
-            0.638,
+            0.635,
             0.624,
             10
           ],
           [
-            0.659,
+            0.658,
             -1.13,
             10
           ],
           [
-            0.63,
+            0.628,
             0.562,
             10
           ],
           [
-            0.499,
+            0.494,
             0.267,
             86
           ],
@@ -10151,77 +10451,77 @@
             10
           ],
           [
-            0.67,
+            0.669,
             -1.121,
             10
           ],
           [
-            0.67,
+            0.669,
             -1.116,
             10
           ],
           [
-            0.476,
+            0.47,
             0.258,
             90
           ],
           [
-            0.459,
+            0.452,
             -1.119,
             86
           ],
           [
-            0.651,
+            0.65,
             -1.121,
             35
           ],
           [
-            0.634,
+            0.632,
             1.573,
             41
           ],
           [
-            0.444,
+            0.44,
             -1.122,
             61
           ],
           [
-            0.618,
+            0.615,
             -1.12,
             35
           ],
           [
-            0.512,
+            0.509,
             0.289,
             61
           ],
           [
-            0.449,
+            0.442,
             -1.142,
             69
           ],
           [
-            0.546,
+            0.541,
             -1.133,
             90
           ],
           [
-            0.629,
+            0.628,
             -1.183,
             10
           ],
           [
-            0.444,
+            0.44,
             0.198,
             61
           ],
           [
-            0.615,
+            0.613,
             0.212,
             10
           ],
           [
-            0.587,
+            0.584,
             0.357,
             41
           ]
@@ -10979,24 +11279,24 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1366,
-        "updatedAt": 1796038725785
+        "updatedAt": 1796042321659
       }
     },
     "champion": {
       "id": "bbrev",
       "name": "Bollinger Mean Reversion",
       "book": "Bollinger / Chan",
-      "netR": -74.2,
-      "trades": 415,
-      "winRate": 57.3,
-      "pf": 0.64,
-      "expPerTrade": -0.179,
-      "tStat": -3.83,
-      "deflatedT": -5.98,
+      "netR": -78.65,
+      "trades": 547,
+      "winRate": 58.5,
+      "pf": 0.7,
+      "expPerTrade": -0.144,
+      "tStat": -3.53,
+      "deflatedT": -5.68,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796038725785,
-      "gen": 118
+      "updatedAt": 1796042321658,
+      "gen": 119
     },
     "factory": {
       "updatedAt": 1796013362304,
