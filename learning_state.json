@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796148527059,
+  "updatedAt": 1796149426798,
   "brain": {
     "v": 1,
     "gen": 128,
-    "cycles": 771,
+    "cycles": 772,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1796145822330,
     "autoExecBursa": false,
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.44,
+    "lastHurst": 0.45,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -1572,15 +1572,15 @@
           "wins": 8,
           "losses": 4,
           "winRate": 66.66666666666666,
-          "pf": 0.8780616714988796,
-          "exp": -0.0456152662972921,
-          "netR": -0.5473831955675053,
-          "maxDD": 2.458369114487169,
-          "sumR2": 8.455129495217653,
-          "grossW": 3.9416335253930086,
+          "pf": 0.8771323342244738,
+          "exp": -0.04596291717764378,
+          "netR": -0.5515550061317254,
+          "maxDD": 2.4583691144871693,
+          "sumR2": 8.452364928252727,
+          "grossW": 3.937461714828789,
           "grossL": 4.489016720960514,
-          "sd": 0.8754303079569279,
-          "tStat": -0.18050085337365646,
+          "sd": 0.8752669125985086,
+          "tStat": -0.18191047021167833,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "TREND_UP",
@@ -2604,15 +2604,15 @@
           "wins": 56,
           "losses": 42,
           "winRate": 57.14285714285714,
-          "pf": 0.7430765004531135,
-          "exp": -0.12389582302770988,
-          "netR": -12.141790656715568,
-          "maxDD": 16.483718982059692,
-          "sumR2": 88.05909490765102,
-          "grossW": 35.11659823386465,
+          "pf": 0.7426346456886223,
+          "exp": -0.1241088979694801,
+          "netR": -12.16267200100905,
+          "maxDD": 16.483718982059695,
+          "sumR2": 88.04566311408978,
+          "grossW": 35.09571688957117,
           "grossL": 47.25838889058023,
-          "sd": 0.944625479492952,
-          "tStat": -1.2984046051653217,
+          "sd": 0.9445239203100899,
+          "tStat": -1.3007774399551089,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "TREND_UP",
@@ -5054,6 +5054,16 @@
     ],
     "journal": [
       {
+        "t": 1796149426782,
+        "type": "CYCLE",
+        "text": "[CYCLE #772] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796149422593,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796148527025,
         "type": "CYCLE",
         "text": "[CYCLE #771] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6542,16 +6552,6 @@
         "t": 1795953224318,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 11 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795952325941,
-        "type": "CYCLE",
-        "text": "[CYCLE #638] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795952324805,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 11 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -6663,9 +6663,9 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 14,
-      "newsIngested": 20940,
+      "newsIngested": 20970,
       "lessons": 1,
-      "backtests": 20230,
+      "backtests": 20260,
       "netR": -1.59,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6678,7 +6678,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796148522757,
+      "fetchedAt": 1796149422593,
       "items": [
         {
           "source": "CoinDesk",
@@ -6822,6 +6822,13 @@
         },
         {
           "source": "Decrypt",
+          "title": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
+          "link": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models",
+          "pubDate": "2026-12-01 18:06:51",
+          "summary": "The chipmaker is preparing a new generation of open AI models designed to compete with leading Chinese alternatives, promising faster performance and lower operating costs for businesses deploying autonomous AI agents."
+        },
+        {
+          "source": "Decrypt",
           "title": "Anthropic’s Cryptography Breakthrough Turns Out to Be More Theory Than Real Life",
           "link": "https://decrypt.co/384358/anthropic-cryptography-breakthrough-academic-theory",
           "pubDate": "2026-12-01 17:00:54",
@@ -6882,13 +6889,6 @@
           "link": "https://decrypt.co/384276/ai-chatbot-process-encrypted-prompts-dont-share-your-secrets",
           "pubDate": "2026-11-30 22:46:03",
           "summary": "Belfort Labs&#39; new chatbot uses fully homomorphic encryption to process data without decrypting it, although its public research preview still lacks the privacy guarantees needed to handle sensitive personal information."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Jensen Huang Survived His Affair Scandal. Nvidia’s Board May Not Be So Lucky",
-          "link": "https://decrypt.co/384277/jensen-huang-affair-scandal-nvidia-board-could-lose-seats",
-          "pubDate": "2026-11-30 22:19:34",
-          "summary": "The chipmaker is reportedly weighing changes to its board just one week after reinstating its CEO amid a scandal involving extramarital affairs and U.S. national security concerns over chip exports."
         }
       ],
       "perCoin": {
@@ -7004,23 +7004,23 @@
       "fearGreed": {
         "value": 12,
         "classification": "Extreme Fear",
-        "t": 1796148522757
+        "t": 1796149422593
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1796146723107,
+      "fetchedAt": 1796149423391,
       "bias": {
         "BTC": -20,
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 12.97,
+        "ARB": 13.1,
         "LDO": 20,
         "AAVE": 20,
         "ZRO": 5,
         "ETHFI": 20,
-        "ENA": 7.46,
+        "ENA": 7.34,
         "EIGEN": 20,
         "WLFI": -20,
         "MEGA": 20,
@@ -7033,119 +7033,119 @@
           "whale": "0x37b81a",
           "coin": "BTC",
           "side": "SHORT",
-          "pct": 61.82,
+          "pct": 62.71,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 482.52,
+          "pct": 489.46,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 437.84,
+          "pct": 444.15,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 12.97,
+          "pct": 13.1,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 46.34,
+          "pct": 46.8,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 231.23,
+          "pct": 233.51,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 3.41,
+          "pct": 3.44,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 27.58,
+          "pct": 27.85,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 12.54,
+          "pct": 12.66,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 40.35,
+          "pct": 40.75,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "WLFI",
           "side": "SHORT",
-          "pct": 125.59,
+          "pct": 126.83,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 64.12,
+          "pct": 64.75,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "ENA",
           "side": "LONG",
-          "pct": 103.05,
+          "pct": 102.67,
           "lev": 10
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 239.45,
+          "pct": 238.58,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "ZEC",
           "side": "LONG",
-          "pct": 63.33,
+          "pct": 63.1,
           "lev": 10
         },
         {
           "whale": "0xfdf891",
           "coin": "AERO",
           "side": "LONG",
-          "pct": 31.47,
+          "pct": 31.35,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1194.75,
+          "pct": 1160.1,
           "lev": 10
         }
       ]
@@ -7236,62 +7236,62 @@
       "v": 1,
       "nf": 23,
       "w": [
-        0.08792088655057069,
-        0.11290525569980496,
-        0.034827702958778316,
-        0.12083777278171423,
-        0.04986905110443072,
-        -0.05766623173218278,
-        0.0014332277881316654,
-        0.07569023337367617,
-        -0.1432319270385723,
-        0.18242176306649868,
-        -0.17380932998570378,
-        0.03283263121671141,
-        -0.15710095809151628,
-        -0.1937763802694632,
-        0.14952011591770123,
-        0.13738144140392192,
-        -0.12393770638562714,
-        0.06893721678535467,
-        -0.07366486659433985,
-        -0.026091702959715298,
-        0.009701761049667143,
-        0.10674360598800048,
-        -0.17251303246643596
+        0.08504544739455365,
+        0.11002920955688661,
+        0.03482722592770953,
+        0.1208359349440208,
+        0.0464732282234016,
+        -0.06367524622167663,
+        -0.0007944344391135273,
+        0.0724749521756027,
+        -0.14487775422017815,
+        0.17631420635991762,
+        -0.17564716039722716,
+        0.03299666743477401,
+        -0.15997554828177193,
+        -0.19652860529187322,
+        0.15121931565003793,
+        0.13542500501362845,
+        -0.12495672907234116,
+        0.059843366967212534,
+        -0.07179409527561531,
+        -0.028879658464441717,
+        0.014058329199458104,
+        0.10770875973879401,
+        -0.1734214406720381
       ],
       "g2": [
-        1364.3128040269273,
-        1364.310929427031,
-        213.21210711021038,
-        172.92036818020105,
-        978.1892270742313,
-        275.49201582084504,
-        252.57313341250745,
-        1091.3142733440818,
-        31.69777656438687,
-        52.19719291905705,
-        159.7455841855337,
-        53.91947058299402,
-        1364.3062675728527,
-        17.06124473056823,
-        3.451428550614066,
-        39.16049650228991,
-        60.75179595081796,
-        135.80151831419155,
-        84.44389035535966,
-        293.4345218968484,
-        554.0982750760412,
-        810.1781280743619,
-        83.57837835270651
+        1365.441454972581,
+        1365.4400556255084,
+        213.21210711506222,
+        172.92036823860744,
+        979.3180845338237,
+        276.48905245911254,
+        252.69851483997593,
+        1092.4432408302753,
+        31.706364393873958,
+        52.392361677838295,
+        159.79955314149515,
+        53.919615673280546,
+        1365.4342464433425,
+        17.074174691109473,
+        3.452425284030217,
+        39.17548976382646,
+        60.75810505230259,
+        136.93044771914182,
+        84.473451224606,
+        293.6627172232999,
+        555.1512179060132,
+        810.2536044808518,
+        83.58527584053807
       ],
-      "nTrain": 1386,
+      "nTrain": 1387,
       "sumWinR": 387.1529999999999,
       "nWin": 747,
-      "sumLossR": 753.2950000000001,
-      "nLoss": 639,
+      "sumLossR": 754.373,
+      "nLoss": 640,
       "lastTrainT": {
-        "SUIUSDT": 1790784000000,
+        "SUIUSDT": 1790874000000,
         "NVDA": 1790605800000,
         "AAPL": 1790861400000,
         "TSLA": 1790609400000,
@@ -7311,42 +7311,42 @@
       "oosBySym": {
         "SUIUSDT": [
           [
-            0.589,
+            0.592,
             0.284,
             2
           ],
           [
-            0.635,
+            0.638,
             -1.13,
             35
           ],
           [
-            0.685,
+            0.686,
             -1.122,
             10
           ],
           [
-            0.479,
+            0.48,
             -1.127,
             69
           ],
           [
-            0.639,
+            0.641,
             0.583,
             35
           ],
           [
-            0.617,
+            0.621,
             -1.134,
             35
           ],
           [
-            0.633,
+            0.637,
             -1.121,
             10
           ],
           [
-            0.645,
+            0.648,
             0.302,
             10
           ],
@@ -7356,102 +7356,102 @@
             61
           ],
           [
-            0.606,
+            0.61,
             0.506,
             34
           ],
           [
-            0.462,
+            0.465,
             1.006,
             94
           ],
           [
-            0.658,
+            0.662,
             1.513,
             10
           ],
           [
-            0.565,
+            0.568,
             -1.107,
             27
           ],
           [
-            0.572,
+            0.575,
             1.507,
             35
           ],
           [
-            0.648,
+            0.651,
             0.315,
             10
           ],
           [
-            0.687,
+            0.69,
             0.273,
             2
           ],
           [
-            0.631,
+            0.635,
             -1.129,
             16
           ],
           [
-            0.454,
+            0.453,
             -1.159,
             61
           ],
           [
-            0.663,
+            0.666,
             0.256,
             10
           ],
           [
-            0.603,
+            0.606,
             -1.167,
             10
           ],
           [
-            0.572,
+            0.574,
             0.448,
             10
           ],
           [
-            0.494,
+            0.496,
             0.158,
             90
           ],
           [
-            0.596,
+            0.6,
             -1.197,
             35
           ],
           [
-            0.633,
+            0.636,
             -1.156,
             41
           ],
           [
-            0.667,
+            0.668,
             0.852,
             10
           ],
           [
-            0.65,
+            0.653,
             0.929,
             15
           ],
           [
-            0.497,
+            0.499,
             0.167,
             69
           ],
           [
-            0.632,
+            0.636,
             0.18,
             10
           ],
           [
-            0.463,
+            0.464,
             -1.145,
             56
           ],
@@ -7461,77 +7461,77 @@
             61
           ],
           [
-            0.575,
+            0.577,
             0.742,
             2
           ],
           [
-            0.594,
+            0.598,
             -1.135,
             41
           ],
           [
-            0.636,
+            0.639,
             0.621,
             10
           ],
           [
-            0.66,
+            0.663,
             -1.129,
             35
           ],
           [
-            0.494,
+            0.495,
             -1.12,
             69
           ],
           [
-            0.63,
+            0.633,
             0.511,
             41
           ],
           [
-            0.469,
+            0.471,
             1.539,
             90
           ],
           [
-            0.593,
+            0.597,
             -1.111,
             46
           ],
           [
-            0.45,
+            0.453,
             -1.114,
             73
           ],
           [
-            0.634,
+            0.638,
             0.271,
             10
           ],
           [
-            0.621,
+            0.625,
             0.276,
             35
           ],
           [
-            0.652,
+            0.654,
             -1.12,
             35
           ],
           [
-            0.419,
+            0.42,
             0.306,
             69
           ],
           [
-            0.615,
+            0.618,
             1.578,
             33
           ],
           [
-            0.649,
+            0.652,
             -1.132,
             2
           ],
@@ -7541,27 +7541,27 @@
             69
           ],
           [
-            0.622,
+            0.624,
             0.235,
             10
           ],
           [
-            0.433,
+            0.434,
             0.719,
             61
           ],
           [
-            0.614,
+            0.617,
             0.868,
             10
           ],
           [
-            0.497,
+            0.499,
             0.231,
             90
           ],
           [
-            0.626,
+            0.63,
             1.518,
             10
           ]
@@ -11236,8 +11236,8 @@
         },
         "significant": false,
         "symbols": 18,
-        "nTrain": 1386,
-        "updatedAt": 1796148524725
+        "nTrain": 1387,
+        "updatedAt": 1796149424408
       }
     },
     "champion": {
@@ -11253,7 +11253,7 @@
       "deflatedT": -5.76,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796148524724,
+      "updatedAt": 1796149424407,
       "gen": 128
     },
     "factory": {
