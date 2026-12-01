@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796165627494,
+  "updatedAt": 1796166526158,
   "brain": {
     "v": 1,
     "gen": 131,
-    "cycles": 790,
+    "cycles": 791,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1796162023099,
     "autoExecBursa": false,
@@ -5054,6 +5054,16 @@
     ],
     "journal": [
       {
+        "t": 1796166526142,
+        "type": "CYCLE",
+        "text": "[CYCLE #791] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796166523030,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796165627471,
         "type": "CYCLE",
         "text": "[CYCLE #790] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6542,16 +6552,6 @@
         "t": 1795974824894,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 11 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795973927757,
-        "type": "CYCLE",
-        "text": "[CYCLE #658] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795973924047,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 11 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -6663,9 +6663,9 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 14,
-      "newsIngested": 21510,
+      "newsIngested": 21540,
       "lessons": 1,
-      "backtests": 20800,
+      "backtests": 20830,
       "netR": -1.59,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6678,7 +6678,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796165622644,
+      "fetchedAt": 1796166523030,
       "items": [
         {
           "source": "CoinDesk",
@@ -6752,6 +6752,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-01 22:48:37",
+          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
           "link": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-01 22:25:41",
@@ -6798,13 +6805,6 @@
           "link": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-01 13:53:35",
           "summary": "    ECB official Piero Cipollone outlined potential digital euro uses, including AI-assisted compensation claims for passengers facing train delays. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-01 13:33:56",
-          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
         },
         {
           "source": "CoinTelegraph",
@@ -7003,7 +7003,7 @@
       "fearGreed": {
         "value": 12,
         "classification": "Extreme Fear",
-        "t": 1796165622644
+        "t": 1796166523030
       },
       "lastErrors": []
     },
@@ -11236,7 +11236,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1388,
-        "updatedAt": 1796165624387
+        "updatedAt": 1796166523432
       }
     },
     "champion": {
@@ -11252,7 +11252,7 @@
       "deflatedT": -5.75,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796165624386,
+      "updatedAt": 1796166523432,
       "gen": 131
     },
     "factory": {
