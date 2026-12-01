@@ -1,10 +1,10 @@
 {
   "version": "2.5",
-  "updatedAt": 1796100546521,
+  "updatedAt": 1796100570071,
   "brain": {
     "v": 1,
     "gen": 120,
-    "cycles": 723,
+    "cycles": 724,
     "firstBootAt": 1793623210734,
     "running": false,
     "optCursor": 12,
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.5,
+    "lastHurst": 0.51,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -4754,6 +4754,11 @@
     ],
     "journal": [
       {
+        "t": 1796100558050,
+        "type": "CYCLE",
+        "text": "[CYCLE #724] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
         "t": 1796100508579,
         "type": "CB",
         "text": "[CIRCUIT BREAKER] AKTIF: BTC — Long baru diblokir (Mercado Bitcoin restores more trading services after $49M hack)"
@@ -6247,11 +6252,6 @@
         "t": 1795846140009,
         "type": "CYCLE",
         "text": "[CYCLE #591] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795846125645,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -11233,7 +11233,10 @@
           "text": "4 kandidat baru diuji: Breakout Donchian 49 hari (long/short); Trend TSMOM 202 hari (long/flat); Momentum lintas koin 66 hari, 33% teratas vs terbawah (netral pasar); Carry funding > 24%/th (long spot + short perpetual)"
         }
       ],
-      "lastError": null
+      "lastError": {
+        "at": 1796100569915,
+        "message": "gagal mengambil https://fapi.binance.com/fapi/v1/klines"
+      }
     }
   }
 }
