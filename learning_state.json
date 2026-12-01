@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1796133225386,
+  "updatedAt": 1796135027050,
   "brain": {
     "v": 1,
-    "gen": 125,
-    "cycles": 754,
+    "gen": 126,
+    "cycles": 756,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1796129622977,
+    "lastOptAt": 1796135024793,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -39,12 +39,12 @@
       "donchian": 0.54,
       "bbrev": 0.81,
       "wyckoff": 0.72,
-      "rsidiv": 0.43,
-      "macdm": 0.65,
-      "smc": 0.48,
-      "statarb": 0.6,
+      "rsidiv": 0.45,
+      "macdm": 0.64,
+      "smc": 0.5,
+      "statarb": 0.61,
       "tsmom": 1,
-      "emax": 0.58
+      "emax": 0.56
     },
     "bayesian": {
       "elder": {
@@ -5054,6 +5054,36 @@
     ],
     "journal": [
       {
+        "t": 1796135027032,
+        "type": "CYCLE",
+        "text": "[CYCLE #756] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796135024793,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (66 trade OOS, -0.027R/trade, win 63.6%, t=-0.22) | Meta-model belum aktif (1381 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.275R)"
+      },
+      {
+        "t": 1796135024793,
+        "type": "GEN",
+        "text": "[GEN #126] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Bollinger Mean Reversion (BELUM SIGNIFIKAN) (-79.35R, 538 trade, Win 58.2%, t=-3.58 vs hurdle 2.15)"
+      },
+      {
+        "t": 1796135023676,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1796134124551,
+        "type": "CYCLE",
+        "text": "[CYCLE #755] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796134121960,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796133225367,
         "type": "CYCLE",
         "text": "[CYCLE #754] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6522,36 +6552,6 @@
         "t": 1795896525799,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795895627082,
-        "type": "CYCLE",
-        "text": "[CYCLE #623] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795895624123,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795894730138,
-        "type": "CYCLE",
-        "text": "[CYCLE #622] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795894726307,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795893830443,
-        "type": "CYCLE",
-        "text": "[CYCLE #621] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795893824569,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -6663,9 +6663,9 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 14,
-      "newsIngested": 20430,
+      "newsIngested": 20490,
       "lessons": 1,
-      "backtests": 19720,
+      "backtests": 19780,
       "netR": -1.59,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6678,8 +6678,15 @@
       }
     },
     "news": {
-      "fetchedAt": 1796133221886,
+      "fetchedAt": 1796135023676,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+          "link": "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme",
+          "pubDate": "2026-12-01 14:05:47",
+          "summary": "Brent Kovar promised investors returns of up to 30% a year from a supposed AI-powered crypto mining business. More than 400 people lost money."
+        },
         {
           "source": "CoinDesk",
           "title": "Uphold buys DLT Finance to expand into regulated tokenized securities in Europe",
@@ -6744,11 +6751,11 @@
           "summary": "There are now over 70 companies on the registry, including Robinhood, Revolut, Coinbase, Gemini and traditional financial giants like BlackRock and Fidelity."
         },
         {
-          "source": "CoinDesk",
-          "title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic&#39;s encryption scare proves theoretical",
-          "link": "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical",
-          "pubDate": "2026-12-01 06:35:42",
-          "summary": "Bitcoin bounced from an overnight low near $57,800 after researchers said Claude&#39;s cryptography finding would need a quantum computer that doesn&#39;t exist. ZEC jumped 10% to lead gains among majors."
+          "source": "CoinTelegraph",
+          "title": "ECB digital euro initiative draws interest from 130 institutions",
+          "link": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-01 13:53:35",
+          "summary": "    ECB official Piero Cipollone outlined potential digital euro uses, including AI-assisted compensation claims for passengers facing train delays. "
         },
         {
           "source": "CoinTelegraph",
@@ -6814,11 +6821,11 @@
           "summary": "    Trump Media repurchased $883.5 million in convertible notes and signaled more potential Bitcoin sales to fund operations. "
         },
         {
-          "source": "CoinTelegraph",
-          "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
-          "link": "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-01 04:30:35",
-          "summary": "    Crypto exchanges have been moving an increasing portion of their digital assets to cold storage since 2020, but there are still billions in crypto exposed in hot wallets today.  "
+          "source": "Decrypt",
+          "title": "Fireblocks Pitches a Quantum-Safe Bitcoin Fix That Needs No Network Upgrade",
+          "link": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+          "pubDate": "2026-12-01 14:01:03",
+          "summary": "Developed by researcher Oren Yomtov, the open-source technique cuts the cost of a quantum-safe Bitcoin transaction from about $60 to $3 and meets a NIST post-quantum benchmark—without any change to Bitcoin’s consensus ru"
         },
         {
           "source": "Decrypt",
@@ -6882,19 +6889,12 @@
           "link": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
           "pubDate": "2026-11-30 20:26:02",
           "summary": "Bitcoin has shed a quarter of its value in November as record withdrawals from spot ETFs and mounting pressure in derivatives markets threaten to extend the cryptocurrency&#39;s slide into December."
-        },
-        {
-          "source": "Decrypt",
-          "title": "This AI System Automatically Finds Ways to Beat Nation-State Internet Censorship",
-          "link": "https://decrypt.co/384265/ai-system-circumvolve-beat-nation-state-internet-censorship",
-          "pubDate": "2026-11-30 19:36:02",
-          "summary": "Called CircumVolve, the system uses AI agents to probe national internet filters and “evolve” workarounds in minutes—tested against real censors in China, Iran, Pakistan and Kazakhstan."
         }
       ],
       "perCoin": {
         "BTC": {
           "sentiment": "BEARISH",
-          "impact": -1,
+          "impact": -0.83,
           "sources": [
             "CoinDesk",
             "CoinTelegraph",
@@ -6982,7 +6982,9 @@
         "EUR": {
           "sentiment": "NEUTRAL",
           "impact": 0,
-          "sources": [],
+          "sources": [
+            "CoinTelegraph"
+          ],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
@@ -7000,23 +7002,23 @@
       "fearGreed": {
         "value": 12,
         "classification": "Extreme Fear",
-        "t": 1796133221886
+        "t": 1796135023676
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1796132323835,
+      "fetchedAt": 1796135024356,
       "bias": {
         "BTC": -20,
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 13.2,
+        "ARB": 13.31,
         "LDO": 20,
         "AAVE": 20,
         "ZRO": 5,
         "ETHFI": 20,
-        "ENA": 7.24,
+        "ENA": 7.13,
         "EIGEN": 20,
         "WLFI": -20,
         "MEGA": 20,
@@ -7029,119 +7031,119 @@
           "whale": "0x37b81a",
           "coin": "BTC",
           "side": "SHORT",
-          "pct": 83.55,
+          "pct": 61.22,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 456.49,
+          "pct": 477.84,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 414.22,
+          "pct": 433.6,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 13.2,
+          "pct": 13.31,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 47.14,
+          "pct": 47.56,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 235.23,
+          "pct": 237.29,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 3.46,
+          "pct": 3.49,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 28.06,
+          "pct": 28.3,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 12.76,
+          "pct": 12.87,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 41.05,
+          "pct": 41.41,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "WLFI",
           "side": "SHORT",
-          "pct": 127.77,
+          "pct": 128.89,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 65.23,
+          "pct": 65.8,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "ENA",
           "side": "LONG",
-          "pct": 106.93,
+          "pct": 109.21,
           "lev": 10
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 248.47,
+          "pct": 253.77,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "ZEC",
           "side": "LONG",
-          "pct": 65.71,
+          "pct": 67.11,
           "lev": 10
         },
         {
           "whale": "0xfdf891",
           "coin": "AERO",
           "side": "LONG",
-          "pct": 32.65,
+          "pct": 33.35,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1175.11,
+          "pct": 1159.79,
           "lev": 10
         }
       ]
@@ -7232,58 +7234,58 @@
       "v": 1,
       "nf": 23,
       "w": [
-        0.07940622556374892,
-        0.11411044355764063,
-        0.04120926274925945,
-        0.12084880039489546,
-        0.036833784592283,
-        -0.05886682109887233,
-        -0.0060670226895735944,
-        0.06429112296575547,
-        -0.13202237387915805,
-        0.17341882837003697,
-        -0.16309570656506178,
-        0.039657427812372914,
-        -0.14354617565049965,
-        -0.1847356376339946,
-        0.14241227318329522,
-        0.1281240298260352,
-        -0.11118186365385636,
-        0.0689443159291182,
-        -0.06717346821173227,
-        -0.03113469310524297,
-        0.01771721498753132,
-        0.11560485178132184,
-        -0.1810492943098752
+        0.08150986339255505,
+        0.11621346013727755,
+        0.041208697160492726,
+        0.12084696238947973,
+        0.03931819168844431,
+        -0.05877253023733486,
+        -0.004437202189464332,
+        0.06664280870754588,
+        -0.13425269920375066,
+        0.1741261434913687,
+        -0.1655922622233754,
+        0.03908227231783672,
+        -0.14564903378678365,
+        -0.18756139482259135,
+        0.14323292150589037,
+        0.1314715287719532,
+        -0.11555431462383357,
+        0.0689431326877241,
+        -0.06946431410949179,
+        -0.029463033582259223,
+        0.01686251608060495,
+        0.11296786561257863,
+        -0.1768589723053716
       ],
       "g2": [
-        1360.1030009256087,
-        1360.1009192132524,
-        212.34579218287018,
-        172.9203678297253,
-        974.846295491189,
-        274.98914154142597,
-        251.76164076267574,
-        1087.8754672006587,
-        31.61944935297702,
-        52.025547051803706,
-        159.3774781201397,
-        53.86155514277279,
-        1360.099467650699,
-        17.028918479846674,
-        3.445372637155076,
-        39.042931861795594,
-        60.536535889997865,
-        135.80151820012316,
-        84.17761294514325,
-        292.79143899484444,
-        552.1625421370477,
-        807.9030093459444,
-        83.26563519392673
+        1360.705061970065,
+        1360.7026237003765,
+        212.34579218966292,
+        172.92036788814238,
+        975.4482393293198,
+        274.9893860315697,
+        251.82852869975122,
+        1088.4773259857634,
+        31.635183112730637,
+        52.02814998310669,
+        159.476855016463,
+        53.863336967076016,
+        1360.7010808094174,
+        17.04252291264516,
+        3.445604683901495,
+        39.086713759688124,
+        60.65241202590125,
+        135.8015182191362,
+        84.22180432340667,
+        292.87327350178924,
+        552.202880619337,
+        808.4650535630852,
+        83.41200269956224
       ],
-      "nTrain": 1380,
-      "sumWinR": 385.07199999999995,
-      "nWin": 742,
+      "nTrain": 1381,
+      "sumWinR": 386.2289999999999,
+      "nWin": 743,
       "sumLossR": 752.075,
       "nLoss": 638,
       "lastTrainT": {
@@ -7292,7 +7294,7 @@
         "AAPL": 1790861400000,
         "TSLA": 1790609400000,
         "MSFT": 1790778600000,
-        "SPY": 1790267400000,
+        "SPY": 1790861400000,
         "QQQ": 1790609400000,
         "BTCUSDT": 1790877600000,
         "ETHUSDT": 1790913600000,
@@ -7565,11 +7567,6 @@
         "EURUSDT": [],
         "GBPUSDT": [],
         "NVDA": [
-          [
-            0.451,
-            0.254,
-            61
-          ],
           [
             0.632,
             -1.205,
@@ -7916,7 +7913,7 @@
         ],
         "QQQ": [
           [
-            0.53,
+            0.533,
             -1.753,
             10
           ],
@@ -7936,17 +7933,17 @@
             61
           ],
           [
-            0.56,
+            0.564,
             -1.245,
             41
           ],
           [
-            0.615,
+            0.62,
             0.662,
             10
           ],
           [
-            0.412,
+            0.414,
             1.352,
             96
           ],
@@ -11217,12 +11214,12 @@
       },
       "status": {
         "all": {
-          "n": 775,
-          "mean": -0.274,
-          "sd": 0.947,
-          "t": -8.05,
+          "n": 774,
+          "mean": -0.275,
+          "sd": 0.948,
+          "t": -8.06,
           "winRate": 52.5,
-          "sum": -212.37
+          "sum": -212.62
         },
         "base": {
           "n": 66,
@@ -11252,8 +11249,8 @@
         },
         "significant": false,
         "symbols": 18,
-        "nTrain": 1380,
-        "updatedAt": 1796133222933
+        "nTrain": 1381,
+        "updatedAt": 1796135024793
       }
     },
     "champion": {
@@ -11269,8 +11266,8 @@
       "deflatedT": -5.73,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796133222932,
-      "gen": 125
+      "updatedAt": 1796135024793,
+      "gen": 126
     },
     "factory": {
       "updatedAt": 1796119027919,
