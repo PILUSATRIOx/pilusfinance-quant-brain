@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796111640428,
+  "updatedAt": 1796112532971,
   "brain": {
     "v": 1,
     "gen": 122,
-    "cycles": 732,
+    "cycles": 733,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 0,
+    "optCursor": 3,
     "scanCursor": 0,
     "lastOptAt": 1796111630922,
     "autoExecBursa": false,
@@ -3854,6 +3854,16 @@
     ],
     "journal": [
       {
+        "t": 1796112525308,
+        "type": "CYCLE",
+        "text": "[CYCLE #733] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796112523709,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796111633040,
         "type": "CYCLE",
         "text": "[CYCLE #732] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -5342,16 +5352,6 @@
         "t": 1795873748343,
         "type": "CYCLE",
         "text": "[CYCLE #601] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795873434787,
-        "type": "CYCLE",
-        "text": "[CYCLE #600] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795873429483,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (71 trade OOS, -0.125R/trade, win 57.7%, t=-1.05) | Meta-model belum aktif (1337 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.288R)"
       }
     ],
     "accuracyHistory": [
@@ -5463,7 +5463,7 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 14,
-      "newsIngested": 19800,
+      "newsIngested": 19830,
       "lessons": 1,
       "backtests": 19180,
       "netR": -1.59,
@@ -5478,7 +5478,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796111629735,
+      "fetchedAt": 1796112523709,
       "items": [
         {
           "source": "CoinDesk",
@@ -5807,7 +5807,7 @@
       "fearGreed": {
         "value": 12,
         "classification": "Extreme Fear",
-        "t": 1796111629735
+        "t": 1796112523709
       },
       "lastErrors": []
     },
@@ -10072,7 +10072,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1370,
-        "updatedAt": 1796111630925
+        "updatedAt": 1796112523956
       }
     },
     "champion": {
@@ -10088,7 +10088,7 @@
       "deflatedT": -3.31,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796111630924,
+      "updatedAt": 1796112523954,
       "gen": 122
     },
     "factory": {
@@ -10334,7 +10334,7 @@
         }
       ],
       "lastError": {
-        "at": 1796111640421,
+        "at": 1796112532966,
         "message": "gagal mengambil https://fapi.binance.com/fapi/v1/klines"
       }
     }
