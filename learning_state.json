@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796115233435,
+  "updatedAt": 1796119047834,
   "brain": {
     "v": 1,
     "gen": 122,
-    "cycles": 736,
+    "cycles": 737,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1796111630922,
     "autoExecBursa": false,
@@ -3854,6 +3854,16 @@
     ],
     "journal": [
       {
+        "t": 1796119027884,
+        "type": "CYCLE",
+        "text": "[CYCLE #737] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796119024518,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796115225756,
         "type": "CYCLE",
         "text": "[CYCLE #736] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -5342,16 +5352,6 @@
         "t": 1795879591753,
         "type": "SIGNAL",
         "text": "[SIGNAL] SHORT LINKUSDT @ 9.1610 | Skor 86/100 | P(menang) 45% | EV -0.415R | rezim TREND_DOWN (H=0.55) | 2 strategi: elder+statarb | PAPER"
-      },
-      {
-        "t": 1795879588825,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1795875832181,
-        "type": "CYCLE",
-        "text": "[CYCLE #604] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -5463,9 +5463,9 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 14,
-      "newsIngested": 19920,
+      "newsIngested": 19950,
       "lessons": 1,
-      "backtests": 19180,
+      "backtests": 19210,
       "netR": -1.59,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -5478,7 +5478,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796115223868,
+      "fetchedAt": 1796119024518,
       "items": [
         {
           "source": "CoinDesk",
@@ -5552,6 +5552,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+          "link": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-01 08:49:40",
+          "summary": "    Record November outflows from US spot Bitcoin ETFs have led analysts to question whether investor demand will recover before year-end. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
           "link": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-01 08:25:07",
@@ -5612,13 +5619,6 @@
           "link": "https://cointelegraph.com/news/anthropic-plans-announcement-post-quantum-encryption-security-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-11-30 21:08:37",
           "summary": "    Anthropic is reportedly preparing to disclose findings on post-quantum cryptography as the company delays training its next AI model. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
-          "link": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-11-30 19:26:45",
-          "summary": "    The value of tokenized funds on XRP Ledger has grown more than tenfold over the past year, with Brazilian funds among the largest on the network. "
         },
         {
           "source": "Decrypt",
@@ -5726,9 +5726,7 @@
         "XRP": {
           "sentiment": "NEUTRAL",
           "impact": 0,
-          "sources": [
-            "CoinTelegraph"
-          ],
+          "sources": [],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
@@ -5807,23 +5805,23 @@
       "fearGreed": {
         "value": 12,
         "classification": "Extreme Fear",
-        "t": 1796115223868
+        "t": 1796119024518
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1796114324611,
+      "fetchedAt": 1796119025274,
       "bias": {
         "BTC": -20,
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 13.39,
+        "ARB": 13.18,
         "LDO": 20,
         "AAVE": 20,
         "ZRO": 5,
         "ETHFI": 20,
-        "ENA": 7.05,
+        "ENA": 7.26,
         "EIGEN": 20,
         "WLFI": -20,
         "MEGA": 20,
@@ -5835,112 +5833,112 @@
           "whale": "0x37b81a",
           "coin": "BTC",
           "side": "SHORT",
-          "pct": 84.92,
+          "pct": 83.44,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 463.96,
+          "pct": 455.87,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 421.01,
+          "pct": 413.66,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 13.39,
+          "pct": 13.18,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 47.85,
+          "pct": 47.11,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 238.72,
+          "pct": 235.03,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 3.52,
+          "pct": 3.46,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 28.48,
+          "pct": 28.03,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 12.95,
+          "pct": 12.74,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 41.66,
+          "pct": 41.02,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "WLFI",
           "side": "SHORT",
-          "pct": 129.67,
+          "pct": 127.66,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 66.2,
+          "pct": 65.18,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "ENA",
           "side": "LONG",
-          "pct": 115.37,
+          "pct": 111.42,
           "lev": 10
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 268.09,
+          "pct": 258.91,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "AERO",
           "side": "LONG",
-          "pct": 35.23,
+          "pct": 34.02,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1146.41,
+          "pct": 1155.81,
           "lev": 10
         }
       ]
@@ -10072,7 +10070,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1370,
-        "updatedAt": 1796115224074
+        "updatedAt": 1796119025686
       }
     },
     "champion": {
@@ -10088,7 +10086,7 @@
       "deflatedT": -3.31,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796115224072,
+      "updatedAt": 1796119025685,
       "gen": 122
     },
     "factory": {
