@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796205260809,
+  "updatedAt": 1796206178653,
   "brain": {
     "v": 1,
     "gen": 136,
     "cycles": 818,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 6,
+    "optCursor": 9,
     "scanCursor": 0,
     "lastOptAt": 1796203555981,
     "autoExecBursa": false,
@@ -3854,6 +3854,11 @@
     ],
     "journal": [
       {
+        "t": 1796206155459,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796205260681,
         "type": "CYCLE",
         "text": "[CYCLE #818] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -5347,11 +5352,6 @@
         "t": 1795999879242,
         "type": "CYCLE",
         "text": "[CYCLE #685] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795999510163,
-        "type": "CYCLE",
-        "text": "[CYCLE #684] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -5463,7 +5463,7 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 14,
-      "newsIngested": 22230,
+      "newsIngested": 22260,
       "lessons": 1,
       "backtests": 21370,
       "netR": -1.59,
@@ -5478,7 +5478,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796205227488,
+      "fetchedAt": 1796206155459,
       "items": [
         {
           "source": "CoinDesk",
@@ -5552,6 +5552,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+          "link": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-02 09:51:47",
+          "summary": "    Fireblocks says its unaudited PQB scheme works under Bitcoin’s existing rules, but users must submit transactions directly to a willing miner. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
           "link": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-02 08:32:09",
@@ -5612,13 +5619,6 @@
           "link": "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-01 19:26:48",
           "summary": "    The Tennessee facility becomes Cypherpunk’s first wholly owned mining site as the company targets 25% of Zcash’s network hashrate. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
-          "link": "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-01 17:19:37",
-          "summary": "    Jensen Huang said in prepared remarks for lawmakers that he did not believe he had shared sensitive information with a suspected Chinese intelligence asset. "
         },
         {
           "source": "Decrypt",
@@ -5804,23 +5804,23 @@
       "fearGreed": {
         "value": 12,
         "classification": "Extreme Fear",
-        "t": 1796205227488
+        "t": 1796206155459
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1796203555291,
+      "fetchedAt": 1796206156295,
       "bias": {
         "BTC": -20,
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 13.31,
+        "ARB": 13.63,
         "LDO": 20,
         "AAVE": 20,
         "ZRO": 5,
         "ETHFI": 20,
-        "ENA": 7.13,
+        "ENA": 6.82,
         "EIGEN": 20,
         "WLFI": -20,
         "MEGA": 20,
@@ -5833,119 +5833,119 @@
           "whale": "0x37b81a",
           "coin": "BTC",
           "side": "SHORT",
-          "pct": 62.2,
+          "pct": 63.11,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 485.47,
+          "pct": 492.59,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 440.52,
+          "pct": 446.98,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 13.31,
+          "pct": 13.63,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 47.57,
+          "pct": 48.7,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 237.33,
+          "pct": 242.97,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 3.5,
+          "pct": 3.58,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 28.31,
+          "pct": 28.98,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 12.87,
+          "pct": 13.18,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 41.42,
+          "pct": 42.4,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "WLFI",
           "side": "SHORT",
-          "pct": 128.91,
+          "pct": 131.97,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 65.81,
+          "pct": 67.38,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "ENA",
           "side": "LONG",
-          "pct": 119.63,
+          "pct": 125.41,
           "lev": 10
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 277.98,
+          "pct": 291.42,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "ZEC",
           "side": "LONG",
-          "pct": 73.52,
+          "pct": 77.07,
           "lev": 10
         },
         {
           "whale": "0xfdf891",
           "coin": "AERO",
           "side": "LONG",
-          "pct": 36.53,
+          "pct": 38.3,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1200.38,
+          "pct": 1186.12,
           "lev": 10
         }
       ]
@@ -10047,7 +10047,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1389,
-        "updatedAt": 1796205233879
+        "updatedAt": 1796206163563
       }
     },
     "champion": {
@@ -10063,7 +10063,7 @@
       "deflatedT": -3.37,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796205233878,
+      "updatedAt": 1796206163561,
       "gen": 136
     },
     "factory": {
