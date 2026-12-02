@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796230481649,
+  "updatedAt": 1796231352291,
   "brain": {
     "v": 1,
     "gen": 138,
-    "cycles": 831,
+    "cycles": 832,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1796227724402,
     "autoExecBursa": false,
@@ -192,19 +192,19 @@
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
-          "trades": 82,
-          "wins": 42,
+          "trades": 81,
+          "wins": 41,
           "losses": 40,
-          "winRate": 51.21951219512195,
-          "pf": 0.5994133802182791,
-          "exp": -0.22031249843207604,
-          "netR": -18.065624871430234,
-          "maxDD": 18.64855080608501,
-          "sumR2": 77.74006133226753,
-          "grossW": 27.032298971543256,
+          "winRate": 50.617283950617285,
+          "pf": 0.6207184917949302,
+          "exp": -0.21117047619852308,
+          "netR": -17.10480857208037,
+          "maxDD": 18.648550806085005,
+          "sumR2": 79.9532998482963,
+          "grossW": 27.99311527089312,
           "grossL": 45.09792384297348,
-          "sd": 0.9542625514242358,
-          "tStat": -2.0906348269354043,
+          "sd": 0.976865326419445,
+          "tStat": -1.9455438066911785,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -3633,6 +3633,69 @@
     },
     "signals": [
       {
+        "id": "sig_SOLUSDT_1796231349568",
+        "sym": "SOLUSDT",
+        "side": "LONG",
+        "entry": 72.47,
+        "sl": 71.28909163537831,
+        "slInit": 71.28909163537831,
+        "risk": 1.1809083646216847,
+        "rsiAtEntry": 48,
+        "tp1": 73.41472669169735,
+        "tp2": 74.3594533833947,
+        "tp3": 75.42227091155421,
+        "momentumBurst": false,
+        "lev": 10,
+        "conf": 100,
+        "techScore": 96,
+        "extScore": 5,
+        "regime": "RANGING",
+        "hurst": 0.53,
+        "kalmanPrice": 72.47,
+        "kalmanVelZ": 0.0304,
+        "bayesProb": 0.55,
+        "factors": [
+          "[OK] Screen1 (Elder): Tren 4H selaras arah LONG",
+          "[OK] Screen2: RSI 48 zona momentum sehat",
+          "[OK] Screen3 (Williams): SL 1.84x ATR",
+          "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+          "[OK] OI naik +3.0% 24h -> akumulasi modal nyata",
+          "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.53)",
+          "[INFO] Screen6: berita netral",
+          "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+        ],
+        "votes": [
+          {
+            "strat": "wyckoff",
+            "side": "LONG",
+            "note": "WYCKOFF SPRING: sweep bawah range lalu reclaim + volume",
+            "w": 0.56,
+            "barAge": 2
+          },
+          {
+            "strat": "smc",
+            "side": "LONG",
+            "note": "SMC Swing-Failure Pattern: sweep liquidity bawah, wick reject + volume",
+            "w": 0.33,
+            "barAge": 2
+          }
+        ],
+        "atr": 0.6417980242509156,
+        "volPct": 0.8856051114266807,
+        "metaP": 0.522,
+        "metaEV": -0.292,
+        "riskMult": 0,
+        "policy": "SCORE",
+        "systemVerified": false,
+        "status": "OPEN",
+        "createdAt": 1796231349568,
+        "tp1Hit": false,
+        "beActive": false,
+        "lockedR": 0,
+        "mfe": 0,
+        "mae": 0
+      },
+      {
         "id": "sig_QQQ_1796225027889",
         "sym": "QQQ",
         "side": "LONG",
@@ -5123,6 +5186,21 @@
     ],
     "journal": [
       {
+        "t": 1796231352143,
+        "type": "CYCLE",
+        "text": "[CYCLE #832] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796231349568,
+        "type": "SIGNAL",
+        "text": "[SIGNAL] LONG SOLUSDT @ 72.4700 | Skor 100/100 | P(menang) 52% | EV -0.292R | rezim RANGING (H=0.53) | 2 strategi: wyckoff+smc | PAPER"
+      },
+      {
+        "t": 1796231347463,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796230481511,
         "type": "CYCLE",
         "text": "[CYCLE #831] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6606,21 +6684,6 @@
         "t": 1796017136276,
         "type": "CYCLE",
         "text": "[CYCLE #700] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796017130363,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796016224339,
-        "type": "CYCLE",
-        "text": "[CYCLE #699] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796016165737,
-        "type": "CYCLE",
-        "text": "[CYCLE #698] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -6732,9 +6795,9 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 14,
-      "newsIngested": 22530,
+      "newsIngested": 22560,
       "lessons": 1,
-      "backtests": 21670,
+      "backtests": 21700,
       "netR": -1.59,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6747,7 +6810,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796229918579,
+      "fetchedAt": 1796231347463,
       "items": [
         {
           "source": "CoinDesk",
@@ -6891,6 +6954,13 @@
         },
         {
           "source": "Decrypt",
+          "title": "Why GTA 6&#39;s Unofficial PC Ports Only Run Well on High-End Machines",
+          "link": "https://decrypt.co/384417/why-gta-6s-unofficial-pc-ports-only-run-well-on-high-end-machines",
+          "pubDate": "2026-12-02 16:41:10",
+          "summary": "Amateur vibe coders have GTA 6 running on PC, but only on top-end rigs. Developers say real optimization could take much longer."
+        },
+        {
+          "source": "Decrypt",
           "title": "Morning Minute: Amazon and Google Release Open-Sourced Frontier AI on the Same Day",
           "link": "https://decrypt.co/384414/morning-minute-amazon-and-google-release-open-sourced-frontier-ai-on-the-same-day",
           "pubDate": "2026-12-02 13:33:23",
@@ -6951,13 +7021,6 @@
           "link": "https://decrypt.co/384367/canada-detects-ai-powered-cyberattacks-government-networks",
           "pubDate": "2026-12-01 19:36:03",
           "summary": "Canadian authorities may temporarily shut down public services to patch security vulnerabilities as investigators assess the damage from suspected AI-assisted cyberattacks."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Nvidia Takes Aim at the Frontier AI Race With Nemotron 4 Open Models",
-          "link": "https://decrypt.co/384364/nvidia-frontier-ai-race-nemotron-4-open-models",
-          "pubDate": "2026-12-01 18:06:51",
-          "summary": "The chipmaker is preparing a new generation of open AI models designed to compete with leading Chinese alternatives, promising faster performance and lower operating costs for businesses deploying autonomous AI agents."
         }
       ],
       "perCoin": {
@@ -7074,7 +7137,7 @@
       "fearGreed": {
         "value": 12,
         "classification": "Extreme Fear",
-        "t": 1796229918579
+        "t": 1796231347462
       },
       "lastErrors": []
     },
@@ -11327,7 +11390,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1390,
-        "updatedAt": 1796230477526
+        "updatedAt": 1796231348662
       }
     },
     "champion": {
@@ -11343,7 +11406,7 @@
       "deflatedT": -5.62,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796230477524,
+      "updatedAt": 1796231348661,
       "gen": 138
     },
     "factory": {
