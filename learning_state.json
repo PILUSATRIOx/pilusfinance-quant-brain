@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1796187446029,
+  "updatedAt": 1796187741666,
   "brain": {
     "v": 1,
-    "gen": 133,
-    "cycles": 803,
+    "gen": 134,
+    "cycles": 804,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1796172823384,
+    "lastOptAt": 1796187739959,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -39,7 +39,7 @@
       "donchian": 0.54,
       "bbrev": 0.81,
       "wyckoff": 0.77,
-      "rsidiv": 0.48,
+      "rsidiv": 0.49,
       "macdm": 0.63,
       "smc": 0.52,
       "statarb": 0.63,
@@ -5054,6 +5054,21 @@
     ],
     "journal": [
       {
+        "t": 1796187741624,
+        "type": "CYCLE",
+        "text": "[CYCLE #804] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796187739961,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (66 trade OOS, -0.027R/trade, win 63.6%, t=-0.22) | Meta-model belum aktif (1389 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.277R)"
+      },
+      {
+        "t": 1796187739960,
+        "type": "GEN",
+        "text": "[GEN #134] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Bollinger Mean Reversion (BELUM SIGNIFIKAN) (-79.75R, 538 trade, Win 58.2%, t=-3.6 vs hurdle 2.15)"
+      },
+      {
         "t": 1796187445993,
         "type": "CYCLE",
         "text": "[CYCLE #803] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6537,21 +6552,6 @@
         "t": 1795985627453,
         "type": "CYCLE",
         "text": "[CYCLE #672] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1795985625193,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (66 trade OOS, -0.046R/trade, win 62.1%, t=-0.38) | Meta-model belum aktif (1365 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.284R)"
-      },
-      {
-        "t": 1795985625193,
-        "type": "GEN",
-        "text": "[GEN #112] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Bollinger Mean Reversion (BELUM SIGNIFIKAN) (-78.26R, 548 trade, Win 58.6%, t=-3.52 vs hurdle 2.15)"
-      },
-      {
-        "t": 1795985624282,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 11 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -6665,7 +6665,7 @@
       "tp1Hits": 14,
       "newsIngested": 21900,
       "lessons": 1,
-      "backtests": 21190,
+      "backtests": 21220,
       "netR": -1.59,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -11246,7 +11246,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1389,
-        "updatedAt": 1796187444493
+        "updatedAt": 1796187739961
       }
     },
     "champion": {
@@ -11262,8 +11262,8 @@
       "deflatedT": -5.75,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796187444491,
-      "gen": 133
+      "updatedAt": 1796187739960,
+      "gen": 134
     },
     "factory": {
       "updatedAt": 1796171026720,
