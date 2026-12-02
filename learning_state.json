@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1796226838983,
+  "updatedAt": 1796227728277,
   "brain": {
     "v": 1,
-    "gen": 137,
-    "cycles": 827,
+    "gen": 138,
+    "cycles": 828,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1796219742565,
+    "lastOptAt": 1796227724402,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -35,16 +35,16 @@
       "volConfirmMult": 1.175
     },
     "weights": {
-      "elder": 0.62,
-      "donchian": 0.57,
-      "bbrev": 0.87,
-      "wyckoff": 0.72,
-      "rsidiv": 0.38,
-      "macdm": 0.79,
-      "smc": 0.39,
-      "statarb": 0.61,
+      "elder": 0.6,
+      "donchian": 0.55,
+      "bbrev": 0.85,
+      "wyckoff": 0.74,
+      "rsidiv": 0.43,
+      "macdm": 0.72,
+      "smc": 0.45,
+      "statarb": 0.62,
       "tsmom": 1,
-      "emax": 0.53
+      "emax": 0.52
     },
     "bayesian": {
       "elder": {
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.44,
+    "lastHurst": 0.49,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -306,31 +306,61 @@
           "dataStatus": "LIVE"
         },
         "MSFT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 30,
+          "wins": 18,
+          "losses": 12,
+          "winRate": 60,
+          "pf": 0.5956089649034081,
+          "exp": -0.2351249814815633,
+          "netR": -7.053749444446899,
+          "maxDD": 10.635513476289763,
+          "sumR2": 38.194847032477035,
+          "grossW": 10.389143281308153,
+          "grossL": 17.44289272575505,
+          "sd": 1.1224409104326878,
+          "tStat": -1.147349985139015,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_DOWN",
+          "dataStatus": "LIVE"
         },
         "SPY": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 26,
+          "wins": 7,
+          "losses": 19,
+          "winRate": 26.923076923076923,
+          "pf": 0.14200417660858583,
+          "exp": -0.8618025475354809,
+          "netR": -22.406866235922504,
+          "maxDD": 23.898621299782473,
+          "sumR2": 47.22957035827948,
+          "grossW": 3.7084896027044434,
+          "grossL": 26.115355838626943,
+          "sd": 1.0567738822259891,
+          "tStat": -4.158267043363272,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "QQQ": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 23,
+          "wins": 15,
+          "losses": 8,
+          "winRate": 65.21739130434783,
+          "pf": 1.4622619055825115,
+          "exp": 0.1794542234979662,
+          "netR": 4.1274471404532225,
+          "maxDD": 3.371389179977043,
+          "sumR2": 26.604165922467725,
+          "grossW": 13.05625371224306,
+          "grossL": 8.928806571789838,
+          "sd": 1.0842567228049234,
+          "tStat": 0.7937531803508081,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "BTCUSDT": {
           "trades": 107,
@@ -620,31 +650,61 @@
           "dataStatus": "LIVE"
         },
         "MSFT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 12,
+          "wins": 6,
+          "losses": 6,
+          "winRate": 50,
+          "pf": 0.3531416259475848,
+          "exp": -0.33916600071287556,
+          "netR": -4.0699920085545065,
+          "maxDD": 4.21499699199749,
+          "sumR2": 8.48289483617203,
+          "grossW": 2.2219447921658215,
+          "grossL": 6.291936800720328,
+          "sd": 0.8035428326931152,
+          "tStat": -1.462156643139394,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_DOWN",
+          "dataStatus": "LIVE"
         },
         "SPY": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 14,
+          "wins": 6,
+          "losses": 8,
+          "winRate": 42.857142857142854,
+          "pf": 0.2418242832174311,
+          "exp": -0.49996912130737725,
+          "netR": -6.999567698303282,
+          "maxDD": 7.340244563201354,
+          "sumR2": 14.629334975126081,
+          "grossW": 2.2325503231060364,
+          "grossL": 9.232118021409317,
+          "sd": 0.9252761443721248,
+          "tStat": -2.0217890272833694,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "QQQ": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 13,
+          "wins": 8,
+          "losses": 5,
+          "winRate": 61.53846153846154,
+          "pf": 0.4304690322006572,
+          "exp": -0.26931296219891804,
+          "netR": -3.5010685085859348,
+          "maxDD": 3.5010685085859348,
+          "sumR2": 10.172264404249194,
+          "grossW": 2.6462153206218053,
+          "grossL": 6.147283829207739,
+          "sd": 0.8769920787052263,
+          "tStat": -1.1072183180820643,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "BTCUSDT": {
           "trades": 70,
@@ -934,31 +994,61 @@
           "dataStatus": "LIVE"
         },
         "MSFT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 10,
+          "wins": 7,
+          "losses": 3,
+          "winRate": 70,
+          "pf": 1.5468253851592115,
+          "exp": 0.19835791990857202,
+          "netR": 1.9835791990857201,
+          "maxDD": 2.1968453409454627,
+          "sumR2": 11.172841844050804,
+          "grossW": 5.611024546210907,
+          "grossL": 3.627445347125187,
+          "sd": 1.094399033470285,
+          "tStat": 0.5731573216538091,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_DOWN",
+          "dataStatus": "LIVE"
         },
         "SPY": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 14,
+          "wins": 6,
+          "losses": 8,
+          "winRate": 42.857142857142854,
+          "pf": 0.3780672366307079,
+          "exp": -0.3956475836306951,
+          "netR": -5.539066170829731,
+          "maxDD": 7.308121773077895,
+          "sumR2": 15.726928657146178,
+          "grossW": 3.3671476469181805,
+          "grossL": 8.906213817747913,
+          "sd": 1.0203849390939477,
+          "tStat": -1.4508031696014199,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "QQQ": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 15,
+          "wins": 9,
+          "losses": 6,
+          "winRate": 60,
+          "pf": 0.6671831984095928,
+          "exp": -0.19429190791170187,
+          "netR": -2.914378618675528,
+          "maxDD": 5.071743155188029,
+          "sumR2": 19.909122312387552,
+          "grossW": 5.842326585955968,
+          "grossL": 8.756705204631494,
+          "sd": 1.1754294695431846,
+          "tStat": -0.6401824551304909,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "BTCUSDT": {
           "trades": 52,
@@ -1248,31 +1338,61 @@
           "dataStatus": "LIVE"
         },
         "MSFT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 17,
+          "wins": 9,
+          "losses": 8,
+          "winRate": 52.94117647058824,
+          "pf": 0.3074419305076815,
+          "exp": -0.42013612818338614,
+          "netR": -7.142314179117564,
+          "maxDD": 7.142314179117564,
+          "sumR2": 16.303588956428758,
+          "grossW": 3.170632119166501,
+          "grossL": 10.312946298284066,
+          "sd": 0.9118266258911629,
+          "tStat": -1.899775225301337,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_DOWN",
+          "dataStatus": "LIVE"
         },
         "SPY": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 7,
+          "wins": 6,
+          "losses": 1,
+          "winRate": 85.71428571428571,
+          "pf": 19.60221550011143,
+          "exp": 0.5207887295738161,
+          "netR": 3.6455211070167124,
+          "maxDD": 0.19597241559721068,
+          "sumR2": 3.788739872212184,
+          "grossW": 3.841493522613923,
+          "grossL": 0.19597241559721074,
+          "sd": 0.5612773477011193,
+          "tStat": 2.454895907880657,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "QQQ": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 9,
+          "wins": 6,
+          "losses": 2,
+          "winRate": 66.66666666666666,
+          "pf": 0.7562461907749742,
+          "exp": -0.09228171714924763,
+          "netR": -0.8305354543432286,
+          "maxDD": 2.274262009612908,
+          "sumR2": 9.19660340806238,
+          "grossW": 2.573527062348176,
+          "grossL": 3.4030281325594736,
+          "sd": 1.0677054936979495,
+          "tStat": -0.25928980705054,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "BTCUSDT": {
           "trades": 51,
@@ -1562,31 +1682,61 @@
           "dataStatus": "LIVE"
         },
         "MSFT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 9,
+          "wins": 3,
+          "losses": 6,
+          "winRate": 33.33333333333333,
+          "pf": 0.3918274828096733,
+          "exp": -0.5433943375434266,
+          "netR": -4.890549037890839,
+          "maxDD": 8.041384475057344,
+          "sumR2": 15.624410047118742,
+          "grossW": 3.150835437166505,
+          "grossL": 8.041384475057344,
+          "sd": 1.2731316405055295,
+          "tStat": -1.2804512595280202,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_DOWN",
+          "dataStatus": "LIVE"
         },
         "SPY": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 3,
+          "wins": 1,
+          "losses": 2,
+          "winRate": 33.33333333333333,
+          "pf": 1.225116968850603,
+          "exp": 0.022986543589312496,
+          "netR": 0.06895963076793749,
+          "maxDD": 0.30632799970624164,
+          "sumR2": 0.2092212421484187,
+          "grossW": 0.3752876304741791,
+          "grossL": 0.30632799970624164,
+          "sd": 0.32220808384479477,
+          "tStat": 0.12356568125790397,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "QQQ": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 4,
+          "wins": 2,
+          "losses": 2,
+          "winRate": 50,
+          "pf": 1.5314462466889007,
+          "exp": 0.18333913904272792,
+          "netR": 0.7333565561709117,
+          "maxDD": 1.3799261180975202,
+          "sumR2": 4.29567726268494,
+          "grossW": 2.113282674268432,
+          "grossL": 1.3799261180975202,
+          "sd": 1.1777413840433766,
+          "tStat": 0.31134023398803395,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "BTCUSDT": {
           "trades": 23,
@@ -1876,31 +2026,61 @@
           "dataStatus": "LIVE"
         },
         "MSFT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 12,
+          "wins": 6,
+          "losses": 6,
+          "winRate": 50,
+          "pf": 0.6300534159255048,
+          "exp": -0.1897774449137101,
+          "netR": -2.2773293389645213,
+          "maxDD": 2.5114786024940967,
+          "sumR2": 11.003706832233002,
+          "grossW": 3.8785035217761012,
+          "grossL": 6.155832860740622,
+          "sd": 0.9803302360595029,
+          "tStat": -0.6705988750125593,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_DOWN",
+          "dataStatus": "LIVE"
         },
         "SPY": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 8,
+          "wins": 1,
+          "losses": 7,
+          "winRate": 12.5,
+          "pf": 0.050725409122585774,
+          "exp": -0.684585802891281,
+          "netR": -5.476686423130248,
+          "maxDD": 5.476686423130248,
+          "sumR2": 7.773644469886017,
+          "grossW": 0.2926520546521904,
+          "grossL": 5.769338477782438,
+          "sd": 0.7582293940230206,
+          "tStat": -2.5537140466689165,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "QQQ": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 7,
+          "wins": 5,
+          "losses": 2,
+          "winRate": 71.42857142857143,
+          "pf": 1.3519232032755113,
+          "exp": 0.12506843654399533,
+          "netR": 0.8754790558079673,
+          "maxDD": 1.381510101059704,
+          "sumR2": 7.234285704295057,
+          "grossW": 3.36317821192919,
+          "grossL": 2.487699156121223,
+          "sd": 1.0897087460691919,
+          "tStat": 0.30365910262967044,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "BTCUSDT": {
           "trades": 48,
@@ -2190,31 +2370,61 @@
           "dataStatus": "LIVE"
         },
         "MSFT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 7,
+          "wins": 1,
+          "losses": 6,
+          "winRate": 14.285714285714285,
+          "pf": 0.031534023586034535,
+          "exp": -1.010948763274936,
+          "netR": -7.076641342924553,
+          "maxDD": 7.076641342924553,
+          "sumR2": 8.97448917068715,
+          "grossW": 0.23042107874970258,
+          "grossL": 7.307062421674255,
+          "sd": 0.5508126355542463,
+          "tStat": -4.855950722993847,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_DOWN",
+          "dataStatus": "LIVE"
         },
         "SPY": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 4,
+          "wins": 3,
+          "losses": 1,
+          "winRate": 75,
+          "pf": 167.49846242027962,
+          "exp": 0.890928381586819,
+          "netR": 3.563713526347276,
+          "maxDD": 0.021403882501639326,
+          "sumR2": 4.319491725882014,
+          "grossW": 3.5851174088489155,
+          "grossL": 0.021403882501639326,
+          "sd": 0.6176509805746231,
+          "tStat": 2.884892632269299,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "QQQ": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 3,
+          "wins": 2,
+          "losses": 1,
+          "winRate": 66.66666666666666,
+          "pf": 1.1804182324366659,
+          "exp": 0.06788332957880254,
+          "netR": 0.2036499887364076,
+          "maxDD": 1.1287661229465658,
+          "sumR2": 2.9012554667855293,
+          "grossW": 1.3324161116829734,
+          "grossL": 1.1287661229465658,
+          "sd": 1.2015471333829182,
+          "tStat": 0.09785498425383761,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "BTCUSDT": {
           "trades": 32,
@@ -2504,31 +2714,61 @@
           "dataStatus": "LIVE"
         },
         "MSFT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 29,
+          "wins": 17,
+          "losses": 12,
+          "winRate": 58.620689655172406,
+          "pf": 0.6053146541549393,
+          "exp": -0.19622908524958024,
+          "netR": -5.690643472237827,
+          "maxDD": 5.777832193366156,
+          "sumR2": 25.715710196237342,
+          "grossW": 8.727534279088589,
+          "grossL": 14.418177751326413,
+          "sd": 0.937303130437812,
+          "tStat": -1.1274111114177563,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_DOWN",
+          "dataStatus": "LIVE"
         },
         "SPY": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 33,
+          "wins": 17,
+          "losses": 16,
+          "winRate": 51.515151515151516,
+          "pf": 0.46311819777823593,
+          "exp": -0.3350296154440158,
+          "netR": -11.055977309652523,
+          "maxDD": 12.140982512545005,
+          "sumR2": 40.18721694840507,
+          "grossW": 9.536967476145504,
+          "grossL": 20.59294478579803,
+          "sd": 1.067753733340383,
+          "tStat": -1.8024742543795553,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "QQQ": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 31,
+          "wins": 13,
+          "losses": 17,
+          "winRate": 41.935483870967744,
+          "pf": 0.4341569469137702,
+          "exp": -0.4352256514742299,
+          "netR": -13.491995195701127,
+          "maxDD": 16.55386659156268,
+          "sumR2": 51.66799450703818,
+          "grossW": 10.35782042499306,
+          "grossL": 23.85731818555991,
+          "sd": 1.235528660240924,
+          "tStat": -1.9612931290441893,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "BTCUSDT": {
           "trades": 112,
@@ -2818,31 +3058,61 @@
           "dataStatus": "LIVE"
         },
         "MSFT": {
-          "dataStatus": "OFFLINE",
           "trades": 0,
+          "wins": 0,
+          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0
+          "maxDD": 0,
+          "sumR2": 0,
+          "grossW": 0,
+          "grossL": 0,
+          "sd": 0,
+          "tStat": 0,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_DOWN",
+          "dataStatus": "LIVE"
         },
         "SPY": {
-          "dataStatus": "OFFLINE",
           "trades": 0,
+          "wins": 0,
+          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0
+          "maxDD": 0,
+          "sumR2": 0,
+          "grossW": 0,
+          "grossL": 0,
+          "sd": 0,
+          "tStat": 0,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "QQQ": {
-          "dataStatus": "OFFLINE",
           "trades": 0,
+          "wins": 0,
+          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0
+          "maxDD": 0,
+          "sumR2": 0,
+          "grossW": 0,
+          "grossL": 0,
+          "sd": 0,
+          "tStat": 0,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "BTCUSDT": {
           "trades": 0,
@@ -3132,31 +3402,61 @@
           "dataStatus": "LIVE"
         },
         "MSFT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 5,
+          "wins": 3,
+          "losses": 2,
+          "winRate": 60,
+          "pf": 0.4177963548747181,
+          "exp": -0.28363723221615056,
+          "netR": -1.4181861610807527,
+          "maxDD": 2.435893648133342,
+          "sumR2": 3.5280616810934085,
+          "grossW": 1.0177074870525895,
+          "grossL": 2.435893648133342,
+          "sd": 0.8839982018642933,
+          "tStat": -0.717458622480965,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_DOWN",
+          "dataStatus": "LIVE"
         },
         "SPY": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 8,
+          "wins": 3,
+          "losses": 5,
+          "winRate": 37.5,
+          "pf": 0.2720128291689483,
+          "exp": -0.43373889506383356,
+          "netR": -3.4699111605106685,
+          "maxDD": 4.0148765326141,
+          "sumR2": 7.351402465889588,
+          "grossW": 1.2965343203204096,
+          "grossL": 4.766445480831077,
+          "sd": 0.9138901960582749,
+          "tStat": -1.3423919647538933,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "QQQ": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 5,
+          "wins": 3,
+          "losses": 2,
+          "winRate": 60,
+          "pf": 1.4503204934593477,
+          "exp": 0.24621119836833497,
+          "netR": 1.2310559918416748,
+          "maxDD": 1.4863993870652337,
+          "sumR2": 9.043042914681191,
+          "grossW": 3.9647889880567506,
+          "grossL": 2.7337329962150765,
+          "sd": 1.4781697419166153,
+          "tStat": 0.3724504437896544,
+          "atrMult": 1.84,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "BTCUSDT": {
           "trades": 35,
@@ -4823,6 +5123,26 @@
     ],
     "journal": [
       {
+        "t": 1796227728241,
+        "type": "CYCLE",
+        "text": "[CYCLE #828] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796227724404,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (65 trade OOS, -0.044R/trade, win 63.1%, t=-0.36) | Meta-model belum aktif (1390 sampel latih, 2 trade OOS lolos filter, -0.427R/trade vs semua -0.278R)"
+      },
+      {
+        "t": 1796227724403,
+        "type": "GEN",
+        "text": "[GEN #138] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Bollinger Mean Reversion (BELUM SIGNIFIKAN) (-76.78R, 538 trade, Win 58.6%, t=-3.48 vs hurdle 2.15)"
+      },
+      {
+        "t": 1796227724077,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796226838906,
         "type": "CYCLE",
         "text": "[CYCLE #827] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6301,26 +6621,6 @@
         "t": 1796013359214,
         "type": "GEN",
         "text": "[GEN #116] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-3.75R, 34 trade, Win 64.7%, t=-0.63 vs hurdle 2.15)"
-      },
-      {
-        "t": 1796013358657,
-        "type": "CB",
-        "text": "[CIRCUIT BREAKER] AKTIF: BNB — Long baru diblokir (Pots Money IBS exploit drains $5.71M in USDT on BNB Chain)"
-      },
-      {
-        "t": 1796013358627,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796013356823,
-        "type": "WIN",
-        "text": "[WIN] SUIUSDT SHORT +0.56R — Trail/BE exit di 0.6531 (MFE 1.73R)"
-      },
-      {
-        "t": 1796013014209,
-        "type": "CYCLE",
-        "text": "[CYCLE #695] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -6432,9 +6732,9 @@
       "losses": 6,
       "be": 0,
       "tp1Hits": 14,
-      "newsIngested": 22440,
+      "newsIngested": 22470,
       "lessons": 1,
-      "backtests": 21550,
+      "backtests": 21580,
       "netR": -1.59,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6447,7 +6747,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796226834505,
+      "fetchedAt": 1796227724077,
       "items": [
         {
           "source": "CoinDesk",
@@ -6772,7 +7072,7 @@
       "fearGreed": {
         "value": 12,
         "classification": "Extreme Fear",
-        "t": 1796226834504
+        "t": 1796227724077
       },
       "lastErrors": []
     },
@@ -7549,181 +7849,186 @@
         ],
         "MSFT": [
           [
-            0.58,
+            0.585,
             -1.202,
             2
           ],
           [
-            0.552,
+            0.554,
             1.413,
             90
           ],
           [
-            0.574,
+            0.579,
             -1.252,
             10
           ],
           [
-            0.434,
+            0.435,
             -1.252,
             69
           ],
           [
-            0.445,
+            0.448,
             0.151,
             64
           ],
           [
-            0.607,
+            0.611,
             0.155,
             2
           ],
           [
-            0.579,
+            0.583,
             0.114,
             35
           ],
           [
-            0.623,
+            0.627,
             -1.207,
             27
           ],
           [
-            0.623,
+            0.626,
             0.23,
             10
           ],
           [
-            0.606,
+            0.61,
             1.491,
             35
           ],
           [
-            0.61,
+            0.614,
             -1.167,
             10
           ],
           [
-            0.434,
+            0.437,
             0.227,
             69
           ],
           [
-            0.416,
+            0.419,
             -1.159,
             69
           ],
           [
-            0.619,
+            0.622,
             -1.133,
+            10
+          ],
+          [
+            0.651,
+            -1.157,
             10
           ]
         ],
         "SPY": [
           [
-            0.63,
+            0.633,
             -1.711,
             10
           ],
           [
-            0.389,
+            0.392,
             -0.259,
             61
           ],
           [
-            0.576,
+            0.58,
             -1.558,
             46
           ],
           [
-            0.413,
+            0.415,
             -1.477,
             48
           ],
           [
-            0.577,
+            0.581,
             -0.22,
             41
           ],
           [
-            0.416,
+            0.42,
             -0.027,
             56
           ],
           [
-            0.559,
+            0.563,
             1.095,
             35
           ],
           [
-            0.618,
+            0.622,
             -1.416,
             10
           ],
           [
-            0.568,
+            0.573,
             1.346,
             2
           ],
           [
-            0.472,
+            0.473,
             -1.35,
             61
           ],
           [
-            0.438,
+            0.44,
             -1.22,
             61
           ]
         ],
         "QQQ": [
           [
-            0.44,
+            0.443,
             1.174,
             48
           ],
           [
-            0.409,
+            0.412,
             1.598,
             69
           ],
           [
-            0.408,
+            0.41,
             -1.366,
             61
           ],
           [
-            0.577,
+            0.581,
             -1.245,
             41
           ],
           [
-            0.637,
+            0.64,
             0.662,
             10
           ],
           [
-            0.421,
+            0.426,
             1.352,
             96
           ],
           [
-            0.403,
+            0.406,
             0.243,
             56
           ],
           [
-            0.448,
+            0.451,
             0.338,
             56
           ],
           [
-            0.41,
+            0.413,
             -0.526,
             61
           ],
           [
-            0.575,
+            0.579,
             -1.129,
             15
           ]
@@ -10989,12 +11294,12 @@
       },
       "status": {
         "all": {
-          "n": 775,
-          "mean": -0.277,
+          "n": 776,
+          "mean": -0.278,
           "sd": 0.945,
-          "t": -8.15,
-          "winRate": 52.4,
-          "sum": -214.38
+          "t": -8.19,
+          "winRate": 52.3,
+          "sum": -215.53
         },
         "base": {
           "n": 65,
@@ -11025,24 +11330,24 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1390,
-        "updatedAt": 1796226835847
+        "updatedAt": 1796227724404
       }
     },
     "champion": {
       "id": "bbrev",
       "name": "Bollinger Mean Reversion",
       "book": "Bollinger / Chan",
-      "netR": -70.31,
-      "trades": 499,
-      "winRate": 58.7,
+      "netR": -76.78,
+      "trades": 538,
+      "winRate": 58.6,
       "pf": 0.7,
-      "expPerTrade": -0.141,
-      "tStat": -3.34,
-      "deflatedT": -5.49,
+      "expPerTrade": -0.143,
+      "tStat": -3.48,
+      "deflatedT": -5.62,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796226835843,
-      "gen": 137
+      "updatedAt": 1796227724403,
+      "gen": 138
     },
     "factory": {
       "updatedAt": 1796171026720,
