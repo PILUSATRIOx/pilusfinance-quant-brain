@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796283733984,
+  "updatedAt": 1796284426321,
   "brain": {
     "v": 1,
     "gen": 142,
-    "cycles": 856,
+    "cycles": 857,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1796276322471,
     "autoExecBursa": false,
@@ -5191,6 +5191,16 @@
     ],
     "journal": [
       {
+        "t": 1796284426300,
+        "type": "CYCLE",
+        "text": "[CYCLE #857] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796284422667,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796283733936,
         "type": "CYCLE",
         "text": "[CYCLE #856] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6679,16 +6689,6 @@
         "t": 1796102622123,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796101727550,
-        "type": "CYCLE",
-        "text": "[CYCLE #726] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796101726087,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (67 trade OOS, -0.042R/trade, win 62.7%, t=-0.35) | Meta-model belum aktif (1370 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.275R)"
       }
     ],
     "accuracyHistory": [
@@ -6805,9 +6805,9 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 14,
-      "newsIngested": 23220,
+      "newsIngested": 23250,
       "lessons": 1,
-      "backtests": 22420,
+      "backtests": 22450,
       "netR": -2.77,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6820,8 +6820,15 @@
       }
     },
     "news": {
-      "fetchedAt": 1796283420474,
+      "fetchedAt": 1796284422667,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "U.S. says AI discoveries affect cryptography in use. Is bitcoin&#39;s math at risk",
+          "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
+          "pubDate": "2026-12-03 07:28:07",
+          "summary": "U.S. agencies say AI discoveries have exposed weaknesses in cryptography already in use, prompting eight tech giants to call for faster security upgrades. Here&#39;s what the warning means for Bitcoin and Ethereum, and why r"
+        },
         {
           "source": "CoinDesk",
           "title": "Japan&#39;s Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
@@ -6884,13 +6891,6 @@
           "link": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
           "pubDate": "2026-12-02 16:00:00",
           "summary": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder to measure than supply, and sets out three q"
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
-          "link": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
-          "pubDate": "2026-12-02 15:52:58",
-          "summary": "Circle&#39;s USDC dominates Europe&#39;s regulated stablecoin market, with over 95% of total capitalization, while all euro tokens combined hold roughly 1%."
         },
         {
           "source": "CoinTelegraph",
@@ -7035,8 +7035,8 @@
       ],
       "perCoin": {
         "BTC": {
-          "sentiment": "BULLISH",
-          "impact": 0.17,
+          "sentiment": "NEUTRAL",
+          "impact": 0,
           "sources": [
             "CoinDesk",
             "CoinTelegraph",
@@ -7047,9 +7047,11 @@
           "critHead": "You&#39;ve Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust"
         },
         "ETH": {
-          "sentiment": "NEUTRAL",
-          "impact": 0,
-          "sources": [],
+          "sentiment": "BEARISH",
+          "impact": -0.17,
+          "sources": [
+            "CoinDesk"
+          ],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
@@ -7121,9 +7123,7 @@
         "EUR": {
           "sentiment": "NEUTRAL",
           "impact": 0,
-          "sources": [
-            "CoinDesk"
-          ],
+          "sources": [],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
@@ -7146,7 +7146,7 @@
       "fearGreed": {
         "value": 13,
         "classification": "Extreme Fear",
-        "t": 1796283420473
+        "t": 1796284422666
       },
       "lastErrors": []
     },
@@ -11432,7 +11432,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1391,
-        "updatedAt": 1796283727587
+        "updatedAt": 1796284423002
       }
     },
     "champion": {
@@ -11448,7 +11448,7 @@
       "deflatedT": -5.51,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796283727578,
+      "updatedAt": 1796284423000,
       "gen": 142
     },
     "factory": {
