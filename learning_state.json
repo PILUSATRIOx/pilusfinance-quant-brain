@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796308926011,
+  "updatedAt": 1796309626598,
   "brain": {
     "v": 1,
     "gen": 144,
-    "cycles": 867,
+    "cycles": 868,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1796306025006,
     "autoExecBursa": false,
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.53,
+    "lastHurst": 0.5,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -880,19 +880,19 @@
       },
       "bbrev": {
         "SUIUSDT": {
-          "trades": 40,
-          "wins": 28,
+          "trades": 41,
+          "wins": 29,
           "losses": 12,
-          "winRate": 70,
-          "pf": 1.2098660652590534,
-          "exp": 0.07026711862848808,
-          "netR": 2.8106847451395236,
+          "winRate": 70.73170731707317,
+          "pf": 1.2334471968987983,
+          "exp": 0.0762561233714679,
+          "netR": 3.1265010582301835,
           "maxDD": 3.10321194954561,
-          "sumR2": 30.443711801390368,
-          "grossW": 16.20343950837427,
+          "sumR2": 30.543451745004546,
+          "grossW": 16.51925582146493,
           "grossL": 13.392754763234748,
-          "sd": 0.8806497176542568,
-          "tStat": 0.5046368267173093,
+          "sd": 0.8704170967787099,
+          "tStat": 0.5609694864905125,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "CHAOS",
@@ -1224,19 +1224,19 @@
       },
       "wyckoff": {
         "SUIUSDT": {
-          "trades": 37,
-          "wins": 25,
+          "trades": 38,
+          "wins": 26,
           "losses": 12,
-          "winRate": 67.56756756756756,
-          "pf": 1.0717438320855837,
-          "exp": 0.026609894182406633,
-          "netR": 0.9845660847490454,
+          "winRate": 68.42105263157895,
+          "pf": 1.0949229192031236,
+          "exp": 0.0342805507478047,
+          "netR": 1.3026609284165787,
           "maxDD": 3.2180125406243176,
-          "sumR2": 29.5916590661338,
-          "grossW": 14.707921195952917,
+          "sumR2": 29.692843395701672,
+          "grossW": 15.02601603962045,
           "grossL": 13.72335511120387,
-          "sd": 0.9062354959268933,
-          "tStat": 0.1786088362191025,
+          "sd": 0.8951549384481167,
+          "tStat": 0.2360703136214715,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "CHAOS",
@@ -2600,19 +2600,19 @@
       },
       "statarb": {
         "SUIUSDT": {
-          "trades": 100,
-          "wins": 56,
+          "trades": 101,
+          "wins": 57,
           "losses": 44,
-          "winRate": 56.00000000000001,
-          "pf": 0.7097863834625324,
-          "exp": -0.1436699251569734,
-          "netR": -14.366992515697342,
+          "winRate": 56.43564356435643,
+          "pf": 0.7162119074461922,
+          "exp": -0.1390979967527704,
+          "netR": -14.04889767202981,
           "maxDD": 16.34515499986264,
-          "sumR2": 90.68042527145805,
-          "grossW": 35.13789525321446,
+          "sumR2": 90.78160960102592,
+          "grossW": 35.45599009688199,
           "grossL": 49.5048877689118,
-          "sd": 0.9461048297139438,
-          "tStat": -1.5185412931504878,
+          "sd": 0.942483082491468,
+          "tStat": -1.4832282854531502,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "CHAOS",
@@ -5191,6 +5191,21 @@
     ],
     "journal": [
       {
+        "t": 1796309626579,
+        "type": "CYCLE",
+        "text": "[CYCLE #868] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796309623394,
+        "type": "CB",
+        "text": "[CIRCUIT BREAKER] AKTIF: BTC — Long baru diblokir (As bitcoin wilts, there’s one crypto-market sector that’s forging ahead)"
+      },
+      {
+        "t": 1796309623390,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796308925992,
         "type": "CYCLE",
         "text": "[CYCLE #867] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6674,21 +6689,6 @@
         "t": 1796119731633,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796119363895,
-        "type": "CYCLE",
-        "text": "[CYCLE #738] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796119361410,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (67 trade OOS, -0.042R/trade, win 62.7%, t=-0.35) | Meta-model belum aktif (1370 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.275R)"
-      },
-      {
-        "t": 1796119361407,
-        "type": "GEN",
-        "text": "[GEN #123] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-6.99R, 37 trade, Win 54.1%, t=-1.16 vs hurdle 2.15)"
       }
     ],
     "accuracyHistory": [
@@ -6805,9 +6805,9 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 14,
-      "newsIngested": 23460,
+      "newsIngested": 23490,
       "lessons": 1,
-      "backtests": 22750,
+      "backtests": 22780,
       "netR": -2.77,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6820,11 +6820,18 @@
       }
     },
     "news": {
-      "fetchedAt": 1796308579528,
+      "fetchedAt": 1796309623390,
       "items": [
         {
           "source": "CoinDesk",
-          "title": "Sequoia backs new crypto trading platform Twilight",
+          "title": "Saylor&#39;s Strategy has the cash to survive bitcoin&#39;s plunge, but the real test comes in September 2027",
+          "link": "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027",
+          "pubDate": "2026-12-03 14:32:11",
+          "summary": "The company’s $4.5 billion cash reserve can cover the potential payout, but a weak share price could make early repayment more attractive to bondholders."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Sequoia backs new crypto trading tech platform Twilight",
           "link": "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight",
           "pubDate": "2026-12-03 14:00:00",
           "summary": "The new cryptocurrency market infrastructure play built by the former CTO of Brevan Howard Digital, has emerged from stealth with $5.3 million."
@@ -6886,11 +6893,11 @@
           "summary": "Four Satoshi-era wallets moved 200 BTC into modern SegWit addresses on Thursday, shifting the coins out of early formats vulnerable to quantum computing right after an NSA warning on quantum-resistant tech."
         },
         {
-          "source": "CoinDesk",
-          "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
-          "link": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk",
-          "pubDate": "2026-12-03 07:28:07",
-          "summary": "U.S. agencies say AI discoveries have exposed weaknesses in cryptography already in use, prompting eight tech giants to call for faster security upgrades. Here&#39;s what the warning means for Bitcoin and Ethereum, and why r"
+          "source": "CoinTelegraph",
+          "title": "Sky co-founder resigns as foundation director after liquidity crunch",
+          "link": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-03 14:19:39",
+          "summary": "    Rune Christensen is moving into an advisory role after acknowledging that his borrowing made it harder for depositors to withdraw funds. "
         },
         {
           "source": "CoinTelegraph",
@@ -6954,13 +6961,6 @@
           "link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-02 23:19:29",
           "summary": "    Yuga Labs CEO Michael Figge said the attack has pushed the amount of ApeCoin in circulation past its permanent fixed supply.  "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
-          "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-02 22:04:48",
-          "summary": "    The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding. "
         },
         {
           "source": "Decrypt",
@@ -7047,15 +7047,14 @@
           "critHead": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead"
         },
         "ETH": {
-          "sentiment": "BEARISH",
-          "impact": -1,
+          "sentiment": "NEUTRAL",
+          "impact": 0,
           "sources": [
-            "CoinDesk",
             "Decrypt"
           ],
-          "multiSourced": true,
-          "critical": true,
-          "critHead": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test"
+          "multiSourced": false,
+          "critical": false,
+          "critHead": ""
         },
         "SOL": {
           "sentiment": "NEUTRAL",
@@ -7144,16 +7143,12 @@
         {
           "coin": "BTC",
           "head": "As bitcoin wilts, there’s one crypto-market sector that’s forging ahead"
-        },
-        {
-          "coin": "ETH",
-          "head": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test"
         }
       ],
       "fearGreed": {
         "value": 13,
         "classification": "Extreme Fear",
-        "t": 1796308579528
+        "t": 1796309623390
       },
       "lastErrors": []
     },
@@ -7440,7 +7435,7 @@
       "oosBySym": {
         "SUIUSDT": [
           [
-            0.595,
+            0.593,
             0.284,
             2
           ],
@@ -7455,42 +7450,42 @@
             10
           ],
           [
-            0.471,
+            0.468,
             -1.127,
             69
           ],
           [
-            0.64,
+            0.638,
             0.583,
             35
           ],
           [
-            0.621,
+            0.618,
             -1.134,
             35
           ],
           [
-            0.636,
+            0.635,
             -1.121,
             10
           ],
           [
-            0.648,
+            0.647,
             0.302,
             10
           ],
           [
-            0.476,
+            0.472,
             0.399,
             61
           ],
           [
-            0.607,
+            0.606,
             0.506,
             34
           ],
           [
-            0.458,
+            0.453,
             1.006,
             94
           ],
@@ -7500,12 +7495,12 @@
             10
           ],
           [
-            0.571,
+            0.568,
             -1.107,
             27
           ],
           [
-            0.576,
+            0.574,
             1.507,
             35
           ],
@@ -7515,7 +7510,7 @@
             10
           ],
           [
-            0.688,
+            0.687,
             0.273,
             2
           ],
@@ -7525,32 +7520,32 @@
             16
           ],
           [
-            0.452,
+            0.448,
             -1.159,
             61
           ],
           [
-            0.665,
+            0.663,
             0.256,
             10
           ],
           [
-            0.608,
+            0.606,
             -1.167,
             10
           ],
           [
-            0.58,
+            0.577,
             0.448,
             10
           ],
           [
-            0.495,
+            0.488,
             0.158,
             90
           ],
           [
-            0.599,
+            0.597,
             -1.197,
             35
           ],
@@ -7560,152 +7555,152 @@
             41
           ],
           [
-            0.669,
+            0.668,
             0.852,
             10
           ],
           [
-            0.653,
+            0.651,
             0.929,
             15
           ],
           [
-            0.49,
+            0.487,
             0.167,
             69
           ],
           [
-            0.634,
+            0.632,
             0.18,
             10
           ],
           [
-            0.456,
+            0.453,
             -1.145,
             56
           ],
           [
-            0.471,
+            0.468,
             -1.13,
             61
           ],
           [
-            0.582,
+            0.58,
             0.742,
             2
           ],
           [
-            0.596,
+            0.595,
             -1.135,
             41
           ],
           [
-            0.638,
+            0.637,
             0.621,
             10
           ],
           [
-            0.66,
+            0.659,
             -1.129,
             35
           ],
           [
-            0.49,
+            0.485,
             -1.12,
             69
           ],
           [
-            0.634,
+            0.632,
             0.511,
             41
           ],
           [
-            0.468,
+            0.464,
             1.539,
             90
           ],
           [
-            0.595,
+            0.593,
             -1.111,
             46
           ],
           [
-            0.449,
+            0.444,
             -1.114,
             73
           ],
           [
-            0.636,
+            0.635,
             0.271,
             10
           ],
           [
-            0.622,
+            0.621,
             0.276,
             35
           ],
           [
-            0.654,
+            0.652,
             -1.12,
             35
           ],
           [
-            0.413,
+            0.411,
             0.306,
             69
           ],
           [
-            0.62,
+            0.618,
             1.578,
             33
           ],
           [
-            0.654,
+            0.651,
             -1.132,
             2
           ],
           [
-            0.433,
+            0.429,
             -1.124,
             69
           ],
           [
-            0.628,
+            0.625,
             0.235,
             10
           ],
           [
-            0.431,
+            0.427,
             0.719,
             61
           ],
           [
-            0.618,
+            0.616,
             0.868,
             10
           ],
           [
-            0.494,
+            0.49,
             0.231,
             90
           ],
           [
-            0.629,
+            0.628,
             1.518,
             10
           ],
           [
-            0.641,
+            0.639,
             0.272,
             2
           ],
           [
-            0.663,
+            0.662,
             -1.147,
             35
           ],
           [
-            0.448,
+            0.444,
             0.282,
             69
           ]
@@ -11456,23 +11451,23 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1393,
-        "updatedAt": 1796308923835
+        "updatedAt": 1796309624446
       }
     },
     "champion": {
       "id": "bbrev",
       "name": "Bollinger Mean Reversion",
       "book": "Bollinger / Chan",
-      "netR": -95.37,
-      "trades": 557,
-      "winRate": 56.7,
+      "netR": -95.05,
+      "trades": 558,
+      "winRate": 56.8,
       "pf": 0.66,
-      "expPerTrade": -0.171,
-      "tStat": -4.23,
-      "deflatedT": -6.37,
+      "expPerTrade": -0.17,
+      "tStat": -4.21,
+      "deflatedT": -6.36,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796308923834,
+      "updatedAt": 1796309624445,
       "gen": 144
     },
     "factory": {
