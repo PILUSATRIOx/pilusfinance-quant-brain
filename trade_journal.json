@@ -1,6 +1,74 @@
 {
   "trades": [
     {
+      "id": "sig_SOLUSDT_1796231349568",
+      "sym": "SOLUSDT",
+      "side": "LONG",
+      "entry": 72.47,
+      "sl": 71.28909163537831,
+      "slInit": 71.28909163537831,
+      "risk": 1.1809083646216847,
+      "rsiAtEntry": 48,
+      "tp1": 73.41472669169735,
+      "tp2": 74.3594533833947,
+      "tp3": 75.42227091155421,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 100,
+      "techScore": 96,
+      "extScore": 5,
+      "regime": "RANGING",
+      "hurst": 0.53,
+      "kalmanPrice": 72.47,
+      "kalmanVelZ": 0.0304,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah LONG",
+        "[OK] Screen2: RSI 48 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.84x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[OK] OI naik +3.0% 24h -> akumulasi modal nyata",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.53)",
+        "[INFO] Screen6: berita netral",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "wyckoff",
+          "side": "LONG",
+          "note": "WYCKOFF SPRING: sweep bawah range lalu reclaim + volume",
+          "w": 0.56,
+          "barAge": 2
+        },
+        {
+          "strat": "smc",
+          "side": "LONG",
+          "note": "SMC Swing-Failure Pattern: sweep liquidity bawah, wick reject + volume",
+          "w": 0.33,
+          "barAge": 2
+        }
+      ],
+      "atr": 0.6417980242509156,
+      "volPct": 0.8856051114266807,
+      "metaP": 0.522,
+      "metaEV": -0.292,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "LOSS",
+      "createdAt": 1796231349568,
+      "tp1Hit": false,
+      "beActive": false,
+      "lockedR": 0,
+      "mfe": 0.3387223022407412,
+      "mae": -1.0754433096143345,
+      "lastBarT": 1796248200000,
+      "closedAt": 1796272825447,
+      "netR": -1.18,
+      "closeReason": "SL 71.2891 tersentuh",
+      "lossCause": "WICK_HUNT"
+    },
+    {
       "id": "sig_SUIUSDT_1795986526052",
       "sym": "SUIUSDT",
       "side": "SHORT",
@@ -1420,5 +1488,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1796243927408
+  "updatedAt": 1796272894862
 }
