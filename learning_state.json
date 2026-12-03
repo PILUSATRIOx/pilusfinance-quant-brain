@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796243927408,
+  "updatedAt": 1796272850674,
   "brain": {
     "v": 1,
     "gen": 141,
-    "cycles": 846,
+    "cycles": 847,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 0,
+    "optCursor": 3,
     "scanCursor": 0,
     "lastOptAt": 1796243925188,
     "autoExecBursa": false,
@@ -38,10 +38,10 @@
       "elder": 0.58,
       "donchian": 0.53,
       "bbrev": 0.83,
-      "wyckoff": 0.76,
+      "wyckoff": 0.688,
       "rsidiv": 0.48,
       "macdm": 0.64,
-      "smc": 0.51,
+      "smc": 0.462,
       "statarb": 0.64,
       "tsmom": 1,
       "emax": 0.52
@@ -100,7 +100,7 @@
         },
         "RANGING": {
           "alpha": 11,
-          "beta": 6
+          "beta": 7
         }
       },
       "rsidiv": {
@@ -142,7 +142,7 @@
         },
         "RANGING": {
           "alpha": 7,
-          "beta": 5
+          "beta": 6
         }
       },
       "statarb": {
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.6,
+    "lastHurst": 0.52,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -363,38 +363,38 @@
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
-          "trades": 108,
-          "wins": 55,
-          "losses": 51,
-          "winRate": 50.92592592592593,
-          "pf": 0.49374684761256055,
-          "exp": -0.2606743459617196,
-          "netR": -28.15282936386572,
+          "trades": 106,
+          "wins": 54,
+          "losses": 50,
+          "winRate": 50.943396226415096,
+          "pf": 0.4950607046686024,
+          "exp": -0.2638905311973795,
+          "netR": -27.972396306922228,
           "maxDD": 28.597406226829275,
-          "sumR2": 96.74998508529573,
-          "grossW": 27.467352506728957,
-          "grossL": 55.6304362033768,
-          "sd": 0.9141221451743271,
-          "tStat": -2.963506882437787,
+          "sumR2": 96.70375886285078,
+          "grossW": 27.435200374126946,
+          "grossL": 55.4178510138313,
+          "sd": 0.9223268109079106,
+          "tStat": -2.945723007056856,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "trades": 105,
+          "trades": 104,
           "wins": 46,
           "losses": 58,
-          "winRate": 43.80952380952381,
-          "pf": 0.4256321568204346,
-          "exp": -0.36930140523964133,
-          "netR": -38.77664755016234,
-          "maxDD": 38.77664755016234,
-          "sumR2": 113.70823660105553,
+          "winRate": 44.230769230769226,
+          "pf": 0.4184856134035708,
+          "exp": -0.38399622948971796,
+          "netR": -39.93560786693067,
+          "maxDD": 39.93560786693067,
+          "sumR2": 115.09391862093904,
           "grossW": 28.73957676723037,
-          "grossL": 67.52209932144531,
-          "sd": 0.9775753274649748,
-          "tStat": -3.8710196656695817,
+          "grossL": 68.67518463416106,
+          "sd": 0.9841402328130566,
+          "tStat": -3.979116394250817,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -402,18 +402,18 @@
         },
         "SOLUSDT": {
           "trades": 102,
-          "wins": 53,
-          "losses": 49,
-          "winRate": 51.9607843137255,
-          "pf": 0.44933763698365153,
-          "exp": -0.31188627243425654,
-          "netR": -31.81239978829417,
-          "maxDD": 32.799748946346824,
-          "sumR2": 90.9881080416975,
-          "grossW": 25.95875350795843,
-          "grossL": 57.77115329625259,
-          "sd": 0.8958996653872415,
-          "tStat": -3.515903700327436,
+          "wins": 52,
+          "losses": 50,
+          "winRate": 50.98039215686274,
+          "pf": 0.4273210320897154,
+          "exp": -0.3309892910002425,
+          "netR": -33.76090768202474,
+          "maxDD": 33.76090768202474,
+          "sumR2": 91.79549765193205,
+          "grossW": 25.191681069783044,
+          "grossL": 58.952588751807774,
+          "sd": 0.893435901697996,
+          "tStat": -3.741542031889236,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -707,57 +707,57 @@
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
-          "trades": 70,
+          "trades": 69,
           "wins": 38,
-          "losses": 32,
-          "winRate": 54.285714285714285,
-          "pf": 0.35868779999706996,
-          "exp": -0.3566710669586133,
-          "netR": -24.96697468710293,
-          "maxDD": 27.218202583845056,
-          "sumR2": 60.693855040686856,
+          "losses": 31,
+          "winRate": 55.072463768115945,
+          "pf": 0.3604287948448981,
+          "exp": -0.3591148437126626,
+          "netR": -24.77892421617372,
+          "maxDD": 27.030152112915847,
+          "sumR2": 60.65849206107016,
           "grossW": 13.96410238735295,
-          "grossL": 38.93107707445589,
-          "sd": 0.8663504791700087,
-          "tStat": -3.4444769353786127,
+          "grossL": 38.74302660352669,
+          "sd": 0.8724543858277991,
+          "tStat": -3.4191265225646705,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "trades": 64,
+          "trades": 63,
           "wins": 39,
-          "losses": 25,
-          "winRate": 60.9375,
-          "pf": 0.4509245131693294,
-          "exp": -0.23438867805186242,
-          "netR": -15.000875395319195,
-          "maxDD": 16.35108842762897,
-          "sumR2": 40.54074384133664,
+          "losses": 24,
+          "winRate": 61.904761904761905,
+          "pf": 0.47527847435547976,
+          "exp": -0.21588803789921782,
+          "netR": -13.600946387650723,
+          "maxDD": 14.951159419960495,
+          "sumR2": 38.58094261482501,
           "grossW": 12.319367003237051,
-          "grossL": 27.320242398556253,
-          "sd": 0.7666118871506932,
-          "tStat": -2.445969669716729,
+          "grossL": 25.92031339088777,
+          "sd": 0.7582307609592751,
+          "tStat": -2.259942838216094,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "SOLUSDT": {
-          "trades": 69,
+          "trades": 68,
           "wins": 34,
-          "losses": 35,
-          "winRate": 49.275362318840585,
-          "pf": 0.43611743368665823,
-          "exp": -0.34049775812633537,
-          "netR": -23.49434531071714,
-          "maxDD": 26.145049967546424,
-          "sumR2": 66.2575494591273,
+          "losses": 34,
+          "winRate": 50,
+          "pf": 0.4488925606483711,
+          "exp": -0.32806740289720954,
+          "netR": -22.30858339701025,
+          "maxDD": 25.27849198581649,
+          "sumR2": 64.85151814312947,
           "grossW": 18.17097068641134,
-          "grossL": 41.66531599712848,
-          "sd": 0.9255981972898435,
-          "tStat": -3.055739316696873,
+          "grossL": 40.47955408342158,
+          "sd": 0.9266598590714266,
+          "tStat": -2.9194240825813047,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -1051,19 +1051,19 @@
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
-          "trades": 52,
+          "trades": 51,
           "wins": 26,
-          "losses": 26,
-          "winRate": 50,
-          "pf": 0.3564636383399353,
-          "exp": -0.37844227815372045,
-          "netR": -19.678998463993462,
-          "maxDD": 21.527733143291655,
-          "sumR2": 48.17802679977636,
+          "losses": 25,
+          "winRate": 50.98039215686274,
+          "pf": 0.3584659780550658,
+          "exp": -0.38251344973282797,
+          "netR": -19.508185936374225,
+          "maxDD": 21.527733143291652,
+          "sumR2": 48.1488498801847,
           "grossW": 10.900467804594026,
-          "grossL": 30.579466268587502,
-          "sd": 0.8936668435388923,
-          "tStat": -3.053695118156774,
+          "grossL": 30.40865374096827,
+          "sd": 0.9020721299278983,
+          "tStat": -3.028241682225961,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -1395,57 +1395,57 @@
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
-          "trades": 51,
+          "trades": 50,
           "wins": 18,
-          "losses": 33,
-          "winRate": 35.294117647058826,
-          "pf": 0.23941644295023823,
-          "exp": -0.5984742135090414,
-          "netR": -30.52218488896111,
-          "maxDD": 30.52218488896111,
-          "sumR2": 60.10899702603095,
+          "losses": 32,
+          "winRate": 36,
+          "pf": 0.249282007517311,
+          "exp": -0.578680099703159,
+          "netR": -28.93400498515795,
+          "maxDD": 29.852153989302963,
+          "sumR2": 57.58668161918674,
           "grossW": 9.607771387445974,
-          "grossL": 40.12995627640709,
-          "sd": 0.9147923964488599,
-          "tStat": -4.672055406991155,
+          "grossL": 38.541776372603934,
+          "sd": 0.9129806391934712,
+          "tStat": -4.481898137503651,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "trades": 54,
+          "trades": 53,
           "wins": 23,
           "losses": 29,
-          "winRate": 42.592592592592595,
+          "winRate": 43.39622641509434,
           "pf": 0.3249540322099657,
-          "exp": -0.435441563168347,
-          "netR": -23.513844411090737,
-          "maxDD": 25.617559730758867,
-          "sumR2": 54.37154424094276,
+          "exp": -0.4437682908517609,
+          "netR": -23.519719415143328,
+          "maxDD": 25.61755973075887,
+          "sumR2": 54.37150972527015,
           "grossW": 11.322487802911052,
           "grossL": 34.84335223018603,
-          "sd": 0.9125192070811866,
-          "tStat": -3.5065880288943108,
+          "sd": 0.9191781868677273,
+          "tStat": -3.5147504248204307,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "SOLUSDT": {
-          "trades": 43,
+          "trades": 44,
           "wins": 29,
-          "losses": 14,
-          "winRate": 67.44186046511628,
-          "pf": 1.0137010867528449,
-          "exp": 0.0052336535781377464,
-          "netR": 0.2250471038599231,
-          "maxDD": 5.742804868193851,
-          "sumR2": 36.794426758330665,
+          "losses": 15,
+          "winRate": 65.9090909090909,
+          "pf": 0.9450930590486508,
+          "exp": -0.021985093780570716,
+          "netR": -0.9673441263451115,
+          "maxDD": 5.916584299818382,
+          "sumR2": 38.21622360420054,
           "grossW": 16.65054005340249,
-          "grossL": 16.425492949542566,
-          "sd": 0.9359646022477139,
-          "tStat": 0.03666737130198483,
+          "grossL": 17.617884179747602,
+          "sd": 0.9424727058272897,
+          "tStat": -0.15473404502876126,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -1739,19 +1739,19 @@
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
-          "trades": 23,
+          "trades": 24,
           "wins": 10,
-          "losses": 13,
-          "winRate": 43.47826086956522,
-          "pf": 0.3125773331916485,
-          "exp": -0.44224280657707843,
-          "netR": -10.171584551272804,
-          "maxDD": 12.103552291689097,
-          "sumR2": 21.777312657501426,
+          "losses": 14,
+          "winRate": 41.66666666666667,
+          "pf": 0.2889211875303952,
+          "exp": -0.474295880199719,
+          "netR": -11.383101124793257,
+          "maxDD": 13.315068865209549,
+          "sumR2": 23.245085065416163,
           "grossW": 4.625111924417557,
-          "grossL": 14.79669647569036,
-          "sd": 0.886233156224357,
-          "tStat": -2.3931873659257605,
+          "grossL": 16.008213049210813,
+          "sd": 0.880862400990962,
+          "tStat": -2.637830590309078,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -2102,19 +2102,19 @@
           "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "trades": 38,
+          "trades": 39,
           "wins": 24,
-          "losses": 14,
-          "winRate": 63.1578947368421,
-          "pf": 0.6673971134569403,
-          "exp": -0.14321100914597387,
-          "netR": -5.442018347547007,
+          "losses": 15,
+          "winRate": 61.53846153846154,
+          "pf": 0.6225074511323845,
+          "exp": -0.1697921213009297,
+          "netR": -6.621892730736258,
           "maxDD": 9.685254208951479,
-          "sumR2": 29.798383556462223,
+          "sumR2": 31.190487116568438,
           "grossW": 10.91989120804692,
-          "grossL": 16.361909555593932,
-          "sd": 0.8856060166230212,
-          "tStat": -0.9968450231685236,
+          "grossL": 17.541783938783183,
+          "sd": 0.8895022544095794,
+          "tStat": -1.1920728164673942,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -2125,15 +2125,15 @@
           "wins": 24,
           "losses": 23,
           "winRate": 51.06382978723404,
-          "pf": 0.45216131826640493,
-          "exp": -0.3133085211473961,
-          "netR": -14.725500493927617,
-          "maxDD": 14.808291090137654,
-          "sumR2": 44.85154133909302,
+          "pf": 0.4520814863596306,
+          "exp": -0.31340951136159934,
+          "netR": -14.730247033995168,
+          "maxDD": 14.730247033995168,
+          "sumR2": 44.86282040160361,
           "grossW": 12.153763393262416,
-          "grossL": 26.87926388719003,
-          "sd": 0.9352739258841823,
-          "tStat": -2.2965838615872833,
+          "grossL": 26.884010427257586,
+          "sd": 0.9353704320428762,
+          "tStat": -2.297087105568355,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -2427,19 +2427,19 @@
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
-          "trades": 32,
+          "trades": 31,
           "wins": 12,
-          "losses": 20,
-          "winRate": 37.5,
-          "pf": 0.20765302831342727,
-          "exp": -0.6582473680027302,
-          "netR": -21.063915776087367,
-          "maxDD": 21.537288796816583,
-          "sumR2": 41.506902516399315,
+          "losses": 19,
+          "winRate": 38.70967741935484,
+          "pf": 0.22084673975848462,
+          "exp": -0.6282495442672323,
+          "netR": -19.475735872284204,
+          "maxDD": 20.467253536976134,
+          "sumR2": 38.98458710955511,
           "grossW": 5.520291053467579,
-          "grossL": 26.584206829554944,
-          "sd": 0.9442804975040028,
-          "tStat": -3.943329795273713,
+          "grossL": 24.996026925751785,
+          "sd": 0.9442627622211162,
+          "tStat": -3.7044195360487926,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -2465,19 +2465,19 @@
           "dataStatus": "LIVE"
         },
         "SOLUSDT": {
-          "trades": 24,
+          "trades": 25,
           "wins": 14,
-          "losses": 10,
-          "winRate": 58.333333333333336,
-          "pf": 0.7821052364495328,
-          "exp": -0.10797301616674067,
-          "netR": -2.591352388001776,
-          "maxDD": 6.133601907743308,
-          "sumR2": 24.37681657646807,
+          "losses": 11,
+          "winRate": 56.00000000000001,
+          "pf": 0.7108350454383435,
+          "exp": -0.15134974472827242,
+          "netR": -3.7837436182068105,
+          "maxDD": 6.9261170078001815,
+          "sumR2": 25.798613422337944,
           "grossW": 9.301326195811852,
-          "grossL": 11.892678583813627,
-          "sd": 1.023570486585085,
-          "tStat": -0.5167769080176747,
+          "grossL": 13.085069814018661,
+          "sd": 1.025222430979515,
+          "tStat": -0.7381312589096899,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -2771,38 +2771,38 @@
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
-          "trades": 112,
+          "trades": 111,
           "wins": 52,
-          "losses": 60,
-          "winRate": 46.42857142857143,
-          "pf": 0.36560416081730784,
-          "exp": -0.3819689008934354,
-          "netR": -42.78051690006476,
-          "maxDD": 46.81779128586936,
-          "sumR2": 108.63706163031165,
+          "losses": 59,
+          "winRate": 46.846846846846844,
+          "pf": 0.3685930543434242,
+          "exp": -0.3804837035827244,
+          "netR": -42.2336910976824,
+          "maxDD": 45.061444394430474,
+          "sumR2": 107.50773191901601,
           "grossW": 24.654535882090865,
-          "grossL": 67.43505278215562,
-          "sd": 0.9118649072654184,
-          "tStat": -4.433089648576866,
+          "grossL": 66.88822697977328,
+          "sd": 0.9117341155193371,
+          "tStat": -4.396725417329871,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "trades": 102,
+          "trades": 101,
           "wins": 49,
           "losses": 52,
-          "winRate": 48.03921568627451,
+          "winRate": 48.51485148514851,
           "pf": 0.3856228664158368,
-          "exp": -0.37281793479769965,
-          "netR": -38.02742934936536,
-          "maxDD": 40.55074185416463,
-          "sumR2": 94.61683206138416,
+          "exp": -0.37646086438243814,
+          "netR": -38.02254730262625,
+          "maxDD": 40.55074185416462,
+          "sumR2": 94.61680822700379,
           "grossW": 23.86541242792183,
           "grossL": 61.887959730548076,
-          "sd": 0.8924297924832887,
-          "tStat": -4.219129174432874,
+          "sd": 0.8961183359547721,
+          "tStat": -4.221970147761951,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -2810,18 +2810,18 @@
         },
         "SOLUSDT": {
           "trades": 109,
-          "wins": 62,
-          "losses": 47,
-          "winRate": 56.88073394495413,
-          "pf": 0.5797243516505582,
-          "exp": -0.21331023599404436,
-          "netR": -23.250815723350836,
-          "maxDD": 27.33435364466692,
-          "sumR2": 95.19024920589997,
-          "grossW": 32.07196068461926,
-          "grossL": 55.322776407970096,
-          "sd": 0.914039731979931,
-          "tStat": -2.4364632820083627,
+          "wins": 61,
+          "losses": 48,
+          "winRate": 55.96330275229357,
+          "pf": 0.5539425125520387,
+          "exp": -0.2312660043605898,
+          "netR": -25.20799447530429,
+          "maxDD": 27.334353644666916,
+          "sumR2": 96.01820211858607,
+          "grossW": 31.304888246443877,
+          "grossL": 56.51288272174817,
+          "sd": 0.913826154339537,
+          "tStat": -2.642174290098602,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -3478,19 +3478,19 @@
           "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "trades": 29,
-          "wins": 14,
+          "trades": 30,
+          "wins": 15,
           "losses": 15,
-          "winRate": 48.275862068965516,
-          "pf": 0.38395069390280406,
-          "exp": -0.366183539241634,
-          "netR": -10.619322638007386,
+          "winRate": 50,
+          "pf": 0.3964956782644184,
+          "exp": -0.3467691650929218,
+          "netR": -10.403074952787655,
           "maxDD": 10.619322638007386,
-          "sumR2": 26.92072295275232,
-          "grossW": 6.618457735909542,
+          "sumR2": 26.967486014115213,
+          "grossW": 6.8347054211292715,
           "grossL": 17.237780373916927,
-          "sd": 0.9069592407918807,
-          "tStat": -2.174252843770857,
+          "sd": 0.8975065151687057,
+          "tStat": -2.116233038519216,
           "atrMult": 1.84,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -3687,14 +3687,18 @@
         "riskMult": 0,
         "policy": "SCORE",
         "systemVerified": false,
-        "status": "OPEN",
+        "status": "LOSS",
         "createdAt": 1796231349568,
         "tp1Hit": false,
         "beActive": false,
         "lockedR": 0,
         "mfe": 0.3387223022407412,
-        "mae": -0.6012320864773018,
-        "lastBarT": 1796243700000
+        "mae": -1.0754433096143345,
+        "lastBarT": 1796248200000,
+        "closedAt": 1796272825447,
+        "netR": -1.18,
+        "closeReason": "SL 71.2891 tersentuh",
+        "lossCause": "WICK_HUNT"
       },
       {
         "id": "sig_QQQ_1796225027889",
@@ -3763,7 +3767,7 @@
         "lockedR": 0,
         "mfe": 0.5341121049891777,
         "mae": -0.11160533292208216,
-        "lastBarT": 1796243400000
+        "lastBarT": 1796248800000
       },
       {
         "id": "sig_SUIUSDT_1795986526052",
@@ -5186,6 +5190,26 @@
       }
     ],
     "journal": [
+      {
+        "t": 1796272835479,
+        "type": "CYCLE",
+        "text": "[CYCLE #847] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796272827362,
+        "type": "CB",
+        "text": "[CIRCUIT BREAKER] AKTIF: BTC — Long baru diblokir (You&#39;ve Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust)"
+      },
+      {
+        "t": 1796272827346,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1796272825447,
+        "type": "LOSS",
+        "text": "[LOSS] SOLUSDT LONG LOSS -1.18R — SL 71.2891 tersentuh | Akar: SL tersentuh setelah MFE 0.34R — indikasi wick-hunt / noise likuiditas. | Dicatat sebagai bukti 3/5 — parameter belum diubah (hindari overfit pada satu kejadian)."
+      },
       {
         "t": 1796243927388,
         "type": "CYCLE",
@@ -6665,26 +6689,6 @@
         "t": 1796056726774,
         "type": "CYCLE",
         "text": "[CYCLE #719] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796056722803,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796055826647,
-        "type": "CYCLE",
-        "text": "[CYCLE #718] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796055822621,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796054925859,
-        "type": "CYCLE",
-        "text": "[CYCLE #717] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -6787,22 +6791,27 @@
         "t": 1796060320937,
         "acc": 70,
         "eq": -1.59
+      },
+      {
+        "t": 1796272825447,
+        "acc": 66.66666666666666,
+        "eq": -2.77
       }
     ],
-    "equityR": -1.59,
+    "equityR": -2.77,
     "stats": {
-      "closed": 20,
+      "closed": 21,
       "wins": 14,
-      "losses": 6,
+      "losses": 7,
       "be": 0,
       "tp1Hits": 14,
-      "newsIngested": 22980,
+      "newsIngested": 23010,
       "lessons": 1,
-      "backtests": 22120,
-      "netR": -1.59,
+      "backtests": 22150,
+      "netR": -2.77,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
-      "consecutiveLosses": 0,
+      "consecutiveLosses": 1,
       "defensiveMode": true,
       "backtestOOS": {
         "trades": 0,
@@ -6811,8 +6820,22 @@
       }
     },
     "news": {
-      "fetchedAt": 1796243924202,
+      "fetchedAt": 1796272827346,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Nvidia&#39;s General Counsel contradicts CEO Jensen Huang before Congress",
+          "link": "https://www.coindesk.com/markets/2026/12/03/nvidia-s-general-counsel-contradicts-ceo-jensen-huang-before-congress",
+          "pubDate": "2026-12-03 04:32:15",
+          "summary": "Tim Teter&#39;s closed-door testimony clashed with the CEO&#39;s on Megaspeed and a woman accused of being a Chinese intelligence asset, lawmakers said."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Cash is getting tight again and the Dollar Index is rallying",
+          "link": "https://www.coindesk.com/markets/2026/12/03/cash-is-getting-tight-again-and-the-dollar-index-is-rallying",
+          "pubDate": "2026-12-03 03:30:30",
+          "summary": "Cash is getting harder to borrow in U.S. money markets, pushing short-term funding costs higher and lifting the dollar."
+        },
         {
           "source": "CoinDesk",
           "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
@@ -6870,18 +6893,46 @@
           "summary": "The brokerage firm holds over $4 billion in shares backing tokenized equities. Now it can handle digital securities directly."
         },
         {
-          "source": "CoinDesk",
-          "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
-          "link": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
-          "pubDate": "2026-12-02 13:45:23",
-          "summary": "The frozen stablecoins moved to a Binance-labeled address through controls that bypass the wallet holder’s key."
+          "source": "CoinTelegraph",
+          "title": "California becomes 14th state to sue Kalshi over sports contracts",
+          "link": "https://cointelegraph.com/news/california-becomes-14th-state-to-sue-kalshi-over-sports-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-03 01:41:54",
+          "summary": "    California is seeking to block Kalshi’s sports contracts statewide, adding to at least 13 other states that have already brought civil cases against the company. "
         },
         {
-          "source": "CoinDesk",
-          "title": "Live updates: Bitcoin holding near $60,000 with interest rates back on the rise",
-          "link": "https://www.coindesk.com/tech/2026/12/02/live-updates-bitcoin-holding-near-usd60-000-with-interest-rates-back-on-the-rise",
-          "pubDate": "2026-12-02 13:09:40",
-          "summary": "Panic in equity markets appears to have subsided, giving Western central banks the go-ahead to continue tightening monetary policy."
+          "source": "CoinTelegraph",
+          "title": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
+          "link": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-02 23:19:29",
+          "summary": "    Yuga Labs CEO Michael Figge said the attack has pushed the amount of ApeCoin in circulation past its permanent fixed supply.  "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-02 22:18:54",
+          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "Bitcoin may stay in $60K–$90K range until inflation eases: CoinShares",
+          "link": "https://cointelegraph.com/news/bitcoin-may-stay-60k90k-range-until-inflation-eases-coinshares?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-02 22:04:48",
+          "summary": "    The digital asset manager expects Bitcoin whale buying to remain subdued until late 2027 and asset tokenization to keep expanding. "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
+          "link": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-02 21:46:10",
+          "summary": "    The NSA is calling for immediate security upgrades after AI companies made new discoveries that could put existing cryptographic systems at risk. "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "Brazil probes former economy minister over alleged crypto Ponzi scheme: Report",
+          "link": "https://cointelegraph.com/news/brazil-probes-former-economy-minister-alleged-crypto-ponzi-scheme-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-02 21:33:40",
+          "summary": "    Former Economy Minister Paulo Guedes advised OnilX, a crypto investment firm under federal investigation for suspected fraud and money laundering. "
         },
         {
           "source": "CoinTelegraph",
@@ -6912,46 +6963,32 @@
           "summary": "    Etherscan data shows 27.82 million frozen USD1 moved from a wallet linked to the Binance hack to an address belonging to the exchange. "
         },
         {
-          "source": "CoinTelegraph",
-          "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
-          "link": "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-02 17:10:07",
-          "summary": "    Bitcoin fell to intraday low of $59,165 as tech stocks opened lower and traders reacted to developments at Nvidia. "
+          "source": "Decrypt",
+          "title": "OpenAI’s GPT-6.2 Astra Cracked the UK’s Toughest Hacking Test in Five Hours for $50",
+          "link": "https://decrypt.co/384448/openai-gpt-6-2-astra-cracked-uk-toughest-hacking-test",
+          "pubDate": "2026-12-02 22:46:05",
+          "summary": "The UK government’s toughest simulated hacking challenge took five months to build. OpenAI’s latest model beat it in just over five hours."
         },
         {
-          "source": "CoinTelegraph",
-          "title": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack",
-          "link": "https://cointelegraph.com/features/exclusive-how-thorchain-reopened-ether-trading-after-bybit-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-02 15:00:00",
-          "summary": "    Nodes registered to two wallets cast 11 of 19 votes to reopen Ether swaps as hackers moved stolen funds after the $1.5 billion Bybit hack. One of the two wallets was linked to co-founder Chad Barraford. "
+          "source": "Decrypt",
+          "title": "NSA Urges Immediate Switch to Post-Quantum Cryptography After AI Discoveries",
+          "link": "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
+          "pubDate": "2026-12-02 22:16:02",
+          "summary": "The U.S. intelligence agency is accelerating its push for quantum-resistant security after AI companies privately disclosed cryptographic discoveries, though officials say existing encryption faces no immediate, widespre"
         },
         {
-          "source": "CoinTelegraph",
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-02 13:50:25",
-          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
+          "source": "Decrypt",
+          "title": "The Record Bitcoin ETF Exodus Isn’t Entirely What It Looks Like, Analysts Say",
+          "link": "https://decrypt.co/384446/record-bitcoin-etf-exodus-isnt-entirely-what-it-looks-like-analysts",
+          "pubDate": "2026-12-02 21:16:04",
+          "summary": "Glassnode and Bitfinex each estimate that roughly 40% of the record ETF outflows reflects hedge funds unwinding a market-neutral “basis trade”—mechanical deleveraging, not a bearish bet on Bitcoin."
         },
         {
-          "source": "CoinTelegraph",
-          "title": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
-          "link": "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-02 13:30:00",
-          "summary": "    Kaizen’s Brian Jung outlines the price he’s going long on Bitcoin again, explains his interest in Hyperliquid and predicts social trading will shape the next cycle. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "At least a fifth of French adults have dabbled in crypto assets, AMF finds",
-          "link": "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-02 12:38:26",
-          "summary": "    Current crypto ownership in France has risen to 12%, while nearly a quarter of owners report falling victim to fraud, according to the AMF. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Dutch cop jailed for stealing crypto using police records",
-          "link": "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-02 12:13:07",
-          "summary": "    The former military police officer used recovery phrases found in police records to steal more than 6,000 euros from a traveler’s wallets. "
+          "source": "Decrypt",
+          "title": "Perplexity Fended Off an Autonomous AI Hacker Using Its Own AI",
+          "link": "https://decrypt.co/384444/perplexity-fended-off-autonomous-ai-hacker-using-ai",
+          "pubDate": "2026-12-02 20:36:04",
+          "summary": "The AI search company says its security controls blocked an automated campaign seeking access to advanced AI models, but two other companies weren&#39;t as fortunate, according to its own investigation."
         },
         {
           "source": "Decrypt",
@@ -6994,42 +7031,13 @@
           "link": "https://decrypt.co/384414/morning-minute-amazon-and-google-release-open-sourced-frontier-ai-on-the-same-day",
           "pubDate": "2026-12-02 13:33:23",
           "summary": "Both companies are opting to go open-source, with Amazon focused on agentic coding and Google focused on curing cancer."
-        },
-        {
-          "source": "Decrypt",
-          "title": "FBI Warns Fake European VCs Are Luring US Startups Into Crypto Scams",
-          "link": "https://decrypt.co/384410/fbi-warns-fake-european-vcs-are-luring-us-startups-into-crypto-scams",
-          "pubDate": "2026-12-02 11:56:48",
-          "summary": "Scammers posing as venture capitalists spend months negotiating deals, then ask founders in Europe to prove they hold crypto, the FBI said."
-        },
-        {
-          "source": "Decrypt",
-          "title": "OCC to &#39;Look Into&#39; World Liberty&#39;s USD1 Depeg, Comptroller Tells Congress",
-          "link": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
-          "pubDate": "2026-12-02 10:53:15",
-          "summary": "Jonathan Gould said the regulator would examine the Trump-linked stablecoin&#39;s slide to $0.94, as lawmakers also questioned its bank charter."
-        },
-        {
-          "source": "Decrypt",
-          "title": "OpenAI Wants to Limit How Much Smarter AI Can Get Than Humans",
-          "link": "https://decrypt.co/384375/openai-wants-limit-how-much-smarter-ai-than-humans",
-          "pubDate": "2026-12-01 22:36:03",
-          "summary": "The ChatGPT maker wants AI labs to agree on how far machines can surpass human intelligence and prove they can keep them under control before building even more powerful models."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Amazon Unveils Ergo, a Massive Open AI Model for Agentic Coding",
-          "link": "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding",
-          "pubDate": "2026-12-01 21:46:03",
-          "summary": "Amazon’s new frontier model targets software engineering and autonomous workflows, offering open weights and high-speed inference on AWS Trainium3."
         }
       ],
       "perCoin": {
         "BTC": {
-          "sentiment": "NEUTRAL",
-          "impact": 0,
+          "sentiment": "BULLISH",
+          "impact": 0.33,
           "sources": [
-            "CoinDesk",
             "CoinTelegraph",
             "Decrypt"
           ],
@@ -7038,14 +7046,12 @@
           "critHead": "You&#39;ve Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust"
         },
         "ETH": {
-          "sentiment": "BEARISH",
-          "impact": -0.5,
-          "sources": [
-            "CoinTelegraph"
-          ],
+          "sentiment": "NEUTRAL",
+          "impact": 0,
+          "sources": [],
           "multiSourced": false,
-          "critical": true,
-          "critHead": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack"
+          "critical": false,
+          "critHead": ""
         },
         "SOL": {
           "sentiment": "NEUTRAL",
@@ -7134,32 +7140,28 @@
         {
           "coin": "BTC",
           "head": "You&#39;ve Been Served: Binance Sends Court Orders to Hackers Using Bitcoin Dust"
-        },
-        {
-          "coin": "ETH",
-          "head": "EXCLUSIVE: How THORChain reopened Ether trading after the $1.5B Bybit hack"
         }
       ],
       "fearGreed": {
-        "value": 12,
+        "value": 13,
         "classification": "Extreme Fear",
-        "t": 1796243924202
+        "t": 1796272827346
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1796243924900,
+      "fetchedAt": 1796272828052,
       "bias": {
         "BTC": -20,
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 12.96,
+        "ARB": 13.99,
         "LDO": 20,
         "AAVE": 20,
         "ZRO": 5,
         "ETHFI": 20,
-        "ENA": 7.48,
+        "ENA": 6.47,
         "EIGEN": 20,
         "WLFI": -20,
         "MEGA": 20,
@@ -7172,119 +7174,119 @@
           "whale": "0x37b81a",
           "coin": "BTC",
           "side": "SHORT",
-          "pct": 63.65,
+          "pct": 65.95,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 496.76,
+          "pct": 514.78,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 450.77,
+          "pct": 467.12,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 12.96,
+          "pct": 13.99,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 46.29,
+          "pct": 50,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 230.95,
+          "pct": 249.47,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 3.4,
+          "pct": 3.67,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 27.55,
+          "pct": 29.76,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 12.52,
+          "pct": 13.53,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 40.31,
+          "pct": 43.54,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "WLFI",
           "side": "SHORT",
-          "pct": 125.44,
+          "pct": 135.5,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 64.04,
+          "pct": 69.18,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "ENA",
           "side": "LONG",
-          "pct": 118.83,
+          "pct": 132.33,
           "lev": 10
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 276.12,
+          "pct": 307.49,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "ZEC",
           "side": "LONG",
-          "pct": 73.03,
+          "pct": 81.32,
           "lev": 10
         },
         {
           "whale": "0xfdf891",
           "coin": "AERO",
           "side": "LONG",
-          "pct": 36.29,
+          "pct": 40.41,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1192.46,
+          "pct": 1241.18,
           "lev": 10
         }
       ]
@@ -7369,6 +7371,10 @@
       {
         "t": 1796060320937,
         "cause": "OK"
+      },
+      {
+        "t": 1796272825447,
+        "cause": "WICK_HUNT"
       }
     ],
     "meta": {
@@ -8498,11 +8504,6 @@
         ],
         "ETHUSDT": [
           [
-            0.5,
-            -0.142,
-            100
-          ],
-          [
             0.568,
             -1.554,
             10
@@ -9257,6 +9258,11 @@
           [
             0.609,
             -1.152,
+            35
+          ],
+          [
+            0.606,
+            -1.192,
             35
           ]
         ],
@@ -11356,19 +11362,19 @@
       "status": {
         "all": {
           "n": 774,
-          "mean": -0.275,
-          "sd": 0.944,
-          "t": -8.1,
+          "mean": -0.276,
+          "sd": 0.945,
+          "t": -8.14,
           "winRate": 52.5,
-          "sum": -212.83
+          "sum": -213.88
         },
         "base": {
-          "n": 64,
-          "mean": -0.025,
-          "sd": 0.984,
-          "t": -0.2,
-          "winRate": 64.1,
-          "sum": -1.59
+          "n": 63,
+          "mean": -0.023,
+          "sd": 0.992,
+          "t": -0.18,
+          "winRate": 65.1,
+          "sum": -1.45
         },
         "taken": {
           "n": 0,
@@ -11381,33 +11387,33 @@
         "metaActive": false,
         "policy": "SCORE",
         "chosen": {
-          "n": 64,
-          "mean": -0.025,
-          "sd": 0.984,
-          "t": -0.2,
-          "winRate": 64.1,
-          "sum": -1.59
+          "n": 63,
+          "mean": -0.023,
+          "sd": 0.992,
+          "t": -0.18,
+          "winRate": 65.1,
+          "sum": -1.45
         },
         "significant": false,
         "symbols": 18,
         "nTrain": 1391,
-        "updatedAt": 1796243925189
+        "updatedAt": 1796272833067
       }
     },
     "champion": {
       "id": "bbrev",
       "name": "Bollinger Mean Reversion",
       "book": "Bollinger / Chan",
-      "netR": -73.43,
-      "trades": 536,
-      "winRate": 58.8,
+      "netR": -73.26,
+      "trades": 535,
+      "winRate": 58.9,
       "pf": 0.71,
       "expPerTrade": -0.137,
-      "tStat": -3.33,
-      "deflatedT": -5.48,
+      "tStat": -3.32,
+      "deflatedT": -5.47,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796243925188,
+      "updatedAt": 1796272833066,
       "gen": 141
     },
     "factory": {
