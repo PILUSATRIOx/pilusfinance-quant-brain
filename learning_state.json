@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796387925359,
+  "updatedAt": 1796388825438,
   "brain": {
     "v": 1,
     "gen": 148,
-    "cycles": 892,
+    "cycles": 893,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1796383423218,
     "autoExecBursa": false,
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.5,
+    "lastHurst": 0.48,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -4891,6 +4891,16 @@
     ],
     "journal": [
       {
+        "t": 1796388825420,
+        "type": "CYCLE",
+        "text": "[CYCLE #893] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796388822650,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796387925341,
         "type": "CYCLE",
         "text": "[CYCLE #892] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6379,16 +6389,6 @@
         "t": 1796140424564,
         "type": "GEN",
         "text": "[GEN #127] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Bollinger Mean Reversion (BELUM SIGNIFIKAN) (-79.35R, 538 trade, Win 58.2%, t=-3.58 vs hurdle 2.15)"
-      },
-      {
-        "t": 1796140423954,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796139526992,
-        "type": "CYCLE",
-        "text": "[CYCLE #761] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -6505,9 +6505,9 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 24030,
+      "newsIngested": 24060,
       "lessons": 1,
-      "backtests": 23320,
+      "backtests": 23350,
       "netR": -2.77,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6520,7 +6520,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796387559951,
+      "fetchedAt": 1796388822650,
       "items": [
         {
           "source": "CoinDesk",
@@ -6594,6 +6594,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Gemini eyes switch to Amazon after Cloudflare CEO’s crypto warning",
+          "link": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-04 12:38:40",
+          "summary": "    Cameron Winklevoss questioned Matthew Prince’s judgment over his warning about the cryptography Bitcoin wallets use to sign transactions. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Bitcoin price tags $50K as developers pledge January quantum ‘proposals’",
           "link": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-04 10:54:21",
@@ -6656,11 +6663,11 @@
           "summary": "    Dunamu’s Kim Hyung-nyon cited excessive regulation and delays in the company’s planned merger as reasons for submitting his resignation. "
         },
         {
-          "source": "CoinTelegraph",
-          "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
-          "link": "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-03 21:58:24",
-          "summary": "    Starknet targets a Q1 2027 mainnet launch as crypto industry leaders seek access to undisclosed findings on cryptographic vulnerabilities. "
+          "source": "Decrypt",
+          "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
+          "link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
+          "pubDate": "2026-12-04 12:27:35",
+          "summary": "The Tokyo-listed Bitcoin treasury firm says it may sell part of its stack to fund share buybacks, as Bitcoin slumps to two-year lows."
         },
         {
           "source": "Decrypt",
@@ -6724,13 +6731,6 @@
           "link": "https://decrypt.co/384485/this-week-crypto-remembered-what-its-name-means",
           "pubDate": "2026-12-03 16:31:02",
           "summary": "StarkWare CEO Eli Ben-Sasson on what Anthropic&#39;s lattice research and the NSA&#39;s warning mean for the field crypto is named after."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
-          "link": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
-          "pubDate": "2026-12-03 14:01:03",
-          "summary": "Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends its payments platform to the Coinbase-incubated network."
         }
       ],
       "perCoin": {
@@ -6845,7 +6845,7 @@
       "fearGreed": {
         "value": 6,
         "classification": "Extreme Fear",
-        "t": 1796387559951
+        "t": 1796388822650
       },
       "lastErrors": []
     },
@@ -7394,27 +7394,27 @@
         "GBPUSDT": [],
         "NVDA": [
           [
-            0.64,
+            0.639,
             -1.205,
             10
           ],
           [
-            0.401,
+            0.409,
             -1.211,
             56
           ],
           [
-            0.414,
+            0.419,
             1.439,
             61
           ],
           [
-            0.632,
+            0.634,
             0.218,
             15
           ],
           [
-            0.585,
+            0.586,
             0.232,
             41
           ],
@@ -7424,121 +7424,121 @@
             95
           ],
           [
-            0.61,
+            0.611,
             0.228,
             10
           ],
           [
-            0.541,
+            0.537,
             1.433,
             27
           ],
           [
-            0.648,
+            0.647,
             -1.172,
             10
           ],
           [
-            0.454,
+            0.461,
             1.594,
             56
           ]
         ],
         "AAPL": [
           [
-            0.542,
+            0.536,
             -1.258,
             35
           ],
           [
-            0.557,
+            0.549,
             0.368,
             10
           ],
           [
-            0.557,
+            0.55,
             -1.266,
             35
           ],
           [
-            0.585,
+            0.577,
             0.295,
             10
           ],
           [
-            0.44,
+            0.456,
             -1.237,
             61
           ],
           [
-            0.512,
+            0.517,
             0.17,
             90
           ],
           [
-            0.473,
+            0.482,
             0.431,
             73
           ],
           [
-            0.61,
+            0.612,
             -1.253,
             35
           ],
           [
-            0.616,
+            0.617,
             -1.228,
             10
           ],
           [
-            0.561,
+            0.556,
             -1.211,
             10
           ],
           [
-            0.549,
+            0.547,
             0.061,
             10
           ],
           [
-            0.531,
+            0.53,
             0.616,
             10
           ],
           [
-            0.603,
+            0.604,
             -1.232,
             35
           ],
           [
-            0.478,
+            0.488,
             -1.182,
             81
           ]
         ],
         "TSLA": [
           [
-            0.561,
+            0.56,
             0.24,
             10
           ],
           [
-            0.547,
+            0.542,
             -1.553,
             35
           ],
           [
-            0.553,
+            0.548,
             1.493,
             35
           ],
           [
-            0.408,
+            0.417,
             -1.917,
             56
           ],
           [
-            0.445,
+            0.452,
             0.307,
             56
           ],
@@ -7548,17 +7548,17 @@
             10
           ],
           [
-            0.584,
+            0.579,
             -1.111,
             10
           ],
           [
-            0.486,
+            0.494,
             0.258,
             95
           ],
           [
-            0.564,
+            0.557,
             1.518,
             10
           ],
@@ -7568,22 +7568,22 @@
             2
           ],
           [
-            0.456,
+            0.472,
             0.271,
             61
           ],
           [
-            0.499,
+            0.515,
             -1.13,
             69
           ],
           [
-            0.548,
+            0.546,
             0.292,
             49
           ],
           [
-            0.608,
+            0.609,
             0.288,
             35
           ],
@@ -7593,7 +7593,7 @@
             35
           ],
           [
-            0.647,
+            0.646,
             -1.101,
             10
           ]
@@ -11071,7 +11071,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1408,
-        "updatedAt": 1796387922610
+        "updatedAt": 1796388823048
       }
     },
     "champion": {
@@ -11087,7 +11087,7 @@
       "deflatedT": -4.01,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796387922609,
+      "updatedAt": 1796388823045,
       "gen": 148
     },
     "factory": {
