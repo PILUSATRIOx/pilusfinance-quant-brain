@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1796422129209,
+  "updatedAt": 1796423060473,
   "brain": {
     "v": 1,
-    "gen": 154,
-    "cycles": 929,
+    "gen": 155,
+    "cycles": 930,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1796417624923,
+    "lastOptAt": 1796423055951,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -39,9 +39,9 @@
       "donchian": 0.55,
       "bbrev": 0.77,
       "wyckoff": 0.81,
-      "rsidiv": 0.45,
+      "rsidiv": 0.44,
       "macdm": 0.65,
-      "smc": 0.5,
+      "smc": 0.49,
       "statarb": 0.63,
       "tsmom": 1.004,
       "emax": 0.57
@@ -5257,6 +5257,26 @@
     ],
     "journal": [
       {
+        "t": 1796423060432,
+        "type": "CYCLE",
+        "text": "[CYCLE #930] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796423055952,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (64 trade OOS, +0.023R/trade, win 67.2%, t=0.19) | Meta-model belum aktif (1422 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.263R)"
+      },
+      {
+        "t": 1796423055952,
+        "type": "GEN",
+        "text": "[GEN #155] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-90.76R, 536 trade, Win 56.7%, t=-3.96 vs hurdle 2.15)"
+      },
+      {
+        "t": 1796423054813,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796422129152,
         "type": "CYCLE",
         "text": "[CYCLE #929] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6735,26 +6755,6 @@
         "t": 1796173728220,
         "type": "CYCLE",
         "text": "[CYCLE #799] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796173722904,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796172825981,
-        "type": "CYCLE",
-        "text": "[CYCLE #798] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796172823385,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (66 trade OOS, -0.027R/trade, win 63.6%, t=-0.22) | Meta-model belum aktif (1389 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.277R)"
-      },
-      {
-        "t": 1796172823384,
-        "type": "GEN",
-        "text": "[GEN #133] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Bollinger Mean Reversion (BELUM SIGNIFIKAN) (-79.75R, 538 trade, Win 58.2%, t=-3.6 vs hurdle 2.15)"
       }
     ],
     "accuracyHistory": [
@@ -6876,9 +6876,9 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 25050,
+      "newsIngested": 25080,
       "lessons": 1,
-      "backtests": 24400,
+      "backtests": 24430,
       "netR": -2.72,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6891,7 +6891,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796422125060,
+      "fetchedAt": 1796423054813,
       "items": [
         {
           "source": "CoinDesk",
@@ -7035,6 +7035,13 @@
         },
         {
           "source": "Decrypt",
+          "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
+          "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
+          "pubDate": "2026-12-04 22:06:02",
+          "summary": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range."
+        },
+        {
+          "source": "Decrypt",
           "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
           "link": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
           "pubDate": "2026-12-04 21:05:03",
@@ -7095,13 +7102,6 @@
           "link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
           "pubDate": "2026-12-04 12:27:35",
           "summary": "The Tokyo-listed Bitcoin treasury firm says it may sell part of its stack to fund share buybacks, as Bitcoin slumps to two-year lows."
-        },
-        {
-          "source": "Decrypt",
-          "title": "&#39;What Was the First Clue, Sherlock?&#39;: Senators Grill Jensen Huang Over China Chips",
-          "link": "https://decrypt.co/384542/what-was-the-first-clue-sherlock-senators-grill-jensen-huang-over-china-chips",
-          "pubDate": "2026-12-04 10:36:15",
-          "summary": "Nvidia&#39;s CEO conceded chips were being smuggled into China, as Elizabeth Warren accused him of lying to Congress and Trump hedged his support."
         }
       ],
       "perCoin": {
@@ -7219,13 +7219,13 @@
       "fearGreed": {
         "value": 6,
         "classification": "Extreme Fear",
-        "t": 1796422125060
+        "t": 1796423054813
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1796421226541,
+      "fetchedAt": 1796423055513,
       "bias": {
         "BTC": 0,
         "ETH": 20,
@@ -7233,7 +7233,7 @@
         "ARB": 20,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 7.87,
+        "ZRO": 8,
         "ETHFI": 20,
         "ENA": -20,
         "EIGEN": 20,
@@ -7245,98 +7245,98 @@
           "whale": "0x37b81a",
           "coin": "BTC",
           "side": "SHORT",
-          "pct": 185.21,
+          "pct": 189.61,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 463.79,
+          "pct": 474.8,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 535.24,
+          "pct": 547.95,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 29.98,
+          "pct": 30.47,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 107.11,
+          "pct": 108.85,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 534.44,
+          "pct": 543.12,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 7.87,
+          "pct": 8,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 63.75,
+          "pct": 64.78,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 28.98,
+          "pct": 29.45,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 93.27,
+          "pct": 94.79,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 148.2,
+          "pct": 150.61,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 740.98,
+          "pct": 672.51,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "BTC",
           "side": "LONG",
-          "pct": 103.19,
+          "pct": 101.53,
           "lev": 40
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1206.89,
+          "pct": 1187.57,
           "lev": 10
         }
       ]
@@ -11451,7 +11451,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1422,
-        "updatedAt": 1796422125388
+        "updatedAt": 1796423055952
       }
     },
     "champion": {
@@ -11467,8 +11467,8 @@
       "deflatedT": -6.1,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796422125386,
-      "gen": 154
+      "updatedAt": 1796423055951,
+      "gen": 155
     },
     "factory": {
       "updatedAt": 1796387567246,
