@@ -69,6 +69,78 @@
       "lossCause": "WICK_HUNT"
     },
     {
+      "id": "sig_QQQ_1796225027889",
+      "sym": "QQQ",
+      "side": "LONG",
+      "entry": 663.9000244140625,
+      "sl": 664.5620152760052,
+      "slInit": 653.8647054211123,
+      "risk": 10.035318992950188,
+      "rsiAtEntry": 60,
+      "tp1": 671.9282796084226,
+      "tp2": 679.9565348027828,
+      "tp3": 688.9883218964379,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 80,
+      "techScore": 80,
+      "extScore": 0,
+      "regime": "TREND_UP",
+      "hurst": 0.47,
+      "kalmanPrice": 663.9000244140625,
+      "kalmanVelZ": -0.0949,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah LONG",
+        "[OK] Screen2: RSI 60 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.84x ATR",
+        "[INFO] Screen6: berita netral",
+        "[OK] Screen9 (VPIN+OBI): Order-Flow Imbalance +9.8% · VPIN 0.532",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "elder",
+          "side": "LONG",
+          "note": "Pullback ke EMA20 1H searah tren 4H (Layar 2 Elder), RSI 60",
+          "w": 0.59,
+          "barAge": 0
+        },
+        {
+          "strat": "statarb",
+          "side": "SHORT",
+          "note": "D.E. Shaw Z-Score (+1.30 sigma) mean-reversion deceleration (RSI 70)",
+          "w": 0.4,
+          "barAge": 2
+        },
+        {
+          "strat": "tsmom",
+          "side": "LONG",
+          "note": "AQR TSMOM t-stat +1.97 sigma + vol-scaled breakout",
+          "w": 1,
+          "barAge": 0
+        }
+      ],
+      "atr": 5.453977713559884,
+      "volPct": 0.8215058763363348,
+      "metaP": 0.476,
+      "metaEV": -0.37,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1796225027890,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.39999999999999747,
+      "mfe": 1.1529226223093045,
+      "mae": -1.020401172770381,
+      "lastBarT": 1796398200000,
+      "closedAt": 1796398721165,
+      "netR": 0.05,
+      "closeReason": "Trail/BE exit di 664.5620"
+    },
+    {
       "id": "sig_SUIUSDT_1795986526052",
       "sym": "SUIUSDT",
       "side": "SHORT",
@@ -1488,5 +1560,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1796397500026
+  "updatedAt": 1796398727395
 }
