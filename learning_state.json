@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1796459926544,
+  "updatedAt": 1796460825753,
   "brain": {
     "v": 1,
-    "gen": 161,
-    "cycles": 971,
+    "gen": 162,
+    "cycles": 972,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1796455423906,
+    "lastOptAt": 1796460823565,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -38,7 +38,7 @@
       "elder": 0.6,
       "donchian": 0.58,
       "bbrev": 0.74,
-      "wyckoff": 0.81,
+      "wyckoff": 0.8,
       "rsidiv": 0.42,
       "macdm": 0.7,
       "smc": 0.48,
@@ -5257,6 +5257,26 @@
     ],
     "journal": [
       {
+        "t": 1796460825729,
+        "type": "CYCLE",
+        "text": "[CYCLE #972] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796460823565,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (63 trade OOS, +0.043R/trade, win 68.3%, t=0.35) | Meta-model belum aktif (1426 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.265R)"
+      },
+      {
+        "t": 1796460823565,
+        "type": "GEN",
+        "text": "[GEN #162] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-96.83R, 531 trade, Win 55.9%, t=-4.23 vs hurdle 2.15)"
+      },
+      {
+        "t": 1796460823181,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796459926522,
         "type": "CYCLE",
         "text": "[CYCLE #971] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6735,26 +6755,6 @@
         "t": 1796241225411,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796240330453,
-        "type": "CYCLE",
-        "text": "[CYCLE #842] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796240325814,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796239429500,
-        "type": "CYCLE",
-        "text": "[CYCLE #841] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796239423724,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -6876,9 +6876,9 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 26310,
+      "newsIngested": 26340,
       "lessons": 1,
-      "backtests": 25660,
+      "backtests": 25690,
       "netR": -2.72,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6891,7 +6891,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796459924008,
+      "fetchedAt": 1796460823181,
       "items": [
         {
           "source": "CoinDesk",
@@ -7219,7 +7219,7 @@
       "fearGreed": {
         "value": 9,
         "classification": "Extreme Fear",
-        "t": 1796459924008
+        "t": 1796460823181
       },
       "lastErrors": []
     },
@@ -7993,7 +7993,7 @@
         ],
         "MSFT": [
           [
-            0.551,
+            0.549,
             1.413,
             90
           ],
@@ -8003,12 +8003,12 @@
             10
           ],
           [
-            0.448,
+            0.446,
             -1.252,
             69
           ],
           [
-            0.429,
+            0.425,
             0.15,
             64
           ],
@@ -8023,7 +8023,7 @@
             35
           ],
           [
-            0.623,
+            0.624,
             -1.208,
             27
           ],
@@ -8033,27 +8033,27 @@
             10
           ],
           [
-            0.611,
+            0.612,
             1.491,
             35
           ],
           [
-            0.613,
+            0.614,
             -1.167,
             10
           ],
           [
-            0.425,
+            0.42,
             0.227,
             69
           ],
           [
-            0.411,
+            0.407,
             -1.159,
             69
           ],
           [
-            0.622,
+            0.623,
             -1.133,
             10
           ],
@@ -8063,19 +8063,19 @@
             10
           ],
           [
-            0.443,
+            0.439,
             1.466,
             80
           ]
         ],
         "SPY": [
           [
-            0.626,
+            0.625,
             -1.711,
             10
           ],
           [
-            0.379,
+            0.375,
             -0.26,
             61
           ],
@@ -8085,27 +8085,27 @@
             46
           ],
           [
-            0.404,
+            0.399,
             -1.478,
             48
           ],
           [
-            0.575,
+            0.576,
             -0.221,
             41
           ],
           [
-            0.4,
+            0.397,
             -0.027,
             56
           ],
           [
-            0.541,
+            0.54,
             1.094,
             35
           ],
           [
-            0.62,
+            0.621,
             -1.416,
             10
           ],
@@ -8115,59 +8115,59 @@
             2
           ],
           [
-            0.483,
+            0.481,
             -1.35,
             61
           ],
           [
-            0.429,
+            0.424,
             -1.221,
             61
           ]
         ],
         "QQQ": [
           [
-            0.428,
+            0.424,
             1.174,
             48
           ],
           [
-            0.401,
+            0.396,
             1.597,
             69
           ],
           [
-            0.404,
+            0.4,
             -1.368,
             61
           ],
           [
-            0.581,
+            0.582,
             -1.246,
             41
           ],
           [
-            0.638,
+            0.639,
             0.662,
             10
           ],
           [
-            0.404,
+            0.401,
             1.352,
             96
           ],
           [
-            0.4,
+            0.395,
             0.243,
             56
           ],
           [
-            0.439,
+            0.434,
             0.338,
             56
           ],
           [
-            0.403,
+            0.399,
             -0.527,
             61
           ],
@@ -8177,7 +8177,7 @@
             15
           ],
           [
-            0.484,
+            0.483,
             0.104,
             80
           ]
@@ -11459,7 +11459,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1426,
-        "updatedAt": 1796459924322
+        "updatedAt": 1796460823565
       }
     },
     "champion": {
@@ -11475,8 +11475,8 @@
       "deflatedT": -6.38,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796459924321,
-      "gen": 161
+      "updatedAt": 1796460823565,
+      "gen": 162
     },
     "factory": {
       "updatedAt": 1796430231463,
