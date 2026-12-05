@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796479730492,
+  "updatedAt": 1796480630061,
   "brain": {
     "v": 1,
     "gen": 165,
-    "cycles": 993,
+    "cycles": 994,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1796477023628,
     "autoExecBursa": false,
@@ -196,15 +196,15 @@
           "wins": 41,
           "losses": 41,
           "winRate": 50,
-          "pf": 0.6261224337789519,
-          "exp": -0.2109969316774218,
-          "netR": -17.30174839754859,
-          "maxDD": 19.30690405019352,
-          "sumR2": 83.4023050132919,
+          "pf": 0.6260590200965606,
+          "exp": -0.21105409460051575,
+          "netR": -17.30643575724229,
+          "maxDD": 19.31159140988722,
+          "sumR2": 83.41252769067025,
           "grossW": 28.97476017295832,
-          "grossL": 46.27650857050692,
-          "sd": 0.992264458406488,
-          "tStat": -1.9255536798856168,
+          "grossL": 46.28119593020061,
+          "sd": 0.992315745008685,
+          "tStat": -1.9259758007486132,
           "atrMult": 1.838,
           "window": "OOS_40",
           "regime": "CHAOS",
@@ -5257,6 +5257,16 @@
     ],
     "journal": [
       {
+        "t": 1796480630027,
+        "type": "CYCLE",
+        "text": "[CYCLE #994] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796480626346,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796479730458,
         "type": "CYCLE",
         "text": "[CYCLE #993] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6745,16 +6755,6 @@
         "t": 1796306025006,
         "type": "GEN",
         "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (62 trade OOS, -0.002R/trade, win 66.1%, t=-0.01) | Meta-model belum aktif (1392 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.276R)"
-      },
-      {
-        "t": 1796306025006,
-        "type": "GEN",
-        "text": "[GEN #144] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Bollinger Mean Reversion (BELUM SIGNIFIKAN) (-95.97R, 555 trade, Win 56.6%, t=-4.25 vs hurdle 2.15)"
-      },
-      {
-        "t": 1796306024729,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -6876,9 +6876,9 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 26970,
+      "newsIngested": 27000,
       "lessons": 1,
-      "backtests": 26320,
+      "backtests": 26350,
       "netR": -2.72,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6891,7 +6891,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796479724846,
+      "fetchedAt": 1796480626346,
       "items": [
         {
           "source": "CoinDesk",
@@ -7035,6 +7035,13 @@
         },
         {
           "source": "Decrypt",
+          "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
+          "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
+          "pubDate": "2026-12-05 14:01:04",
+          "summary": "Developers are fast-tracking post-quantum upgrades after this week&#39;s warnings—but some smaller networks already offer protection."
+        },
+        {
+          "source": "Decrypt",
           "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels",
           "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
           "pubDate": "2026-12-04 22:06:02",
@@ -7095,13 +7102,6 @@
           "link": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
           "pubDate": "2026-12-04 13:17:47",
           "summary": "The NSA forced Bitcoin core devs&#39; hands, now moving up their post quantum timeline; plus Vitalik, Justin Drake and Brian Armstrong weigh in."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Metaplanet Could Sell 15% of Its Bitcoin, Ditches 100,000 BTC Target",
-          "link": "https://decrypt.co/384545/metaplanet-could-sell-15-of-its-bitcoin-ditches-100000-btc-target",
-          "pubDate": "2026-12-04 12:27:35",
-          "summary": "The Tokyo-listed Bitcoin treasury firm says it may sell part of its stack to fund share buybacks, as Bitcoin slumps to two-year lows."
         }
       ],
       "perCoin": {
@@ -7219,7 +7219,7 @@
       "fearGreed": {
         "value": 9,
         "classification": "Extreme Fear",
-        "t": 1796479724846
+        "t": 1796480626346
       },
       "lastErrors": []
     },
@@ -11439,7 +11439,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1429,
-        "updatedAt": 1796479728123
+        "updatedAt": 1796480627632
       }
     },
     "champion": {
@@ -11455,7 +11455,7 @@
       "deflatedT": -6.38,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796479728122,
+      "updatedAt": 1796480627631,
       "gen": 165
     },
     "factory": {
