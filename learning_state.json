@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796486027936,
+  "updatedAt": 1796486925264,
   "brain": {
     "v": 1,
     "gen": 166,
-    "cycles": 1000,
+    "cycles": 1001,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1796482424331,
     "autoExecBursa": false,
@@ -5257,6 +5257,16 @@
     ],
     "journal": [
       {
+        "t": 1796486925248,
+        "type": "CYCLE",
+        "text": "[CYCLE #1001] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796486922564,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796486027912,
         "type": "CYCLE",
         "text": "[CYCLE #1000] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6745,16 +6755,6 @@
         "t": 1796312325348,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796311425967,
-        "type": "CYCLE",
-        "text": "[CYCLE #870] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796311423886,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (62 trade OOS, -0.002R/trade, win 66.1%, t=-0.01) | Meta-model belum aktif (1393 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.268R)"
       }
     ],
     "accuracyHistory": [
@@ -6876,9 +6876,9 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 27180,
+      "newsIngested": 27210,
       "lessons": 1,
-      "backtests": 26530,
+      "backtests": 26560,
       "netR": -2.72,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6891,7 +6891,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796486024405,
+      "fetchedAt": 1796486922565,
       "items": [
         {
           "source": "CoinDesk",
@@ -7035,6 +7035,13 @@
         },
         {
           "source": "Decrypt",
+          "title": "If an AI Helps Hack Your Company, Who Pays? Big Companies Don’t Really Know",
+          "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
+          "pubDate": "2026-12-05 16:01:02",
+          "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause."
+        },
+        {
+          "source": "Decrypt",
           "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
           "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
           "pubDate": "2026-12-05 14:01:04",
@@ -7095,13 +7102,6 @@
           "link": "https://decrypt.co/384551/standard-chartered-halves-long-term-bitcoin-forecasts-over-ai-quantum-risks",
           "pubDate": "2026-12-04 15:45:42",
           "summary": "The bank now sees Bitcoin ending 2026 at $60,000, as holders lock in what Glassnode called &quot;the largest capitulation day ever.&quot;"
-        },
-        {
-          "source": "Decrypt",
-          "title": "Morning Minute: Bitcoin Core Developers Promise Quantum Proposals by End of January",
-          "link": "https://decrypt.co/384548/morning-minute-bitcoin-core-developers-promise-quantum-proposals-by-end-of-january",
-          "pubDate": "2026-12-04 13:17:47",
-          "summary": "The NSA forced Bitcoin core devs&#39; hands, now moving up their post quantum timeline; plus Vitalik, Justin Drake and Brian Armstrong weigh in."
         }
       ],
       "perCoin": {
@@ -7219,7 +7219,7 @@
       "fearGreed": {
         "value": 9,
         "classification": "Extreme Fear",
-        "t": 1796486024405
+        "t": 1796486922564
       },
       "lastErrors": []
     },
@@ -7777,79 +7777,79 @@
         "GBPUSDT": [],
         "NVDA": [
           [
-            0.647,
+            0.645,
             -1.205,
             10
           ],
           [
-            0.406,
+            0.405,
             -1.212,
             56
           ],
           [
-            0.413,
+            0.412,
             1.439,
             61
           ],
           [
-            0.641,
+            0.64,
             0.218,
             15
           ],
           [
-            0.589,
+            0.586,
             0.232,
             41
           ],
           [
-            0.45,
+            0.445,
             1.464,
             95
           ],
           [
-            0.616,
+            0.613,
             0.228,
             10
           ],
           [
-            0.528,
+            0.522,
             1.432,
             27
           ],
           [
-            0.653,
+            0.649,
             -1.172,
             10
           ],
           [
-            0.461,
+            0.46,
             1.594,
             56
           ],
           [
-            0.57,
+            0.564,
             1.577,
             10
           ]
         ],
         "AAPL": [
           [
-            0.525,
+            0.519,
             -1.258,
             35
           ],
           [
-            0.542,
+            0.536,
             0.368,
             10
           ],
           [
-            0.542,
+            0.537,
             -1.268,
             35
           ],
           [
-            0.569,
+            0.562,
             0.295,
             10
           ],
@@ -7859,47 +7859,47 @@
             61
           ],
           [
-            0.526,
+            0.524,
             0.17,
             90
           ],
           [
-            0.489,
+            0.487,
             0.432,
             73
           ],
           [
-            0.619,
+            0.618,
             -1.253,
             35
           ],
           [
-            0.625,
+            0.621,
             -1.228,
             10
           ],
           [
-            0.549,
+            0.543,
             -1.211,
             10
           ],
           [
-            0.544,
+            0.539,
             0.061,
             10
           ],
           [
-            0.526,
+            0.521,
             0.616,
             10
           ],
           [
-            0.61,
+            0.607,
             -1.233,
             35
           ],
           [
-            0.496,
+            0.495,
             -1.182,
             81
           ],
@@ -7911,77 +7911,77 @@
         ],
         "TSLA": [
           [
-            0.535,
+            0.53,
             -1.555,
             35
           ],
           [
-            0.542,
+            0.534,
             1.493,
             35
           ],
           [
-            0.415,
+            0.412,
             -1.919,
             56
           ],
           [
-            0.452,
+            0.447,
             0.307,
             56
           ],
           [
-            0.55,
+            0.543,
             1.512,
             10
           ],
           [
-            0.575,
+            0.566,
             -1.111,
             10
           ],
           [
-            0.505,
+            0.501,
             0.258,
             95
           ],
           [
-            0.552,
+            0.543,
             1.518,
             10
           ],
           [
-            0.656,
+            0.649,
             -0.216,
             2
           ],
           [
-            0.487,
+            0.486,
             0.271,
             61
           ],
           [
-            0.529,
+            0.528,
             -1.131,
             69
           ],
           [
-            0.542,
+            0.534,
             0.292,
             49
           ],
           [
-            0.62,
+            0.615,
             0.288,
             35
           ],
           [
-            0.616,
+            0.611,
             -1.538,
             35
           ],
           [
-            0.66,
+            0.654,
             -1.101,
             10
           ]
@@ -11419,7 +11419,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1433,
-        "updatedAt": 1796486025470
+        "updatedAt": 1796486922846
       }
     },
     "champion": {
@@ -11435,7 +11435,7 @@
       "deflatedT": -6.38,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796486025469,
+      "updatedAt": 1796486922845,
       "gen": 166
     },
     "factory": {
