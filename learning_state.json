@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796469826962,
+  "updatedAt": 1796470725723,
   "brain": {
     "v": 1,
     "gen": 163,
-    "cycles": 982,
+    "cycles": 983,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1796466223841,
     "autoExecBursa": false,
@@ -5257,6 +5257,16 @@
     ],
     "journal": [
       {
+        "t": 1796470725705,
+        "type": "CYCLE",
+        "text": "[CYCLE #983] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796470722376,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796469826941,
         "type": "CYCLE",
         "text": "[CYCLE #982] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6745,16 +6755,6 @@
         "t": 1796276324680,
         "type": "CYCLE",
         "text": "[CYCLE #852] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796276322471,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (63 trade OOS, -0.023R/trade, win 65.1%, t=-0.18) | Meta-model belum aktif (1391 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.279R)"
-      },
-      {
-        "t": 1796276322471,
-        "type": "GEN",
-        "text": "[GEN #142] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Bollinger Mean Reversion (BELUM SIGNIFIKAN) (-73.73R, 533 trade, Win 58.7%, t=-3.34 vs hurdle 2.15)"
       }
     ],
     "accuracyHistory": [
@@ -6876,9 +6876,9 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 26640,
+      "newsIngested": 26670,
       "lessons": 1,
-      "backtests": 25990,
+      "backtests": 26020,
       "netR": -2.72,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6891,7 +6891,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796469822636,
+      "fetchedAt": 1796470722376,
       "items": [
         {
           "source": "CoinDesk",
@@ -7219,7 +7219,7 @@
       "fearGreed": {
         "value": 9,
         "classification": "Extreme Fear",
-        "t": 1796469822635
+        "t": 1796470722376
       },
       "lastErrors": []
     },
@@ -7777,7 +7777,7 @@
         "GBPUSDT": [],
         "NVDA": [
           [
-            0.649,
+            0.647,
             -1.205,
             10
           ],
@@ -7792,32 +7792,32 @@
             61
           ],
           [
-            0.642,
+            0.64,
             0.218,
             15
           ],
           [
-            0.59,
+            0.587,
             0.232,
             41
           ],
           [
-            0.45,
+            0.448,
             1.464,
             95
           ],
           [
-            0.618,
+            0.615,
             0.228,
             10
           ],
           [
-            0.532,
+            0.527,
             1.432,
             27
           ],
           [
-            0.656,
+            0.652,
             -1.172,
             10
           ],
@@ -7827,34 +7827,34 @@
             56
           ],
           [
-            0.574,
+            0.57,
             1.577,
             10
           ]
         ],
         "AAPL": [
           [
-            0.529,
+            0.525,
             -1.258,
             35
           ],
           [
-            0.547,
+            0.542,
             0.368,
             10
           ],
           [
-            0.547,
+            0.542,
             -1.268,
             35
           ],
           [
-            0.575,
+            0.569,
             0.295,
             10
           ],
           [
-            0.458,
+            0.459,
             -1.237,
             61
           ],
@@ -7864,64 +7864,64 @@
             90
           ],
           [
-            0.485,
+            0.484,
             0.432,
             73
           ],
           [
-            0.621,
+            0.618,
             -1.253,
             35
           ],
           [
-            0.626,
+            0.623,
             -1.228,
             10
           ],
           [
-            0.554,
+            0.549,
             -1.211,
             10
           ],
           [
-            0.546,
+            0.543,
             0.061,
             10
           ],
           [
-            0.527,
+            0.524,
             0.616,
             10
           ],
           [
-            0.611,
+            0.609,
             -1.233,
             35
           ],
           [
-            0.493,
+            0.492,
             -1.182,
             81
           ],
           [
-            0.642,
+            0.641,
             0.158,
             10
           ]
         ],
         "TSLA": [
           [
-            0.558,
+            0.554,
             0.24,
             10
           ],
           [
-            0.537,
+            0.534,
             -1.555,
             35
           ],
           [
-            0.544,
+            0.539,
             1.493,
             35
           ],
@@ -7931,17 +7931,17 @@
             56
           ],
           [
-            0.445,
+            0.444,
             0.307,
             56
           ],
           [
-            0.55,
+            0.546,
             1.512,
             10
           ],
           [
-            0.578,
+            0.573,
             -1.111,
             10
           ],
@@ -7951,17 +7951,17 @@
             95
           ],
           [
-            0.554,
+            0.55,
             1.518,
             10
           ],
           [
-            0.655,
+            0.652,
             -0.216,
             2
           ],
           [
-            0.478,
+            0.48,
             0.271,
             61
           ],
@@ -7971,22 +7971,22 @@
             69
           ],
           [
-            0.54,
+            0.536,
             0.292,
             49
           ],
           [
-            0.617,
+            0.616,
             0.288,
             35
           ],
           [
-            0.613,
+            0.612,
             -1.538,
             35
           ],
           [
-            0.656,
+            0.654,
             -1.101,
             10
           ]
@@ -11449,7 +11449,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1428,
-        "updatedAt": 1796469824469
+        "updatedAt": 1796470722656
       }
     },
     "champion": {
@@ -11465,7 +11465,7 @@
       "deflatedT": -6.38,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796469824468,
+      "updatedAt": 1796470722656,
       "gen": 163
     },
     "factory": {
