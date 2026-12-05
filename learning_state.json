@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1796497728027,
+  "updatedAt": 1796498626097,
   "brain": {
     "v": 1,
-    "gen": 168,
-    "cycles": 1013,
+    "gen": 169,
+    "cycles": 1014,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1796493222368,
+    "lastOptAt": 1796498624006,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -44,7 +44,7 @@
       "smc": 0.47,
       "statarb": 0.62,
       "tsmom": 1.004,
-      "emax": 0.57
+      "emax": 0.58
     },
     "bayesian": {
       "elder": {
@@ -5257,6 +5257,26 @@
     ],
     "journal": [
       {
+        "t": 1796498626080,
+        "type": "CYCLE",
+        "text": "[CYCLE #1014] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796498624006,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (61 trade OOS, +0.018R/trade, win 67.2%, t=0.14) | Meta-model belum aktif (1433 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.271R)"
+      },
+      {
+        "t": 1796498624006,
+        "type": "GEN",
+        "text": "[GEN #169] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-96.83R, 531 trade, Win 55.9%, t=-4.23 vs hurdle 2.15)"
+      },
+      {
+        "t": 1796498623706,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796497728008,
         "type": "CYCLE",
         "text": "[CYCLE #1013] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6735,26 +6755,6 @@
         "t": 1796381651733,
         "type": "CYCLE",
         "text": "[CYCLE #886] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796381342883,
-        "type": "CYCLE",
-        "text": "[CYCLE #885] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796381341049,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796370825835,
-        "type": "CYCLE",
-        "text": "[CYCLE #884] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796370823265,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -6876,9 +6876,9 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 27570,
+      "newsIngested": 27600,
       "lessons": 1,
-      "backtests": 26920,
+      "backtests": 26950,
       "netR": -2.72,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6891,7 +6891,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796497724475,
+      "fetchedAt": 1796498623706,
       "items": [
         {
           "source": "CoinDesk",
@@ -7220,7 +7220,7 @@
       "fearGreed": {
         "value": 9,
         "classification": "Extreme Fear",
-        "t": 1796497724475
+        "t": 1796498623706
       },
       "lastErrors": []
     },
@@ -11410,7 +11410,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1433,
-        "updatedAt": 1796497725619
+        "updatedAt": 1796498624006
       }
     },
     "champion": {
@@ -11426,8 +11426,8 @@
       "deflatedT": -6.38,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796497725618,
-      "gen": 168
+      "updatedAt": 1796498624006,
+      "gen": 169
     },
     "factory": {
       "updatedAt": 1796430231463,
