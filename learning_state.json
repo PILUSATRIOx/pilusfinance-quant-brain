@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796566131401,
+  "updatedAt": 1796567028088,
   "brain": {
     "v": 1,
     "gen": 181,
-    "cycles": 1089,
+    "cycles": 1090,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1796563423192,
     "autoExecBursa": false,
@@ -192,19 +192,19 @@
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
-          "trades": 80,
-          "wins": 39,
-          "losses": 41,
-          "winRate": 48.75,
-          "pf": 0.6118015944816624,
-          "exp": -0.22446800219686733,
-          "netR": -17.957440175749387,
-          "maxDD": 19.962595828394317,
-          "sumR2": 83.13557959581044,
-          "grossW": 28.300967691155478,
-          "grossL": 46.258407866904875,
-          "sd": 1.0006624949488936,
-          "tStat": -2.0063736343447234,
+          "trades": 81,
+          "wins": 41,
+          "losses": 40,
+          "winRate": 50.617283950617285,
+          "pf": 0.6405173684384889,
+          "exp": -0.20053713892709799,
+          "netR": -16.243508253094937,
+          "maxDD": 18.889982286341304,
+          "sumR2": 82.19085033718375,
+          "grossW": 28.942286071756918,
+          "grossL": 45.185794324851855,
+          "sd": 0.9933115300974903,
+          "tStat": -1.8169871139689109,
           "atrMult": 1.838,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -3691,7 +3691,8 @@
         "beActive": false,
         "lockedR": 0,
         "mfe": 0,
-        "mae": 0
+        "mae": -0.2070715739165736,
+        "lastBarT": 1796566800000
       },
       {
         "id": "sig_AAPL_1796520224922",
@@ -5381,6 +5382,16 @@
     ],
     "journal": [
       {
+        "t": 1796567028059,
+        "type": "CYCLE",
+        "text": "[CYCLE #1090] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796567024864,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796566131362,
         "type": "CYCLE",
         "text": "[CYCLE #1089] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6869,16 +6880,6 @@
         "t": 1796452723924,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796451827406,
-        "type": "CYCLE",
-        "text": "[CYCLE #962] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796451823031,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7000,9 +7001,9 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 29850,
+      "newsIngested": 29880,
       "lessons": 1,
-      "backtests": 29200,
+      "backtests": 29230,
       "netR": -2.72,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -7015,7 +7016,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796566125418,
+      "fetchedAt": 1796567024864,
       "items": [
         {
           "source": "CoinDesk",
@@ -7089,6 +7090,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Payward wins conditional OCC approval for US national trust bank",
+          "link": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-06 14:08:00",
+          "summary": "    The conditional approval marks progress toward establishing a federally regulated, bank-level custody offering under OCC oversight. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "France’s DeFi liability proposal could leave platforms paying",
           "link": "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-06 14:00:00",
@@ -7151,11 +7159,11 @@
           "summary": "    The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged. "
         },
         {
-          "source": "CoinTelegraph",
-          "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
-          "link": "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-04 21:18:52",
-          "summary": "    Binance urged Android users to update their software, warning that opening a malicious webpage could trigger a Chrome flaw unrelated to its systems. "
+          "source": "Decrypt",
+          "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding",
+          "link": "https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding",
+          "pubDate": "2026-12-06 14:01:02",
+          "summary": "Amazon Ergo is a 1.1-trillion-parameter open-weights AI model for software engineering and AI agents. Here&#39;s how it works and what it can do."
         },
         {
           "source": "Decrypt",
@@ -7219,13 +7227,6 @@
           "link": "https://decrypt.co/384573/elon-muskbitcoin-faces-no-immediate-risk-ai-crypto-security-fears",
           "pubDate": "2026-12-04 18:15:47",
           "summary": "Tesla CEO Elon Musk defended Bitcoin’s long-term prospects after warnings about AI’s ability to compromise cryptography sent the cryptocurrency market tumbling to its lowest levels in more than two years."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Mark Cuban Turns Bearish on Bitcoin, But Holds Millions &#39;Just in Case&#39;",
-          "link": "https://decrypt.co/384571/mark-cuban-bearish-bitcoin-holds-millions-just-in-case",
-          "pubDate": "2026-12-04 17:36:03",
-          "summary": "The billionaire investor says crypto never delivered the apps he expected, but he&#39;s keeping a smaller stake in case he&#39;s wrong."
         }
       ],
       "perCoin": {
@@ -7342,7 +7343,7 @@
       "fearGreed": {
         "value": 8,
         "classification": "Extreme Fear",
-        "t": 1796566125418
+        "t": 1796567024863
       },
       "lastErrors": []
     },
@@ -7551,62 +7552,62 @@
       "v": 1,
       "nf": 23,
       "w": [
-        0.07801394593022509,
-        0.11968182977125061,
-        0.05108749561679443,
-        0.12064492945625808,
-        0.030385388888990023,
-        -0.055128754750164925,
-        -0.004962510541478238,
-        0.06471605309646422,
-        -0.10005257120519652,
-        0.19066141533469544,
-        -0.12985341750651397,
-        0.04502424283826469,
-        -0.13258437098800052,
-        -0.14566610727831214,
-        0.1268576295881385,
-        0.13665214001746825,
-        -0.10557055958645076,
-        0.09362541307655442,
-        -0.027752703966800695,
-        -0.023628482333283955,
-        -0.003479922314744081,
-        0.09400846740041993,
-        -0.21204722758657643
+        0.07451472502538295,
+        0.11618197993441022,
+        0.051086820057174256,
+        0.11087025597863999,
+        0.03038519847330505,
+        -0.05590824466528071,
+        -0.00766681846622033,
+        0.0637616493166965,
+        -0.09411333943564412,
+        0.1858253070205705,
+        -0.12420911391154277,
+        0.04761264070948536,
+        -0.12908445519571876,
+        -0.14027381140349204,
+        0.13099113008107446,
+        0.13448776577523067,
+        -0.10214043525148538,
+        0.09362383582793866,
+        -0.02848754949393388,
+        -0.030532031457524856,
+        -0.006215265481589322,
+        0.09006554620074396,
+        -0.21373755156617974
       ],
       "g2": [
-        1429.609817849388,
-        1429.6069162089582,
-        228.7481259580515,
-        182.32187984009656,
-        1018.5494281490445,
-        287.8246870910261,
-        265.96787669695465,
-        1138.357313026395,
-        33.742723167070224,
-        53.874416568342525,
-        169.34128952859936,
-        55.73604087912432,
-        1429.6087271902968,
-        18.06497034223448,
-        3.66337561636251,
-        40.595739602973104,
-        64.46707698004013,
-        140.94240797636922,
-        88.25157273549776,
-        306.4650383304442,
-        585.0518151387724,
-        844.5205190736543,
-        90.3150408316576
+        1431.3616799884164,
+        1431.359405083458,
+        228.74812596849114,
+        184.07436133616253,
+        1018.5494281527375,
+        287.8421763832577,
+        266.16247857117736,
+        1138.4610119669844,
+        33.862014052774924,
+        54.000604423817414,
+        169.88186598990637,
+        55.773399176020035,
+        1431.361284387172,
+        18.117594179119497,
+        3.6696415963766675,
+        40.614762612085755,
+        64.54298442578015,
+        140.94240801143164,
+        88.25633853674303,
+        307.93001165634604,
+        585.4897687462642,
+        845.8347628641652,
+        90.34085061671952
       ],
-      "nTrain": 1450,
+      "nTrain": 1451,
       "sumWinR": 405.56099999999986,
       "nWin": 781,
-      "sumLossR": 790.7139999999999,
-      "nLoss": 669,
+      "sumLossR": 791.8359999999999,
+      "nLoss": 670,
       "lastTrainT": {
-        "SUIUSDT": 1791302400000,
+        "SUIUSDT": 1791338400000,
         "NVDA": 1790605800000,
         "AAPL": 1790868600000,
         "TSLA": 1790951400000,
@@ -7626,72 +7627,72 @@
       "oosBySym": {
         "SUIUSDT": [
           [
-            0.508,
+            0.507,
             -1.127,
             69
           ],
           [
-            0.624,
+            0.619,
             0.583,
             35
           ],
           [
-            0.609,
+            0.604,
             -1.135,
             35
           ],
           [
-            0.624,
+            0.619,
             -1.121,
             10
           ],
           [
-            0.636,
+            0.63,
             0.301,
             10
           ],
           [
-            0.488,
+            0.486,
             0.399,
             61
           ],
           [
-            0.615,
+            0.61,
             0.506,
             34
           ],
           [
-            0.471,
+            0.47,
             1.007,
             94
           ],
           [
-            0.648,
+            0.642,
             1.513,
             10
           ],
           [
-            0.554,
+            0.55,
             -1.108,
             27
           ],
           [
-            0.557,
+            0.554,
             1.507,
             35
           ],
           [
-            0.644,
+            0.639,
             0.315,
             10
           ],
           [
-            0.673,
+            0.665,
             0.273,
             2
           ],
           [
-            0.626,
+            0.62,
             -1.129,
             16
           ],
@@ -7701,42 +7702,42 @@
             61
           ],
           [
-            0.647,
+            0.641,
             0.256,
             10
           ],
           [
-            0.586,
+            0.581,
             -1.167,
             10
           ],
           [
-            0.551,
+            0.546,
             0.448,
             10
           ],
           [
-            0.479,
+            0.476,
             0.157,
             90
           ],
           [
-            0.589,
+            0.583,
             -1.197,
             35
           ],
           [
-            0.627,
+            0.621,
             -1.156,
             41
           ],
           [
-            0.656,
+            0.65,
             0.852,
             10
           ],
           [
-            0.64,
+            0.632,
             0.929,
             15
           ],
@@ -7746,7 +7747,7 @@
             69
           ],
           [
-            0.618,
+            0.613,
             0.179,
             10
           ],
@@ -7756,132 +7757,132 @@
             56
           ],
           [
-            0.487,
+            0.486,
             -1.13,
             61
           ],
           [
-            0.564,
+            0.56,
             0.742,
             2
           ],
           [
-            0.589,
+            0.585,
             -1.135,
             41
           ],
           [
-            0.628,
+            0.621,
             0.621,
             10
           ],
           [
-            0.648,
+            0.642,
             -1.129,
             35
           ],
           [
-            0.509,
+            0.508,
             -1.12,
             69
           ],
           [
-            0.621,
+            0.615,
             0.511,
             41
           ],
           [
-            0.474,
+            0.472,
             1.539,
             90
           ],
           [
-            0.59,
+            0.586,
             -1.111,
             46
           ],
           [
-            0.455,
+            0.453,
             -1.114,
             73
           ],
           [
-            0.625,
+            0.62,
             0.271,
             10
           ],
           [
-            0.616,
+            0.611,
             0.276,
             35
           ],
           [
-            0.642,
+            0.635,
             -1.12,
             35
           ],
           [
-            0.45,
+            0.452,
             0.306,
             69
           ],
           [
-            0.612,
+            0.606,
             1.577,
             33
           ],
           [
-            0.631,
+            0.625,
             -1.132,
             2
           ],
           [
-            0.458,
+            0.46,
             -1.125,
             69
           ],
           [
-            0.594,
+            0.589,
             0.235,
             10
           ],
           [
-            0.439,
+            0.44,
             0.719,
             61
           ],
           [
-            0.601,
+            0.596,
             0.868,
             10
           ],
           [
-            0.494,
+            0.491,
             0.231,
             90
           ],
           [
-            0.617,
+            0.612,
             1.518,
             10
           ],
           [
-            0.613,
+            0.606,
             0.272,
             2
           ],
           [
-            0.648,
+            0.641,
             -1.147,
             35
           ],
           [
-            0.474,
+            0.473,
             0.282,
             69
           ],
           [
-            0.684,
+            0.678,
             -1.068,
             10
           ]
@@ -11476,8 +11477,8 @@
         },
         "significant": false,
         "symbols": 18,
-        "nTrain": 1450,
-        "updatedAt": 1796566127883
+        "nTrain": 1451,
+        "updatedAt": 1796567026018
       }
     },
     "champion": {
@@ -11493,7 +11494,7 @@
       "deflatedT": -6.33,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796566127881,
+      "updatedAt": 1796567026018,
       "gen": 181
     },
     "factory": {
