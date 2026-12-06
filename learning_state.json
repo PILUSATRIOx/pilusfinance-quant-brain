@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796599428443,
+  "updatedAt": 1796600328702,
   "brain": {
     "v": 1,
     "gen": 187,
-    "cycles": 1126,
+    "cycles": 1127,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1796595827384,
     "autoExecBursa": false,
@@ -3692,7 +3692,7 @@
         "lockedR": 0,
         "mfe": 0.5754384707869856,
         "mae": -0.2806150567418024,
-        "lastBarT": 1796599200000
+        "lastBarT": 1796600100000
       },
       {
         "id": "sig_LINKUSDT_1796566130404",
@@ -3754,7 +3754,7 @@
         "lockedR": 0,
         "mfe": 0.18118762717700315,
         "mae": -0.7987046422496411,
-        "lastBarT": 1796599200000
+        "lastBarT": 1796600100000
       },
       {
         "id": "sig_AAPL_1796520224922",
@@ -5444,6 +5444,16 @@
     ],
     "journal": [
       {
+        "t": 1796600328667,
+        "type": "CYCLE",
+        "text": "[CYCLE #1127] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796600326069,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796599428399,
         "type": "CYCLE",
         "text": "[CYCLE #1126] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6932,16 +6942,6 @@
         "t": 1796486024405,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796485127481,
-        "type": "CYCLE",
-        "text": "[CYCLE #999] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796485122410,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7063,9 +7063,9 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 30930,
+      "newsIngested": 30960,
       "lessons": 1,
-      "backtests": 30280,
+      "backtests": 30310,
       "netR": -2.72,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -7078,7 +7078,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796599423622,
+      "fetchedAt": 1796600326069,
       "items": [
         {
           "source": "CoinDesk",
@@ -7152,6 +7152,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+          "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-06 23:18:18",
+          "summary": "    The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-06 14:20:00",
@@ -7212,13 +7219,6 @@
           "link": "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-04 22:46:06",
           "summary": "    Buying back discounted shares could leave Metaplanet with fewer coins in its treasury but more Bitcoin behind each remaining share. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
-          "link": "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-04 21:48:33",
-          "summary": "    The US Treasury’s order restricting transfers involving MEXC will now take effect on Jan. 9, 2027, with all other provisions remaining unchanged. "
         },
         {
           "source": "Decrypt",
@@ -7402,7 +7402,7 @@
       "fearGreed": {
         "value": 8,
         "classification": "Extreme Fear",
-        "t": 1796599423622
+        "t": 1796600326069
       },
       "lastErrors": []
     },
@@ -11522,7 +11522,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1454,
-        "updatedAt": 1796599425796
+        "updatedAt": 1796600326390
       }
     },
     "champion": {
@@ -11538,7 +11538,7 @@
       "deflatedT": -6.33,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796599425796,
+      "updatedAt": 1796600326389,
       "gen": 187
     },
     "factory": {
