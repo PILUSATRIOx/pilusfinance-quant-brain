@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796576933749,
+  "updatedAt": 1796577859852,
   "brain": {
     "v": 1,
     "gen": 183,
-    "cycles": 1101,
+    "cycles": 1102,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1796574367651,
     "autoExecBursa": false,
@@ -196,18 +196,18 @@
           "wins": 40,
           "losses": 43,
           "winRate": 48.19277108433735,
-          "pf": 0.591453897197696,
-          "exp": -0.23821243820323967,
-          "netR": -19.771632370868893,
-          "maxDD": 20.732625476562223,
-          "sumR2": 85.52342525056919,
+          "pf": 0.5914197776601191,
+          "exp": -0.23824607624110752,
+          "netR": -19.774424328011925,
+          "maxDD": 20.735417433705255,
+          "sumR2": 85.52947167510081,
           "grossW": 28.6234746568352,
-          "grossL": 48.39510702770411,
-          "sd": 0.9927393518370932,
-          "tStat": -2.186091033825322,
+          "grossL": 48.39789898484714,
+          "sd": 0.9927683188882052,
+          "tStat": -2.1863359373888116,
           "atrMult": 1.838,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "TREND_UP",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -541,7 +541,7 @@
           "tStat": -1.7985621189233958,
           "atrMult": 1.838,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "TREND_UP",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -875,7 +875,7 @@
           "tStat": 0.3656917640678712,
           "atrMult": 1.838,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "TREND_UP",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -1209,7 +1209,7 @@
           "tStat": 0.1815623942548461,
           "atrMult": 1.838,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "TREND_UP",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -1543,7 +1543,7 @@
           "tStat": -0.3078344336995146,
           "atrMult": 1.838,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "TREND_UP",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -1877,7 +1877,7 @@
           "tStat": -0.6629886458610282,
           "atrMult": 1.838,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "TREND_UP",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -2211,7 +2211,7 @@
           "tStat": 0.21902581259301773,
           "atrMult": 1.838,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "TREND_UP",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -2545,7 +2545,7 @@
           "tStat": -1.7001670954509154,
           "atrMult": 1.838,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "TREND_UP",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -2879,7 +2879,7 @@
           "tStat": 0,
           "atrMult": 1.838,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "TREND_UP",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -3213,7 +3213,7 @@
           "tStat": -0.8439389010031698,
           "atrMult": 1.838,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "TREND_UP",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -3590,9 +3590,9 @@
         "tp1Hit": false,
         "beActive": false,
         "lockedR": 0,
-        "mfe": 0.010656267977539546,
+        "mfe": 0.0426250719101503,
         "mae": -0.2806150567418024,
-        "lastBarT": 1796576700000
+        "lastBarT": 1796577600000
       },
       {
         "id": "sig_LINKUSDT_1796566130404",
@@ -3654,7 +3654,7 @@
         "lockedR": 0,
         "mfe": 0,
         "mae": -0.7987046422496411,
-        "lastBarT": 1796576700000
+        "lastBarT": 1796577600000
       },
       {
         "id": "sig_AAPL_1796520224922",
@@ -5344,6 +5344,16 @@
     ],
     "journal": [
       {
+        "t": 1796577859194,
+        "type": "CYCLE",
+        "text": "[CYCLE #1102] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796577851123,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796576933720,
         "type": "CYCLE",
         "text": "[CYCLE #1101] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6832,16 +6842,6 @@
         "t": 1796463522540,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796462627032,
-        "type": "CYCLE",
-        "text": "[CYCLE #974] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796462622407,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -6963,9 +6963,9 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 30180,
+      "newsIngested": 30210,
       "lessons": 1,
-      "backtests": 29550,
+      "backtests": 29580,
       "netR": -2.72,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -6978,7 +6978,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796576925161,
+      "fetchedAt": 1796577851123,
       "items": [
         {
           "source": "CoinDesk",
@@ -7302,7 +7302,7 @@
       "fearGreed": {
         "value": 8,
         "classification": "Extreme Fear",
-        "t": 1796576925161
+        "t": 1796577851123
       },
       "lastErrors": []
     },
@@ -11432,7 +11432,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1453,
-        "updatedAt": 1796576930751
+        "updatedAt": 1796577854753
       }
     },
     "champion": {
@@ -11448,7 +11448,7 @@
       "deflatedT": -6.36,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796576930745,
+      "updatedAt": 1796577854742,
       "gen": 183
     },
     "factory": {
