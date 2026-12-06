@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796572442173,
+  "updatedAt": 1796573373387,
   "brain": {
     "v": 1,
     "gen": 182,
-    "cycles": 1096,
+    "cycles": 1097,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1796568824697,
     "autoExecBursa": false,
@@ -3633,6 +3633,67 @@
     },
     "signals": [
       {
+        "id": "sig_XRPUSDT_1796573371289",
+        "sym": "XRPUSDT",
+        "side": "SHORT",
+        "entry": 0.7779,
+        "sl": 0.8060524451742763,
+        "slInit": 0.8060524451742763,
+        "risk": 0.028152445174276272,
+        "rsiAtEntry": 64,
+        "tp1": 0.755378043860579,
+        "tp2": 0.732856087721158,
+        "tp3": 0.7075188870643093,
+        "momentumBurst": false,
+        "lev": 5,
+        "conf": 75,
+        "techScore": 65,
+        "extScore": 10,
+        "regime": "RANGING",
+        "hurst": 0.58,
+        "kalmanPrice": 0.7779,
+        "kalmanVelZ": 0.2751,
+        "bayesProb": 0.55,
+        "factors": [
+          "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+          "[NO] Screen2: RSI 64 di luar zona sehat",
+          "[OK] Screen3 (Williams): SL 1.84x ATR",
+          "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+          "[OK] Screen6: sentimen BEARISH multi-sumber",
+          "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+        ],
+        "votes": [
+          {
+            "strat": "wyckoff",
+            "side": "SHORT",
+            "note": "WYCKOFF UPTHRUST: sweep atas range lalu reject + volume",
+            "w": 0.85,
+            "barAge": 0
+          },
+          {
+            "strat": "statarb",
+            "side": "SHORT",
+            "note": "D.E. Shaw Z-Score (+2.31 sigma) mean-reversion deceleration (RSI 61)",
+            "w": 0.47,
+            "barAge": 2
+          }
+        ],
+        "atr": 0.015316890736820604,
+        "volPct": 1.969005108217072,
+        "metaP": 0.505,
+        "metaEV": -0.323,
+        "riskMult": 0,
+        "policy": "SCORE",
+        "systemVerified": false,
+        "status": "OPEN",
+        "createdAt": 1796573371290,
+        "tp1Hit": false,
+        "beActive": false,
+        "lockedR": 0,
+        "mfe": 0,
+        "mae": 0
+      },
+      {
         "id": "sig_LINKUSDT_1796566130404",
         "sym": "LINKUSDT",
         "side": "SHORT",
@@ -3692,7 +3753,7 @@
         "lockedR": 0,
         "mfe": 0,
         "mae": -0.706261975322598,
-        "lastBarT": 1796572200000
+        "lastBarT": 1796573100000
       },
       {
         "id": "sig_AAPL_1796520224922",
@@ -5382,6 +5443,21 @@
     ],
     "journal": [
       {
+        "t": 1796573373247,
+        "type": "CYCLE",
+        "text": "[CYCLE #1097] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796573371290,
+        "type": "SIGNAL",
+        "text": "[SIGNAL] SHORT XRPUSDT @ 0.7779 | Skor 75/100 | P(menang) 51% | EV -0.323R | rezim RANGING (H=0.58) | 2 strategi: wyckoff+statarb | PAPER"
+      },
+      {
+        "t": 1796573368555,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796572441370,
         "type": "CYCLE",
         "text": "[CYCLE #1096] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6865,21 +6941,6 @@
         "t": 1796459022701,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796458127610,
-        "type": "CYCLE",
-        "text": "[CYCLE #969] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796458123156,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796457227994,
-        "type": "CYCLE",
-        "text": "[CYCLE #968] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -7001,9 +7062,9 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 30030,
+      "newsIngested": 30060,
       "lessons": 1,
-      "backtests": 29410,
+      "backtests": 29440,
       "netR": -2.72,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -7016,7 +7077,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796571867538,
+      "fetchedAt": 1796573368555,
       "items": [
         {
           "source": "CoinDesk",
@@ -7160,6 +7221,13 @@
         },
         {
           "source": "Decrypt",
+          "title": "This a16z-Backed Project Says It Can Shield Bitcoin From Quantum Attacks Today—With a Laptop",
+          "link": "https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks",
+          "pubDate": "2026-12-06 16:01:03",
+          "summary": "Espresso Systems unveiled an experimental method that it says lets Bitcoin holders lock coins against future quantum attacks without a network upgrade."
+        },
+        {
+          "source": "Decrypt",
           "title": "Tornado Cash Users Told to &#39;Calmly&#39; Withdraw Funds as Ethereum Foundation Flags BN254 Flaw",
           "link": "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
           "pubDate": "2026-12-06 15:18:20",
@@ -7220,13 +7288,6 @@
           "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
           "pubDate": "2026-12-04 20:06:06",
           "summary": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Bitcoin Crashes Below $50K as Crypto Fear Hits Record Low: What&#39;s Next?",
-          "link": "https://decrypt.co/384578/bitcoin-price-crashes-below-50k-crypto-fear-hits-record-low",
-          "pubDate": "2026-12-04 18:44:59",
-          "summary": "Bitcoin has lost more than 60% of its value since its all-time high, as cryptographic security fears and deteriorating macroeconomic conditions deepen an already brutal crypto winter."
         }
       ],
       "perCoin": {
@@ -7340,7 +7401,7 @@
       "fearGreed": {
         "value": 8,
         "classification": "Extreme Fear",
-        "t": 1796571867538
+        "t": 1796573368555
       },
       "lastErrors": []
     },
@@ -7888,161 +7949,161 @@
         "GBPUSDT": [],
         "NVDA": [
           [
-            0.624,
+            0.628,
             -1.205,
             10
           ],
           [
-            0.442,
+            0.448,
             -1.212,
             56
           ],
           [
-            0.44,
+            0.446,
             1.439,
             61
           ],
           [
-            0.614,
+            0.619,
             0.218,
             15
           ],
           [
-            0.575,
+            0.581,
             0.232,
             41
           ],
           [
-            0.467,
+            0.473,
             1.464,
             95
           ],
           [
-            0.596,
+            0.601,
             0.228,
             10
           ],
           [
-            0.528,
+            0.534,
             1.432,
             27
           ],
           [
-            0.624,
+            0.629,
             -1.172,
             10
           ],
           [
-            0.485,
+            0.491,
             1.594,
             56
           ],
           [
-            0.566,
+            0.571,
             1.577,
             10
           ]
         ],
         "AAPL": [
           [
-            0.539,
+            0.543,
             0.368,
             10
           ],
           [
-            0.542,
+            0.546,
             -1.268,
             35
           ],
           [
-            0.559,
+            0.564,
             0.295,
             10
           ],
           [
-            0.482,
+            0.484,
             -1.237,
             61
           ],
           [
-            0.529,
+            0.53,
             0.17,
             90
           ],
           [
-            0.5,
+            0.501,
             0.432,
             73
           ],
           [
-            0.604,
+            0.606,
             -1.253,
             35
           ],
           [
-            0.603,
+            0.606,
             -1.228,
             10
           ],
           [
-            0.545,
+            0.55,
             -1.211,
             10
           ],
           [
-            0.541,
+            0.546,
             0.061,
             10
           ],
           [
-            0.526,
+            0.531,
             0.616,
             10
           ],
           [
-            0.596,
+            0.599,
             -1.233,
             35
           ],
           [
-            0.505,
+            0.507,
             -1.182,
             81
           ],
           [
-            0.621,
+            0.623,
             0.158,
             10
           ]
         ],
         "TSLA": [
           [
-            0.536,
+            0.538,
             -1.555,
             35
           ],
           [
-            0.541,
+            0.545,
             1.493,
             35
           ],
           [
-            0.453,
+            0.454,
             -1.919,
             56
           ],
           [
-            0.486,
+            0.488,
             0.307,
             56
           ],
           [
-            0.548,
+            0.554,
             1.512,
             10
           ],
           [
-            0.565,
+            0.57,
             -1.111,
             10
           ],
@@ -8052,42 +8113,42 @@
             95
           ],
           [
-            0.545,
+            0.549,
             1.518,
             10
           ],
           [
-            0.631,
+            0.634,
             -0.216,
             2
           ],
           [
-            0.503,
+            0.504,
             0.271,
             61
           ],
           [
-            0.551,
+            0.553,
             -1.131,
             69
           ],
           [
-            0.553,
+            0.557,
             0.292,
             49
           ],
           [
-            0.602,
+            0.604,
             0.288,
             35
           ],
           [
-            0.6,
+            0.602,
             -1.538,
             35
           ],
           [
-            0.633,
+            0.635,
             -1.101,
             10
           ]
@@ -11470,7 +11531,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1453,
-        "updatedAt": 1796572438230
+        "updatedAt": 1796573369790
       }
     },
     "champion": {
@@ -11486,7 +11547,7 @@
       "deflatedT": -6.33,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796572438229,
+      "updatedAt": 1796573369787,
       "gen": 182
     },
     "factory": {
