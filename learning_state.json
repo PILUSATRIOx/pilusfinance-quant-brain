@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1796600328702,
+  "updatedAt": 1796601225675,
   "brain": {
     "v": 1,
-    "gen": 187,
-    "cycles": 1127,
+    "gen": 188,
+    "cycles": 1128,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1796595827384,
+    "lastOptAt": 1796601223861,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -3692,7 +3692,7 @@
         "lockedR": 0,
         "mfe": 0.5754384707869856,
         "mae": -0.2806150567418024,
-        "lastBarT": 1796600100000
+        "lastBarT": 1796601000000
       },
       {
         "id": "sig_LINKUSDT_1796566130404",
@@ -3754,7 +3754,7 @@
         "lockedR": 0,
         "mfe": 0.18118762717700315,
         "mae": -0.7987046422496411,
-        "lastBarT": 1796600100000
+        "lastBarT": 1796601000000
       },
       {
         "id": "sig_AAPL_1796520224922",
@@ -5444,6 +5444,26 @@
     ],
     "journal": [
       {
+        "t": 1796601225646,
+        "type": "CYCLE",
+        "text": "[CYCLE #1128] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796601223862,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (61 trade OOS, +0.018R/trade, win 67.2%, t=0.14) | Meta-model belum aktif (1454 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.266R)"
+      },
+      {
+        "t": 1796601223861,
+        "type": "GEN",
+        "text": "[GEN #188] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-95.26R, 523 trade, Win 55.8%, t=-4.18 vs hurdle 2.15)"
+      },
+      {
+        "t": 1796601223438,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796600328667,
         "type": "CYCLE",
         "text": "[CYCLE #1127] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6922,26 +6942,6 @@
         "t": 1796487823854,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796486925248,
-        "type": "CYCLE",
-        "text": "[CYCLE #1001] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796486922564,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796486027912,
-        "type": "CYCLE",
-        "text": "[CYCLE #1000] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796486024405,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7063,9 +7063,9 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 30960,
+      "newsIngested": 30990,
       "lessons": 1,
-      "backtests": 30310,
+      "backtests": 30340,
       "netR": -2.72,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -7078,7 +7078,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796600326069,
+      "fetchedAt": 1796601223438,
       "items": [
         {
           "source": "CoinDesk",
@@ -7402,7 +7402,7 @@
       "fearGreed": {
         "value": 8,
         "classification": "Extreme Fear",
-        "t": 1796600326069
+        "t": 1796601223438
       },
       "lastErrors": []
     },
@@ -11522,7 +11522,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1454,
-        "updatedAt": 1796600326390
+        "updatedAt": 1796601223862
       }
     },
     "champion": {
@@ -11538,8 +11538,8 @@
       "deflatedT": -6.33,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796600326389,
-      "gen": 187
+      "updatedAt": 1796601223861,
+      "gen": 188
     },
     "factory": {
       "updatedAt": 1796516629043,
