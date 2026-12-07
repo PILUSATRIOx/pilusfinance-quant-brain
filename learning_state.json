@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796629172433,
+  "updatedAt": 1796643386701,
   "brain": {
     "v": 1,
     "gen": 191,
-    "cycles": 1146,
+    "cycles": 1147,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 3,
+    "optCursor": 6,
     "scanCursor": 0,
     "lastOptAt": 1796628238454,
     "autoExecBursa": false,
@@ -4244,6 +4244,16 @@
     ],
     "journal": [
       {
+        "t": 1796643363517,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1796629178460,
+        "type": "CYCLE",
+        "text": "[CYCLE #1147] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
         "t": 1796629149192,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
@@ -5732,16 +5742,6 @@
         "t": 1796504024611,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796503129289,
-        "type": "CYCLE",
-        "text": "[CYCLE #1019] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796503126496,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -5863,7 +5863,7 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 31470,
+      "newsIngested": 31500,
       "lessons": 1,
       "backtests": 30670,
       "netR": -2.72,
@@ -5878,7 +5878,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796629149192,
+      "fetchedAt": 1796643363517,
       "items": [
         {
           "source": "CoinDesk",
@@ -5952,6 +5952,27 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
+          "link": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-07 10:36:57",
+          "summary": "    Bitcoin recovered toward $50,000 after Sunday’s weekly close as the debate around crypto quantum attack resistance continued. "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "UK targets near-final tokenized securities framework by mid-2028",
+          "link": "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-07 10:08:30",
+          "summary": "    The FCA will publish guidance on tokenized versions of existing securities in the first quarter of 2027 and plans to consult on tokenized gold in the first half. "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+          "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-07 08:40:22",
+          "summary": "    US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "BN254 explained: What Ethereum’s warning means for crypto",
           "link": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-07 06:00:11",
@@ -6000,25 +6021,11 @@
           "summary": "    France’s proposed DeFi rules could make licensed crypto platforms liable for protocol failures, pushing European users towards less regulated access. "
         },
         {
-          "source": "CoinTelegraph",
-          "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
-          "link": "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-06 10:40:00",
-          "summary": "    Regulations went into effect last December to address concerns about children’s health. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
-          "link": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-06 07:40:00",
-          "summary": "    The AI companies said mathematical weaknesses have always existed and backed faster transition to post-quantum cryptography.\n "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Binance announces post-quantum upgrade for blockchain security",
-          "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-05 14:23:00",
-          "summary": "    The plan includes a cold-wallet migration and at least $10 million for blockchain security work. "
+          "source": "Decrypt",
+          "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
+          "link": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
+          "pubDate": "2026-12-07 10:40:03",
+          "summary": "The proposals would be the toughest U.S. curbs on cryptography since the 1990s, with Google, OpenAI and Anthropic already pausing work."
         },
         {
           "source": "Decrypt",
@@ -6082,13 +6089,6 @@
           "link": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
           "pubDate": "2026-12-04 21:05:03",
           "summary": "The final rule greenlights bets on game outcomes, scores and season stats as &quot;unlikely&quot; to violate its public-interest standard, while flagging player-injury, officiating, in-game prop and youth-sports contracts as likel"
-        },
-        {
-          "source": "Decrypt",
-          "title": "Cathie Wood’s ARK Buys $37 Million in Crypto Stocks, Bitcoin ETF as Market Crashes",
-          "link": "https://decrypt.co/384602/cathie-woods-ark-buys-37-million-crypto-stocks-bitcoin-etf",
-          "pubDate": "2026-12-04 20:06:06",
-          "summary": "ARK Invest increased its exposure to Coinbase, Circle, and Bitcoin as fears over advances in cryptography sent crypto markets tumbling and developers accelerated plans for a quantum-resistant upgrade."
         }
       ],
       "perCoin": {
@@ -6203,22 +6203,22 @@
       "fearGreed": {
         "value": 6,
         "classification": "Extreme Fear",
-        "t": 1796629149192
+        "t": 1796643363516
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1796629149945,
+      "fetchedAt": 1796643364152,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 15.87,
+        "ARB": 15.89,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 5.67,
+        "ZRO": 5.68,
         "ETHFI": 20,
-        "ENA": -15.34,
+        "ENA": -15.36,
         "EIGEN": 20,
         "MEGA": 20,
         "GRASS": 20,
@@ -6229,91 +6229,91 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 376.19,
+          "pct": 386.81,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 588.77,
+          "pct": 615.95,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 15.87,
+          "pct": 15.89,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 56.7,
+          "pct": 56.76,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 282.88,
+          "pct": 283.2,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 5.67,
+          "pct": 5.68,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 33.74,
+          "pct": 33.78,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 15.34,
+          "pct": 15.36,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 49.37,
+          "pct": 49.43,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 78.44,
+          "pct": 78.53,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 256.42,
+          "pct": 233.59,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "BTC",
           "side": "LONG",
-          "pct": 115.78,
+          "pct": 99.36,
           "lev": 40
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1102.13,
+          "pct": 1155.98,
           "lev": 10
         }
       ]
@@ -10323,7 +10323,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1454,
-        "updatedAt": 1796629164199
+        "updatedAt": 1796643370566
       }
     },
     "champion": {
@@ -10339,7 +10339,7 @@
       "deflatedT": -2.66,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796629164198,
+      "updatedAt": 1796643370532,
       "gen": 191
     },
     "factory": {
