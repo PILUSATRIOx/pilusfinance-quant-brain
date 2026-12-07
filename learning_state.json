@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1796605724337,
+  "updatedAt": 1796606625358,
   "brain": {
     "v": 1,
-    "gen": 188,
-    "cycles": 1133,
+    "gen": 189,
+    "cycles": 1134,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1796601223861,
+    "lastOptAt": 1796606623567,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -3692,7 +3692,7 @@
         "lockedR": 0,
         "mfe": 0.5754384707869856,
         "mae": -0.2806150567418024,
-        "lastBarT": 1796605500000
+        "lastBarT": 1796606400000
       },
       {
         "id": "sig_LINKUSDT_1796566130404",
@@ -3754,7 +3754,7 @@
         "lockedR": 0,
         "mfe": 0.18118762717700315,
         "mae": -0.7987046422496411,
-        "lastBarT": 1796605500000
+        "lastBarT": 1796606400000
       },
       {
         "id": "sig_AAPL_1796520224922",
@@ -5444,6 +5444,26 @@
     ],
     "journal": [
       {
+        "t": 1796606625338,
+        "type": "CYCLE",
+        "text": "[CYCLE #1134] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796606623568,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (61 trade OOS, +0.018R/trade, win 67.2%, t=0.14) | Meta-model belum aktif (1454 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.266R)"
+      },
+      {
+        "t": 1796606623568,
+        "type": "GEN",
+        "text": "[GEN #189] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-94.01R, 523 trade, Win 55.8%, t=-4.12 vs hurdle 2.15)"
+      },
+      {
+        "t": 1796606623251,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796605724322,
         "type": "CYCLE",
         "text": "[CYCLE #1133] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6922,26 +6942,6 @@
         "t": 1796493221417,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796492324342,
-        "type": "CYCLE",
-        "text": "[CYCLE #1007] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796492321383,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796491424552,
-        "type": "CYCLE",
-        "text": "[CYCLE #1006] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796491421418,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7063,9 +7063,9 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 31140,
+      "newsIngested": 31170,
       "lessons": 1,
-      "backtests": 30490,
+      "backtests": 30520,
       "netR": -2.72,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -7078,7 +7078,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796605722344,
+      "fetchedAt": 1796606623251,
       "items": [
         {
           "source": "CoinDesk",
@@ -7152,6 +7152,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+          "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-07 00:57:00",
+          "summary": "    Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
           "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-06 23:49:31",
@@ -7212,13 +7219,6 @@
           "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-05 10:23:00",
           "summary": "    The suspect and his co-conspirators allegedly stole crypto from more than 50 Coinbase customers by impersonating support staff, federal prosecutors said. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-          "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-05 07:46:00",
-          "summary": "    The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later. "
         },
         {
           "source": "Decrypt",
@@ -7403,7 +7403,7 @@
       "fearGreed": {
         "value": 6,
         "classification": "Extreme Fear",
-        "t": 1796605722344
+        "t": 1796606623251
       },
       "lastErrors": []
     },
@@ -11523,7 +11523,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1454,
-        "updatedAt": 1796605722580
+        "updatedAt": 1796606623568
       }
     },
     "champion": {
@@ -11539,8 +11539,8 @@
       "deflatedT": -6.26,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796605722579,
-      "gen": 188
+      "updatedAt": 1796606623568,
+      "gen": 189
     },
     "factory": {
       "updatedAt": 1796603047591,
