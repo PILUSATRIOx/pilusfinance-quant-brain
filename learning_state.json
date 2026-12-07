@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796652555424,
+  "updatedAt": 1796653462648,
   "brain": {
     "v": 1,
     "gen": 193,
-    "cycles": 1159,
+    "cycles": 1160,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 3,
+    "optCursor": 6,
     "scanCursor": 0,
     "lastOptAt": 1796651627791,
     "autoExecBursa": false,
@@ -4244,6 +4244,16 @@
     ],
     "journal": [
       {
+        "t": 1796653462624,
+        "type": "CYCLE",
+        "text": "[CYCLE #1160] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796653433453,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796652555399,
         "type": "CYCLE",
         "text": "[CYCLE #1159] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -5732,16 +5742,6 @@
         "t": 1796514823187,
         "type": "GEN",
         "text": "[GEN #172] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-96.83R, 531 trade, Win 55.9%, t=-4.23 vs hurdle 2.15)"
-      },
-      {
-        "t": 1796514822827,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796513932478,
-        "type": "CYCLE",
-        "text": "[CYCLE #1031] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -5863,7 +5863,7 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 31800,
+      "newsIngested": 31830,
       "lessons": 1,
       "backtests": 30790,
       "netR": -2.72,
@@ -5878,7 +5878,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796652526594,
+      "fetchedAt": 1796653433453,
       "items": [
         {
           "source": "CoinDesk",
@@ -5952,6 +5952,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-07 14:10:09",
+          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
           "link": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-07 13:51:07",
@@ -6012,13 +6019,6 @@
           "link": "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-07 00:57:00",
           "summary": "    Google, OpenAI and Anthropic have reportedly already paused certain cryptography research at the request of the US National Security Agency. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
-          "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-06 23:49:31",
-          "summary": "    Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.  "
         },
         {
           "source": "Decrypt",
@@ -6106,7 +6106,7 @@
         },
         "ETH": {
           "sentiment": "BEARISH",
-          "impact": -1,
+          "impact": -0.5,
           "sources": [
             "CoinTelegraph",
             "Decrypt"
@@ -6208,22 +6208,22 @@
       "fearGreed": {
         "value": 6,
         "classification": "Extreme Fear",
-        "t": 1796652526594
+        "t": 1796653433453
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1796650730329,
+      "fetchedAt": 1796653434206,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 17.39,
+        "ARB": 17.12,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 6.22,
+        "ZRO": 6.12,
         "ETHFI": 20,
-        "ENA": -16.81,
+        "ENA": -16.55,
         "EIGEN": 20,
         "MEGA": 20,
         "GRASS": 20,
@@ -6234,91 +6234,91 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 395.79,
+          "pct": 401.1,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 630.25,
+          "pct": 638.7,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 17.39,
+          "pct": 17.12,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 62.13,
+          "pct": 61.17,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 310,
+          "pct": 305.21,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 6.22,
+          "pct": 6.12,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 36.98,
+          "pct": 36.41,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 16.81,
+          "pct": 16.55,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 54.1,
+          "pct": 53.27,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 85.96,
+          "pct": 84.64,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 244.93,
+          "pct": 235.68,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "BTC",
           "side": "LONG",
-          "pct": 102.35,
+          "pct": 103.39,
           "lev": 40
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1192.29,
+          "pct": 1204.37,
           "lev": 10
         }
       ]
@@ -10328,7 +10328,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1454,
-        "updatedAt": 1796652533029
+        "updatedAt": 1796653440626
       }
     },
     "champion": {
@@ -10344,7 +10344,7 @@
       "deflatedT": -2.66,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796652533028,
+      "updatedAt": 1796653440624,
       "gen": 193
     },
     "factory": {
