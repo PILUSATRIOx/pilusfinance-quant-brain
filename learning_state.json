@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796651650662,
+  "updatedAt": 1796652549410,
   "brain": {
     "v": 1,
     "gen": 193,
-    "cycles": 1157,
+    "cycles": 1158,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 0,
+    "optCursor": 3,
     "scanCursor": 0,
     "lastOptAt": 1796651627791,
     "autoExecBursa": false,
@@ -4244,6 +4244,16 @@
     ],
     "journal": [
       {
+        "t": 1796652526594,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1796651652219,
+        "type": "CYCLE",
+        "text": "[CYCLE #1158] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
         "t": 1796651627793,
         "type": "GEN",
         "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (61 trade OOS, +0.018R/trade, win 67.2%, t=0.14) | Meta-model belum aktif (1454 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.266R)"
@@ -5732,16 +5742,6 @@
         "t": 1796513929269,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796513024539,
-        "type": "CYCLE",
-        "text": "[CYCLE #1030] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796513021493,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -5863,7 +5863,7 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 31770,
+      "newsIngested": 31800,
       "lessons": 1,
       "backtests": 30790,
       "netR": -2.72,
@@ -5878,7 +5878,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796651627439,
+      "fetchedAt": 1796652526594,
       "items": [
         {
           "source": "CoinDesk",
@@ -5952,6 +5952,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
+          "link": "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-07 13:51:07",
+          "summary": "    The UK Treasury expects tax guidance on tokenized funds by year-end and plans to replace paper share certificates with digital records from December 2027. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
           "link": "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-07 13:29:45",
@@ -6014,11 +6021,11 @@
           "summary": "    Cryptographers have however questioned the assumptions behind the Ethereum Foundation’s latest security warning.  "
         },
         {
-          "source": "CoinTelegraph",
-          "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
-          "link": "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-06 23:18:18",
-          "summary": "    The crypto industry is in the fight of its life as the race to PQAI begins. Some cryptographers and politicians believe AI may be uncovering attacks already known to the NSA. "
+          "source": "Decrypt",
+          "title": "Strategy Buys $24M in Bitcoin, Says the &#39;Fear Is Louder Than the Threat&#39;",
+          "link": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
+          "pubDate": "2026-12-07 13:51:41",
+          "summary": "Michael Saylor&#39;s firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance."
         },
         {
           "source": "Decrypt",
@@ -6082,13 +6089,6 @@
           "link": "https://decrypt.co/384639/if-ai-helps-hack-your-company-who-pays-big-companies",
           "pubDate": "2026-12-05 16:01:02",
           "summary": "As AI makes cyberattacks cheaper and faster, businesses are questioning whether the companies developing these powerful models should also bear some financial responsibility for the damage they help cause."
-        },
-        {
-          "source": "Decrypt",
-          "title": "From Bitcoin to Zcash: How Crypto Projects Are Moving to Go Quantum-Safe",
-          "link": "https://decrypt.co/384554/from-bitcoin-to-zcash-how-crypto-projects-are-moving-to-go-quantum-safe",
-          "pubDate": "2026-12-05 14:01:04",
-          "summary": "Developers are fast-tracking post-quantum upgrades after this week&#39;s warnings—but some smaller networks already offer protection."
         }
       ],
       "perCoin": {
@@ -6208,7 +6208,7 @@
       "fearGreed": {
         "value": 6,
         "classification": "Extreme Fear",
-        "t": 1796651627439
+        "t": 1796652526594
       },
       "lastErrors": []
     },
@@ -10328,7 +10328,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1454,
-        "updatedAt": 1796651627793
+        "updatedAt": 1796652533029
       }
     },
     "champion": {
@@ -10344,7 +10344,7 @@
       "deflatedT": -2.66,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796651627792,
+      "updatedAt": 1796652533028,
       "gen": 193
     },
     "factory": {
