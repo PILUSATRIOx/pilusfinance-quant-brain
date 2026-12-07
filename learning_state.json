@@ -1,6 +1,6 @@
 {
   "version": "2.5",
-  "updatedAt": 1796603067259,
+  "updatedAt": 1796603088624,
   "brain": {
     "v": 1,
     "gen": 188,
@@ -11543,13 +11543,13 @@
       "gen": 188
     },
     "factory": {
-      "updatedAt": 1796516629043,
-      "day": "2026-12-06",
-      "dataUntil": "2026-12-05",
+      "updatedAt": 1796603047591,
+      "day": "2026-12-07",
+      "dataUntil": "2026-12-06",
       "universe": 20,
-      "nTrials": 123,
-      "hurdleSharpe": 3.06,
-      "pbo": 0.186,
+      "nTrials": 127,
+      "hurdleSharpe": 3.14,
+      "pbo": 0.171,
       "top": [
         {
           "id": "CARRY|thr=0.11",
@@ -11568,7 +11568,7 @@
           "label": "Carry funding > 10%/th (long spot + short perpetual)",
           "family": "CARRY",
           "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
-          "sharpe": 4.66,
+          "sharpe": 4.65,
           "cagr": 0.0636,
           "mdd": -0.0311,
           "dsr": 1,
@@ -11595,7 +11595,7 @@
           "sharpe": 4.4,
           "cagr": 0.0626,
           "mdd": -0.0729,
-          "dsr": 1,
+          "dsr": 0.9999,
           "years": 6.95,
           "status": "KANDIDAT"
         },
@@ -11607,7 +11607,19 @@
           "sharpe": 4.22,
           "cagr": 0.0541,
           "mdd": -0.0082,
-          "dsr": 0.9998,
+          "dsr": 0.9996,
+          "years": 6.95,
+          "status": "KANDIDAT"
+        },
+        {
+          "id": "CARRY|thr=0.07",
+          "label": "Carry funding > 7%/th (long spot + short perpetual)",
+          "family": "CARRY",
+          "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
+          "sharpe": 4.2,
+          "cagr": 0.0587,
+          "mdd": -0.0524,
+          "dsr": 0.9995,
           "years": 6.95,
           "status": "KANDIDAT"
         },
@@ -11619,7 +11631,7 @@
           "sharpe": 4.2,
           "cagr": 0.0534,
           "mdd": -0.0087,
-          "dsr": 0.9996,
+          "dsr": 0.9992,
           "years": 6.95,
           "status": "KANDIDAT"
         },
@@ -11631,7 +11643,7 @@
           "sharpe": 4.05,
           "cagr": 0.0505,
           "mdd": -0.0083,
-          "dsr": 0.9991,
+          "dsr": 0.9979,
           "years": 6.95,
           "status": "KANDIDAT"
         },
@@ -11643,7 +11655,7 @@
           "sharpe": 4.01,
           "cagr": 0.0496,
           "mdd": -0.0082,
-          "dsr": 0.9991,
+          "dsr": 0.9979,
           "years": 6.95,
           "status": "KANDIDAT"
         },
@@ -11652,22 +11664,10 @@
           "label": "Carry funding > 4%/th (long spot + short perpetual)",
           "family": "CARRY",
           "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
-          "sharpe": 4.07,
-          "cagr": 0.0576,
-          "mdd": -0.086,
-          "dsr": 0.999,
-          "years": 6.95,
-          "status": "KANDIDAT"
-        },
-        {
-          "id": "CARRY|thr=0.05",
-          "label": "Carry funding > 5%/th (long spot + short perpetual)",
-          "family": "CARRY",
-          "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
-          "sharpe": 4,
-          "cagr": 0.0565,
-          "mdd": -0.0769,
-          "dsr": 0.998,
+          "sharpe": 4.06,
+          "cagr": 0.0575,
+          "mdd": -0.0865,
+          "dsr": 0.9976,
           "years": 6.95,
           "status": "KANDIDAT"
         }
@@ -11680,11 +11680,11 @@
           "btSharpe": 4.67,
           "dsr": 1,
           "fwd": {
-            "days": 19,
+            "days": 20,
             "sharpe": 0,
             "ret": 0,
             "mdd": 0,
-            "z": -1.05
+            "z": -1.08
           }
         }
       ],
@@ -11708,6 +11708,11 @@
         "maxAssetPct": 25
       },
       "log": [
+        {
+          "t": 1796603047591,
+          "type": "EXPLORE",
+          "text": "4 kandidat baru diuji: Breakout Donchian 146 hari (long/short); Harga vs SMA 179 hari (long/short); Harga vs SMA 193 hari (long/short); Carry funding > 7%/th (long spot + short perpetual)"
+        },
         {
           "t": 1796516629043,
           "type": "EXPLORE",
