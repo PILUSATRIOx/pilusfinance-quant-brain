@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1796645567725,
+  "updatedAt": 1796647156101,
   "brain": {
     "v": 1,
-    "gen": 191,
-    "cycles": 1151,
+    "gen": 192,
+    "cycles": 1153,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 3,
     "scanCursor": 0,
-    "lastOptAt": 1796628238454,
+    "lastOptAt": 1796646230207,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -35,16 +35,16 @@
       "volConfirmMult": 1.174
     },
     "weights": {
-      "elder": 0.58,
-      "donchian": 0.53,
-      "bbrev": 0.75,
-      "wyckoff": 0.85,
-      "rsidiv": 0.37,
+      "elder": 0.57,
+      "donchian": 0.51,
+      "bbrev": 0.78,
+      "wyckoff": 0.89,
+      "rsidiv": 0.36,
       "macdm": 0.73,
-      "smc": 0.39,
-      "statarb": 0.6,
+      "smc": 0.37,
+      "statarb": 0.61,
       "tsmom": 1.004,
-      "emax": 0.62
+      "emax": 0.63
     },
     "bayesian": {
       "elder": {
@@ -4244,6 +4244,36 @@
     ],
     "journal": [
       {
+        "t": 1796647156077,
+        "type": "CYCLE",
+        "text": "[CYCLE #1153] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796647128165,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1796646251944,
+        "type": "CYCLE",
+        "text": "[CYCLE #1152] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796646230207,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (61 trade OOS, +0.018R/trade, win 67.2%, t=0.14) | Meta-model belum aktif (1454 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.266R)"
+      },
+      {
+        "t": 1796646230207,
+        "type": "GEN",
+        "text": "[GEN #192] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-4.25R, 63 trade, Win 65.1%, t=-0.51 vs hurdle 2.15)"
+      },
+      {
+        "t": 1796646229892,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796645566965,
         "type": "CYCLE",
         "text": "[CYCLE #1151] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -5712,36 +5742,6 @@
         "t": 1796508521375,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796507625303,
-        "type": "CYCLE",
-        "text": "[CYCLE #1024] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796507621392,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796506726599,
-        "type": "CYCLE",
-        "text": "[CYCLE #1023] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796506721456,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796505828150,
-        "type": "CYCLE",
-        "text": "[CYCLE #1022] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796505823126,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -5863,9 +5863,9 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 31560,
+      "newsIngested": 31620,
       "lessons": 1,
-      "backtests": 30700,
+      "backtests": 30730,
       "netR": -2.72,
       "peakEquity": 2.22,
       "maxDrawdown": 5.11,
@@ -5878,7 +5878,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796645528135,
+      "fetchedAt": 1796647128165,
       "items": [
         {
           "source": "CoinDesk",
@@ -6203,7 +6203,7 @@
       "fearGreed": {
         "value": 6,
         "classification": "Extreme Fear",
-        "t": 1796645528134
+        "t": 1796647128165
       },
       "lastErrors": []
     },
@@ -10323,7 +10323,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1454,
-        "updatedAt": 1796645542704
+        "updatedAt": 1796647134506
       }
     },
     "champion": {
@@ -10339,8 +10339,8 @@
       "deflatedT": -2.66,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796645542699,
-      "gen": 191
+      "updatedAt": 1796647134505,
+      "gen": 192
     },
     "factory": {
       "updatedAt": 1796603047591,
