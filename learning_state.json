@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796643592193,
+  "updatedAt": 1796644520391,
   "brain": {
     "v": 1,
     "gen": 191,
-    "cycles": 1149,
+    "cycles": 1150,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1796628238454,
     "autoExecBursa": false,
@@ -4244,6 +4244,16 @@
     ],
     "journal": [
       {
+        "t": 1796644519818,
+        "type": "CYCLE",
+        "text": "[CYCLE #1150] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796644477787,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796643591858,
         "type": "CYCLE",
         "text": "[CYCLE #1149] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -5732,16 +5742,6 @@
         "t": 1796504923631,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 9 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796504027161,
-        "type": "CYCLE",
-        "text": "[CYCLE #1020] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796504024932,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (61 trade OOS, +0.018R/trade, win 67.2%, t=0.14) | Meta-model belum aktif (1433 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.271R)"
       }
     ],
     "accuracyHistory": [
@@ -5863,7 +5863,7 @@
       "losses": 7,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 31500,
+      "newsIngested": 31530,
       "lessons": 1,
       "backtests": 30670,
       "netR": -2.72,
@@ -5878,7 +5878,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796643363517,
+      "fetchedAt": 1796644477787,
       "items": [
         {
           "source": "CoinDesk",
@@ -6022,6 +6022,13 @@
         },
         {
           "source": "Decrypt",
+          "title": "UK&#39;s Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
+          "link": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
+          "pubDate": "2026-12-07 11:28:35",
+          "summary": "The London-listed firm sold 805 BTC at about a third of its average purchase price, as it seeks to remove liquidation risk."
+        },
+        {
+          "source": "Decrypt",
           "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
           "link": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
           "pubDate": "2026-12-07 10:40:03",
@@ -6082,13 +6089,6 @@
           "link": "https://decrypt.co/384617/trump-media-could-get-rekt-bitcoin-breaches-estimated-loan-liquidation",
           "pubDate": "2026-12-04 22:06:02",
           "summary": "The Bitcoin index specified in Trump Media’s loan agreement fell below an independently estimated liquidation range."
-        },
-        {
-          "source": "Decrypt",
-          "title": "CFTC Draws the Line on Sports Betting Contracts in New Prediction-Market Rule",
-          "link": "https://decrypt.co/384615/cftc-draws-line-sports-betting-contracts-prediction-market-rule",
-          "pubDate": "2026-12-04 21:05:03",
-          "summary": "The final rule greenlights bets on game outcomes, scores and season stats as &quot;unlikely&quot; to violate its public-interest standard, while flagging player-injury, officiating, in-game prop and youth-sports contracts as likel"
         }
       ],
       "perCoin": {
@@ -6203,7 +6203,7 @@
       "fearGreed": {
         "value": 6,
         "classification": "Extreme Fear",
-        "t": 1796643363516
+        "t": 1796644477787
       },
       "lastErrors": []
     },
@@ -10323,7 +10323,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1454,
-        "updatedAt": 1796643558201
+        "updatedAt": 1796644484165
       }
     },
     "champion": {
@@ -10339,7 +10339,7 @@
       "deflatedT": -2.66,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796643558200,
+      "updatedAt": 1796644484162,
       "gen": 191
     },
     "factory": {
