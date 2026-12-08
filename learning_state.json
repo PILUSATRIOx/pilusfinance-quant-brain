@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796737129120,
+  "updatedAt": 1796738034439,
   "brain": {
     "v": 1,
     "gen": 201,
-    "cycles": 1207,
+    "cycles": 1208,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 3,
+    "optCursor": 6,
     "scanCursor": 0,
     "lastOptAt": 1796736224338,
     "autoExecBursa": false,
@@ -462,15 +462,15 @@
           "wins": 57,
           "losses": 33,
           "winRate": 63.33333333333333,
-          "pf": 0.7645162039003988,
-          "exp": -0.10184925747548258,
-          "netR": -9.166433172793433,
+          "pf": 0.7643268222719829,
+          "exp": -0.10195642312119609,
+          "netR": -9.176078080907647,
           "maxDD": 14.257200609983034,
-          "sumR2": 77.99374693636683,
+          "sumR2": 78.0184760918185,
           "grossW": 29.759528293006763,
-          "grossL": 38.92596146580019,
-          "sd": 0.9305076089867498,
-          "tStat": -1.0383868820917148,
+          "grossL": 38.93560637391441,
+          "sd": 0.9306450342047613,
+          "tStat": -1.0393259748782864,
           "atrMult": 1.838,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -2847,19 +2847,19 @@
           "dataStatus": "LIVE"
         },
         "DOGEUSDT": {
-          "trades": 100,
+          "trades": 103,
           "wins": 51,
-          "losses": 49,
-          "winRate": 51,
-          "pf": 0.6036193153921076,
-          "exp": -0.22643729782788619,
-          "netR": -22.64372978278862,
-          "maxDD": 24.597495727160247,
-          "sumR2": 103.53095724252488,
-          "grossW": 34.48248918317398,
-          "grossL": 57.12621896596261,
-          "sd": 0.9969831880985585,
-          "tStat": -2.271224836396151,
+          "losses": 52,
+          "winRate": 49.51456310679612,
+          "pf": 0.5524888787165128,
+          "exp": -0.2653291074216788,
+          "netR": -27.32889806443292,
+          "maxDD": 27.32889806443292,
+          "sumR2": 107.84889805495219,
+          "grossW": 33.73974752822207,
+          "grossL": 61.068645592655,
+          "sd": 0.9931024171889083,
+          "tStat": -2.7114991300772338,
           "atrMult": 1.838,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -2870,15 +2870,15 @@
           "wins": 57,
           "losses": 50,
           "winRate": 52.293577981651374,
-          "pf": 0.40313273301654257,
-          "exp": -0.3393416002572223,
-          "netR": -36.98823442803723,
+          "pf": 0.40164557039589954,
+          "exp": -0.34018743952159525,
+          "netR": -37.08043090785388,
           "maxDD": 38.43425575648812,
-          "sumR2": 102.11859102996927,
-          "grossW": 24.99216855445007,
+          "sumR2": 101.87394870746934,
+          "grossW": 24.899972074633425,
           "grossL": 61.99488780640523,
-          "sd": 0.9106720369964773,
-          "tStat": -3.890347099702706,
+          "sd": 0.9091084962578627,
+          "tStat": -3.906751673432298,
           "atrMult": 1.838,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -5460,6 +5460,16 @@
     ],
     "journal": [
       {
+        "t": 1796738034423,
+        "type": "CYCLE",
+        "text": "[CYCLE #1208] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796738027718,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796737129103,
         "type": "CYCLE",
         "text": "[CYCLE #1207] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6948,16 +6958,6 @@
         "t": 1796558023500,
         "type": "GEN",
         "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (61 trade OOS, +0.018R/trade, win 67.2%, t=0.14) | Meta-model belum aktif (1448 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.269R)"
-      },
-      {
-        "t": 1796558023500,
-        "type": "GEN",
-        "text": "[GEN #180] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-95.26R, 523 trade, Win 55.8%, t=-4.18 vs hurdle 2.15)"
-      },
-      {
-        "t": 1796558022536,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7099,9 +7099,9 @@
       "losses": 11,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 33150,
+      "newsIngested": 33180,
       "lessons": 1,
-      "backtests": 32140,
+      "backtests": 32170,
       "netR": -10.73,
       "peakEquity": 2.22,
       "maxDrawdown": 12.95,
@@ -7114,7 +7114,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796737123571,
+      "fetchedAt": 1796738027718,
       "items": [
         {
           "source": "CoinDesk",
@@ -7188,6 +7188,20 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-08 13:30:22",
+          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+          "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-08 13:30:00",
+          "summary": "    CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
           "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-08 12:33:11",
@@ -7237,24 +7251,10 @@
         },
         {
           "source": "CoinTelegraph",
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-08 06:00:00",
-          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
-        },
-        {
-          "source": "CoinTelegraph",
           "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
           "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-08 05:57:10",
           "summary": "    BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-          "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-08 04:57:35",
-          "summary": "    The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken. "
         },
         {
           "source": "Decrypt",
@@ -7444,7 +7444,7 @@
       "fearGreed": {
         "value": 7,
         "classification": "Extreme Fear",
-        "t": 1796737123571
+        "t": 1796738027718
       },
       "lastErrors": []
     },
@@ -11535,7 +11535,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1473,
-        "updatedAt": 1796737126705
+        "updatedAt": 1796738032104
       }
     },
     "champion": {
@@ -11551,7 +11551,7 @@
       "deflatedT": -6.31,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796737126704,
+      "updatedAt": 1796738032103,
       "gen": 201
     },
     "factory": {
