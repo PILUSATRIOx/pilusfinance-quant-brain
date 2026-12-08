@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796749729365,
+  "updatedAt": 1796753259646,
   "brain": {
     "v": 1,
     "gen": 203,
-    "cycles": 1221,
+    "cycles": 1222,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1796747033820,
     "autoExecBursa": false,
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.54,
+    "lastHurst": 0.5,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -196,15 +196,15 @@
           "wins": 39,
           "losses": 41,
           "winRate": 48.75,
-          "pf": 0.6118591305525076,
-          "exp": -0.2244136284264331,
-          "netR": -17.953090274114647,
+          "pf": 0.6247689093768779,
+          "exp": -0.21694950770066757,
+          "netR": -17.355960616053405,
           "maxDD": 19.72597984398605,
-          "sumR2": 83.12843478200817,
-          "grossW": 28.300967691155478,
+          "sumR2": 84.6393914818204,
+          "grossW": 28.89809734921672,
           "grossL": 46.25405796527014,
-          "sd": 1.0006296539965729,
-          "tStat": -2.0059534563448076,
+          "sd": 1.0117913952365012,
+          "tStat": -1.9178413621136354,
           "atrMult": 1.838,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -3691,8 +3691,8 @@
         "beActive": false,
         "lockedR": 0,
         "mfe": 0.3250524200536558,
-        "mae": -0.1683307175277887,
-        "lastBarT": 1796749500000
+        "mae": -0.696540900114985,
+        "lastBarT": 1796753100000
       },
       {
         "id": "sig_SPY_1796741627606",
@@ -3755,7 +3755,7 @@
         "lockedR": 0.4000000000000038,
         "mfe": 1.017245735258337,
         "mae": 0,
-        "lastBarT": 1796747400000
+        "lastBarT": 1796751000000
       },
       {
         "id": "sig_QQQ_1796740729070",
@@ -3816,7 +3816,7 @@
         "lockedR": 0,
         "mfe": 0.5550810824328417,
         "mae": 0,
-        "lastBarT": 1796747400000
+        "lastBarT": 1796751000000
       },
       {
         "id": "sig_XRPUSDT_1796573371289",
@@ -5646,6 +5646,16 @@
     ],
     "journal": [
       {
+        "t": 1796753259613,
+        "type": "CYCLE",
+        "text": "[CYCLE #1222] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796753254732,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796749729338,
         "type": "CYCLE",
         "text": "[CYCLE #1221] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7134,16 +7144,6 @@
         "t": 1796570627008,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796569800357,
-        "type": "CYCLE",
-        "text": "[CYCLE #1093] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796569783434,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7285,9 +7285,9 @@
       "losses": 11,
       "be": 0,
       "tp1Hits": 16,
-      "newsIngested": 33570,
+      "newsIngested": 33600,
       "lessons": 1,
-      "backtests": 32560,
+      "backtests": 32590,
       "netR": -10.73,
       "peakEquity": 2.22,
       "maxDrawdown": 12.95,
@@ -7300,7 +7300,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796749723712,
+      "fetchedAt": 1796753254732,
       "items": [
         {
           "source": "CoinDesk",
@@ -7374,6 +7374,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
+          "link": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-08 17:01:59",
+          "summary": "    Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
           "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-08 16:18:59",
@@ -7434,13 +7441,6 @@
           "link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-08 12:11:06",
           "summary": "    Austria’s financial regulator said Monday it had ordered KuCoin’s Austrian entity to halt operations to ensure compliance with EU sanctions. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
-          "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-08 11:00:47",
-          "summary": "    Yuga Labs said a patch passed initial tests and was under external review ahead of ApeChain’s planned restart, a week after the $9.9 million exploit. "
         },
         {
           "source": "Decrypt",
@@ -7630,20 +7630,20 @@
       "fearGreed": {
         "value": 7,
         "classification": "Extreme Fear",
-        "t": 1796749723712
+        "t": 1796753254732
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1796749724362,
+      "fetchedAt": 1796753255430,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
         "ARB": 20,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 8.41,
+        "ZRO": 7.68,
         "ETHFI": 20,
         "ENA": -20,
         "EIGEN": 20,
@@ -7656,91 +7656,91 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 392.8,
+          "pct": 386.28,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 667.53,
+          "pct": 656.45,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 23.54,
+          "pct": 21.5,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 84.11,
+          "pct": 76.8,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 419.68,
+          "pct": 383.18,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 8.41,
+          "pct": 7.68,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 50.06,
+          "pct": 45.71,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 22.76,
+          "pct": 20.78,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 73.24,
+          "pct": 66.87,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 116.38,
+          "pct": 106.26,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 299.6,
+          "pct": 284.6,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "BTC",
           "side": "LONG",
-          "pct": 108.4,
+          "pct": 107.78,
           "lev": 40
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1262.73,
+          "pct": 1255.62,
           "lev": 10
         }
       ]
@@ -11736,7 +11736,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1474,
-        "updatedAt": 1796749726638
+        "updatedAt": 1796753256403
       }
     },
     "champion": {
@@ -11752,7 +11752,7 @@
       "deflatedT": -6.25,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796749726637,
+      "updatedAt": 1796753256402,
       "gen": 203
     },
     "factory": {
