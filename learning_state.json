@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1796724528751,
+  "updatedAt": 1796725429325,
   "brain": {
     "v": 1,
-    "gen": 198,
-    "cycles": 1193,
+    "gen": 199,
+    "cycles": 1194,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1796720024823,
+    "lastOptAt": 1796725426990,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -35,14 +35,14 @@
       "volConfirmMult": 1.174
     },
     "weights": {
-      "elder": 0.62,
-      "donchian": 0.63,
-      "bbrev": 0.73,
-      "wyckoff": 0.73,
+      "elder": 0.63,
+      "donchian": 0.64,
+      "bbrev": 0.72,
+      "wyckoff": 0.74,
       "rsidiv": 0.39,
       "macdm": 0.71,
       "smc": 0.42,
-      "statarb": 0.56,
+      "statarb": 0.57,
       "tsmom": 1.004,
       "emax": 0.63
     },
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.56,
+    "lastHurst": 0.6,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -5460,6 +5460,26 @@
     ],
     "journal": [
       {
+        "t": 1796725429295,
+        "type": "CYCLE",
+        "text": "[CYCLE #1194] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796725426991,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (61 trade OOS, -0.023R/trade, win 65.6%, t=-0.18) | Meta-model belum aktif (1473 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.267R)"
+      },
+      {
+        "t": 1796725426991,
+        "type": "GEN",
+        "text": "[GEN #199] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: MACD Momentum Trend (BELUM SIGNIFIKAN) (-90.18R, 467 trade, Win 56.3%, t=-4.49 vs hurdle 2.15)"
+      },
+      {
+        "t": 1796725426573,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796724528723,
         "type": "CYCLE",
         "text": "[CYCLE #1193] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6938,26 +6958,6 @@
         "t": 1796546324704,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796545424982,
-        "type": "CYCLE",
-        "text": "[CYCLE #1066] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796545421889,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796544527005,
-        "type": "CYCLE",
-        "text": "[CYCLE #1065] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796544522890,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7099,9 +7099,9 @@
       "losses": 11,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 32730,
+      "newsIngested": 32760,
       "lessons": 1,
-      "backtests": 31720,
+      "backtests": 31750,
       "netR": -10.73,
       "peakEquity": 2.22,
       "maxDrawdown": 12.95,
@@ -7114,7 +7114,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796724525495,
+      "fetchedAt": 1796725426573,
       "items": [
         {
           "source": "CoinDesk",
@@ -7188,6 +7188,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+          "link": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-08 10:03:06",
+          "summary": "    Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
           "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-08 08:31:57",
@@ -7250,11 +7257,11 @@
           "summary": "    The endorsement follows months of bank lobbying in Washington to restrict stablecoin rewards that could compete with traditional deposits. "
         },
         {
-          "source": "CoinTelegraph",
-          "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-          "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-07 21:21:48",
-          "summary": "    Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year. "
+          "source": "Decrypt",
+          "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+          "link": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+          "pubDate": "2026-12-08 10:12:57",
+          "summary": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear."
         },
         {
           "source": "Decrypt",
@@ -7318,13 +7325,6 @@
           "link": "https://decrypt.co/384712/fire-ready-aim-tom-lee-buys-ethereum-dip-quantum-crash",
           "pubDate": "2026-12-07 16:25:06",
           "summary": "Bitmine Chairman Tom Lee dismissed the quantum- and AI-driven crash as a &quot;fire, ready, aim&quot; reaction, citing Anthropic and OpenAI&#39;s assurance that their findings don&#39;t affect post-quantum standards."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
-          "link": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
-          "pubDate": "2026-12-07 14:37:02",
-          "summary": "Crypto prices fell off a cliff on Friday, largely due to the “cryptography is cracked” rumor mill. Now the NSA is stepping in..."
         }
       ],
       "perCoin": {
@@ -7443,7 +7443,7 @@
       "fearGreed": {
         "value": 7,
         "classification": "Extreme Fear",
-        "t": 1796724525495
+        "t": 1796725426573
       },
       "lastErrors": []
     },
@@ -11539,7 +11539,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1473,
-        "updatedAt": 1796724526547
+        "updatedAt": 1796725426991
       }
     },
     "champion": {
@@ -11555,8 +11555,8 @@
       "deflatedT": -6.64,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796724526546,
-      "gen": 198
+      "updatedAt": 1796725426991,
+      "gen": 199
     },
     "factory": {
       "updatedAt": 1796715088732,
