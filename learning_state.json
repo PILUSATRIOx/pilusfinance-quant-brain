@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796733529235,
+  "updatedAt": 1796734435232,
   "brain": {
     "v": 1,
     "gen": 200,
-    "cycles": 1203,
+    "cycles": 1204,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1796730826763,
     "autoExecBursa": false,
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.52,
+    "lastHurst": 0.5,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -5460,6 +5460,16 @@
     ],
     "journal": [
       {
+        "t": 1796734435176,
+        "type": "CYCLE",
+        "text": "[CYCLE #1204] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796734429831,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796733529198,
         "type": "CYCLE",
         "text": "[CYCLE #1203] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6948,16 +6958,6 @@
         "t": 1796554422629,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796553532692,
-        "type": "CYCLE",
-        "text": "[CYCLE #1075] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796553524535,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7099,9 +7099,9 @@
       "losses": 11,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 33030,
+      "newsIngested": 33060,
       "lessons": 1,
-      "backtests": 32020,
+      "backtests": 32050,
       "netR": -10.73,
       "peakEquity": 2.22,
       "maxDrawdown": 12.95,
@@ -7114,7 +7114,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796733524229,
+      "fetchedAt": 1796734429831,
       "items": [
         {
           "source": "CoinDesk",
@@ -7188,6 +7188,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
+          "link": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-08 12:33:11",
+          "summary": "    Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
           "link": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-08 12:11:06",
@@ -7248,13 +7255,6 @@
           "link": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-08 04:57:35",
           "summary": "    The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Tempo forms post-quantum alliance with Stripe, Coinbase, Uniswap",
-          "link": "https://cointelegraph.com/news/tempo-forms-post-quantum-alliance-with-stripe-coinbase-uniswap?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-08 03:22:43",
-          "summary": "    Founding members of the “Post-Quantum Readiness Group” will work toward common post-quantum security standards and aim to upgrade the infrastructure supporting Tempo by Q1 2027. "
         },
         {
           "source": "Decrypt",
@@ -7343,7 +7343,9 @@
         "ETH": {
           "sentiment": "NEUTRAL",
           "impact": 0,
-          "sources": [],
+          "sources": [
+            "CoinTelegraph"
+          ],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
@@ -7417,7 +7419,9 @@
         "EUR": {
           "sentiment": "NEUTRAL",
           "impact": 0,
-          "sources": [],
+          "sources": [
+            "CoinTelegraph"
+          ],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
@@ -7440,22 +7444,22 @@
       "fearGreed": {
         "value": 7,
         "classification": "Extreme Fear",
-        "t": 1796733524229
+        "t": 1796734429831
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1796732625908,
+      "fetchedAt": 1796734430494,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 18.86,
+        "ARB": 18.69,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 6.74,
+        "ZRO": 6.68,
         "ETHFI": 20,
-        "ENA": -18.23,
+        "ENA": -18.07,
         "EIGEN": 20,
         "MEGA": 20,
         "GRASS": 20,
@@ -7466,91 +7470,91 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 370.58,
+          "pct": 381.39,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 629.78,
+          "pct": 648.14,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 18.86,
+          "pct": 18.69,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 67.38,
+          "pct": 66.78,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 336.18,
+          "pct": 333.18,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 6.74,
+          "pct": 6.68,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 40.1,
+          "pct": 39.74,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 18.23,
+          "pct": 18.07,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 58.67,
+          "pct": 58.15,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 93.22,
+          "pct": 92.39,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 262.04,
+          "pct": 263.12,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "BTC",
           "side": "LONG",
-          "pct": 103.33,
+          "pct": 103.56,
           "lev": 40
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1203.77,
+          "pct": 1206.37,
           "lev": 10
         }
       ]
@@ -11531,7 +11535,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1473,
-        "updatedAt": 1796733526803
+        "updatedAt": 1796734432416
       }
     },
     "champion": {
@@ -11547,7 +11551,7 @@
       "deflatedT": -6.31,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796733526802,
+      "updatedAt": 1796734432412,
       "gen": 200
     },
     "factory": {
