@@ -1,6 +1,72 @@
 {
   "trades": [
     {
+      "id": "sig_XRPUSDT_1796742528195",
+      "sym": "XRPUSDT",
+      "side": "SHORT",
+      "entry": 0.7874,
+      "sl": 0.8046279904855824,
+      "slInit": 0.8046279904855824,
+      "risk": 0.01722799048558247,
+      "rsiAtEntry": 47,
+      "tp1": 0.773617607611534,
+      "tp2": 0.7598352152230681,
+      "tp3": 0.7443300237860438,
+      "momentumBurst": false,
+      "lev": 5,
+      "conf": 91,
+      "techScore": 81,
+      "extScore": 10,
+      "regime": "RANGING",
+      "hurst": 0.47,
+      "kalmanPrice": 0.7874,
+      "kalmanVelZ": -0.2146,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 47 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.84x ATR",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.47)",
+        "[OK] Screen6: sentimen BEARISH multi-sumber",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "wyckoff",
+          "side": "SHORT",
+          "note": "WYCKOFF UPTHRUST: sweep atas range lalu reject + volume",
+          "w": 0.65,
+          "barAge": 1
+        },
+        {
+          "strat": "statarb",
+          "side": "SHORT",
+          "note": "D.E. Shaw Z-Score (+1.85 sigma) mean-reversion deceleration (RSI 60)",
+          "w": 0.41,
+          "barAge": 2
+        }
+      ],
+      "atr": 0.0093732265971613,
+      "volPct": 1.1904021586438023,
+      "metaP": 0.447,
+      "metaEV": -0.421,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "LOSS",
+      "createdAt": 1796742528196,
+      "tp1Hit": false,
+      "beActive": false,
+      "lockedR": 0,
+      "mfe": 0.3250524200536558,
+      "mae": -1.0448113501724776,
+      "lastBarT": 1796753700000,
+      "closedAt": 1796754222248,
+      "netR": -1.14,
+      "closeReason": "SL 0.8046 tersentuh",
+      "lossCause": "WICK_HUNT"
+    },
+    {
       "id": "sig_XRPUSDT_1796573371289",
       "sym": "XRPUSDT",
       "side": "SHORT",
@@ -1826,5 +1892,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1796753594023
+  "updatedAt": 1796755129231
 }
