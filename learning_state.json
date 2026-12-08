@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796738928636,
+  "updatedAt": 1796739828548,
   "brain": {
     "v": 1,
     "gen": 201,
-    "cycles": 1209,
+    "cycles": 1210,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1796736224338,
     "autoExecBursa": false,
@@ -2600,19 +2600,19 @@
       },
       "statarb": {
         "SUIUSDT": {
-          "trades": 96,
-          "wins": 53,
+          "trades": 95,
+          "wins": 52,
           "losses": 43,
-          "winRate": 55.208333333333336,
-          "pf": 0.6710251807314378,
-          "exp": -0.16598078276876166,
-          "netR": -15.93415514580112,
+          "winRate": 54.736842105263165,
+          "pf": 0.6572357227467649,
+          "exp": -0.17475850981174634,
+          "netR": -16.602058432115903,
           "maxDD": 16.602058432115903,
-          "sumR2": 86.51849793353199,
-          "grossW": 32.5016345028683,
+          "sumR2": 86.07240313366191,
+          "grossW": 31.833731216553517,
           "grossL": 48.43578964866941,
-          "sd": 0.9396176959956305,
-          "tStat": -1.7307814726090267,
+          "sd": 0.940637245193542,
+          "tStat": -1.8108311826307697,
           "atrMult": 1.838,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -5460,6 +5460,16 @@
     ],
     "journal": [
       {
+        "t": 1796739828530,
+        "type": "CYCLE",
+        "text": "[CYCLE #1210] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796739824108,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796738928619,
         "type": "CYCLE",
         "text": "[CYCLE #1209] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6948,16 +6958,6 @@
         "t": 1796559823340,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796558926895,
-        "type": "CYCLE",
-        "text": "[CYCLE #1081] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796558922497,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7099,9 +7099,9 @@
       "losses": 11,
       "be": 0,
       "tp1Hits": 15,
-      "newsIngested": 33210,
+      "newsIngested": 33240,
       "lessons": 1,
-      "backtests": 32200,
+      "backtests": 32230,
       "netR": -10.73,
       "peakEquity": 2.22,
       "maxDrawdown": 12.95,
@@ -7114,7 +7114,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796738923796,
+      "fetchedAt": 1796739824108,
       "items": [
         {
           "source": "CoinDesk",
@@ -7258,6 +7258,13 @@
         },
         {
           "source": "Decrypt",
+          "title": "MetaMask Wants to Be Where Your Paycheck Lands—Starting in Brazil and the US",
+          "link": "https://decrypt.co/384792/metamask-paycheck-stablecoins-brazil-us",
+          "pubDate": "2026-12-08 14:01:02",
+          "summary": "The self-custodial wallet is tapping MoonPay&#39;s rails to let people in Brazil and the U.S. receive salaries and client payments straight into a yield-bearing stablecoin balance."
+        },
+        {
+          "source": "Decrypt",
           "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
           "link": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
           "pubDate": "2026-12-08 13:18:00",
@@ -7318,13 +7325,6 @@
           "link": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
           "pubDate": "2026-12-07 19:02:09",
           "summary": "The chipmaker has lost nearly half its value since October, with a shareholder challenging Huang’s reinstatement as CEO and newly disclosed accounting weaknesses adding to the company’s mounting legal troubles."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their $1.4 Billion in Bitcoin?",
-          "link": "https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin",
-          "pubDate": "2026-12-07 18:16:03",
-          "summary": "Elon Musk&#39;s dream of combining Tesla and SpaceX has fallen apart, leaving more than 30,000 Bitcoin split between two companies as the crypto market struggles to recover from its crash."
         }
       ],
       "perCoin": {
@@ -7444,22 +7444,22 @@
       "fearGreed": {
         "value": 7,
         "classification": "Extreme Fear",
-        "t": 1796738923796
+        "t": 1796739824107
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1796737124251,
+      "fetchedAt": 1796739824780,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 19.86,
+        "ARB": 19.6,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 7.1,
+        "ZRO": 7,
         "ETHFI": 20,
-        "ENA": -19.2,
+        "ENA": -18.94,
         "EIGEN": 20,
         "MEGA": 20,
         "GRASS": 20,
@@ -7470,91 +7470,91 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 384.39,
+          "pct": 379.56,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 653.25,
+          "pct": 645.04,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 19.86,
+          "pct": 19.6,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 70.97,
+          "pct": 70.01,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 354.08,
+          "pct": 349.33,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 7.1,
+          "pct": 7,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 42.23,
+          "pct": 41.67,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 19.2,
+          "pct": 18.94,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 61.8,
+          "pct": 60.97,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 98.19,
+          "pct": 96.87,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 279.1,
+          "pct": 281.01,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "BTC",
           "side": "LONG",
-          "pct": 106.04,
+          "pct": 102.99,
           "lev": 40
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1235.35,
+          "pct": 1199.74,
           "lev": 10
         }
       ]
@@ -11535,7 +11535,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1473,
-        "updatedAt": 1796738925772
+        "updatedAt": 1796739825832
       }
     },
     "champion": {
@@ -11551,7 +11551,7 @@
       "deflatedT": -6.28,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796738925771,
+      "updatedAt": 1796739825831,
       "gen": 201
     },
     "factory": {
