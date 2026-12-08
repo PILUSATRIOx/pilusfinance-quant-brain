@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796747036416,
+  "updatedAt": 1796747941309,
   "brain": {
     "v": 1,
     "gen": 203,
-    "cycles": 1218,
+    "cycles": 1219,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 0,
+    "optCursor": 3,
     "scanCursor": 0,
     "lastOptAt": 1796747033820,
     "autoExecBursa": false,
@@ -382,19 +382,19 @@
           "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "trades": 93,
+          "trades": 92,
           "wins": 45,
-          "losses": 48,
-          "winRate": 48.38709677419355,
-          "pf": 0.5538876906580866,
-          "exp": -0.2677924844560187,
-          "netR": -24.904701054409742,
-          "maxDD": 25.48187588932752,
-          "sumR2": 102.80655230782719,
+          "losses": 47,
+          "winRate": 48.91304347826087,
+          "pf": 0.5558209998087811,
+          "exp": -0.2685926250892806,
+          "netR": -24.710521508213816,
+          "maxDD": 25.287696343131593,
+          "sumR2": 102.78511284009207,
           "grossW": 30.92137801332128,
-          "grossL": 55.82607906773101,
-          "sd": 1.022237850618587,
-          "tStat": -2.526317329132092,
+          "grossL": 55.63189952153508,
+          "sd": 1.0278968659562062,
+          "tStat": -2.5063311719200585,
           "atrMult": 1.838,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -405,15 +405,15 @@
           "wins": 53,
           "losses": 45,
           "winRate": 54.08163265306123,
-          "pf": 0.5284185478232392,
-          "exp": -0.2545058412228447,
-          "netR": -24.94157243983878,
-          "maxDD": 25.2391067874183,
-          "sumR2": 89.05356737221103,
+          "pf": 0.528392163780293,
+          "exp": -0.2545327891904033,
+          "netR": -24.944213340659523,
+          "maxDD": 25.241747688239045,
+          "sumR2": 89.05980738248499,
           "grossW": 27.9476417663426,
-          "grossL": 52.889214206181386,
-          "sd": 0.9233834662490759,
-          "tStat": -2.728529780545186,
+          "grossL": 52.89185510700214,
+          "sd": 0.9234107952424944,
+          "tStat": -2.7287379254975446,
           "atrMult": 1.838,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -3498,18 +3498,18 @@
         },
         "SOLUSDT": {
           "trades": 26,
-          "wins": 12,
-          "losses": 14,
-          "winRate": 46.15384615384615,
-          "pf": 0.36242801366284894,
-          "exp": -0.4066462460428456,
-          "netR": -10.572802397113986,
-          "maxDD": 12.085462071194115,
-          "sumR2": 26.224566297956933,
-          "grossW": 6.010113138204154,
-          "grossL": 16.582915535318143,
-          "sd": 0.9364865379281804,
-          "tStat": -2.214123812488525,
+          "wins": 13,
+          "losses": 13,
+          "winRate": 50,
+          "pf": 0.4262744053855095,
+          "exp": -0.33988428764279477,
+          "netR": -8.836991478712664,
+          "maxDD": 10.905365517048663,
+          "sumR2": 25.140756875491277,
+          "grossW": 6.565827502460027,
+          "grossL": 15.40281898117269,
+          "sd": 0.941003768788278,
+          "tStat": -1.841731853301566,
           "atrMult": 1.838,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -3692,14 +3692,14 @@
         "lockedR": 0,
         "mfe": 0.3250524200536558,
         "mae": -0.1683307175277887,
-        "lastBarT": 1796746800000
+        "lastBarT": 1796747700000
       },
       {
         "id": "sig_SPY_1796741627606",
         "sym": "SPY",
         "side": "SHORT",
         "entry": 725.3800048828125,
-        "sl": 731.2979648433143,
+        "sl": 725.3800048828125,
         "slInit": 731.2979648433143,
         "risk": 5.917959960501748,
         "rsiAtEntry": 45,
@@ -3748,14 +3748,14 @@
         "riskMult": 0,
         "policy": "SCORE",
         "systemVerified": false,
-        "status": "OPEN",
+        "status": "TP1_SECURED",
         "createdAt": 1796741627606,
-        "tp1Hit": false,
-        "beActive": false,
-        "lockedR": 0,
-        "mfe": 0,
+        "tp1Hit": true,
+        "beActive": true,
+        "lockedR": 0.4000000000000038,
+        "mfe": 1.017245735258337,
         "mae": 0,
-        "lastBarT": 1796741627606
+        "lastBarT": 1796747400000
       },
       {
         "id": "sig_QQQ_1796740729070",
@@ -3814,9 +3814,9 @@
         "tp1Hit": false,
         "beActive": false,
         "lockedR": 0,
-        "mfe": 0,
+        "mfe": 0.5550810824328417,
         "mae": 0,
-        "lastBarT": 1796740729070
+        "lastBarT": 1796747400000
       },
       {
         "id": "sig_XRPUSDT_1796573371289",
@@ -5646,6 +5646,16 @@
     ],
     "journal": [
       {
+        "t": 1796747941282,
+        "type": "CYCLE",
+        "text": "[CYCLE #1219] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796747924306,
+        "type": "TP1",
+        "text": "[TP1 LOCKED] TP1 SPY tercapai -> 50% ditutup, SL digeser ke breakeven"
+      },
+      {
         "t": 1796747036400,
         "type": "CYCLE",
         "text": "[CYCLE #1218] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7134,16 +7144,6 @@
         "t": 1796568824053,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796567954562,
-        "type": "CYCLE",
-        "text": "[CYCLE #1091] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796567951323,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7284,10 +7284,10 @@
       "wins": 15,
       "losses": 11,
       "be": 0,
-      "tp1Hits": 15,
-      "newsIngested": 33480,
+      "tp1Hits": 16,
+      "newsIngested": 33510,
       "lessons": 1,
-      "backtests": 32470,
+      "backtests": 32500,
       "netR": -10.73,
       "peakEquity": 2.22,
       "maxDrawdown": 12.95,
@@ -7300,7 +7300,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796747032743,
+      "fetchedAt": 1796747935891,
       "items": [
         {
           "source": "CoinDesk",
@@ -7374,6 +7374,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+          "link": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-08 16:18:59",
+          "summary": "    The US SEC’s proposed rules could make it easier for traditional financial firms to offer crypto services. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
           "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-08 15:43:28",
@@ -7436,11 +7443,11 @@
           "summary": "    Yuga Labs said a patch passed initial tests and was under external review ahead of ApeChain’s planned restart, a week after the $9.9 million exploit. "
         },
         {
-          "source": "CoinTelegraph",
-          "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
-          "link": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-08 10:31:57",
-          "summary": "    DBS and POSB customers can trade gold tokens through the digibank app, with each token backed by one gram of bullion in a DBS vault in Singapore. "
+          "source": "Decrypt",
+          "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
+          "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
+          "pubDate": "2026-12-08 16:17:19",
+          "summary": "Bitcoin holders are sitting on record paper losses as the cryptocurrency trades below its 200-week exponential moving average for the second time this year, following a failed summer recovery attempt."
         },
         {
           "source": "Decrypt",
@@ -7504,13 +7511,6 @@
           "link": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
           "pubDate": "2026-12-07 19:33:43",
           "summary": "Hackers threatened to leak the food giant&#39;s internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month&#39;s Holcim hack."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
-          "link": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
-          "pubDate": "2026-12-07 19:02:09",
-          "summary": "The chipmaker has lost nearly half its value since October, with a shareholder challenging Huang’s reinstatement as CEO and newly disclosed accounting weaknesses adding to the company’s mounting legal troubles."
         }
       ],
       "perCoin": {
@@ -11731,23 +11731,23 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1474,
-        "updatedAt": 1796747033820
+        "updatedAt": 1796747938329
       }
     },
     "champion": {
       "id": "emax",
       "name": "EMA Cross Naive (CONTROL)",
       "book": "Baseline Penelitian",
-      "netR": -68.66,
+      "netR": -66.92,
       "trades": 314,
-      "winRate": 57,
-      "pf": 0.57,
-      "expPerTrade": -0.219,
-      "tStat": -4.2,
-      "deflatedT": -6.35,
+      "winRate": 57.3,
+      "pf": 0.58,
+      "expPerTrade": -0.213,
+      "tStat": -4.1,
+      "deflatedT": -6.25,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796747033820,
+      "updatedAt": 1796747938328,
       "gen": 203
     },
     "factory": {
