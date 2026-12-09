@@ -1,6 +1,75 @@
 {
   "trades": [
     {
+      "id": "sig_SOLUSDT_1796756927792",
+      "sym": "SOLUSDT",
+      "side": "LONG",
+      "entry": 60.66,
+      "sl": 59.072845730277244,
+      "slInit": 59.072845730277244,
+      "risk": 1.5871542697227545,
+      "rsiAtEntry": 58,
+      "tp1": 61.9297234157782,
+      "tp2": 63.1994468315564,
+      "tp3": 65.7388936631128,
+      "momentumBurst": true,
+      "lev": 5,
+      "conf": 99,
+      "techScore": 94,
+      "extScore": 5,
+      "regime": "RANGING",
+      "hurst": 0.54,
+      "kalmanPrice": 60.66,
+      "kalmanVelZ": 0.318,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah LONG",
+        "[OK] Screen2: RSI 58 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.94x ATR",
+        "[OK] OI naik +2.1% 24h -> akumulasi modal nyata",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.54)",
+        "[INFO] Screen6: berita netral",
+        "[OK] Screen9 (VPIN+OBI): Order-Flow Imbalance +7.4% · VPIN 0.589",
+        "[OK] Screen8 (Momentum Burst): Vol 1.78x · Body 56% -> TP3 diperluas ke 3.2R",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "wyckoff",
+          "side": "LONG",
+          "note": "WYCKOFF SPRING: sweep bawah range lalu reclaim + volume",
+          "w": 0.5,
+          "barAge": 2
+        },
+        {
+          "strat": "statarb",
+          "side": "LONG",
+          "note": "D.E. Shaw Z-Score (-1.33 sigma) mean-reversion deceleration (RSI 38)",
+          "w": 0.39,
+          "barAge": 2
+        }
+      ],
+      "atr": 0.8181207575890488,
+      "volPct": 1.348698907993816,
+      "metaP": 0.538,
+      "metaEV": -0.266,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "LOSS",
+      "createdAt": 1796756927792,
+      "tp1Hit": false,
+      "beActive": false,
+      "lockedR": 0,
+      "mfe": 0,
+      "mae": -1.0584982393006217,
+      "lastBarT": 1796785200000,
+      "closedAt": 1796805357657,
+      "netR": -1.11,
+      "closeReason": "SL 59.0728 tersentuh",
+      "lossCause": "LATE_LONG"
+    },
+    {
       "id": "sig_XRPUSDT_1796742528195",
       "sym": "XRPUSDT",
       "side": "SHORT",
@@ -1892,5 +1961,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1796803752689
+  "updatedAt": 1796819926922
 }
