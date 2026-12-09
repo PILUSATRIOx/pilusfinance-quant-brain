@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796824428354,
+  "updatedAt": 1796825329722,
   "brain": {
     "v": 1,
     "gen": 209,
-    "cycles": 1257,
+    "cycles": 1258,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1796821725902,
     "autoExecBursa": false,
@@ -5782,6 +5782,16 @@
     ],
     "journal": [
       {
+        "t": 1796825329627,
+        "type": "CYCLE",
+        "text": "[CYCLE #1258] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796825328377,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796824428153,
         "type": "CYCLE",
         "text": "[CYCLE #1257] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7270,16 +7280,6 @@
         "t": 1796603922885,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796603047567,
-        "type": "CYCLE",
-        "text": "[CYCLE #1130] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796603043889,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7431,9 +7431,9 @@
       "losses": 13,
       "be": 0,
       "tp1Hits": 16,
-      "newsIngested": 34470,
+      "newsIngested": 34500,
       "lessons": 2,
-      "backtests": 33430,
+      "backtests": 33460,
       "netR": -12.98,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -7446,7 +7446,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796824424532,
+      "fetchedAt": 1796825328378,
       "items": [
         {
           "source": "CoinDesk",
@@ -7590,6 +7590,13 @@
         },
         {
           "source": "Decrypt",
+          "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
+          "link": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
+          "pubDate": "2026-12-09 13:40:05",
+          "summary": "U.S. spot Bitcoin ETFs took in around $632 million on Monday and Tuesday, but analysts warn it may be too early to call a turn."
+        },
+        {
+          "source": "Decrypt",
           "title": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
           "link": "https://decrypt.co/384867/62m-crypto-fraudster-who-disguised-himself-with-wigs-on-investor-calls-pleads-guilty",
           "pubDate": "2026-12-09 13:23:41",
@@ -7650,13 +7657,6 @@
           "link": "https://decrypt.co/384839/microsoft-wants-governments-legal-limits-ai-development",
           "pubDate": "2026-12-08 18:36:03",
           "summary": "Microsoft wants mandatory government testing of the most powerful AI models, restrictions on dangerous capabilities, and banking-style identity checks for cloud customers as concerns over AI and encryption continue mount"
-        },
-        {
-          "source": "Decrypt",
-          "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-          "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
-          "pubDate": "2026-12-08 17:54:43",
-          "summary": "Cryptography fears sent Bitcoin to its lowest level since January 2024, while traders cashed swings in silver and scandal-hit Nvidia"
         }
       ],
       "perCoin": {
@@ -7677,8 +7677,7 @@
           "impact": -0.67,
           "sources": [
             "CoinDesk",
-            "CoinTelegraph",
-            "Decrypt"
+            "CoinTelegraph"
           ],
           "multiSourced": true,
           "critical": true,
@@ -7782,7 +7781,7 @@
       "fearGreed": {
         "value": 5,
         "classification": "Extreme Fear",
-        "t": 1796824424532
+        "t": 1796825328377
       },
       "lastErrors": []
     },
@@ -8473,7 +8472,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1475,
-        "updatedAt": 1796824425263
+        "updatedAt": 1796825328619
       }
     },
     "champion": {
@@ -8489,7 +8488,7 @@
       "deflatedT": -2.59,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796824425263,
+      "updatedAt": 1796825328617,
       "gen": 209
     },
     "factory": {
@@ -8775,7 +8774,7 @@
         }
       ],
       "lastError": {
-        "at": 1796824428347,
+        "at": 1796825329711,
         "message": "HTTP 403 (akses Binance diblokir dari host ini)"
       }
     }
