@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1796764126837,
+  "updatedAt": 1796798035081,
   "brain": {
     "v": 1,
-    "gen": 205,
-    "cycles": 1235,
+    "gen": 206,
+    "cycles": 1240,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 12,
     "scanCursor": 0,
-    "lastOptAt": 1796759624155,
+    "lastOptAt": 1796765024725,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -35,16 +35,16 @@
       "volConfirmMult": 1.174
     },
     "weights": {
-      "elder": 0.64,
-      "donchian": 0.7,
+      "elder": 0.63,
+      "donchian": 0.72,
       "bbrev": 0.71,
-      "wyckoff": 0.73,
-      "rsidiv": 0.44,
-      "macdm": 0.74,
+      "wyckoff": 0.74,
+      "rsidiv": 0.46,
+      "macdm": 0.75,
       "smc": 0.4,
-      "statarb": 0.59,
+      "statarb": 0.6,
       "tsmom": 1.004,
-      "emax": 0.69
+      "emax": 0.71
     },
     "bayesian": {
       "elder": {
@@ -188,65 +188,35 @@
         }
       }
     },
-    "lastHurst": 0.55,
+    "lastHurst": 0.56,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
-          "trades": 76,
-          "wins": 38,
-          "losses": 38,
-          "winRate": 50,
-          "pf": 0.6419152319377146,
-          "exp": -0.20127264840655937,
-          "netR": -15.296721278898513,
-          "maxDD": 18.58419712885715,
-          "sumR2": 77.48179350605115,
-          "grossW": 27.42143554657638,
-          "grossL": 42.71815682547489,
-          "sd": 0.9960119269855509,
-          "tStat": -1.7616799773838703,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "EURUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "GBPUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "NVDA": {
           "trades": 21,
@@ -325,41 +295,41 @@
           "dataStatus": "LIVE"
         },
         "SPY": {
-          "trades": 24,
+          "trades": 26,
           "wins": 8,
-          "losses": 15,
-          "winRate": 33.33333333333333,
-          "pf": 0.16331880751079725,
-          "exp": -0.7134069660763726,
-          "netR": -17.12176718583294,
-          "maxDD": 18.279482344538668,
-          "sumR2": 34.98893137832283,
+          "losses": 17,
+          "winRate": 30.76923076923077,
+          "pf": 0.13427269973346187,
+          "exp": -0.8288170124516233,
+          "netR": -21.549242323742206,
+          "maxDD": 22.706957482447933,
+          "sumR2": 41.75063880809797,
           "grossW": 3.342659257403582,
-          "grossL": 20.46708097095672,
-          "sd": 0.9950779605991064,
-          "tStat": -3.5122535419878744,
+          "grossL": 24.894556108865988,
+          "sd": 0.9775532755760757,
+          "tStat": -4.323195702247546,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "QQQ": {
-          "trades": 23,
+          "trades": 22,
           "wins": 14,
-          "losses": 9,
-          "winRate": 60.86956521739131,
-          "pf": 1.298471206990983,
-          "exp": 0.13158282364797347,
-          "netR": 3.0264049439033895,
-          "maxDD": 3.2671938614215263,
-          "sumR2": 28.47257190011042,
+          "losses": 8,
+          "winRate": 63.63636363636363,
+          "pf": 1.503456021018807,
+          "exp": 0.2004033833476457,
+          "netR": 4.408874433648205,
+          "maxDD": 3.267193861421526,
+          "sumR2": 26.56135001003513,
           "grossW": 13.166093037820007,
-          "grossL": 10.139688093916615,
-          "sd": 1.129648959795786,
-          "tStat": 0.558624029266161,
+          "grossL": 8.7572186041718,
+          "sd": 1.1057812721109408,
+          "tStat": 0.85005526073101,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
@@ -383,18 +353,18 @@
         },
         "ETHUSDT": {
           "trades": 85,
-          "wins": 39,
-          "losses": 46,
-          "winRate": 45.88235294117647,
-          "pf": 0.47226311141855926,
-          "exp": -0.3413685025023946,
-          "netR": -29.016322712703538,
-          "maxDD": 29.620986293414294,
-          "sumR2": 93.99314903098835,
-          "grossW": 25.966232686634843,
-          "grossL": 54.982555399338366,
-          "sd": 1.0005230203583435,
-          "tStat": -3.1456168634811754,
+          "wins": 38,
+          "losses": 47,
+          "winRate": 44.70588235294118,
+          "pf": 0.45021813711195574,
+          "exp": -0.3568826961789017,
+          "netR": -30.335029175206646,
+          "maxDD": 30.939692755917402,
+          "sumR2": 92.81769553343753,
+          "grossW": 24.84145303148988,
+          "grossL": 55.17648220669652,
+          "sd": 0.9879732050825072,
+          "tStat": -3.3303493116345773,
           "atrMult": 1.94,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -405,15 +375,15 @@
           "wins": 47,
           "losses": 44,
           "winRate": 51.64835164835166,
-          "pf": 0.5950662048872277,
-          "exp": -0.22784997142252783,
-          "netR": -20.734347399450034,
-          "maxDD": 21.98396070465272,
-          "sumR2": 91.46215604381833,
-          "grossW": 30.46994241211189,
+          "pf": 0.5976744036338737,
+          "exp": -0.22638237840594086,
+          "netR": -20.60079643494062,
+          "maxDD": 21.983960704652723,
+          "sumR2": 91.59339981216267,
+          "grossW": 30.6034933766213,
           "grossL": 51.204289811561914,
-          "sd": 0.981709594881347,
-          "tStat": -2.214045996035624,
+          "sd": 0.9827950081169532,
+          "tStat": -2.1973557403919295,
           "atrMult": 1.94,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -424,15 +394,15 @@
           "wins": 37,
           "losses": 34,
           "winRate": 52.112676056338024,
-          "pf": 0.711434493359661,
-          "exp": -0.1616015327716261,
-          "netR": -11.473708826785453,
+          "pf": 0.7111787457884317,
+          "exp": -0.161802920873165,
+          "netR": -11.488007381994715,
           "maxDD": 15.48816135084019,
-          "sumR2": 79.54759477649125,
+          "sumR2": 79.58176848035016,
           "grossW": 28.287484256787096,
-          "grossL": 39.76119308357255,
-          "sd": 1.0535208035338823,
-          "tStat": -1.2925029236641894,
+          "grossL": 39.77549163878181,
+          "sd": 1.0537211296226812,
+          "tStat": -1.293867615146801,
           "atrMult": 1.94,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -443,154 +413,94 @@
           "wins": 41,
           "losses": 31,
           "winRate": 56.94444444444444,
-          "pf": 0.7884443673435025,
-          "exp": -0.10514714660403217,
-          "netR": -7.570594555490316,
-          "maxDD": 9.110875154034435,
-          "sumR2": 70.86299942242584,
+          "pf": 0.7881444300216212,
+          "exp": -0.10533629279395802,
+          "netR": -7.584213081164978,
+          "maxDD": 9.124493679709099,
+          "sumR2": 70.89466910243168,
           "grossW": 28.214765826677734,
-          "grossL": 35.78536038216806,
-          "sd": 0.9934076578846893,
-          "tStat": -0.8981238644096396,
+          "grossL": 35.79897890784272,
+          "sd": 0.9936118224437714,
+          "tStat": -0.8995545977679761,
           "atrMult": 1.94,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "BNBUSDT": {
-          "trades": 89,
-          "wins": 54,
+          "trades": 90,
+          "wins": 55,
           "losses": 34,
-          "winRate": 60.67415730337079,
-          "pf": 0.6932026859130966,
-          "exp": -0.14154686889192616,
-          "netR": -12.597671331381429,
+          "winRate": 61.111111111111114,
+          "pf": 0.7224050737208477,
+          "exp": -0.12674000897904758,
+          "netR": -11.406600808114282,
           "maxDD": 16.541688888824464,
-          "sumR2": 78.17595484809553,
-          "grossW": 28.452075407632215,
-          "grossL": 41.04438137044251,
-          "sd": 0.9317188046086999,
-          "tStat": -1.433211913103908,
+          "sumR2": 79.73380626714169,
+          "grossW": 29.670248079135973,
+          "grossL": 41.07148351867912,
+          "sd": 0.9378922914268927,
+          "tStat": -1.2819822789061364,
           "atrMult": 1.94,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "trades": 69,
-          "wins": 37,
-          "losses": 32,
-          "winRate": 53.62318840579711,
-          "pf": 0.6860512715213088,
-          "exp": -0.1641774371058691,
-          "netR": -11.328243160304968,
-          "maxDD": 13.366741181733937,
-          "sumR2": 64.52769601787027,
-          "grossW": 24.754856189064935,
-          "grossL": 36.0830993493699,
-          "sd": 0.9599927549427844,
-          "tStat": -1.4205942803158176,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "AVAXUSDT": {
-          "trades": 86,
-          "wins": 39,
-          "losses": 47,
-          "winRate": 45.348837209302324,
-          "pf": 0.5015505362246453,
-          "exp": -0.30936682587123676,
-          "netR": -26.60554702492636,
-          "maxDD": 28.508986510658005,
-          "sumR2": 89.64470969096888,
-          "grossW": 26.771071786960203,
-          "grossL": 53.37661881188657,
-          "sd": 0.9786775955176604,
-          "tStat": -2.9314556003244374,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "LINKUSDT": {
-          "trades": 78,
-          "wins": 39,
-          "losses": 39,
-          "winRate": 50,
-          "pf": 0.5906727228564848,
-          "exp": -0.23450539286666908,
-          "netR": -18.291420643600187,
-          "maxDD": 23.309629527545106,
-          "sumR2": 79.93193953495866,
-          "grossW": 26.39512155619311,
-          "grossL": 44.68654219979329,
-          "sd": 0.9911458851225418,
-          "tStat": -2.089597084294632,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         }
       },
       "donchian": {
         "SUIUSDT": {
-          "trades": 70,
-          "wins": 41,
-          "losses": 29,
-          "winRate": 58.57142857142858,
-          "pf": 0.6202412161567873,
-          "exp": -0.17625692429237796,
-          "netR": -12.337984700466457,
-          "maxDD": 16.75917095637107,
-          "sumR2": 53.51395570301007,
-          "grossW": 20.15101943948866,
-          "grossL": 32.48900413995512,
-          "sd": 0.86258207311872,
-          "tStat": -1.7096010634918342,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "EURUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "GBPUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "NVDA": {
           "trades": 13,
@@ -684,7 +594,7 @@
           "tStat": -1.5770567711659533,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "QQQ": {
@@ -703,7 +613,7 @@
           "tStat": -0.39247354261624967,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
@@ -821,120 +731,60 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "trades": 61,
-          "wins": 34,
-          "losses": 27,
-          "winRate": 55.73770491803278,
-          "pf": 0.6421177757525928,
-          "exp": -0.180063713170163,
-          "netR": -10.983886503379944,
-          "maxDD": 19.114303728503003,
-          "sumR2": 53.90368874623004,
-          "grossW": 19.707457629394536,
-          "grossL": 30.69134413277448,
-          "sd": 0.9302857030449643,
-          "tStat": -1.5117318828255069,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "AVAXUSDT": {
-          "trades": 66,
-          "wins": 37,
-          "losses": 29,
-          "winRate": 56.060606060606055,
-          "pf": 0.6215340080030288,
-          "exp": -0.18915645041626508,
-          "netR": -12.484325727473495,
-          "maxDD": 16.94092001327209,
-          "sumR2": 56.849696893635794,
-          "grossW": 20.502325626853228,
-          "grossL": 32.986651354326725,
-          "sd": 0.9155763729282266,
-          "tStat": -1.678411886876881,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "LINKUSDT": {
-          "trades": 62,
-          "wins": 37,
-          "losses": 25,
-          "winRate": 59.67741935483871,
-          "pf": 0.7096745253618404,
-          "exp": -0.13380743167360462,
-          "netR": -8.296060763763487,
-          "maxDD": 8.976382983500065,
-          "sumR2": 50.92312076616345,
-          "grossW": 20.27897480313981,
-          "grossL": 28.575035566903306,
-          "sd": 0.9036632749342279,
-          "tStat": -1.1659218647299185,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         }
       },
       "bbrev": {
         "SUIUSDT": {
-          "trades": 41,
-          "wins": 27,
-          "losses": 14,
-          "winRate": 65.85365853658537,
-          "pf": 1.0750381516007663,
-          "exp": 0.028354338397076,
-          "netR": 1.162527874280116,
-          "maxDD": 3.6999832734000853,
-          "sumR2": 33.31907116551729,
-          "grossW": 16.65501868702338,
-          "grossL": 15.492490812743268,
-          "sd": 0.9122240467228148,
-          "tStat": 0.19902605295150402,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "EURUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "GBPUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "NVDA": {
           "trades": 17,
@@ -1028,7 +878,7 @@
           "tStat": -1.5074580273680809,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "QQQ": {
@@ -1047,7 +897,7 @@
           "tStat": -0.403010710836705,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
@@ -1165,120 +1015,60 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "trades": 45,
-          "wins": 24,
-          "losses": 21,
-          "winRate": 53.333333333333336,
-          "pf": 0.6563945209317712,
-          "exp": -0.18083534302635362,
-          "netR": -8.137590436185913,
-          "maxDD": 8.137590436185913,
-          "sumR2": 42.26590827570467,
-          "grossW": 15.545356815566299,
-          "grossL": 23.68294725175221,
-          "sd": 0.9628832686469346,
-          "tStat": -1.2598415599524393,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "AVAXUSDT": {
-          "trades": 42,
-          "wins": 24,
-          "losses": 18,
-          "winRate": 57.14285714285714,
-          "pf": 0.9185929923972729,
-          "exp": -0.0389332674032277,
-          "netR": -1.6351972309355636,
-          "maxDD": 5.40672325129668,
-          "sumR2": 42.38153285792026,
-          "grossW": 18.451491606903282,
-          "grossL": 20.086688837838842,
-          "sd": 1.0159444637076984,
-          "tStat": -0.2483564993909833,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "LINKUSDT": {
-          "trades": 47,
-          "wins": 28,
-          "losses": 19,
-          "winRate": 59.57446808510638,
-          "pf": 0.7879967489049688,
-          "exp": -0.09679111065662875,
-          "netR": -4.5491822008615515,
-          "maxDD": 4.631060765833905,
-          "sumR2": 41.39567199032197,
-          "grossW": 16.90889533976244,
-          "grossL": 21.458077540624,
-          "sd": 0.943574973318072,
-          "tStat": -0.7032471629865497,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         }
       },
       "wyckoff": {
         "SUIUSDT": {
-          "trades": 37,
-          "wins": 26,
-          "losses": 11,
-          "winRate": 70.27027027027027,
-          "pf": 1.2136445470159776,
-          "exp": 0.07202103806131913,
-          "netR": 2.6647784082688077,
-          "maxDD": 2.5617328249654907,
-          "sumR2": 28.15857845564281,
-          "grossW": 15.137731476757482,
-          "grossL": 12.472953068488673,
-          "sd": 0.8813918656256122,
-          "tStat": 0.497039839823822,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "EURUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "GBPUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "NVDA": {
           "trades": 9,
@@ -1372,7 +1162,7 @@
           "tStat": 2.5202006367756202,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "QQQ": {
@@ -1391,7 +1181,7 @@
           "tStat": -0.362221296191696,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
@@ -1509,120 +1299,60 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "trades": 45,
-          "wins": 31,
-          "losses": 14,
-          "winRate": 68.88888888888889,
-          "pf": 1.371550075877034,
-          "exp": 0.13190773040472573,
-          "netR": 5.935847868212658,
-          "maxDD": 5.498665035519386,
-          "sumR2": 40.87276333983427,
-          "grossW": 21.91175058926918,
-          "grossL": 15.975902721056515,
-          "sd": 0.954532002410208,
-          "tStat": 0.9270133988108861,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "AVAXUSDT": {
-          "trades": 44,
-          "wins": 21,
-          "losses": 23,
-          "winRate": 47.72727272727273,
-          "pf": 0.5963406356703403,
-          "exp": -0.24090947883147545,
-          "netR": -10.60001706858492,
-          "maxDD": 11.601891245585701,
-          "sumR2": 47.54385076985516,
-          "grossW": 15.659790098747681,
-          "grossL": 26.2598071673326,
-          "sd": 1.0228801810103008,
-          "tStat": -1.5622677309768398,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "LINKUSDT": {
-          "trades": 43,
-          "wins": 27,
-          "losses": 16,
-          "winRate": 62.7906976744186,
-          "pf": 1.0313090756845158,
-          "exp": 0.013535809593173659,
-          "netR": 0.5820398125064673,
-          "maxDD": 3.081951664348429,
-          "sumR2": 42.30177784187241,
-          "grossW": 19.17217062222308,
-          "grossL": 18.590130809716616,
-          "sd": 1.0034927036272892,
-          "tStat": 0.08845130508976805,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         }
       },
       "rsidiv": {
         "SUIUSDT": {
-          "trades": 10,
-          "wins": 6,
-          "losses": 4,
-          "winRate": 60,
-          "pf": 0.7336030143032244,
-          "exp": -0.12025286403342557,
-          "netR": -1.2025286403342557,
-          "maxDD": 1.8990461664840057,
-          "sumR2": 8.308872256319237,
-          "grossW": 3.3115188335475434,
-          "grossL": 4.514047473881799,
-          "sd": 0.9524392510949522,
-          "tStat": -0.399262152485835,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "EURUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "GBPUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "NVDA": {
           "trades": 6,
@@ -1716,7 +1446,7 @@
           "tStat": 1.055272540373302,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "QQQ": {
@@ -1735,7 +1465,7 @@
           "tStat": 0.33883296329105705,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
@@ -1777,19 +1507,19 @@
           "dataStatus": "LIVE"
         },
         "SOLUSDT": {
-          "trades": 28,
-          "wins": 11,
+          "trades": 29,
+          "wins": 12,
           "losses": 17,
-          "winRate": 39.285714285714285,
-          "pf": 0.3239288776867422,
-          "exp": -0.47937953919098514,
-          "netR": -13.422627097347585,
+          "winRate": 41.37931034482759,
+          "pf": 0.3379925451176586,
+          "exp": -0.45322099637345087,
+          "netR": -13.143408894830076,
           "maxDD": 14.493007665480548,
-          "sumR2": 29.261493207134087,
-          "grossW": 6.431241311379103,
+          "sumR2": 29.339456011751196,
+          "grossW": 6.7104595138966125,
           "grossL": 19.85386840872669,
-          "sd": 0.9194797324106145,
-          "tStat": -2.7587754239822475,
+          "sd": 0.9138339005196856,
+          "tStat": -2.6708023833836374,
           "atrMult": 1.94,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -1800,15 +1530,15 @@
           "wins": 8,
           "losses": 13,
           "winRate": 38.095238095238095,
-          "pf": 0.37370798881824857,
-          "exp": -0.44418111684094524,
-          "netR": -9.32780345365985,
+          "pf": 0.38366471873661734,
+          "exp": -0.437119568335992,
+          "netR": -9.179510935055832,
           "maxDD": 9.990054038667742,
-          "sumR2": 22.946536657503195,
-          "grossW": 5.565893555278846,
+          "sumR2": 23.164940942972727,
+          "grossW": 5.714186073882865,
           "grossL": 14.8936970089387,
-          "sd": 0.9696211245064676,
-          "tStat": -2.09926695979289,
+          "sd": 0.9785805302964495,
+          "tStat": -2.046978708067367,
           "atrMult": 1.94,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -1853,120 +1583,60 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "trades": 15,
-          "wins": 8,
-          "losses": 7,
-          "winRate": 53.333333333333336,
-          "pf": 0.7616225090154916,
-          "exp": -0.12253168273805369,
-          "netR": -1.8379752410708055,
-          "maxDD": 5.863595287406824,
-          "sumR2": 15.908264594365708,
-          "grossW": 5.872380436723665,
-          "grossL": 7.71035567779447,
-          "sd": 1.0584035955574935,
-          "tStat": -0.4483763742103369,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "AVAXUSDT": {
-          "trades": 21,
-          "wins": 10,
-          "losses": 11,
-          "winRate": 47.61904761904761,
-          "pf": 0.7189411339512335,
-          "exp": -0.17074689437087212,
-          "netR": -3.5856847817883146,
-          "maxDD": 7.197673397366806,
-          "sumR2": 25.96519680336716,
-          "grossW": 9.172086685083551,
-          "grossL": 12.757771466871866,
-          "sd": 1.1258985803056132,
-          "tStat": -0.694965409691484,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "LINKUSDT": {
-          "trades": 21,
-          "wins": 9,
-          "losses": 12,
-          "winRate": 42.857142857142854,
-          "pf": 0.5443300841524314,
-          "exp": -0.29769117341634765,
-          "netR": -6.2515146417433005,
-          "maxDD": 7.3636552241238045,
-          "sumR2": 24.27746440837075,
-          "grossW": 7.467878331819972,
-          "grossL": 13.719392973563272,
-          "sd": 1.05868889856843,
-          "tStat": -1.2885677159223203,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         }
       },
       "macdm": {
         "SUIUSDT": {
-          "trades": 37,
-          "wins": 21,
-          "losses": 16,
-          "winRate": 56.75675675675676,
-          "pf": 0.7033498666404501,
-          "exp": -0.14375914638157225,
-          "netR": -5.3190884161181735,
-          "maxDD": 7.678760695830907,
-          "sumR2": 31.927616645352632,
-          "grossW": 12.611422370712521,
-          "grossL": 17.930510786830695,
-          "sd": 0.930396406483748,
-          "tStat": -0.9398711591141118,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "EURUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "GBPUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "NVDA": {
           "trades": 11,
@@ -2060,7 +1730,7 @@
           "tStat": -0.45775579423222096,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "QQQ": {
@@ -2079,7 +1749,7 @@
           "tStat": 0.33289243267231433,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
@@ -2197,120 +1867,60 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "trades": 39,
-          "wins": 22,
-          "losses": 17,
-          "winRate": 56.41025641025641,
-          "pf": 0.715096829050238,
-          "exp": -0.14102604228959328,
-          "netR": -5.500015649294138,
-          "maxDD": 7.070946924822638,
-          "sumR2": 36.351913398407675,
-          "grossW": 13.804843720852968,
-          "grossL": 19.304859370147103,
-          "sd": 0.9675833699814478,
-          "tStat": -0.9102134029416447,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "AVAXUSDT": {
-          "trades": 44,
-          "wins": 25,
-          "losses": 19,
-          "winRate": 56.81818181818182,
-          "pf": 0.5451637209832225,
-          "exp": -0.22268423865892448,
-          "netR": -9.798106500992677,
-          "maxDD": 10.552198226492173,
-          "sumR2": 34.30660973158773,
-          "grossW": 11.743944898630296,
-          "grossL": 21.542051399622974,
-          "sd": 0.864341742345478,
-          "tStat": -1.7089538319726418,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "LINKUSDT": {
-          "trades": 35,
-          "wins": 22,
-          "losses": 13,
-          "winRate": 62.857142857142854,
-          "pf": 0.632401527274278,
-          "exp": -0.15381551873049687,
-          "netR": -5.3835431555673905,
-          "maxDD": 7.659645708384344,
-          "sumR2": 23.50592018201028,
-          "grossW": 9.261629648467185,
-          "grossL": 14.645172804034575,
-          "sd": 0.8166979371571386,
-          "tStat": -1.1142245367437302,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         }
       },
       "smc": {
         "SUIUSDT": {
-          "trades": 28,
-          "wins": 19,
-          "losses": 9,
-          "winRate": 67.85714285714286,
-          "pf": 1.1618937174588224,
-          "exp": 0.06028204245690345,
-          "netR": 1.6878971887932965,
-          "maxDD": 4.567665238420713,
-          "sumR2": 23.259049832782974,
-          "grossW": 12.113855745354405,
-          "grossL": 10.42595855656111,
-          "sd": 0.9261089437310888,
-          "tStat": 0.3444331122026494,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "EURUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "GBPUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "NVDA": {
           "trades": 3,
@@ -2404,7 +2014,7 @@
           "tStat": 2.9598499767696547,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "QQQ": {
@@ -2423,7 +2033,7 @@
           "tStat": 0.11819310651864481,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
@@ -2541,120 +2151,60 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "trades": 27,
-          "wins": 19,
-          "losses": 8,
-          "winRate": 70.37037037037037,
-          "pf": 1.2833171995144073,
-          "exp": 0.09588185766794115,
-          "netR": 2.588810157034411,
-          "maxDD": 3.4922113634169847,
-          "sumR2": 20.14941437783088,
-          "grossW": 11.726307497370659,
-          "grossL": 9.137497340336248,
-          "sd": 0.8748888819735643,
-          "tStat": 0.5694628852649416,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "AVAXUSDT": {
-          "trades": 25,
-          "wins": 15,
-          "losses": 10,
-          "winRate": 60,
-          "pf": 0.8732430471440235,
-          "exp": -0.058118463127779754,
-          "netR": -1.4529615781944938,
-          "maxDD": 3.8711782581974097,
-          "sumR2": 23.934368617808396,
-          "grossW": 10.009617360929854,
-          "grossL": 11.462578939124349,
-          "sd": 0.9968685286916394,
-          "tStat": -0.2915051556701189,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "LINKUSDT": {
-          "trades": 27,
-          "wins": 12,
-          "losses": 15,
-          "winRate": 44.44444444444444,
-          "pf": 0.43194855228078666,
-          "exp": -0.3657971367394155,
-          "netR": -9.876522691964219,
-          "maxDD": 11.174629535003408,
-          "sumR2": 27.26072145955979,
-          "grossW": 7.510146652193784,
-          "grossL": 17.386669344158005,
-          "sd": 0.9536956000797314,
-          "tStat": -1.9930234323496472,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         }
       },
       "statarb": {
         "SUIUSDT": {
-          "trades": 89,
-          "wins": 52,
-          "losses": 37,
-          "winRate": 58.42696629213483,
-          "pf": 0.8255925316781209,
-          "exp": -0.08110251949407468,
-          "netR": -7.218124234972647,
-          "maxDD": 7.738233684781513,
-          "sumR2": 82.09462591187653,
-          "grossW": 34.168430506199215,
-          "grossL": 41.386554741171864,
-          "sd": 0.9624142101695883,
-          "tStat": -0.7950003549246542,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "EURUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "GBPUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "NVDA": {
           "trades": 28,
@@ -2714,19 +2264,19 @@
           "dataStatus": "LIVE"
         },
         "MSFT": {
-          "trades": 28,
-          "wins": 18,
+          "trades": 27,
+          "wins": 17,
           "losses": 10,
-          "winRate": 64.28571428571429,
-          "pf": 0.8932435880454876,
-          "exp": -0.04466166280633689,
-          "netR": -1.250526558577433,
+          "winRate": 62.96296296296296,
+          "pf": 0.8483650149501849,
+          "exp": -0.06578616946145553,
+          "netR": -1.7762265754592992,
           "maxDD": 4.10457623193506,
-          "sumR2": 24.5197105753115,
-          "grossW": 10.463304355019288,
+          "sumR2": 24.243350067561906,
+          "grossW": 9.93760433813742,
           "grossL": 11.713830913596722,
-          "sd": 0.9518765088715834,
-          "tStat": -0.24827517398085477,
+          "sd": 0.963297600094967,
+          "tStat": -0.3548591461185321,
           "atrMult": 1.94,
           "window": "OOS_40",
           "regime": "CHAOS",
@@ -2748,7 +2298,7 @@
           "tStat": -1.6050028732809771,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "QQQ": {
@@ -2767,7 +2317,7 @@
           "tStat": -0.9215142304540402,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
@@ -2870,135 +2420,75 @@
           "wins": 60,
           "losses": 42,
           "winRate": 58.82352941176471,
-          "pf": 0.5330190219521205,
-          "exp": -0.2398110623229119,
-          "netR": -24.460728356937015,
-          "maxDD": 28.39298129065036,
-          "sumR2": 92.16669113746784,
-          "grossW": 27.91983853293971,
+          "pf": 0.5325016134961637,
+          "exp": -0.24007676965856506,
+          "netR": -24.487830505173637,
+          "maxDD": 28.392981290650358,
+          "sumR2": 92.09695651326132,
+          "grossW": 27.89273638470308,
           "grossL": 52.38056688987672,
-          "sd": 0.9243715439890065,
-          "tStat": -2.6201293451250045,
+          "sd": 0.9239283182818333,
+          "tStat": -2.624290729893052,
           "atrMult": 1.94,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "trades": 89,
-          "wins": 50,
-          "losses": 39,
-          "winRate": 56.17977528089888,
-          "pf": 0.7464299013610646,
-          "exp": -0.12588142700114846,
-          "netR": -11.203447003102212,
-          "maxDD": 12.701755742913742,
-          "sumR2": 83.75992144391648,
-          "grossW": 32.97939262679859,
-          "grossL": 44.182839629900805,
-          "sd": 0.9673629545164749,
-          "tStat": -1.2276291971494657,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "AVAXUSDT": {
-          "trades": 79,
-          "wins": 45,
-          "losses": 34,
-          "winRate": 56.9620253164557,
-          "pf": 0.8773226691897557,
-          "exp": -0.05907770681372633,
-          "netR": -4.66713883828438,
-          "maxDD": 9.99617170676495,
-          "sumR2": 79.12819512574036,
-          "grossW": 33.376881254584,
-          "grossL": 38.0440200928684,
-          "sd": 1.0054497097280506,
-          "tStat": -0.5222480436456584,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "LINKUSDT": {
-          "trades": 94,
-          "wins": 51,
-          "losses": 43,
-          "winRate": 54.25531914893617,
-          "pf": 0.7374860419412659,
-          "exp": -0.136641884282292,
-          "netR": -12.844337122535448,
-          "maxDD": 13.807864538249394,
-          "sumR2": 92.69736637911076,
-          "grossW": 36.08386927653795,
-          "grossL": 48.928206399073396,
-          "sd": 0.98887517261498,
-          "tStat": -1.3396961081812593,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         }
       },
       "tsmom": {
         "SUIUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "EURUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "GBPUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "NVDA": {
           "trades": 0,
@@ -3092,7 +2582,7 @@
           "tStat": 0,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "QQQ": {
@@ -3111,7 +2601,7 @@
           "tStat": 0,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
@@ -3229,120 +2719,60 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "AVAXUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "LINKUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         }
       },
       "emax": {
         "SUIUSDT": {
-          "trades": 30,
-          "wins": 16,
-          "losses": 14,
-          "winRate": 53.333333333333336,
-          "pf": 0.7615777291203006,
-          "exp": -0.12698698509299022,
-          "netR": -3.809609552789707,
-          "maxDD": 8.99796273543045,
-          "sumR2": 31.19361251406847,
-          "grossW": 12.168803616137462,
-          "grossL": 15.97841316892717,
-          "sd": 1.0290578496955065,
-          "tStat": -0.6758962702202176,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "EURUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "GBPUSDT": {
+          "dataStatus": "OFFLINE",
           "trades": 0,
-          "wins": 0,
-          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0,
-          "sumR2": 0,
-          "grossW": 0,
-          "grossL": 0,
-          "sd": 0,
-          "tStat": 0,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "UNKNOWN",
-          "dataStatus": "LIVE"
+          "maxDD": 0
         },
         "NVDA": {
           "trades": 3,
@@ -3436,7 +2866,7 @@
           "tStat": -1.7175519389585545,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "QQQ": {
@@ -3455,7 +2885,7 @@
           "tStat": 0.548006840130665,
           "atrMult": 1.94,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
@@ -3573,61 +3003,31 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "trades": 21,
-          "wins": 16,
-          "losses": 5,
-          "winRate": 76.19047619047619,
-          "pf": 1.5331863399358263,
-          "exp": 0.14550540166332984,
-          "netR": 3.0556134349299264,
-          "maxDD": 4.8195252985932795,
-          "sumR2": 14.065763772160658,
-          "grossW": 8.786468121300347,
-          "grossL": 5.7308546863704235,
-          "sd": 0.8252622465611557,
-          "tStat": 0.807972883681103,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "AVAXUSDT": {
-          "trades": 28,
-          "wins": 19,
-          "losses": 9,
-          "winRate": 67.85714285714286,
-          "pf": 1.1258023490433469,
-          "exp": 0.04610755498264242,
-          "netR": 1.2910115395139878,
-          "maxDD": 4.165962043699136,
-          "sumR2": 22.104867813806823,
-          "grossW": 11.55323278841255,
-          "grossL": 10.262221248898562,
-          "sd": 0.9036006662291877,
-          "tStat": 0.27000671558683376,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         },
         "LINKUSDT": {
-          "trades": 29,
-          "wins": 15,
-          "losses": 14,
-          "winRate": 51.724137931034484,
-          "pf": 0.41315950282948466,
-          "exp": -0.32776397908809796,
-          "netR": -9.50515539355484,
-          "maxDD": 9.920886362114357,
-          "sumR2": 23.359512010632272,
-          "grossW": 6.692014773440253,
-          "grossL": 16.19717016699509,
-          "sd": 0.8502954204483043,
-          "tStat": -2.075823299508063,
-          "atrMult": 1.94,
-          "window": "OOS_40",
-          "regime": "RANGING",
-          "dataStatus": "LIVE"
+          "dataStatus": "OFFLINE",
+          "trades": 0,
+          "winRate": 0,
+          "pf": 0,
+          "exp": 0,
+          "netR": 0,
+          "maxDD": 0
         }
       }
     },
@@ -3694,8 +3094,8 @@
         "beActive": false,
         "lockedR": 0,
         "mfe": 0,
-        "mae": -0.5670526281967608,
-        "lastBarT": 1796763900000
+        "mae": -0.6300584757741797,
+        "lastBarT": 1796769900000
       },
       {
         "id": "sig_BTCUSDT_1796756927173",
@@ -3757,8 +3157,8 @@
         "beActive": false,
         "lockedR": 0,
         "mfe": 0.21769079575017278,
-        "mae": -0.21793705230645363,
-        "lastBarT": 1796763900000
+        "mae": -0.2573381013110102,
+        "lastBarT": 1796769900000
       },
       {
         "id": "sig_XRPUSDT_1796742528195",
@@ -3887,7 +3287,7 @@
         "lockedR": 0.4000000000000038,
         "mfe": 1.017245735258337,
         "mae": 0,
-        "lastBarT": 1796761800000
+        "lastBarT": 1796767200000
       },
       {
         "id": "sig_QQQ_1796740729070",
@@ -3947,8 +3347,8 @@
         "beActive": false,
         "lockedR": 0,
         "mfe": 0.5550810824328417,
-        "mae": -0.24211413562558323,
-        "lastBarT": 1796761800000
+        "mae": -0.25656849141920923,
+        "lastBarT": 1796767200000
       },
       {
         "id": "sig_XRPUSDT_1796573371289",
@@ -5778,6 +5178,61 @@
     ],
     "journal": [
       {
+        "t": 1796798009086,
+        "type": "CYCLE",
+        "text": "[CYCLE #1240] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796797965957,
+        "type": "CB",
+        "text": "[CIRCUIT BREAKER] AKTIF: BTC — Long baru diblokir (Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Sec)"
+      },
+      {
+        "t": 1796797965955,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1796797627130,
+        "type": "CYCLE",
+        "text": "[CYCLE #1239] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796769985766,
+        "type": "CYCLE",
+        "text": "[CYCLE #1238] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796769655492,
+        "type": "CYCLE",
+        "text": "[CYCLE #1237] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796769646320,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1796765026336,
+        "type": "CYCLE",
+        "text": "[CYCLE #1236] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796765024725,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (53 trade OOS, +0.063R/trade, win 67.9%, t=0.46) | Meta-model belum aktif (1475 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.269R)"
+      },
+      {
+        "t": 1796765024725,
+        "type": "GEN",
+        "text": "[GEN #206] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-50.03R, 310 trade, Win 59%, t=-3.08 vs hurdle 2.15)"
+      },
+      {
+        "t": 1796765023794,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796764126785,
         "type": "CYCLE",
         "text": "[CYCLE #1235] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7221,61 +6676,6 @@
         "t": 1796587722446,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796586827802,
-        "type": "CYCLE",
-        "text": "[CYCLE #1112] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796586823225,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796585945115,
-        "type": "CYCLE",
-        "text": "[CYCLE #1111] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796585939325,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796585032288,
-        "type": "CYCLE",
-        "text": "[CYCLE #1110] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796585030051,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (61 trade OOS, +0.018R/trade, win 67.2%, t=0.14) | Meta-model belum aktif (1453 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.266R)"
-      },
-      {
-        "t": 1796585030051,
-        "type": "GEN",
-        "text": "[GEN #185] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-95.26R, 523 trade, Win 55.8%, t=-4.18 vs hurdle 2.15)"
-      },
-      {
-        "t": 1796585028990,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796584129209,
-        "type": "CYCLE",
-        "text": "[CYCLE #1109] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796584126995,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796583231603,
-        "type": "CYCLE",
-        "text": "[CYCLE #1108] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -7422,9 +6822,9 @@
       "losses": 12,
       "be": 0,
       "tp1Hits": 16,
-      "newsIngested": 33960,
+      "newsIngested": 34050,
       "lessons": 2,
-      "backtests": 32980,
+      "backtests": 33070,
       "netR": -11.87,
       "peakEquity": 2.22,
       "maxDrawdown": 14.09,
@@ -7437,8 +6837,57 @@
       }
     },
     "news": {
-      "fetchedAt": 1796764124659,
+      "fetchedAt": 1796797965955,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Crypto trading firm Amber Group is looking for a buyer ‘well below’ previous valuation",
+          "link": "https://www.coindesk.com/business/2026/12/09/crypto-trading-firm-amber-group-looking-for-a-buyer-at-well-below-previous-valuation",
+          "pubDate": "2026-12-09 05:16:10",
+          "summary": "The firm is mulling bids well below market-making firm’s previous valuation of upwards of $1 billion, according to two people with knowledge of the matter."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Zcash&#39;s quantum-safe signatures go live on testnet after 99.95% vote in favor",
+          "link": "https://www.coindesk.com/markets/2026/12/09/zcash-s-quantum-safe-signatures-go-live-on-testnet-after-99-95-vote-in-favor",
+          "pubDate": "2026-12-09 04:42:33",
+          "summary": "Zcash developers have launched a test network running their new quantum-resistant signatures just days after publishing the design. Holders representing about 1.63 million ZEC voted on the upgrade, with 99.95% of partici"
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Anthropic’s Claude can no longer be used to break widely used encryption",
+          "link": "https://www.coindesk.com/tech/2026/12/09/anthropic-s-claude-can-no-longer-be-used-to-break-widely-used-encryption",
+          "pubDate": "2026-12-09 04:25:33",
+          "summary": "The company said the decision is meant to protect core digital security, while still allowing legitimate work."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "How a 50 BTC transfer sparked a dispute over Polymarket&#39;s $21 million &#39;Satoshi moves bitcoin&#39; bet",
+          "link": "https://www.coindesk.com/markets/2026/12/09/how-a-50-btc-transfer-sparked-a-dispute-over-polymarket-s-usd21-million-satoshi-moves-bitcoin-bet",
+          "pubDate": "2026-12-09 04:14:03",
+          "summary": "Traders pushed the odds of Satoshi moving bitcoin this year above 50% after Arkham briefly identified a 2009 wallet as his. The label was later removed, the odds collapsed and a dispute over the market&#39;s outcome remains "
+        },
+        {
+          "source": "CoinDesk",
+          "title": "U.S. derivatives agency aims to shield blockchain developers with pending proposal",
+          "link": "https://www.coindesk.com/policy/2026/12/08/u-s-derivatives-agency-aims-to-shield-blockchain-developers-with-pending-proposal",
+          "pubDate": "2026-12-09 02:17:02",
+          "summary": "CFTC Chair Michael Selig touted his agency&#39;s recent work in remarks to the Blockchain Association&#39;s annual dinner and said it&#39;s working to issue a developer framework."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Wall Street heavyweight Broadridge tokenizes its own stock as it builds out blockchain business",
+          "link": "https://www.coindesk.com/business/2026/12/08/wall-street-heavyweight-broadridge-tokenizes-its-own-stock-as-it-builds-out-blockchain-business",
+          "pubDate": "2026-12-08 23:40:16",
+          "summary": "The financial services firm is rolling out blockchain-based digital shares with full shareholder rights, starting with its own employees and future plans to open for all shareholders."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
+          "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
+          "pubDate": "2026-12-08 22:50:56",
+          "summary": "The retailer sold $328.7 million of bitcoin and settled the rest of its holdings through options transactions, ending a $500 million crypto investment."
+        },
         {
           "source": "CoinDesk",
           "title": "Crypto’s Wild West lending era is ending as Wall Street-style risk managers take over in 2027",
@@ -7461,53 +6910,46 @@
           "summary": "The tech giant said AI could break encryption sooner than expected, raising fresh concerns over crypto security."
         },
         {
-          "source": "CoinDesk",
-          "title": "U.S. SEC pushes framework for broker-dealers handling tokenized assets, non-security crypto",
-          "link": "https://www.coindesk.com/policy/2026/12/08/u-s-sec-proposes-framework-for-broker-dealers-handling-non-security-tokenized-assets",
-          "pubDate": "2026-12-08 15:52:56",
-          "summary": "In a new rule and tweaks to other regulations, the regulator suggested new capital and customer protections in tokenization."
+          "source": "CoinTelegraph",
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-09 06:00:00",
+          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
         },
         {
-          "source": "CoinDesk",
-          "title": "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
-          "link": "https://www.coindesk.com/business/2026/12/08/beyond-bitcoin-how-wall-street-s-biggest-firms-are-shaping-their-crypto-plans-for-2027",
-          "pubDate": "2026-12-08 15:30:25",
-          "summary": "Executives at BlackRock, Morgan Stanley, Fidelity and Schwab outline their digital asset priorities for the coming year."
+          "source": "CoinTelegraph",
+          "title": "Ethereum’s post-quantum testnet hums along for 18 hours and counting",
+          "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-09 05:44:07",
+          "summary": "    Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization. "
         },
         {
-          "source": "CoinDesk",
-          "title": "The crypto-Congress honeymoon is over. Next up in 2027: scrutiny",
-          "link": "https://www.coindesk.com/policy/2026/12/08/the-crypto-congress-honeymoon-is-over-next-up-in-2027-scrutiny",
-          "pubDate": "2026-12-08 14:21:33",
-          "summary": "Congress is already gearing up for hearings and investigations in the new year. Crypto won&#39;t be spared."
+          "source": "CoinTelegraph",
+          "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
+          "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-09 03:20:41",
+          "summary": "    Megaport acquired Latitude.sh, a major infrastructure provider for Solana validators, in November 2025 in a deal worth up to $300 million. "
         },
         {
-          "source": "CoinDesk",
-          "title": "Tether plans to bring stablecoins and tokenized gold deeper into DeFi with Ethena investment",
-          "link": "https://www.coindesk.com/business/2026/12/08/tether-plans-to-bring-stablecoins-and-tokenized-gold-deeper-into-defi-with-ethena-investment",
-          "pubDate": "2026-12-08 13:56:53",
-          "summary": "The stablecoin giant is seeking a larger role in decentralized trading and lending, where its stablecoin rival Circle&#39;s USDC token has been popular."
+          "source": "CoinTelegraph",
+          "title": "Anthropic restricts frontier AI models from code-breaking research",
+          "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-09 01:27:31",
+          "summary": "    The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal models. "
         },
         {
-          "source": "CoinDesk",
-          "title": "EU policy makers propose ban on crypto exchange KuCoin in latest Russia sanctions",
-          "link": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions",
-          "pubDate": "2026-12-08 13:15:42",
-          "summary": "Austria’s financial regulator separately barred KuCoin from doing business in the EU. The exchange said it would challenge the decision in court."
+          "source": "CoinTelegraph",
+          "title": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+          "link": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-08 23:35:03",
+          "summary": "    GameStop CEO Ryan Cohen previously described Bitcoin as a hedge against inflation and global money printing. "
         },
         {
-          "source": "CoinDesk",
-          "title": "Inside Bitcoin developers&#39; new plan to protect BTC if its signatures are broken",
-          "link": "https://www.coindesk.com/tech/2026/12/08/inside-bitcoin-developers-new-plan-to-protect-btc-if-its-signatures-are-broken",
-          "pubDate": "2026-12-08 12:49:16",
-          "summary": "The proposal would give bitcoin holders two ways to authorize payments, including one designed to resist quantum computers. But it would leave existing wallets unchanged, and developers are already debating whether the p"
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Live updates: Bitcoin rises from lows as Anthropic bans Claude from working on cryptography break",
-          "link": "https://www.coindesk.com/tech/2026/12/08/live-updates-bitcoin-holding-near-usd47-000-as-quantum-upgrade-proposal-gets-debated",
-          "pubDate": "2026-12-08 12:44:07",
-          "summary": "After some early shakiness, U.S. stocks have turned higher one day ahead of an expected Federal Reserve rate hike."
+          "source": "CoinTelegraph",
+          "title": "Nexo eyes 2 crypto exchange deals before year-end as funding tightens",
+          "link": "https://cointelegraph.com/news/nexo-two-crypto-exchange-deals-year-end-2026-funding-tightens?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-08 21:19:13",
+          "summary": "    The crypto lender is looking to buy businesses with established users and infrastructure as Bitcoin’s downturn squeezes the industry. "
         },
         {
           "source": "CoinTelegraph",
@@ -7538,46 +6980,11 @@
           "summary": "    The US SEC’s proposed rules could make it easier for traditional financial firms to offer crypto services. "
         },
         {
-          "source": "CoinTelegraph",
-          "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-          "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-08 15:43:28",
-          "summary": "    BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it? "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
-          "link": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-08 15:29:27",
-          "summary": "    Blockchain security firm Immunefi confirmed 37 critical security flaws in November, up from six a year earlier, with 19 putting user funds directly at risk. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
-          "link": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-08 14:20:01",
-          "summary": "    A mid-2027 upgrade will add settlement finality in the Eurosystem DLT and extend settlement hours. The Appia blueprint is targeted for later in 2028. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-08 14:18:07",
-          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Zcash poll sees near-unanimous support for quantum security measures",
-          "link": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-08 13:43:40",
-          "summary": "    Zcash developers are accelerating efforts to protect the network against cryptographic threats, but disagree over ZEC holders’ role in determining security response. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-          "link": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-08 13:30:00",
-          "summary": "    CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs. "
+          "source": "Decrypt",
+          "title": "&#39;Can You Shut Up Already?&#39;: Crypto World Turns on Cloudflare&#39;s &#39;Serial Vagueposter&#39; Over Another Bitcoin Warning",
+          "link": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
+          "pubDate": "2026-12-08 21:46:03",
+          "summary": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his latest claim."
         },
         {
           "source": "Decrypt",
@@ -7641,19 +7048,12 @@
           "link": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report",
           "pubDate": "2026-12-08 11:59:29",
           "summary": "The European Commission says KuCoin has been &quot;significantly frustrating&quot; sanctions, a day after Austria&#39;s regulator halted its EU operations."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
-          "link": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
-          "pubDate": "2026-12-08 10:52:16",
-          "summary": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users&#39; keys were not affected."
         }
       ],
       "perCoin": {
         "BTC": {
           "sentiment": "BEARISH",
-          "impact": -0.33,
+          "impact": -0.17,
           "sources": [
             "CoinDesk",
             "CoinTelegraph",
@@ -7667,16 +7067,19 @@
           "sentiment": "NEUTRAL",
           "impact": 0,
           "sources": [
+            "CoinTelegraph",
             "Decrypt"
           ],
-          "multiSourced": false,
+          "multiSourced": true,
           "critical": false,
           "critHead": ""
         },
         "SOL": {
-          "sentiment": "NEUTRAL",
-          "impact": 0,
-          "sources": [],
+          "sentiment": "BEARISH",
+          "impact": -0.5,
+          "sources": [
+            "CoinTelegraph"
+          ],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
@@ -7738,11 +7141,9 @@
           "critHead": ""
         },
         "EUR": {
-          "sentiment": "BULLISH",
-          "impact": 0.67,
-          "sources": [
-            "CoinTelegraph"
-          ],
+          "sentiment": "NEUTRAL",
+          "impact": 0,
+          "sources": [],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
@@ -7763,122 +7164,17 @@
         }
       ],
       "fearGreed": {
-        "value": 7,
+        "value": 5,
         "classification": "Extreme Fear",
-        "t": 1796764124659
+        "t": 1796797965955
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1796763222814,
-      "bias": {
-        "ETH": 20,
-        "HYPE": -40,
-        "ARB": 20,
-        "LDO": 20,
-        "AAVE": 20,
-        "ZRO": 7.99,
-        "ETHFI": 20,
-        "ENA": -20,
-        "EIGEN": 20,
-        "MEGA": 20,
-        "GRASS": 20,
-        "BTC": 20
-      },
-      "positions": [
-        {
-          "whale": "0x37b81a",
-          "coin": "ETH",
-          "side": "LONG",
-          "pct": 384.33,
-          "lev": 20
-        },
-        {
-          "whale": "0x37b81a",
-          "coin": "HYPE",
-          "side": "SHORT",
-          "pct": 653.14,
-          "lev": 10
-        },
-        {
-          "whale": "0x08c14b",
-          "coin": "ARB",
-          "side": "LONG",
-          "pct": 22.35,
-          "lev": 10
-        },
-        {
-          "whale": "0x08c14b",
-          "coin": "LDO",
-          "side": "LONG",
-          "pct": 79.86,
-          "lev": 5
-        },
-        {
-          "whale": "0x08c14b",
-          "coin": "AAVE",
-          "side": "LONG",
-          "pct": 398.47,
-          "lev": 10
-        },
-        {
-          "whale": "0x08c14b",
-          "coin": "ZRO",
-          "side": "LONG",
-          "pct": 7.99,
-          "lev": 5
-        },
-        {
-          "whale": "0x08c14b",
-          "coin": "ETHFI",
-          "side": "LONG",
-          "pct": 47.53,
-          "lev": 5
-        },
-        {
-          "whale": "0x08c14b",
-          "coin": "ENA",
-          "side": "SHORT",
-          "pct": 21.61,
-          "lev": 10
-        },
-        {
-          "whale": "0x08c14b",
-          "coin": "EIGEN",
-          "side": "LONG",
-          "pct": 69.54,
-          "lev": 5
-        },
-        {
-          "whale": "0x08c14b",
-          "coin": "MEGA",
-          "side": "LONG",
-          "pct": 110.5,
-          "lev": 3
-        },
-        {
-          "whale": "0xfdf891",
-          "coin": "GRASS",
-          "side": "LONG",
-          "pct": 281.39,
-          "lev": 3
-        },
-        {
-          "whale": "0x03ef8f",
-          "coin": "BTC",
-          "side": "LONG",
-          "pct": 105.39,
-          "lev": 40
-        },
-        {
-          "whale": "0x03ef8f",
-          "coin": "HYPE",
-          "side": "SHORT",
-          "pct": 1227.74,
-          "lev": 10
-        }
-      ]
+      "fetchedAt": 1796797627058,
+      "bias": {},
+      "positions": []
     },
     "learnLog": [
       {
@@ -11650,24 +10946,24 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1475,
-        "updatedAt": 1796764125032
+        "updatedAt": 1796797978068
       }
     },
     "champion": {
       "id": "emax",
       "name": "EMA Cross Naive (CONTROL)",
       "book": "Baseline Penelitian",
-      "netR": -50.03,
-      "trades": 310,
-      "winRate": 59,
-      "pf": 0.67,
-      "expPerTrade": -0.161,
-      "tStat": -3.08,
-      "deflatedT": -5.22,
+      "netR": -41.07,
+      "trades": 202,
+      "winRate": 57.9,
+      "pf": 0.59,
+      "expPerTrade": -0.203,
+      "tStat": -3.12,
+      "deflatedT": -5.27,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796764125031,
-      "gen": 205
+      "updatedAt": 1796797978067,
+      "gen": 206
     },
     "factory": {
       "updatedAt": 1796715088732,
@@ -11951,7 +11247,10 @@
           "text": "4 kandidat baru diuji: Breakout Donchian 49 hari (long/short); Trend TSMOM 202 hari (long/flat); Momentum lintas koin 66 hari, 33% teratas vs terbawah (netral pasar); Carry funding > 24%/th (long spot + short perpetual)"
         }
       ],
-      "lastError": null
+      "lastError": {
+        "at": 1796798035071,
+        "message": "gagal mengambil https://fapi.binance.com/fapi/v1/klines"
+      }
     }
   }
 }
