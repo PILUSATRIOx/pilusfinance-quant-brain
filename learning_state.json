@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796841524848,
+  "updatedAt": 1796842427316,
   "brain": {
     "v": 1,
     "gen": 212,
-    "cycles": 1272,
+    "cycles": 1273,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 0,
+    "optCursor": 3,
     "scanCursor": 0,
     "lastOptAt": 1796841521602,
     "autoExecBursa": false,
@@ -367,15 +367,15 @@
           "wins": 49,
           "losses": 47,
           "winRate": 51.041666666666664,
-          "pf": 0.4563246349115957,
-          "exp": -0.3039759567796319,
-          "netR": -29.18169185084466,
+          "pf": 0.45586913707869126,
+          "exp": -0.30423063153309554,
+          "netR": -29.206140627177174,
           "maxDD": 31.055275500129117,
-          "sumR2": 90.8836988517761,
-          "grossW": 24.49315480346268,
+          "sumR2": 90.83720057617569,
+          "grossW": 24.468706027130164,
           "grossL": 53.67484665430734,
-          "sd": 0.9291374956375696,
-          "tStat": -3.205493230788107,
+          "sd": 0.9287898066472543,
+          "tStat": -3.209379801747931,
           "atrMult": 1.926,
           "window": "OOS_40",
           "regime": "TREND_UP",
@@ -386,15 +386,15 @@
           "wins": 39,
           "losses": 49,
           "winRate": 43.82022471910113,
-          "pf": 0.45046773821346964,
-          "exp": -0.35543860241183395,
-          "netR": -31.63403561465322,
+          "pf": 0.45037212174645286,
+          "exp": -0.35557594982195545,
+          "netR": -31.646259534154034,
           "maxDD": 32.6100027631154,
-          "sumR2": 97.04786507228452,
+          "sumR2": 97.05155930371181,
           "grossW": 25.93659622840225,
-          "grossL": 57.57703388763282,
-          "sd": 0.9874433681388679,
-          "tStat": -3.3958413990646568,
+          "grossL": 57.589257807133635,
+          "sd": 0.9874146137511592,
+          "tStat": -3.3972525369963873,
           "atrMult": 1.926,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -2790,19 +2790,19 @@
           "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "trades": 99,
+          "trades": 98,
           "wins": 46,
-          "losses": 53,
-          "winRate": 46.464646464646464,
-          "pf": 0.458016358293075,
-          "exp": -0.34481938821343433,
-          "netR": -34.137119433129996,
-          "maxDD": 35.723569899570066,
-          "sumR2": 104.20249142024478,
+          "losses": 52,
+          "winRate": 46.93877551020408,
+          "pf": 0.4690839800782756,
+          "exp": -0.33317379454507356,
+          "netR": -32.65103186541721,
+          "maxDD": 34.23748233185728,
+          "sumR2": 101.999095352601,
           "grossW": 28.848396745215258,
-          "grossL": 62.985516178345264,
-          "sd": 0.9711730272177799,
-          "tStat": -3.5327480245826632,
+          "grossL": 61.49942861063248,
+          "sd": 0.9692202582339108,
+          "tStat": -3.4029956184785544,
           "atrMult": 1.926,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -3693,7 +3693,7 @@
         "lockedR": 0,
         "mfe": 0.020138957357394207,
         "mae": -0.2265632702707094,
-        "lastBarT": 1796841300000
+        "lastBarT": 1796842200000
       },
       {
         "id": "sig_SOLUSDT_1796756927792",
@@ -5851,6 +5851,16 @@
     ],
     "journal": [
       {
+        "t": 1796842427302,
+        "type": "CYCLE",
+        "text": "[CYCLE #1273] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796842421427,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796841524832,
         "type": "CYCLE",
         "text": "[CYCLE #1272] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7339,16 +7349,6 @@
         "t": 1796644477787,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796643591858,
-        "type": "CYCLE",
-        "text": "[CYCLE #1149] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796643392310,
-        "type": "CYCLE",
-        "text": "[CYCLE #1148] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -7510,9 +7510,9 @@
       "losses": 13,
       "be": 0,
       "tp1Hits": 17,
-      "newsIngested": 34920,
+      "newsIngested": 34950,
       "lessons": 2,
-      "backtests": 33880,
+      "backtests": 33910,
       "netR": -11.42,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -7525,8 +7525,15 @@
       }
     },
     "news": {
-      "fetchedAt": 1796841521325,
+      "fetchedAt": 1796842421427,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Bitcoin and Ethereum’s quantum race will heat up in 2027. Here’s what insiders expect",
+          "link": "https://www.coindesk.com/tech/2026/12/09/bitcoin-and-ethereum-s-quantum-race-will-heat-up-in-2027-here-s-what-insiders-expect",
+          "pubDate": "2026-12-09 18:35:33",
+          "summary": "Ethereum researchers target wallet upgrades in 2027, while Bitcoin’s timetable remains uncertain. Industry insiders explain what holders and exchanges could face next year."
+        },
         {
           "source": "CoinDesk",
           "title": "Solana aims to get ahead of quantum threats, with Mastercard, Stripe, Coinbase on board",
@@ -7589,13 +7596,6 @@
           "link": "https://www.coindesk.com/business/2026/12/09/polymarket-s-usd1-billion-raise-stalls-as-kalshi-widens-lead-and-regulatory-risks-mount",
           "pubDate": "2026-12-09 12:24:29",
           "summary": "Kalshi hit $124.6 billion in November volume, nearly six times Polymarket&#39;s $21.9 billion,after securing funding at a $40 billion valuation in October."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "With U.S. rate increase priced in, crypto markets brace for Fed’s 2027 outlook",
-          "link": "https://www.coindesk.com/markets/2026/12/09/with-u-s-rate-increase-priced-in-crypto-markets-brace-for-fed-s-2027-outlook",
-          "pubDate": "2026-12-09 11:54:09",
-          "summary": "Bitcoin is holding near $48,400 following its steepest weekly decline since June 2022 amid quantum encryption concerns."
         },
         {
           "source": "CoinTelegraph",
@@ -7752,8 +7752,8 @@
           "critHead": "Crypto Long &amp;amp; Short: Crypto had a head start on last week’s security scare"
         },
         "ETH": {
-          "sentiment": "BEARISH",
-          "impact": -0.17,
+          "sentiment": "BULLISH",
+          "impact": 0.17,
           "sources": [
             "CoinDesk",
             "CoinTelegraph"
@@ -7858,20 +7858,20 @@
       "fearGreed": {
         "value": 5,
         "classification": "Extreme Fear",
-        "t": 1796841521325
+        "t": 1796842421426
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1796839721970,
+      "fetchedAt": 1796842422048,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
         "ARB": 20,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 7.76,
+        "ZRO": 7.78,
         "ETHFI": 20,
         "ENA": -20,
         "EIGEN": 20,
@@ -7884,91 +7884,91 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 361.46,
+          "pct": 361.87,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 614.28,
+          "pct": 614.98,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 21.7,
+          "pct": 21.76,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 77.54,
+          "pct": 77.73,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 386.9,
+          "pct": 387.82,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 7.76,
+          "pct": 7.78,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 46.15,
+          "pct": 46.26,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 20.98,
+          "pct": 21.03,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 67.52,
+          "pct": 67.68,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 107.29,
+          "pct": 107.54,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 313.86,
+          "pct": 306.49,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "BTC",
           "side": "SHORT",
-          "pct": 22.51,
+          "pct": 22.84,
           "lev": 40
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1222.88,
+          "pct": 1240.62,
           "lev": 10
         }
       ]
@@ -11820,7 +11820,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1478,
-        "updatedAt": 1796841521603
+        "updatedAt": 1796842424038
       }
     },
     "champion": {
@@ -11836,7 +11836,7 @@
       "deflatedT": -5.75,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796841521603,
+      "updatedAt": 1796842424037,
       "gen": 212
     },
     "factory": {
