@@ -70,6 +70,72 @@
       "lossCause": "LATE_LONG"
     },
     {
+      "id": "sig_BTCUSDT_1796756927173",
+      "sym": "BTCUSDT",
+      "side": "LONG",
+      "entry": 47602.8,
+      "sl": 49192.7807457499,
+      "slInit": 46384.55832337741,
+      "risk": 1218.2416766225938,
+      "rsiAtEntry": 55,
+      "tp1": 48577.39334129808,
+      "tp2": 49551.98668259615,
+      "tp3": 50648.40419155649,
+      "momentumBurst": false,
+      "lev": 5,
+      "conf": 89,
+      "techScore": 81,
+      "extScore": 8,
+      "regime": "RANGING",
+      "hurst": 0.55,
+      "kalmanPrice": 47602.8,
+      "kalmanVelZ": 0.23,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah LONG",
+        "[OK] Screen2: RSI 55 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.94x ATR",
+        "[OK] Screen5b (Whales): smart money net LONG +20.0",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.55)",
+        "[INFO] Screen6: berita netral",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "wyckoff",
+          "side": "LONG",
+          "note": "WYCKOFF SPRING: sweep bawah range lalu reclaim + volume",
+          "w": 0.6,
+          "barAge": 1
+        },
+        {
+          "strat": "statarb",
+          "side": "LONG",
+          "note": "D.E. Shaw Z-Score (-2.18 sigma) mean-reversion deceleration (RSI 36)",
+          "w": 0.39,
+          "barAge": 2
+        }
+      ],
+      "atr": 627.9596271250483,
+      "volPct": 1.3191653161684782,
+      "metaP": 0.521,
+      "metaEV": -0.295,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1796756927173,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.3999999999999996,
+      "mfe": 2.5664037440155454,
+      "mae": -0.6465876312685291,
+      "lastBarT": 1796828100000,
+      "closedAt": 1796829695474,
+      "netR": 1.53,
+      "closeReason": "TP3 runner tercapai"
+    },
+    {
       "id": "sig_XRPUSDT_1796742528195",
       "sym": "XRPUSDT",
       "side": "SHORT",
@@ -134,6 +200,72 @@
       "netR": -1.14,
       "closeReason": "SL 0.8046 tersentuh",
       "lossCause": "WICK_HUNT"
+    },
+    {
+      "id": "sig_SPY_1796741627606",
+      "sym": "SPY",
+      "side": "SHORT",
+      "entry": 725.3800048828125,
+      "sl": 725.3800048828125,
+      "slInit": 731.2979648433143,
+      "risk": 5.917959960501748,
+      "rsiAtEntry": 45,
+      "tp1": 720.645636914411,
+      "tp2": 715.9112689460097,
+      "tp3": 710.5851049815582,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 82,
+      "techScore": 82,
+      "extScore": 0,
+      "regime": "TREND_DOWN",
+      "hurst": 0.57,
+      "kalmanPrice": 725.3800048828125,
+      "kalmanVelZ": 0.213,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 45 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.84x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[INFO] Screen6: berita netral",
+        "[WARN] Screen9 (VPIN Toxicity): VPIN 0.745 tinggi",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "elder",
+          "side": "SHORT",
+          "note": "Pullback rally ke EMA20 melawan tren 4H bearish, RSI 45",
+          "w": 0.78,
+          "barAge": 0
+        },
+        {
+          "strat": "statarb",
+          "side": "LONG",
+          "note": "D.E. Shaw Z-Score (-1.38 sigma) mean-reversion deceleration (RSI 31)",
+          "w": 0.42,
+          "barAge": 2
+        }
+      ],
+      "atr": 3.2197823506538343,
+      "volPct": 0.44387525558744906,
+      "metaP": 0.472,
+      "metaEV": -0.379,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1796741627606,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.4000000000000038,
+      "mfe": 1.017245735258337,
+      "mae": -0.38189000613538915,
+      "lastBarT": 1796830200000,
+      "closedAt": 1796830724914,
+      "netR": 0.03,
+      "closeReason": "Trail/BE exit di 725.3800"
     },
     {
       "id": "sig_XRPUSDT_1796573371289",
@@ -1961,5 +2093,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1796822630054
+  "updatedAt": 1796830731944
 }
