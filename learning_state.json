@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796823530084,
+  "updatedAt": 1796824428354,
   "brain": {
     "v": 1,
     "gen": 209,
-    "cycles": 1256,
+    "cycles": 1257,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 6,
+    "optCursor": 9,
     "scanCursor": 0,
     "lastOptAt": 1796821725902,
     "autoExecBursa": false,
@@ -5782,6 +5782,16 @@
     ],
     "journal": [
       {
+        "t": 1796824428153,
+        "type": "CYCLE",
+        "text": "[CYCLE #1257] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796824424532,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796823529958,
         "type": "CYCLE",
         "text": "[CYCLE #1256] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7270,16 +7280,6 @@
         "t": 1796603043889,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796602129090,
-        "type": "CYCLE",
-        "text": "[CYCLE #1129] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796602123331,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7431,9 +7431,9 @@
       "losses": 13,
       "be": 0,
       "tp1Hits": 16,
-      "newsIngested": 34440,
+      "newsIngested": 34470,
       "lessons": 2,
-      "backtests": 33400,
+      "backtests": 33430,
       "netR": -12.98,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -7446,7 +7446,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796823527679,
+      "fetchedAt": 1796824424532,
       "items": [
         {
           "source": "CoinDesk",
@@ -7520,6 +7520,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
+          "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-09 13:30:00",
+          "summary": "    ‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.\n "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-09 13:24:23",
@@ -7582,11 +7589,11 @@
           "summary": "    Megaport acquired Latitude.sh, a major infrastructure provider for Solana validators, in November 2025 in a deal worth up to $300 million. "
         },
         {
-          "source": "CoinTelegraph",
-          "title": "Anthropic restricts frontier AI models from code-breaking research",
-          "link": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-09 01:27:31",
-          "summary": "    The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal models. "
+          "source": "Decrypt",
+          "title": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
+          "link": "https://decrypt.co/384867/62m-crypto-fraudster-who-disguised-himself-with-wigs-on-investor-calls-pleads-guilty",
+          "pubDate": "2026-12-09 13:23:41",
+          "summary": "Kristijan Krstic ran more than 20 fake trading and Bitcoin mining platforms, using false identities and disguises to deceive investors."
         },
         {
           "source": "Decrypt",
@@ -7650,13 +7657,6 @@
           "link": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
           "pubDate": "2026-12-08 17:54:43",
           "summary": "Cryptography fears sent Bitcoin to its lowest level since January 2024, while traders cashed swings in silver and scandal-hit Nvidia"
-        },
-        {
-          "source": "Decrypt",
-          "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
-          "link": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
-          "pubDate": "2026-12-08 16:17:19",
-          "summary": "Bitcoin holders are sitting on record paper losses as the cryptocurrency trades below its 200-week exponential moving average for the second time this year, following a failed summer recovery attempt."
         }
       ],
       "perCoin": {
@@ -7782,7 +7782,7 @@
       "fearGreed": {
         "value": 5,
         "classification": "Extreme Fear",
-        "t": 1796823527679
+        "t": 1796824424532
       },
       "lastErrors": []
     },
@@ -8473,7 +8473,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1475,
-        "updatedAt": 1796823528840
+        "updatedAt": 1796824425263
       }
     },
     "champion": {
@@ -8489,7 +8489,7 @@
       "deflatedT": -2.59,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796823528839,
+      "updatedAt": 1796824425263,
       "gen": 209
     },
     "factory": {
@@ -8775,7 +8775,7 @@
         }
       ],
       "lastError": {
-        "at": 1796823530073,
+        "at": 1796824428347,
         "message": "HTTP 403 (akses Binance diblokir dari host ini)"
       }
     }
