@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796825329722,
+  "updatedAt": 1796829722949,
   "brain": {
     "v": 1,
     "gen": 209,
-    "cycles": 1258,
+    "cycles": 1259,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1796821725902,
     "autoExecBursa": false,
@@ -28,21 +28,21 @@
       "maxDrawdownR": 10
     },
     "learned": {
-      "atrMult": 1.94,
-      "rsiLongMax": 61.537,
+      "atrMult": 1.933,
+      "rsiLongMax": 61.56,
       "rsiShortMin": 38,
       "tp1Ratio": 0.8,
-      "volConfirmMult": 1.174
+      "volConfirmMult": 1.173
     },
     "weights": {
       "elder": 0.6,
       "donchian": 0.74,
       "bbrev": 0.79,
-      "wyckoff": 0.8,
+      "wyckoff": 0.898,
       "rsidiv": 0.38,
       "macdm": 0.84,
       "smc": 0.36,
-      "statarb": 0.58,
+      "statarb": 0.651,
       "tsmom": 1.004,
       "emax": 0.7
     },
@@ -99,7 +99,7 @@
           "beta": 2
         },
         "RANGING": {
-          "alpha": 11,
+          "alpha": 12,
           "beta": 12
         }
       },
@@ -155,7 +155,7 @@
           "beta": 3
         },
         "RANGING": {
-          "alpha": 9,
+          "alpha": 10,
           "beta": 10
         }
       },
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.5,
+    "lastHurst": 0.49,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -249,22 +249,22 @@
           "dataStatus": "LIVE"
         },
         "NVDA": {
-          "trades": 21,
-          "wins": 15,
+          "trades": 19,
+          "wins": 13,
           "losses": 6,
-          "winRate": 71.42857142857143,
-          "pf": 1.662472255564464,
-          "exp": 0.233408997079412,
-          "netR": 4.901588938667652,
-          "maxDD": 4.648366967267638,
-          "sumR2": 24.410779757936965,
-          "grossW": 12.300523607246673,
-          "grossL": 7.398934668579019,
-          "sd": 1.0785801963615642,
-          "tStat": 0.991687405914111,
-          "atrMult": 1.94,
+          "winRate": 68.42105263157895,
+          "pf": 1.5190817929826095,
+          "exp": 0.20237693110421065,
+          "netR": 3.845161690980002,
+          "maxDD": 4.658138601396381,
+          "sumR2": 23.708832146981464,
+          "grossW": 11.252783655306587,
+          "grossL": 7.407621964326584,
+          "sd": 1.1286831098517092,
+          "tStat": 0.7815662195060638,
+          "atrMult": 1.933,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "AAPL": {
@@ -272,16 +272,16 @@
           "wins": 13,
           "losses": 17,
           "winRate": 43.333333333333336,
-          "pf": 0.26026714734892004,
-          "exp": -0.49450284515919685,
-          "netR": -14.835085354775906,
-          "maxDD": 14.835085354775906,
-          "sumR2": 27.362317434232885,
-          "grossW": 5.219567215553259,
-          "grossL": 20.054652570329168,
-          "sd": 0.8310011726228639,
-          "tStat": -3.259325882649475,
-          "atrMult": 1.94,
+          "pf": 0.2599208003482273,
+          "exp": -0.4954003377869504,
+          "netR": -14.862010133608512,
+          "maxDD": 14.862010133608512,
+          "sumR2": 27.430823343651237,
+          "grossW": 5.219638074585274,
+          "grossL": 20.081648208193787,
+          "sd": 0.8318690734034537,
+          "tStat": -3.261834688618022,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -291,16 +291,16 @@
           "wins": 8,
           "losses": 13,
           "winRate": 38.095238095238095,
-          "pf": 0.35534527012482153,
-          "exp": -0.5160805114250044,
-          "netR": -10.837690739925092,
-          "maxDD": 11.963113172724325,
-          "sumR2": 31.98385538139837,
-          "grossW": 5.973929865144454,
-          "grossL": 16.811620605069546,
-          "sd": 1.1487108949094154,
-          "tStat": -2.0588104620380583,
-          "atrMult": 1.94,
+          "pf": 0.3546909978104291,
+          "exp": -0.517251004741081,
+          "netR": -10.862271099562701,
+          "maxDD": 11.98651813506736,
+          "sumR2": 32.067083616640005,
+          "grossW": 5.970395208680923,
+          "grossL": 16.832666308243624,
+          "sd": 1.1499687599370079,
+          "tStat": -2.0612228480431125,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "CHAOS",
           "dataStatus": "LIVE"
@@ -597,18 +597,18 @@
           "wins": 9,
           "losses": 4,
           "winRate": 69.23076923076923,
-          "pf": 1.6159743985874084,
-          "exp": 0.24633931571576204,
-          "netR": 3.2024111043049066,
-          "maxDD": 4.026550616916655,
-          "sumR2": 18.56373703297239,
-          "grossW": 8.4013465010501,
-          "grossL": 5.198935396745191,
-          "sd": 1.2170612581438867,
-          "tStat": 0.7297817000028821,
-          "atrMult": 1.94,
+          "pf": 1.6126728350245725,
+          "exp": 0.24546251511606104,
+          "netR": 3.1910126965087935,
+          "maxDD": 4.035337918685109,
+          "sumR2": 18.593313953891464,
+          "grossW": 8.39935965444241,
+          "grossL": 5.208346957933615,
+          "sd": 1.2182651583173212,
+          "tStat": 0.7264655632750104,
+          "atrMult": 1.933,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "AAPL": {
@@ -616,16 +616,16 @@
           "wins": 6,
           "losses": 6,
           "winRate": 50,
-          "pf": 0.23743679296514245,
-          "exp": -0.5713616022165998,
-          "netR": -6.856339226599197,
-          "maxDD": 7.011970663708824,
-          "sumR2": 17.293220676143758,
-          "grossW": 2.1348357518780774,
-          "grossL": 8.991174978477273,
-          "sd": 1.1027144899702368,
-          "tStat": -1.7948931179090974,
-          "atrMult": 1.94,
+          "pf": 0.23685385641244805,
+          "exp": -0.5729478401277138,
+          "netR": -6.8753740815325655,
+          "maxDD": 7.030120583339433,
+          "sumR2": 17.37743397366542,
+          "grossW": 2.133875508868841,
+          "grossL": 9.009249590401406,
+          "sd": 1.1052849588796412,
+          "tStat": -1.7956903533618327,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -635,16 +635,16 @@
           "wins": 9,
           "losses": 6,
           "winRate": 60,
-          "pf": 1.1171246237837558,
-          "exp": 0.048041067336917376,
-          "netR": 0.7206160100537606,
-          "maxDD": 3.2110732195057574,
-          "sumR2": 15.126510725478386,
-          "grossW": 6.873173745344479,
-          "grossL": 6.152557735290718,
-          "sd": 1.0382640581833606,
-          "tStat": 0.17920513790630604,
-          "atrMult": 1.94,
+          "pf": 1.1156974724838278,
+          "exp": 0.0475269894638485,
+          "netR": 0.7129048419577275,
+          "maxDD": 3.2176316843461885,
+          "sumR2": 15.148587657278625,
+          "grossW": 6.874706190361242,
+          "grossL": 6.161801348403514,
+          "sd": 1.0390485151730395,
+          "tStat": 0.17715365163503075,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "CHAOS",
           "dataStatus": "LIVE"
@@ -941,18 +941,18 @@
           "wins": 11,
           "losses": 6,
           "winRate": 64.70588235294117,
-          "pf": 0.7240408229832008,
-          "exp": -0.13358459433685155,
-          "netR": -2.2709381037264764,
-          "maxDD": 4.797833217639945,
-          "sumR2": 18.774374967875545,
-          "grossW": 5.958315687634963,
-          "grossL": 8.22925379136144,
-          "sd": 1.0744478995781144,
-          "tStat": -0.5126199163518238,
-          "atrMult": 1.94,
+          "pf": 0.7222821925965504,
+          "exp": -0.13468609966919287,
+          "netR": -2.2896636943762787,
+          "maxDD": 4.807965050295645,
+          "sumR2": 18.83402938857539,
+          "grossW": 5.954905553032511,
+          "grossL": 8.244569247408789,
+          "sd": 1.0760356498516237,
+          "tStat": -0.5160842164617173,
+          "atrMult": 1.933,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "AAPL": {
@@ -960,16 +960,16 @@
           "wins": 6,
           "losses": 1,
           "winRate": 85.71428571428571,
-          "pf": 2.8205419653469517,
-          "exp": 0.3152363365001906,
-          "netR": 2.2066543555013345,
-          "maxDD": 1.2120865091296038,
-          "sumR2": 4.553081031302401,
-          "grossW": 3.4187408646309385,
-          "grossL": 1.2120865091296038,
-          "sd": 0.8018170402645868,
-          "tStat": 1.0401836188407259,
-          "atrMult": 1.94,
+          "pf": 2.8180653880591455,
+          "exp": 0.31500698024333723,
+          "netR": 2.205048861703361,
+          "maxDD": 1.212854540978493,
+          "sumR2": 4.553866829274689,
+          "grossW": 3.4179034026818536,
+          "grossL": 1.212854540978493,
+          "sd": 0.802003849332045,
+          "tStat": 1.0391847017535336,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -979,16 +979,16 @@
           "wins": 5,
           "losses": 5,
           "winRate": 50,
-          "pf": 0.571422262347569,
-          "exp": -0.2009081059663227,
-          "netR": -2.009081059663227,
-          "maxDD": 3.568995826143526,
-          "sumR2": 7.859710039634924,
-          "grossW": 2.6787057364221933,
-          "grossL": 4.687786796085421,
-          "sd": 0.9101934696172611,
-          "tStat": -0.6980133745754082,
-          "atrMult": 1.94,
+          "pf": 0.5705015366845414,
+          "exp": -0.2015089113164342,
+          "netR": -2.015089113164342,
+          "maxDD": 3.574677652725531,
+          "sumR2": 7.862666699563068,
+          "grossW": 2.6766369004961454,
+          "grossL": 4.691726013660487,
+          "sd": 0.9102263629427403,
+          "tStat": -0.7000754477388139,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "CHAOS",
           "dataStatus": "LIVE"
@@ -1285,18 +1285,18 @@
           "wins": 7,
           "losses": 2,
           "winRate": 77.77777777777779,
-          "pf": 1.3838725142212913,
-          "exp": 0.10544238792642574,
-          "netR": 0.9489814913378316,
-          "maxDD": 2.1229500939516326,
-          "sumR2": 7.768100637182764,
-          "grossW": 3.4211081901271383,
-          "grossL": 2.4721266987893062,
-          "sd": 0.9790325430391807,
-          "tStat": 0.3231017865834291,
-          "atrMult": 1.94,
+          "pf": 1.3771572226184625,
+          "exp": 0.10403368932548125,
+          "netR": 0.9363032039293313,
+          "maxDD": 2.1306379628898946,
+          "sumR2": 7.801195566538864,
+          "grossW": 3.4188307753991976,
+          "grossL": 2.4825275714698662,
+          "sd": 0.9813121629931799,
+          "tStat": 0.31804463426243385,
+          "atrMult": 1.933,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "AAPL": {
@@ -1304,16 +1304,16 @@
           "wins": 3,
           "losses": 7,
           "winRate": 30,
-          "pf": 0.31097230081262367,
-          "exp": -0.5889230283989557,
-          "netR": -5.889230283989558,
-          "maxDD": 7.8679792342289625,
-          "sumR2": 13.153179343584856,
-          "grossW": 2.6579301435740694,
-          "grossL": 8.547160427563627,
-          "sd": 1.0373511143398355,
-          "tStat": -1.7952823402998968,
-          "atrMult": 1.94,
+          "pf": 0.31072506446725356,
+          "exp": -0.5897701371412181,
+          "netR": -5.897701371412181,
+          "maxDD": 7.876192299226181,
+          "sumR2": 13.175409968258158,
+          "grossW": 2.6586831239181143,
+          "grossL": 8.556384495330294,
+          "sd": 1.038006734169038,
+          "tStat": -1.796729123158463,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -1323,16 +1323,16 @@
           "wins": 8,
           "losses": 4,
           "winRate": 66.66666666666666,
-          "pf": 0.9831314790239344,
-          "exp": -0.007725235758799113,
-          "netR": -0.09270282910558936,
-          "maxDD": 3.490081678780351,
-          "sumR2": 13.765231879075339,
-          "grossW": 5.402908151674692,
-          "grossL": 5.495610980780281,
-          "sd": 1.1186239813378265,
-          "tStat": -0.023923143179329063,
-          "atrMult": 1.94,
+          "pf": 0.9806767999564738,
+          "exp": -0.008869783086085622,
+          "netR": -0.10643739703302746,
+          "maxDD": 3.5034446232973995,
+          "sumR2": 13.805559760464167,
+          "grossW": 5.40183228879923,
+          "grossL": 5.508269685832257,
+          "sd": 1.1202522314940033,
+          "tStat": -0.02742759983031126,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "CHAOS",
           "dataStatus": "LIVE"
@@ -1629,18 +1629,18 @@
           "wins": 1,
           "losses": 5,
           "winRate": 16.666666666666664,
-          "pf": 0.08093529882715907,
-          "exp": -1.1851893576752068,
-          "netR": -7.111136146051241,
-          "maxDD": 7.111136146051241,
-          "sumR2": 13.36302143446497,
-          "grossW": 0.62622569254026,
-          "grossL": 7.7373618385915,
-          "sd": 0.9934765777999555,
-          "tStat": -2.9221717348486567,
-          "atrMult": 1.94,
+          "pf": 0.08078643652218596,
+          "exp": -1.18911916911014,
+          "netR": -7.13471501466084,
+          "maxDD": 7.13471501466084,
+          "sumR2": 13.449708427628995,
+          "grossW": 0.6270449268122626,
+          "grossL": 7.761759941473103,
+          "sd": 0.9965622948474276,
+          "tStat": -2.9227828734259695,
+          "atrMult": 1.933,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "AAPL": {
@@ -1648,16 +1648,16 @@
           "wins": 5,
           "losses": 3,
           "winRate": 62.5,
-          "pf": 0.2008918282309696,
-          "exp": -0.37251151212278527,
-          "netR": -2.980092096982282,
-          "maxDD": 3.122986113810107,
-          "sumR2": 4.7784037546603475,
-          "grossW": 0.7491803623208005,
-          "grossL": 3.729272459303083,
-          "sd": 0.723906578557158,
-          "tStat": -1.455466349357279,
-          "atrMult": 1.94,
+          "pf": 0.19953591496697348,
+          "exp": -0.3734078290316611,
+          "netR": -2.9872626322532887,
+          "maxDD": 3.1292255875797146,
+          "sumR2": 4.7838386345011665,
+          "grossW": 0.744650751630807,
+          "grossL": 3.7319133838840948,
+          "sd": 0.7239150877834915,
+          "tStat": -1.4589512638278008,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -1667,16 +1667,16 @@
           "wins": 5,
           "losses": 4,
           "winRate": 55.55555555555556,
-          "pf": 0.872719167360184,
-          "exp": -0.07327871913706996,
-          "netR": -0.6595084722336296,
-          "maxDD": 2.574215706921268,
-          "sumR2": 12.269624855321986,
-          "grossW": 4.522013824214027,
-          "grossL": 5.181522296447657,
-          "sd": 1.2359862923601064,
-          "tStat": -0.17786294133686095,
-          "atrMult": 1.94,
+          "pf": 0.8707983029176001,
+          "exp": -0.07455000495103914,
+          "netR": -0.6709500445593523,
+          "maxDD": 2.579916436330708,
+          "sumR2": 12.301748245581994,
+          "grossW": 4.522093543184281,
+          "grossL": 5.193043587743633,
+          "sd": 1.2375241874625216,
+          "tStat": -0.18072375240737723,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "CHAOS",
           "dataStatus": "LIVE"
@@ -1973,18 +1973,18 @@
           "wins": 8,
           "losses": 3,
           "winRate": 72.72727272727273,
-          "pf": 1.588173640185635,
-          "exp": 0.18608078043738885,
-          "netR": 2.0468885848112772,
-          "maxDD": 2.3694801311708256,
-          "sumR2": 10.030071106334265,
-          "grossW": 5.52696393154945,
-          "grossL": 3.480075346738173,
-          "sd": 0.9823026255184397,
-          "tStat": 0.6282790184762045,
-          "atrMult": 1.94,
+          "pf": 1.5855516034690034,
+          "exp": 0.1855365590243087,
+          "netR": 2.0409021492673958,
+          "maxDD": 2.37516371157341,
+          "sumR2": 10.041659135969196,
+          "grossW": 5.526337313608861,
+          "grossL": 3.4854351643414665,
+          "sd": 0.9830054513525756,
+          "tStat": 0.6259936303817608,
+          "atrMult": 1.933,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "AAPL": {
@@ -1992,16 +1992,16 @@
           "wins": 4,
           "losses": 6,
           "winRate": 40,
-          "pf": 0.1638357655465589,
-          "exp": -0.509975591719488,
-          "netR": -5.09975591719488,
-          "maxDD": 5.243949674842269,
-          "sumR2": 7.738273986091407,
-          "grossW": 0.9992324239272876,
-          "grossL": 6.098988341122167,
-          "sd": 0.7555368175891738,
-          "tStat": -2.1344881988300286,
-          "atrMult": 1.94,
+          "pf": 0.1633336833434143,
+          "exp": -0.5107359792735668,
+          "netR": -5.107359792735669,
+          "maxDD": 5.2491786700434515,
+          "sumR2": 7.74768199938617,
+          "grossW": 0.9970568558815036,
+          "grossL": 6.104416648617172,
+          "sd": 0.755657888064057,
+          "tStat": -2.1373282844155397,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -2011,16 +2011,16 @@
           "wins": 3,
           "losses": 3,
           "winRate": 50,
-          "pf": 0.688705784935484,
-          "exp": -0.1741602239704848,
-          "netR": -1.0449613438229088,
-          "maxDD": 1.519292874449724,
-          "sumR2": 6.452364170522467,
-          "grossW": 2.3118673193963524,
-          "grossL": 3.356828663219261,
-          "sd": 1.1198547645870665,
-          "tStat": -0.38094554374988854,
-          "atrMult": 1.94,
+          "pf": 0.6882918154369847,
+          "exp": -0.17445895904608102,
+          "netR": -1.0467537542764862,
+          "maxDD": 1.5204491342123463,
+          "sumR2": 6.454096374644277,
+          "grossW": 2.3113670975835117,
+          "grossL": 3.358120851859998,
+          "sd": 1.1199536422812888,
+          "tStat": -0.3815652850144274,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "CHAOS",
           "dataStatus": "LIVE"
@@ -2318,17 +2318,17 @@
           "losses": 0,
           "winRate": 100,
           "pf": 99,
-          "exp": 0.29973905334899426,
-          "netR": 0.8992171600469828,
+          "exp": 0.29937597697726304,
+          "netR": 0.8981279309317891,
           "maxDD": 0,
-          "sumR2": 0.3246627100673797,
-          "grossW": 0.8992171600469828,
+          "sumR2": 0.32441016162039826,
+          "grossW": 0.8981279309317891,
           "grossL": 0,
-          "sd": 0.16603043359535932,
-          "tStat": 3.126916301853031,
-          "atrMult": 1.94,
+          "sd": 0.16663168193222755,
+          "tStat": 3.111859621635989,
+          "atrMult": 1.933,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "AAPL": {
@@ -2336,16 +2336,16 @@
           "wins": 2,
           "losses": 3,
           "winRate": 40,
-          "pf": 0.21352883662477837,
-          "exp": -0.5773079859715649,
-          "netR": -2.8865399298578245,
-          "maxDD": 3.065207170747209,
-          "sumR2": 4.888998069592134,
-          "grossW": 0.7837026222911221,
-          "grossL": 3.670242552148947,
-          "sd": 0.8975766702988959,
-          "tStat": -1.4382057191348794,
-          "atrMult": 1.94,
+          "pf": 0.21337165224606963,
+          "exp": -0.5778052213061746,
+          "netR": -2.8890261065308733,
+          "maxDD": 3.0668918319966805,
+          "sumR2": 4.895557803518784,
+          "grossW": 0.783643604368747,
+          "grossL": 3.672669710899621,
+          "sd": 0.8980901172314776,
+          "tStat": -1.4386215011225958,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -2355,16 +2355,16 @@
           "wins": 2,
           "losses": 3,
           "winRate": 40,
-          "pf": 0.6288104274297894,
-          "exp": -0.27625867265302323,
-          "netR": -1.381293363265116,
-          "maxDD": 2.578049311057616,
-          "sumR2": 7.645897363323676,
-          "grossW": 2.339967861021685,
-          "grossL": 3.7212612242868013,
-          "sd": 1.347618556217191,
-          "tStat": -0.45838873958519777,
-          "atrMult": 1.94,
+          "pf": 0.6280406197897321,
+          "exp": -0.2772953051975507,
+          "netR": -1.3864765259877534,
+          "maxDD": 2.5837639231514613,
+          "sumR2": 7.664523904591933,
+          "grossW": 2.3410179257020554,
+          "grossL": 3.727494451689809,
+          "sd": 1.3490793595234603,
+          "tStat": -0.45961058397802246,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "CHAOS",
           "dataStatus": "LIVE"
@@ -2661,18 +2661,18 @@
           "wins": 11,
           "losses": 17,
           "winRate": 39.285714285714285,
-          "pf": 0.3386487829602267,
-          "exp": -0.5527265531802894,
-          "netR": -15.476343489048103,
-          "maxDD": 17.812490672933112,
-          "sumR2": 44.49591347814791,
-          "grossW": 7.924752767069265,
-          "grossL": 23.40109625611737,
-          "sd": 1.1537656140047288,
-          "tStat": -2.5349637482452643,
-          "atrMult": 1.94,
+          "pf": 0.33784011467950487,
+          "exp": -0.5546699499067573,
+          "netR": -15.530758597389205,
+          "maxDD": 17.861966841950462,
+          "sumR2": 44.68157133027624,
+          "grossW": 7.923937076106766,
+          "grossL": 23.454695673495973,
+          "sd": 1.1557765745424384,
+          "tStat": -2.5394505815363346,
+          "atrMult": 1.933,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "AAPL": {
@@ -2680,16 +2680,16 @@
           "wins": 18,
           "losses": 8,
           "winRate": 69.23076923076923,
-          "pf": 0.6770646074474983,
-          "exp": -0.14089330303601016,
-          "netR": -3.6632258789362644,
-          "maxDD": 6.98974468244641,
-          "sumR2": 23.794593577722047,
-          "grossW": 7.680299678859973,
-          "grossL": 11.343525557796237,
-          "sd": 0.964955327129121,
-          "tStat": -0.7445087677297476,
-          "atrMult": 1.94,
+          "pf": 0.6750527802946111,
+          "exp": -0.14205814407927828,
+          "netR": -3.6935117460612354,
+          "maxDD": 7.012159691643076,
+          "sumR2": 23.8743809170713,
+          "grossW": 7.67298570977154,
+          "grossL": 11.366497455832777,
+          "sd": 0.9664302870521149,
+          "tStat": -0.7495183650902636,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -2699,16 +2699,16 @@
           "wins": 17,
           "losses": 11,
           "winRate": 60.71428571428571,
-          "pf": 0.7761116820457028,
-          "exp": -0.12137770370798065,
-          "netR": -3.3985757038234583,
-          "maxDD": 7.197620217711984,
-          "sumR2": 45.591667322262055,
-          "grossW": 11.781205603556838,
-          "grossL": 15.179781307380296,
-          "sd": 1.2935617783276363,
-          "tStat": -0.49651315321727346,
-          "atrMult": 1.94,
+          "pf": 0.7740400295128661,
+          "exp": -0.12278077868260841,
+          "netR": -3.4378618031130355,
+          "maxDD": 7.223141863611611,
+          "sumR2": 45.771323008632066,
+          "grossW": 11.776610900620941,
+          "grossL": 15.214472703733975,
+          "sd": 1.2959941080604902,
+          "tStat": -0.501310004656102,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "CHAOS",
           "dataStatus": "LIVE"
@@ -3014,9 +3014,9 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.94,
+          "atrMult": 1.933,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "AAPL": {
@@ -3033,7 +3033,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.94,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -3052,7 +3052,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.94,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "CHAOS",
           "dataStatus": "LIVE"
@@ -3349,18 +3349,18 @@
           "wins": 2,
           "losses": 1,
           "winRate": 66.66666666666666,
-          "pf": 0.8562516709470983,
-          "exp": -0.05190151012898988,
-          "netR": -0.15570453038696963,
-          "maxDD": 1.083174541317053,
-          "sumR2": 1.641587191132422,
-          "grossW": 0.9274700109300834,
-          "grossL": 1.083174541317053,
-          "sd": 0.9037438494594066,
-          "tStat": -0.09947072125219375,
-          "atrMult": 1.94,
+          "pf": 0.8564396815842112,
+          "exp": -0.05184804086061593,
+          "netR": -0.1555441225818478,
+          "maxDD": 1.0834757424496007,
+          "sumR2": 1.642945336599428,
+          "grossW": 0.9279316198677529,
+          "grossL": 1.0834757424496007,
+          "sd": 0.9041240729502161,
+          "tStat": -0.09932645720897515,
+          "atrMult": 1.933,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "AAPL": {
@@ -3368,16 +3368,16 @@
           "wins": 3,
           "losses": 5,
           "winRate": 37.5,
-          "pf": 0.13117334389576013,
-          "exp": -0.5595226491455182,
-          "netR": -4.4761811931641455,
-          "maxDD": 4.610728171656793,
-          "sumR2": 5.8530283474355045,
-          "grossW": 0.6758029934571999,
-          "grossL": 5.151984186621346,
-          "sd": 0.6916340473504917,
-          "tStat": -2.288159531497223,
-          "atrMult": 1.94,
+          "pf": 0.13066234982071695,
+          "exp": -0.5604624621532865,
+          "netR": -4.483699697226292,
+          "maxDD": 4.617285386970595,
+          "sumR2": 5.861146375043837,
+          "grossW": 0.6739047114883437,
+          "grossL": 5.1576044087146355,
+          "sd": 0.6916027971500532,
+          "tStat": -2.2921064473550024,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -3387,16 +3387,16 @@
           "wins": 8,
           "losses": 3,
           "winRate": 72.72727272727273,
-          "pf": 1.205340667657138,
-          "exp": 0.07094678324739036,
-          "netR": 0.7804146157212939,
-          "maxDD": 3.800584777606589,
-          "sumR2": 9.123485256996013,
-          "grossW": 4.5809993933278825,
-          "grossL": 3.8005847776065895,
-          "sd": 0.9522666302255549,
-          "tStat": 0.24709871442048928,
-          "atrMult": 1.94,
+          "pf": 1.2034008701559773,
+          "exp": 0.0703971384329257,
+          "netR": 0.7743685227621826,
+          "maxDD": 3.807105260505324,
+          "sumR2": 9.146522922356045,
+          "grossW": 4.581473783267506,
+          "grossL": 3.807105260505324,
+          "sd": 0.9535202983817941,
+          "tStat": 0.24486200754505108,
+          "atrMult": 1.933,
           "window": "OOS_40",
           "regime": "CHAOS",
           "dataStatus": "LIVE"
@@ -3706,7 +3706,7 @@
         "sym": "BTCUSDT",
         "side": "LONG",
         "entry": 47602.8,
-        "sl": 46384.55832337741,
+        "sl": 49192.7807457499,
         "slInit": 46384.55832337741,
         "risk": 1218.2416766225938,
         "rsiAtEntry": 55,
@@ -3755,14 +3755,17 @@
         "riskMult": 0,
         "policy": "SCORE",
         "systemVerified": false,
-        "status": "OPEN",
+        "status": "WIN",
         "createdAt": 1796756927173,
-        "tp1Hit": false,
-        "beActive": false,
-        "lockedR": 0,
-        "mfe": 0.7995129527174608,
+        "tp1Hit": true,
+        "beActive": true,
+        "lockedR": 0.3999999999999996,
+        "mfe": 2.5664037440155454,
         "mae": -0.6465876312685291,
-        "lastBarT": 1796805300000
+        "lastBarT": 1796828100000,
+        "closedAt": 1796829695474,
+        "netR": 1.53,
+        "closeReason": "TP3 runner tercapai"
       },
       {
         "id": "sig_XRPUSDT_1796742528195",
@@ -5782,6 +5785,26 @@
     ],
     "journal": [
       {
+        "t": 1796829702226,
+        "type": "CYCLE",
+        "text": "[CYCLE #1259] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796829697669,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1796829695475,
+        "type": "WIN",
+        "text": "[WIN] BTCUSDT LONG +1.53R — TP3 runner tercapai (MFE 2.57R)"
+      },
+      {
+        "t": 1796829695474,
+        "type": "TP1",
+        "text": "[TP1 LOCKED] TP1 BTCUSDT tercapai -> 50% ditutup, SL digeser ke breakeven"
+      },
+      {
         "t": 1796825329627,
         "type": "CYCLE",
         "text": "[CYCLE #1258] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7260,26 +7283,6 @@
         "t": 1796605722344,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796604826368,
-        "type": "CYCLE",
-        "text": "[CYCLE #1132] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796604823013,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796603926504,
-        "type": "CYCLE",
-        "text": "[CYCLE #1131] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796603922885,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7422,22 +7425,27 @@
         "t": 1796805357658,
         "acc": 53.57142857142857,
         "eq": -12.98
+      },
+      {
+        "t": 1796829695475,
+        "acc": 55.172413793103445,
+        "eq": -11.45
       }
     ],
-    "equityR": -12.98,
+    "equityR": -11.45,
     "stats": {
-      "closed": 28,
-      "wins": 15,
+      "closed": 29,
+      "wins": 16,
       "losses": 13,
       "be": 0,
-      "tp1Hits": 16,
-      "newsIngested": 34500,
+      "tp1Hits": 17,
+      "newsIngested": 34530,
       "lessons": 2,
-      "backtests": 33460,
-      "netR": -12.98,
+      "backtests": 33490,
+      "netR": -11.45,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
-      "consecutiveLosses": 6,
+      "consecutiveLosses": 0,
       "defensiveMode": true,
       "backtestOOS": {
         "trades": 0,
@@ -7446,7 +7454,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796825328378,
+      "fetchedAt": 1796829697669,
       "items": [
         {
           "source": "CoinDesk",
@@ -7457,7 +7465,7 @@
         },
         {
           "source": "CoinDesk",
-          "title": "Live updates: Bitcoin challenges $50,000 ahead of Fed rate hike",
+          "title": "Live updates: Bitcoin climbs above $50,000 ahead of Fed rate hike",
           "link": "https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike",
           "pubDate": "2026-12-09 13:02:02",
           "summary": "Crypto&#39;s gains come as signs of a bottoming process continue to pile up."
@@ -7499,7 +7507,7 @@
         },
         {
           "source": "CoinDesk",
-          "title": "Fed is about to make a big mistake, experts say. Bitcoin tops $48,000",
+          "title": "Fed is about to make a big mistake, experts say",
           "link": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
           "pubDate": "2026-12-09 10:19:09",
           "summary": "Several prominent analysts say a Federal Reserve interest-rate increase is a big mistake. The central bank is expected to hike its borrowing cost by 25 basis points on Wednesday."
@@ -7520,10 +7528,31 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Polymarket says funding commitments exceed target amid delay report",
+          "link": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-09 14:41:15",
+          "summary": "    Polymarket says secured capital and investor commitments exceed its financing target amid reported concerns over competition and political backlash. "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+          "link": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-09 14:16:46",
+          "summary": "    The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
           "link": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-09 13:30:00",
           "summary": "    ‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.\n "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
+          "link": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-09 13:30:00",
+          "summary": "    The Decentralization Research Center’s 2027 backing comes as US and European regulators debate decentralization criteria. "
         },
         {
           "source": "CoinTelegraph",
@@ -7566,27 +7595,6 @@
           "link": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-09 08:56:39",
           "summary": "    The Ethereum Foundation is targeting a first-quarter Hegotá release in 2027 to secure the network’s execution layer against quantum and AI threats. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
-          "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-09 08:20:00",
-          "summary": "    US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
-          "link": "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-09 05:44:07",
-          "summary": "    Developers are testing whether the network can handle larger quantum-resistant validator signatures without slowing down block finalization. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims",
-          "link": "https://cointelegraph.com/news/megaport-confirms-5-latitudesh-servers-compromised-amid-crypto-theft-reports?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-09 03:20:41",
-          "summary": "    Megaport acquired Latitude.sh, a major infrastructure provider for Solana validators, in November 2025 in a deal worth up to $300 million. "
         },
         {
           "source": "Decrypt",
@@ -7684,11 +7692,9 @@
           "critHead": "Ethereum Foundation declares ‘war mode’ to fast-track quantum security"
         },
         "SOL": {
-          "sentiment": "BEARISH",
-          "impact": -0.5,
-          "sources": [
-            "CoinTelegraph"
-          ],
+          "sentiment": "NEUTRAL",
+          "impact": 0,
+          "sources": [],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
@@ -7781,109 +7787,117 @@
       "fearGreed": {
         "value": 5,
         "classification": "Extreme Fear",
-        "t": 1796825328377
+        "t": 1796829697669
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1796823528590,
+      "fetchedAt": 1796829698416,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 20,
+        "ARB": 18.7,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 7.69,
+        "ZRO": 6.68,
         "ETHFI": 20,
-        "ENA": -20,
+        "ENA": -18.08,
         "EIGEN": 20,
         "MEGA": 20,
-        "GRASS": 20
+        "GRASS": 20,
+        "BTC": -20
       },
       "positions": [
         {
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 360.63,
+          "pct": 359.01,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 612.87,
+          "pct": 610.11,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 21.52,
+          "pct": 18.7,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 76.87,
+          "pct": 66.81,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 383.56,
+          "pct": 333.33,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 7.69,
+          "pct": 6.68,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 45.75,
+          "pct": 39.76,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 20.8,
+          "pct": 18.08,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 66.94,
+          "pct": 58.17,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 106.36,
+          "pct": 92.43,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 283.3,
+          "pct": 267.38,
           "lev": 3
+        },
+        {
+          "whale": "0x03ef8f",
+          "coin": "BTC",
+          "side": "SHORT",
+          "pct": 23.58,
+          "lev": 40
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1291.33,
+          "pct": 1280.71,
           "lev": 10
         }
       ]
@@ -7980,6 +7994,10 @@
       {
         "t": 1796805357658,
         "cause": "LATE_LONG"
+      },
+      {
+        "t": 1796829695475,
+        "cause": "OK"
       }
     ],
     "meta": {
@@ -8070,12 +8088,12 @@
           ],
           [
             0.567,
-            0.227,
+            0.226,
             15
           ],
           [
             0.526,
-            0.241,
+            0.24,
             41
           ],
           [
@@ -8085,7 +8103,7 @@
           ],
           [
             0.54,
-            0.626,
+            0.627,
             10
           ],
           [
@@ -8107,22 +8125,22 @@
         "AAPL": [
           [
             0.505,
-            -1.218,
+            -1.219,
             35
           ],
           [
             0.513,
-            0.301,
+            0.3,
             10
           ],
           [
             0.485,
-            -1.225,
+            -1.226,
             61
           ],
           [
             0.503,
-            0.182,
+            0.181,
             90
           ],
           [
@@ -8132,27 +8150,27 @@
           ],
           [
             0.564,
-            -1.24,
+            -1.241,
             35
           ],
           [
             0.548,
-            -3.346,
+            -3.359,
             10
           ],
           [
             0.51,
-            -1.2,
+            -1.201,
             10
           ],
           [
             0.498,
-            0.605,
+            0.606,
             10
           ],
           [
             0.549,
-            -1.22,
+            -1.221,
             35
           ],
           [
@@ -8162,19 +8180,19 @@
           ],
           [
             0.58,
-            0.171,
+            0.17,
             10
           ],
           [
             0.493,
-            -1.263,
+            -1.264,
             61
           ]
         ],
         "TSLA": [
           [
             0.492,
-            -1.818,
+            -1.825,
             56
           ],
           [
@@ -8184,7 +8202,7 @@
           ],
           [
             0.519,
-            0.98,
+            0.982,
             10
           ],
           [
@@ -8194,22 +8212,22 @@
           ],
           [
             0.496,
-            0.266,
+            0.265,
             95
           ],
           [
             0.506,
-            1.525,
+            1.524,
             10
           ],
           [
             0.575,
-            -0.183,
+            -0.186,
             2
           ],
           [
             0.511,
-            0.278,
+            0.277,
             61
           ],
           [
@@ -8229,7 +8247,7 @@
           ],
           [
             0.553,
-            -1.457,
+            -1.463,
             35
           ],
           [
@@ -8437,16 +8455,16 @@
       "status": {
         "all": {
           "n": 70,
-          "mean": -0.225,
+          "mean": -0.226,
           "sd": 1.13,
           "t": -1.67,
           "winRate": 51.4,
-          "sum": -15.77
+          "sum": -15.81
         },
         "base": {
           "n": 6,
           "mean": 0.86,
-          "sd": 0.639,
+          "sd": 0.64,
           "t": 3.29,
           "winRate": 100,
           "sum": 5.16
@@ -8464,7 +8482,7 @@
         "chosen": {
           "n": 6,
           "mean": 0.86,
-          "sd": 0.639,
+          "sd": 0.64,
           "t": 3.29,
           "winRate": 100,
           "sum": 5.16
@@ -8472,23 +8490,23 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1475,
-        "updatedAt": 1796825328619
+        "updatedAt": 1796829698716
       }
     },
     "champion": {
       "id": "macdm",
       "name": "MACD Momentum Trend",
       "book": "Appel / Elder",
-      "netR": -3,
+      "netR": -3.02,
       "trades": 53,
       "winRate": 56.6,
       "pf": 0.86,
       "expPerTrade": -0.057,
-      "tStat": -0.44,
+      "tStat": -0.45,
       "deflatedT": -2.59,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796825328617,
+      "updatedAt": 1796829698715,
       "gen": 209
     },
     "factory": {
