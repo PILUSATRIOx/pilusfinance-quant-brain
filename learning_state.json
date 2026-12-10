@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1796936927110,
+  "updatedAt": 1796937825219,
   "brain": {
     "v": 1,
-    "gen": 218,
-    "cycles": 1313,
+    "gen": 219,
+    "cycles": 1314,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1796932424328,
+    "lastOptAt": 1796937822882,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -39,10 +39,10 @@
       "donchian": 0.7,
       "bbrev": 0.76,
       "wyckoff": 0.73,
-      "rsidiv": 0.53,
-      "macdm": 0.76,
-      "smc": 0.55,
-      "statarb": 0.62,
+      "rsidiv": 0.54,
+      "macdm": 0.75,
+      "smc": 0.56,
+      "statarb": 0.63,
       "tsmom": 1.004,
       "emax": 0.64
     },
@@ -307,18 +307,18 @@
         },
         "MSFT": {
           "trades": 27,
-          "wins": 18,
-          "losses": 9,
-          "winRate": 66.66666666666666,
-          "pf": 0.7475569300370692,
-          "exp": -0.13614323435483708,
-          "netR": -3.675867327580601,
-          "maxDD": 9.933545665834647,
-          "sumR2": 37.528036187380685,
-          "grossW": 10.885306120834409,
-          "grossL": 14.561173448415008,
-          "sd": 1.1933725918966702,
-          "tStat": -0.5927913895723662,
+          "wins": 17,
+          "losses": 10,
+          "winRate": 62.96296296296296,
+          "pf": 0.7347788468028527,
+          "exp": -0.15523317269193995,
+          "netR": -4.1912956626823785,
+          "maxDD": 10.210418378496463,
+          "sumR2": 40.636756300403356,
+          "grossW": 11.611726125579194,
+          "grossL": 15.803021788261574,
+          "sd": 1.2401322537566337,
+          "tStat": -0.6504267782119574,
           "atrMult": 1.914,
           "window": "OOS_40",
           "regime": "CHAOS",
@@ -329,15 +329,15 @@
           "wins": 11,
           "losses": 15,
           "winRate": 40.74074074074074,
-          "pf": 0.19040145715801768,
-          "exp": -0.6619700009868806,
-          "netR": -17.873190026645776,
-          "maxDD": 19.883073282560122,
-          "sumR2": 38.17061847431712,
+          "pf": 0.19022451082562356,
+          "exp": -0.6627304621201332,
+          "netR": -17.893722477243596,
+          "maxDD": 19.903605733157942,
+          "sumR2": 38.23415060494682,
           "grossW": 4.202773303706328,
-          "grossL": 22.073220270674554,
-          "sd": 1.006500083204164,
-          "tStat": -3.417483099888989,
+          "grossL": 22.09375272127238,
+          "sd": 1.007194039027271,
+          "tStat": -3.419051704945382,
           "atrMult": 1.914,
           "window": "OOS_40",
           "regime": "TREND_DOWN",
@@ -348,15 +348,15 @@
           "wins": 16,
           "losses": 9,
           "winRate": 64,
-          "pf": 1.3663107450862828,
-          "exp": 0.14673025184449998,
-          "netR": 3.6682562961124994,
+          "pf": 1.3690107120274317,
+          "exp": 0.14781175664489368,
+          "netR": 3.695293916122342,
           "maxDD": 3.2932372472088725,
-          "sumR2": 28.207980348845954,
-          "grossW": 13.682312245381627,
+          "sumR2": 28.21374216513615,
+          "grossW": 13.70934986539147,
           "grossL": 10.01405594926913,
-          "sd": 1.0737344523260706,
-          "tStat": 0.683270670539782,
+          "sd": 1.0736917287268515,
+          "tStat": 0.6883342429216811,
           "atrMult": 1.914,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -5857,6 +5857,26 @@
     ],
     "journal": [
       {
+        "t": 1796937825173,
+        "type": "CYCLE",
+        "text": "[CYCLE #1314] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796937822883,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (55 trade OOS, +0.022R/trade, win 65.5%, t=0.16) | Meta-model belum aktif (1490 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.251R)"
+      },
+      {
+        "t": 1796937822882,
+        "type": "GEN",
+        "text": "[GEN #219] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: RSI Divergence Reversal (BELUM SIGNIFIKAN) (-59.38R, 231 trade, Win 49.8%, t=-3.97 vs hurdle 2.15)"
+      },
+      {
+        "t": 1796937822409,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796936927056,
         "type": "CYCLE",
         "text": "[CYCLE #1313] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7335,26 +7355,6 @@
         "t": 1796720931826,
         "type": "CYCLE",
         "text": "[CYCLE #1189] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796720923830,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796720027355,
-        "type": "CYCLE",
-        "text": "[CYCLE #1188] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796720024823,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (61 trade OOS, -0.023R/trade, win 65.6%, t=-0.18) | Meta-model belum aktif (1473 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.267R)"
-      },
-      {
-        "t": 1796720024823,
-        "type": "GEN",
-        "text": "[GEN #198] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: MACD Momentum Trend (BELUM SIGNIFIKAN) (-90.18R, 467 trade, Win 56.3%, t=-4.49 vs hurdle 2.15)"
       }
     ],
     "accuracyHistory": [
@@ -7526,9 +7526,9 @@
       "losses": 13,
       "be": 0,
       "tp1Hits": 19,
-      "newsIngested": 36000,
+      "newsIngested": 36030,
       "lessons": 2,
-      "backtests": 34900,
+      "backtests": 34930,
       "netR": -10.94,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -7541,7 +7541,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796936923549,
+      "fetchedAt": 1796937822409,
       "items": [
         {
           "source": "CoinDesk",
@@ -7867,7 +7867,7 @@
       "fearGreed": {
         "value": 5,
         "classification": "Extreme Fear",
-        "t": 1796936923549
+        "t": 1796937822409
       },
       "lastErrors": []
     },
@@ -11859,7 +11859,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1490,
-        "updatedAt": 1796936924744
+        "updatedAt": 1796937822883
       }
     },
     "champion": {
@@ -11875,8 +11875,8 @@
       "deflatedT": -6.12,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796936924743,
-      "gen": 218
+      "updatedAt": 1796937822882,
+      "gen": 219
     },
     "factory": {
       "updatedAt": 1796877210733,
