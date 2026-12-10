@@ -1,6 +1,72 @@
 {
   "trades": [
     {
+      "id": "sig_LINKUSDT_1796839725858",
+      "sym": "LINKUSDT",
+      "side": "SHORT",
+      "entry": 7.449,
+      "sl": 7.438251312963406,
+      "slInit": 7.64762001438376,
+      "risk": 0.19862001438375965,
+      "rsiAtEntry": 55,
+      "tp1": 7.290103988492993,
+      "tp2": 7.131207976985984,
+      "tp3": 6.952449964040601,
+      "momentumBurst": false,
+      "lev": 5,
+      "conf": 96,
+      "techScore": 96,
+      "extScore": 0,
+      "regime": "RANGING",
+      "hurst": 0.51,
+      "kalmanPrice": 7.449,
+      "kalmanVelZ": -0.0173,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 55 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.93x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.51)",
+        "[INFO] Screen6: berita netral",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "wyckoff",
+          "side": "SHORT",
+          "note": "WYCKOFF UPTHRUST: sweep atas range lalu reject + volume",
+          "w": 0.71,
+          "barAge": 1
+        },
+        {
+          "strat": "statarb",
+          "side": "SHORT",
+          "note": "D.E. Shaw Z-Score (+2.26 sigma) mean-reversion deceleration (RSI 67)",
+          "w": 0.43,
+          "barAge": 2
+        }
+      ],
+      "atr": 0.10312565648170283,
+      "volPct": 1.3844228283219604,
+      "metaP": 0.482,
+      "metaEV": -0.362,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1796839725861,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.39999999999999886,
+      "mfe": 1.0925384366387543,
+      "mae": -0.23159800961006022,
+      "lastBarT": 1796847000000,
+      "closedAt": 1796877202184,
+      "netR": 0.31,
+      "closeReason": "Trail/BE exit di 7.4383"
+    },
+    {
       "id": "sig_SOLUSDT_1796756927792",
       "sym": "SOLUSDT",
       "side": "LONG",
@@ -266,6 +332,70 @@
       "closedAt": 1796830724914,
       "netR": 0.03,
       "closeReason": "Trail/BE exit di 725.3800"
+    },
+    {
+      "id": "sig_QQQ_1796740729070",
+      "sym": "QQQ",
+      "side": "SHORT",
+      "entry": 648.580078125,
+      "sl": 648.580078125,
+      "slInit": 656.8817360404925,
+      "risk": 8.301657915492509,
+      "rsiAtEntry": 43,
+      "tp1": 641.938751792606,
+      "tp2": 635.297425460212,
+      "tp3": 627.8259333362687,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 75,
+      "techScore": 75,
+      "extScore": 0,
+      "regime": "TREND_DOWN",
+      "hurst": 0.59,
+      "kalmanPrice": 648.580078125,
+      "kalmanVelZ": 0.127,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 43 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.84x ATR",
+        "[INFO] Screen6: berita netral",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "elder",
+          "side": "SHORT",
+          "note": "Pullback rally ke EMA20 melawan tren 4H bearish, RSI 43",
+          "w": 0.77,
+          "barAge": 0
+        },
+        {
+          "strat": "statarb",
+          "side": "LONG",
+          "note": "D.E. Shaw Z-Score (-1.27 sigma) mean-reversion deceleration (RSI 33)",
+          "w": 0.42,
+          "barAge": 2
+        }
+      ],
+      "atr": 4.516680041073182,
+      "volPct": 0.6963951242737197,
+      "metaP": 0.48,
+      "metaEV": -0.365,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1796740729070,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.3999999999999988,
+      "mfe": 0.8648939505852347,
+      "mae": -0.8203104238647119,
+      "lastBarT": 1796848200000,
+      "closedAt": 1796877202462,
+      "netR": 0.17,
+      "closeReason": "TP1 lalu kembali ke breakeven di bar yang sama"
     },
     {
       "id": "sig_XRPUSDT_1796573371289",
@@ -2093,5 +2223,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1796841524848
+  "updatedAt": 1796877258422
 }
