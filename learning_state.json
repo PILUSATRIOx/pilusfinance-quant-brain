@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1796890123667,
+  "updatedAt": 1796894627580,
   "brain": {
     "v": 1,
-    "gen": 214,
-    "cycles": 1285,
+    "gen": 215,
+    "cycles": 1290,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 3,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1796889223370,
+    "lastOptAt": 1796894626474,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -35,16 +35,16 @@
       "volConfirmMult": 1.17
     },
     "weights": {
-      "elder": 0.62,
-      "donchian": 0.73,
-      "bbrev": 0.73,
-      "wyckoff": 0.72,
-      "rsidiv": 0.45,
-      "macdm": 0.78,
-      "smc": 0.43,
-      "statarb": 0.58,
+      "elder": 0.63,
+      "donchian": 0.74,
+      "bbrev": 0.78,
+      "wyckoff": 0.74,
+      "rsidiv": 0.47,
+      "macdm": 0.8,
+      "smc": 0.46,
+      "statarb": 0.57,
       "tsmom": 1.004,
-      "emax": 0.62
+      "emax": 0.58
     },
     "bayesian": {
       "elder": {
@@ -4657,6 +4657,66 @@
     ],
     "journal": [
       {
+        "t": 1796894627543,
+        "type": "CYCLE",
+        "text": "[CYCLE #1290] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796894626475,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (55 trade OOS, +0.022R/trade, win 65.5%, t=0.16) | Meta-model belum aktif (1481 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.254R)"
+      },
+      {
+        "t": 1796894626474,
+        "type": "GEN",
+        "text": "[GEN #215] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: MACD Momentum Trend (BELUM SIGNIFIKAN) (-4.5R, 53 trade, Win 56.6%, t=-0.68 vs hurdle 2.15)"
+      },
+      {
+        "t": 1796894626082,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1796893729514,
+        "type": "CYCLE",
+        "text": "[CYCLE #1289] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796893726846,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1796892825089,
+        "type": "CYCLE",
+        "text": "[CYCLE #1288] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796892823654,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1796891925668,
+        "type": "CYCLE",
+        "text": "[CYCLE #1287] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796891923734,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1796891024140,
+        "type": "CYCLE",
+        "text": "[CYCLE #1286] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796891022821,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796890123650,
         "type": "CYCLE",
         "text": "[CYCLE #1285] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -6095,66 +6155,6 @@
         "t": 1796660027991,
         "type": "CYCLE",
         "text": "[CYCLE #1165] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796660021345,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796660019666,
-        "type": "LOSS",
-        "text": "[LOSS] TSLA LONG LOSS -4.57R — SL 402.6729 tersentuh | Akar: SL tersentuh setelah MFE 0.48R — indikasi wick-hunt / noise likuiditas. | Dicatat sebagai bukti 4/5 — parameter belum diubah (hindari overfit pada satu kejadian)."
-      },
-      {
-        "t": 1796660019590,
-        "type": "LOSS",
-        "text": "[LOSS] AAPL SHORT LOSS -1.28R — SL 349.4369 tersentuh | Akar: Entry Short di zona jenuh jual (RSI 39) — menjual di lembah. | Dicatat sebagai bukti 1/5 — parameter belum diubah (hindari overfit pada satu kejadian)."
-      },
-      {
-        "t": 1796660019178,
-        "type": "LOSS",
-        "text": "[LOSS] LINKUSDT SHORT LOSS -1.08R — SL 7.7494 tersentuh | Akar: Pembalikan rezim pasar mendadak / false breakout tanpa kelanjutan volume. | Dicatat sebagai bukti 2/5 — parameter belum diubah (hindari overfit pada satu kejadian)."
-      },
-      {
-        "t": 1796660019061,
-        "type": "LOSS",
-        "text": "[LOSS] XRPUSDT SHORT LOSS -1.08R — SL 0.8061 tersentuh | Akar: Harga sempat profit +0.58R lalu berbalik ke SL (profit giveback). | Dicatat sebagai bukti 2/5 — parameter belum diubah (hindari overfit pada satu kejadian)."
-      },
-      {
-        "t": 1796657070546,
-        "type": "CYCLE",
-        "text": "[CYCLE #1164] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796657033325,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (61 trade OOS, +0.018R/trade, win 67.2%, t=0.14) | Meta-model belum aktif (1454 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.268R)"
-      },
-      {
-        "t": 1796657033325,
-        "type": "GEN",
-        "text": "[GEN #194] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-7.04R, 63 trade, Win 63.5%, t=-0.86 vs hurdle 2.15)"
-      },
-      {
-        "t": 1796657032562,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796656151138,
-        "type": "CYCLE",
-        "text": "[CYCLE #1163] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796656127681,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796655258185,
-        "type": "CYCLE",
-        "text": "[CYCLE #1162] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -6326,9 +6326,9 @@
       "losses": 13,
       "be": 0,
       "tp1Hits": 19,
-      "newsIngested": 35220,
+      "newsIngested": 35370,
       "lessons": 2,
-      "backtests": 34150,
+      "backtests": 34210,
       "netR": -10.94,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -6341,7 +6341,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796890122345,
+      "fetchedAt": 1796894626082,
       "items": [
         {
           "source": "CoinDesk",
@@ -6675,22 +6675,22 @@
       "fearGreed": {
         "value": 5,
         "classification": "Extreme Fear",
-        "t": 1796890122345
+        "t": 1796894626082
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1796889222995,
+      "fetchedAt": 1796893727601,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 18.58,
+        "ARB": 20,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 6.64,
+        "ZRO": 7.31,
         "ETHFI": 20,
-        "ENA": -17.96,
+        "ENA": -19.77,
         "EIGEN": 20,
         "MEGA": 20,
         "GRASS": 20
@@ -6700,84 +6700,84 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 366.11,
+          "pct": 367.46,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 622.18,
+          "pct": 624.47,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 18.58,
+          "pct": 20.45,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 66.39,
+          "pct": 73.08,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 331.26,
+          "pct": 364.61,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 6.64,
+          "pct": 7.31,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 39.51,
+          "pct": 43.49,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 17.96,
+          "pct": 19.77,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 57.81,
+          "pct": 63.63,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 91.86,
+          "pct": 101.11,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 280.8,
+          "pct": 288.99,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1293.14,
+          "pct": 1249.34,
           "lev": 10
         }
       ]
@@ -10697,7 +10697,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1481,
-        "updatedAt": 1796890122521
+        "updatedAt": 1796894626475
       }
     },
     "champion": {
@@ -10713,8 +10713,8 @@
       "deflatedT": -2.82,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796890122520,
-      "gen": 214
+      "updatedAt": 1796894626474,
+      "gen": 215
     },
     "factory": {
       "updatedAt": 1796877210733,
