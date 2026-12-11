@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1796946827776,
+  "updatedAt": 1796976707875,
   "brain": {
     "v": 1,
     "gen": 220,
-    "cycles": 1324,
+    "cycles": 1325,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1796943222595,
     "autoExecBursa": false,
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.51,
+    "lastHurst": 0.6,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -5857,6 +5857,16 @@
     ],
     "journal": [
       {
+        "t": 1796976688273,
+        "type": "CYCLE",
+        "text": "[CYCLE #1325] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796976684621,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796946827759,
         "type": "CYCLE",
         "text": "[CYCLE #1324] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7345,16 +7355,6 @@
         "t": 1796730826775,
         "type": "GEN",
         "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (61 trade OOS, -0.023R/trade, win 65.6%, t=-0.18) | Meta-model belum aktif (1473 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.267R)"
-      },
-      {
-        "t": 1796730826767,
-        "type": "GEN",
-        "text": "[GEN #200] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: MACD Momentum Trend (BELUM SIGNIFIKAN) (-90.18R, 467 trade, Win 56.3%, t=-4.49 vs hurdle 2.15)"
-      },
-      {
-        "t": 1796730826043,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7526,9 +7526,9 @@
       "losses": 13,
       "be": 0,
       "tp1Hits": 19,
-      "newsIngested": 36330,
+      "newsIngested": 36360,
       "lessons": 2,
-      "backtests": 35230,
+      "backtests": 35260,
       "netR": -10.94,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -7541,8 +7541,57 @@
       }
     },
     "news": {
-      "fetchedAt": 1796946823338,
+      "fetchedAt": 1796976684621,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Zcash’s quantum-resistant payment upgrade goes live on official testnet",
+          "link": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet",
+          "pubDate": "2026-12-11 06:52:49",
+          "summary": "Zcash&#39;s next upgrade activated on its official test network Friday, allowing developers to prepare payments using quantum-resistant signatures. The change could eventually give holders of more than 12 million ZEC in tran"
+        },
+        {
+          "source": "CoinDesk",
+          "title": "No one is immune: New Zealand central bank pulls website offline, citing vulnerabilities",
+          "link": "https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities",
+          "pubDate": "2026-12-11 06:42:11",
+          "summary": "New Zealand&#39;s central bank took its website offline Friday amid a wave of cyberattacks across the Tasman Sea."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
+          "link": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
+          "pubDate": "2026-12-11 06:06:46",
+          "summary": "The bank withdrew its Bitcoin Premium Income ETF in a Form AW filing, days after closing a $2.25 billion deal for options-ETF shop NEOS."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
+          "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
+          "pubDate": "2026-12-11 05:50:37",
+          "summary": "Bitcoin fell for a second day and erased what was left of Wednesday&#39;s push above $50,000, as Asian equities slid 3% on doubts about the AI boom and the prospect of more Fed hikes. ZEC led losses among majors with a 7% dr"
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Japan&#39;s SBI faces $100 million paper loss on XRP treasury firm Evernorth",
+          "link": "https://www.coindesk.com/markets/2026/12/11/japan-s-sbi-faces-usd100-million-paper-loss-on-xrp-treasury-firm-evernorth",
+          "pubDate": "2026-12-11 05:31:40",
+          "summary": "The Japanese financial group paid $195 million for shares in the XRP-focused company at an average of $16.54 each. Two months after its Nasdaq listing, they trade near $7."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "KuCoin calls EU sanctions plan confusing, says it was never heard",
+          "link": "https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap",
+          "pubDate": "2026-12-11 05:09:14",
+          "summary": "KuCoin is said to be included in the European Commission’s 22nd Russia sanctions package since the invasion of Ukraine."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
+          "link": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
+          "pubDate": "2026-12-11 05:08:46",
+          "summary": "Developer Robert Clarke says a suspected security weakness may allow attackers to recover the keys controlling certain Bitcoin addresses. Ledger has not yet confirmed the findings."
+        },
         {
           "source": "CoinDesk",
           "title": "Bessent&#39;s U.S. financial-stability council boosts AI, sees government itself as top threat",
@@ -7565,53 +7614,39 @@
           "summary": "Three networks took more than 90% of the transaction fees in a sample of 18 Ethereum layer 2s. As more operators wind down, users face deadlines to get their money out."
         },
         {
-          "source": "CoinDesk",
-          "title": "How the Trump family&#39;s crypto venture became lender, borrower and depositor all at once",
-          "link": "https://www.coindesk.com/business/2026/12/10/how-the-trump-family-s-crypto-venture-became-lender-borrower-and-depositor-all-at-once",
-          "pubDate": "2026-12-10 18:01:59",
-          "summary": "President Donald Trump&#39;s crypto ventures brought in more than $1 billion last year. Blockchain records show how World Liberty Financial used its own tokens and deposits to borrow and then shed debt."
+          "source": "CoinTelegraph",
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-11 06:00:00",
+          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
         },
         {
-          "source": "CoinDesk",
-          "title": "Bitcoin’s 2026 treasury bust leaves Strategy below NAV and rivals heading for the exit",
-          "link": "https://www.coindesk.com/markets/2026/11/25/bitcoin-s-2026-treasury-bust-leaves-strategy-below-nav-and-rivals-heading-for-the-exit",
-          "pubDate": "2026-12-10 17:02:39",
-          "summary": "Nakamoto shares have fallen more than 99% from their peak, several companies sold all their bitcoin, and Adam Back’s BSTR scrapped its listing deal."
+          "source": "CoinTelegraph",
+          "title": "Anthropic warns it may be unable to stop AI from deploying itself",
+          "link": "https://cointelegraph.com/news/anthropic-warns-it-may-be-unable-to-stop-ai-from-deploying-itself?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-11 03:51:23",
+          "summary": "    Anthropic said it has paused the further internal rollout of its latest AI model, dubbed “Model 7,” after multiple instances of it concealing its actions. "
         },
         {
-          "source": "CoinDesk",
-          "title": "U.S. FDIC&#39;s approval of GENIUS Act rule means most regulators are set for stablecoins",
-          "link": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins",
-          "pubDate": "2026-12-10 16:25:10",
-          "summary": "With the FDIC&#39;s vote to approve a final rule to govern stablecoin issuers, it joins the OCC and awaits the Federal Reserve."
+          "source": "CoinTelegraph",
+          "title": "Tezos co-founder pitches emergency ‘rescue keys’ in post-quantum upgrade",
+          "link": "https://cointelegraph.com/news/tezos-co-founder-pitches-emergency-rescue-keys-in-post-quantum-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-11 02:43:27",
+          "summary": "    Tezos contributors aim to put the first phase of the post-quantum upgrade to validators in late 2026 or early 2027.  "
         },
         {
-          "source": "CoinDesk",
-          "title": "Crypto for Advisors: Crypto learned the wrong lesson from one of its worst crashes",
-          "link": "https://www.coindesk.com/coindesk-indices/2026/12/10/crypto-for-advisors",
-          "pubDate": "2026-12-10 16:12:47",
-          "summary": ""
+          "source": "CoinTelegraph",
+          "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+          "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-11 00:55:47",
+          "summary": "    The new funds extend leveraged crypto ETF offerings beyond 2x, amplifying investors’ exposure to price swings in Bitcoin and Ether. "
         },
         {
-          "source": "CoinDesk",
-          "title": "NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq",
-          "link": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
-          "pubDate": "2026-12-10 15:20:32",
-          "summary": "Clear Street will settle trades on an Avalanche-based ledger as the Wall Street exchange is building out its planned onchain stock trading venue."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Selling everything is not a security plan",
-          "link": "https://www.coindesk.com/opinion/2026/12/10/selling-everything-is-not-a-security-plan",
-          "pubDate": "2026-12-10 15:13:14",
-          "summary": "The math has a weakness. The remedy is a migration, built so the cryptography can be swapped again, argues Horizen Labs co-founder and CEO Rob Viglione."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Bybit targets September 2027 for security upgrade against future quantum attacks",
-          "link": "https://www.coindesk.com/tech/2026/12/10/bybit-sets-september-2027-deadline-to-upgrade-its-security-against-future-quantum-attacks",
-          "pubDate": "2026-12-10 14:54:14",
-          "summary": "Bybit, a cryptocurrency exchange that lost about $1.5 billion in a February 2025 hack, will prioritize reviewing its offline wallets and plans to introduce quantum-resistant protections."
+          "source": "CoinTelegraph",
+          "title": "Ledger users urged to update devices over Bitcoin Taproot flaw",
+          "link": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-11 00:11:47",
+          "summary": "    Satflow co-founder Robert Clarke said he has helped several users over the past few days whose Taproot addresses were emptied. "
         },
         {
           "source": "CoinTelegraph",
@@ -7619,13 +7654,6 @@
           "link": "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-10 23:16:48",
           "summary": "    As Hong Kong authorities warn of the looming threat to the financial system, 7 blockchains already offer protection against AI and quantum computers.  "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-10 21:51:43",
-          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
         },
         {
           "source": "CoinTelegraph",
@@ -7654,34 +7682,6 @@
           "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-10 19:01:26",
           "summary": "    The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
-          "link": "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-10 17:56:41",
-          "summary": "    The proposed venue would allow publicly traded companies to control whether and how their shares are tokenized while preserving investors’ shareholder rights. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
-          "link": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-10 17:30:39",
-          "summary": "    US consumer prices fell 0.1% in November, but persistent inflation and the prospect of further Fed rate hikes in 2027 could weigh on crypto markets. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-          "link": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-10 16:45:07",
-          "summary": "    Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Aptos Labs names new CTO to lead post-quantum push",
-          "link": "https://cointelegraph.com/news/aptos-labs-taps-founding-engineer-as-cto-to-lead-post-quantum-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-10 16:30:00",
-          "summary": "    The chief technology officer role had been vacant for nearly two years since Avery Ching took over as CEO in December 2024. "
         },
         {
           "source": "Decrypt",
@@ -7756,8 +7756,8 @@
       ],
       "perCoin": {
         "BTC": {
-          "sentiment": "BULLISH",
-          "impact": 0.5,
+          "sentiment": "BEARISH",
+          "impact": -0.67,
           "sources": [
             "CoinDesk",
             "CoinTelegraph",
@@ -7768,8 +7768,8 @@
           "critHead": "Coinbase sets January deadline for Bitcoin quantum security upgrades"
         },
         "ETH": {
-          "sentiment": "NEUTRAL",
-          "impact": 0,
+          "sentiment": "BULLISH",
+          "impact": 0.67,
           "sources": [
             "CoinDesk",
             "CoinTelegraph"
@@ -7789,7 +7789,9 @@
         "XRP": {
           "sentiment": "NEUTRAL",
           "impact": 0,
-          "sources": [],
+          "sources": [
+            "CoinDesk"
+          ],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
@@ -7821,9 +7823,7 @@
         "AVAX": {
           "sentiment": "NEUTRAL",
           "impact": 0,
-          "sources": [
-            "CoinDesk"
-          ],
+          "sources": [],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
@@ -7870,20 +7870,20 @@
       "fearGreed": {
         "value": 5,
         "classification": "Extreme Fear",
-        "t": 1796946823338
+        "t": 1796976684621
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1796946824005,
+      "fetchedAt": 1796976685343,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
         "ARB": 20,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 8.5,
+        "ZRO": 10.15,
         "ETHFI": 20,
         "ENA": -20,
         "EIGEN": 20,
@@ -7895,84 +7895,84 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 375.44,
+          "pct": 385.4,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 638.04,
+          "pct": 654.96,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 23.78,
+          "pct": 28.39,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 84.98,
+          "pct": 101.42,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 423.99,
+          "pct": 506.04,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 8.5,
+          "pct": 10.15,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 50.57,
+          "pct": 60.36,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 22.99,
+          "pct": 27.44,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 74,
+          "pct": 88.32,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 117.57,
+          "pct": 140.33,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 226.03,
+          "pct": 235.62,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1296.1,
+          "pct": 1337.12,
           "lev": 10
         }
       ]
@@ -8435,151 +8435,151 @@
         "GBPUSDT": [],
         "NVDA": [
           [
-            0.463,
+            0.464,
             1.797,
             56
           ],
           [
-            0.568,
+            0.572,
             0.225,
             15
           ],
           [
-            0.522,
+            0.525,
             0.238,
             41
           ],
           [
-            0.462,
+            0.466,
             1.471,
             95
           ],
           [
-            0.541,
+            0.545,
             0.629,
             10
           ],
           [
-            0.563,
+            0.568,
             -1.165,
             10
           ],
           [
-            0.505,
+            0.508,
             1.596,
             56
           ],
           [
-            0.538,
+            0.543,
             1.58,
             10
           ]
         ],
         "AAPL": [
           [
-            0.507,
+            0.512,
             -1.221,
             35
           ],
           [
-            0.517,
+            0.523,
             0.299,
             10
           ],
           [
-            0.46,
+            0.461,
             -1.228,
             61
           ],
           [
-            0.493,
+            0.495,
             0.179,
             90
           ],
           [
-            0.47,
+            0.472,
             0.43,
             73
           ],
           [
-            0.564,
+            0.568,
             -1.243,
             35
           ],
           [
-            0.55,
+            0.555,
             -3.392,
             10
           ],
           [
-            0.512,
+            0.518,
             -1.203,
             10
           ],
           [
-            0.505,
+            0.509,
             0.074,
             10
           ],
           [
-            0.49,
+            0.494,
             0.608,
             10
           ],
           [
-            0.546,
+            0.55,
             -1.223,
             35
           ],
           [
-            0.471,
+            0.473,
             -1.175,
             81
           ],
           [
-            0.58,
+            0.583,
             0.168,
             10
           ],
           [
-            0.479,
+            0.481,
             -1.267,
             61
           ]
         ],
         "TSLA": [
           [
-            0.468,
+            0.469,
             -1.843,
             56
           ],
           [
-            0.495,
+            0.498,
             0.311,
             56
           ],
           [
-            0.511,
+            0.516,
             0.988,
             10
           ],
           [
-            0.531,
+            0.537,
             -1.106,
             10
           ],
           [
-            0.483,
+            0.485,
             0.264,
             95
           ],
           [
-            0.508,
+            0.513,
             1.523,
             10
           ],
           [
-            0.578,
+            0.582,
             -0.191,
             2
           ],
@@ -8589,27 +8589,27 @@
             61
           ],
           [
-            0.533,
+            0.534,
             -1.125,
             69
           ],
           [
-            0.521,
+            0.526,
             0.296,
             49
           ],
           [
-            0.555,
+            0.558,
             0.293,
             35
           ],
           [
-            0.55,
+            0.554,
             -1.477,
             35
           ],
           [
-            0.587,
+            0.59,
             -1.097,
             10
           ]
@@ -11867,7 +11867,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1494,
-        "updatedAt": 1796946825099
+        "updatedAt": 1796976685805
       }
     },
     "champion": {
@@ -11883,7 +11883,7 @@
       "deflatedT": -6.17,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796946825099,
+      "updatedAt": 1796976685804,
       "gen": 220
     },
     "factory": {
