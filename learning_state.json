@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1796976707875,
+  "updatedAt": 1796977445832,
   "brain": {
     "v": 1,
-    "gen": 220,
-    "cycles": 1325,
+    "gen": 221,
+    "cycles": 1326,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1796943222595,
+    "lastOptAt": 1796977431363,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -5857,6 +5857,26 @@
     ],
     "journal": [
       {
+        "t": 1796977445752,
+        "type": "CYCLE",
+        "text": "[CYCLE #1326] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1796977431364,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (55 trade OOS, +0.022R/trade, win 65.5%, t=0.16) | Meta-model belum aktif (1494 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.252R)"
+      },
+      {
+        "t": 1796977431363,
+        "type": "GEN",
+        "text": "[GEN #221] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-64.75R, 313 trade, Win 57.2%, t=-4.02 vs hurdle 2.15)"
+      },
+      {
+        "t": 1796977430877,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1796976688273,
         "type": "CYCLE",
         "text": "[CYCLE #1325] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7335,26 +7355,6 @@
         "t": 1796732625106,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796731730713,
-        "type": "CYCLE",
-        "text": "[CYCLE #1201] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796731724322,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796730829707,
-        "type": "CYCLE",
-        "text": "[CYCLE #1200] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796730826775,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (61 trade OOS, -0.023R/trade, win 65.6%, t=-0.18) | Meta-model belum aktif (1473 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.267R)"
       }
     ],
     "accuracyHistory": [
@@ -7526,9 +7526,9 @@
       "losses": 13,
       "be": 0,
       "tp1Hits": 19,
-      "newsIngested": 36360,
+      "newsIngested": 36390,
       "lessons": 2,
-      "backtests": 35260,
+      "backtests": 35290,
       "netR": -10.94,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -7541,7 +7541,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1796976684621,
+      "fetchedAt": 1796977430877,
       "items": [
         {
           "source": "CoinDesk",
@@ -7615,6 +7615,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+          "link": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-11 07:58:36",
+          "summary": "    Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-11 06:00:00",
@@ -7675,13 +7682,6 @@
           "link": "https://cointelegraph.com/news/ethereum-considers-consensus-overhaul-in-race-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-10 20:52:35",
           "summary": "    Ethereum’s proposed quantum-resistant upgrade would rely on fewer validators, with major staking entities such as Lido and Bitmine potentially playing a key role. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "AmericanFortress pitches free quantum shield for Bitcoin, with blind spots",
-          "link": "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-10 19:01:26",
-          "summary": "    The crypto security firm plans to unveil its Bitcoin integration proposal within a week, but the technology could leave some of the network’s oldest wallets vulnerable. "
         },
         {
           "source": "Decrypt",
@@ -7757,7 +7757,7 @@
       "perCoin": {
         "BTC": {
           "sentiment": "BEARISH",
-          "impact": -0.67,
+          "impact": -0.5,
           "sources": [
             "CoinDesk",
             "CoinTelegraph",
@@ -7870,7 +7870,7 @@
       "fearGreed": {
         "value": 5,
         "classification": "Extreme Fear",
-        "t": 1796976684621
+        "t": 1796977430877
       },
       "lastErrors": []
     },
@@ -8616,7 +8616,7 @@
         ],
         "MSFT": [
           [
-            0.499,
+            0.505,
             -1.242,
             10
           ],
@@ -8626,114 +8626,114 @@
             69
           ],
           [
-            0.469,
+            0.471,
             0.16,
             64
           ],
           [
-            0.534,
+            0.538,
             0.164,
             2
           ],
           [
-            0.527,
+            0.532,
             0.125,
             35
           ],
           [
-            0.554,
+            0.557,
             -1.199,
             27
           ],
           [
-            0.546,
+            0.55,
             -1.163,
             10
           ],
           [
-            0.541,
+            0.545,
             1.497,
             35
           ],
           [
-            0.541,
+            0.545,
             -1.161,
             10
           ],
           [
-            0.475,
+            0.477,
             0.234,
             69
           ],
           [
-            0.472,
+            0.474,
             -1.152,
             69
           ],
           [
-            0.544,
+            0.548,
             -1.128,
             10
           ],
           [
-            0.58,
+            0.583,
             -1.151,
             10
           ],
           [
-            0.492,
+            0.494,
             1.474,
             80
           ],
           [
-            0.469,
+            0.471,
             -1.268,
             69
           ]
         ],
         "SPY": [
           [
-            0.551,
+            0.555,
             -1.683,
             10
           ],
           [
-            0.425,
+            0.427,
             -0.234,
             61
           ],
           [
-            0.506,
+            0.51,
             -1.536,
             46
           ],
           [
-            0.445,
+            0.447,
             -1.459,
             48
           ],
           [
-            0.512,
+            0.517,
             1.158,
             27
           ],
           [
-            0.552,
+            0.556,
             0.392,
             10
           ],
           [
-            0.46,
+            0.465,
             1.164,
             41
           ],
           [
-            0.541,
+            0.545,
             -1.41,
             10
           ],
           [
-            0.511,
+            0.517,
             1.357,
             2
           ],
@@ -8743,84 +8743,84 @@
             61
           ],
           [
-            0.476,
+            0.478,
             -1.212,
             61
           ],
           [
-            0.544,
+            0.549,
             0.539,
             10
           ],
           [
-            0.558,
+            0.562,
             -1.292,
             41
           ],
           [
-            0.538,
+            0.542,
             -1.25,
             10
           ]
         ],
         "QQQ": [
           [
-            0.46,
+            0.462,
             1.192,
             48
           ],
           [
-            0.454,
+            0.455,
             1.613,
             69
           ],
           [
-            0.463,
+            0.464,
             -1.313,
             61
           ],
           [
-            0.51,
+            0.514,
             -1.236,
             41
           ],
           [
-            0.549,
+            0.553,
             0.652,
             10
           ],
           [
-            0.416,
+            0.419,
             1.364,
             96
           ],
           [
-            0.463,
+            0.464,
             0.249,
             56
           ],
           [
-            0.482,
+            0.484,
             0.341,
             56
           ],
           [
-            0.451,
+            0.453,
             -0.49,
             61
           ],
           [
-            0.524,
+            0.529,
             -1.124,
             15
           ],
           [
-            0.585,
+            0.589,
             -1.304,
             27
           ],
           [
-            0.554,
+            0.559,
             0.211,
             2
           ]
@@ -11867,7 +11867,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1494,
-        "updatedAt": 1796976685805
+        "updatedAt": 1796977431364
       }
     },
     "champion": {
@@ -11883,16 +11883,16 @@
       "deflatedT": -6.17,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1796976685804,
-      "gen": 220
+      "updatedAt": 1796977431363,
+      "gen": 221
     },
     "factory": {
-      "updatedAt": 1796877210733,
-      "day": "2026-12-10",
-      "dataUntil": "2026-12-09",
+      "updatedAt": 1796976688331,
+      "day": "2026-12-11",
+      "dataUntil": "2026-12-10",
       "universe": 20,
-      "nTrials": 139,
-      "hurdleSharpe": 3.06,
+      "nTrials": 143,
+      "hurdleSharpe": 3.03,
       "pbo": 0.171,
       "top": [
         {
@@ -11951,7 +11951,7 @@
           "sharpe": 4.22,
           "cagr": 0.054,
           "mdd": -0.0082,
-          "dsr": 0.9998,
+          "dsr": 0.9999,
           "years": 6.96,
           "status": "KANDIDAT"
         },
@@ -11963,7 +11963,7 @@
           "sharpe": 4.2,
           "cagr": 0.0586,
           "mdd": -0.0524,
-          "dsr": 0.9998,
+          "dsr": 0.9999,
           "years": 6.96,
           "status": "KANDIDAT"
         },
@@ -11975,7 +11975,7 @@
           "sharpe": 4.2,
           "cagr": 0.0533,
           "mdd": -0.0087,
-          "dsr": 0.9996,
+          "dsr": 0.9997,
           "years": 6.96,
           "status": "KANDIDAT"
         },
@@ -11987,7 +11987,7 @@
           "sharpe": 4.04,
           "cagr": 0.0504,
           "mdd": -0.0083,
-          "dsr": 0.9991,
+          "dsr": 0.9993,
           "years": 6.96,
           "status": "KANDIDAT"
         },
@@ -11999,7 +11999,7 @@
           "sharpe": 4,
           "cagr": 0.0495,
           "mdd": -0.0082,
-          "dsr": 0.9991,
+          "dsr": 0.9993,
           "years": 6.96,
           "status": "KANDIDAT"
         },
@@ -12011,7 +12011,7 @@
           "sharpe": 4.05,
           "cagr": 0.0573,
           "mdd": -0.0875,
-          "dsr": 0.9988,
+          "dsr": 0.999,
           "years": 6.96,
           "status": "KANDIDAT"
         }
@@ -12024,11 +12024,11 @@
           "btSharpe": 4.67,
           "dsr": 1,
           "fwd": {
-            "days": 23,
+            "days": 24,
             "sharpe": 0,
             "ret": 0,
             "mdd": 0,
-            "z": -1.16
+            "z": -1.18
           }
         }
       ],
@@ -12052,6 +12052,11 @@
         "maxAssetPct": 25
       },
       "log": [
+        {
+          "t": 1796976688331,
+          "type": "EXPLORE",
+          "text": "4 kandidat baru diuji: Persilangan SMA 26/94 (long/flat); Momentum lintas koin 51 hari, 33% teratas (long-only); Persilangan SMA 21/85 (long/short); Persilangan SMA 45/120 (long/short)"
+        },
         {
           "t": 1796877210733,
           "type": "EXPLORE",
@@ -12171,11 +12176,6 @@
           "t": 1794945253931,
           "type": "INCUBATE",
           "text": "Carry funding > 10%/th (long spot + short perpetual) masuk inkubasi (DSR 1, Sharpe historis 4.67, PBO set 0.19). Mulai paper-trading ke depan."
-        },
-        {
-          "t": 1794945253931,
-          "type": "EXPLORE",
-          "text": "4 kandidat baru diuji: Breakout Donchian 49 hari (long/short); Trend TSMOM 202 hari (long/flat); Momentum lintas koin 66 hari, 33% teratas vs terbawah (netral pasar); Carry funding > 24%/th (long spot + short perpetual)"
         }
       ],
       "lastError": null
