@@ -1,6 +1,88 @@
 {
   "trades": [
     {
+      "id": "sig_BTCUSDT_1797004093355",
+      "sym": "BTCUSDT",
+      "side": "SHORT",
+      "entry": 45705,
+      "sl": 46717.53578441503,
+      "slInit": 46717.53578441503,
+      "risk": 1012.5357844150246,
+      "rsiAtEntry": 30,
+      "tp1": 44894.97137246798,
+      "tp2": 44084.94274493596,
+      "tp3": 42464.88548987192,
+      "momentumBurst": true,
+      "lev": 5,
+      "conf": 79,
+      "techScore": 69,
+      "extScore": 10,
+      "regime": "TREND_DOWN",
+      "hurst": 0.58,
+      "kalmanPrice": 45705,
+      "kalmanVelZ": -0.4256,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[NO] Screen2: RSI 30 di luar zona sehat",
+        "[OK] Screen3 (Williams): SL 1.91x ATR",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.58)",
+        "[OK] Screen6: sentimen BEARISH multi-sumber",
+        "[OK] Screen9 (VPIN+OBI): Order-Flow Imbalance -23.6% · VPIN 0.648",
+        "[OK] Screen8 (Momentum Burst): Vol 2.91x · Body 83% -> TP3 diperluas ke 3.2R",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "elder",
+          "side": "SHORT",
+          "note": "Pullback rally ke EMA20 melawan tren 4H bearish, RSI 42",
+          "w": 0.55,
+          "barAge": 2
+        },
+        {
+          "strat": "donchian",
+          "side": "SHORT",
+          "note": "Breakdown Donchian-20 + volume 2.9x (Williams/Steidlmayer)",
+          "w": 0.81,
+          "barAge": 0
+        },
+        {
+          "strat": "macdm",
+          "side": "SHORT",
+          "note": "MACD histogram flip negatif dalam tren EMA bearish",
+          "w": 0.86,
+          "barAge": 0
+        },
+        {
+          "strat": "statarb",
+          "side": "LONG",
+          "note": "D.E. Shaw Z-Score (-1.01 sigma) mean-reversion deceleration (RSI 39)",
+          "w": 0.59,
+          "barAge": 1
+        }
+      ],
+      "atr": 529.0155613453629,
+      "volPct": 1.157456648824774,
+      "metaP": 0.476,
+      "metaEV": -0.373,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "LOSS",
+      "createdAt": 1797004093355,
+      "tp1Hit": false,
+      "beActive": false,
+      "lockedR": 0,
+      "mfe": 0,
+      "mae": -1.271263712169595,
+      "lastBarT": 1797004500000,
+      "closedAt": 1797005322855,
+      "netR": -1.14,
+      "closeReason": "SL 46717.5358 tersentuh",
+      "lossCause": "LATE_SHORT"
+    },
+    {
       "id": "sig_LINKUSDT_1796839725858",
       "sym": "LINKUSDT",
       "side": "SHORT",
@@ -2223,5 +2305,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1797004435885
+  "updatedAt": 1797005331125
 }
