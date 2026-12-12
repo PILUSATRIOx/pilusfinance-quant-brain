@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1797047626577,
+  "updatedAt": 1797049425309,
   "brain": {
     "v": 1,
-    "gen": 227,
-    "cycles": 1366,
+    "gen": 228,
+    "cycles": 1368,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1797044023947,
+    "lastOptAt": 1797049423398,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -3637,7 +3637,7 @@
         "sym": "AVAXUSDT",
         "side": "LONG",
         "entry": 5.676,
-        "sl": 5.547660412335716,
+        "sl": 5.688893847790718,
         "slInit": 5.547660412335716,
         "risk": 0.1283395876642838,
         "rsiAtEntry": 55,
@@ -3686,14 +3686,14 @@
         "riskMult": 0,
         "policy": "SCORE",
         "systemVerified": false,
-        "status": "OPEN",
+        "status": "TP1_SECURED",
         "createdAt": 1797012525866,
-        "tp1Hit": false,
-        "beActive": false,
-        "lockedR": 0,
-        "mfe": 0.7947664618248221,
+        "tp1Hit": true,
+        "beActive": true,
+        "lockedR": 0.39999999999999886,
+        "mfe": 1.1453987243946049,
         "mae": -0.45971785536926374,
-        "lastBarT": 1797047400000
+        "lastBarT": 1797049200000
       },
       {
         "id": "sig_BTCUSDT_1797004093355",
@@ -6002,6 +6002,41 @@
     ],
     "journal": [
       {
+        "t": 1797049425293,
+        "type": "CYCLE",
+        "text": "[CYCLE #1368] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797049423398,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (55 trade OOS, +0.022R/trade, win 65.5%, t=0.16) | Meta-model belum aktif (1521 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.25R)"
+      },
+      {
+        "t": 1797049423398,
+        "type": "GEN",
+        "text": "[GEN #228] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-57.95R, 313 trade, Win 58.5%, t=-3.62 vs hurdle 2.15)"
+      },
+      {
+        "t": 1797049422949,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1797048525478,
+        "type": "CYCLE",
+        "text": "[CYCLE #1367] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797048523094,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1797048521376,
+        "type": "TP1",
+        "text": "[TP1 LOCKED] TP1 AVAXUSDT tercapai -> 50% ditutup, SL digeser ke breakeven"
+      },
+      {
         "t": 1797047626561,
         "type": "CYCLE",
         "text": "[CYCLE #1366] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7465,41 +7500,6 @@
         "t": 1796800134017,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796799256702,
-        "type": "CYCLE",
-        "text": "[CYCLE #1242] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796799231176,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (53 trade OOS, +0.063R/trade, win 67.9%, t=0.46) | Meta-model belum aktif (1475 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.269R)"
-      },
-      {
-        "t": 1796799231176,
-        "type": "GEN",
-        "text": "[GEN #207] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-41.07R, 202 trade, Win 57.9%, t=-3.12 vs hurdle 2.15)"
-      },
-      {
-        "t": 1796799230894,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796798354549,
-        "type": "CYCLE",
-        "text": "[CYCLE #1241] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796798009086,
-        "type": "CYCLE",
-        "text": "[CYCLE #1240] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796797965957,
-        "type": "CB",
-        "text": "[CIRCUIT BREAKER] AKTIF: BTC — Long baru diblokir (Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Sec)"
       }
     ],
     "accuracyHistory": [
@@ -7675,10 +7675,10 @@
       "wins": 19,
       "losses": 14,
       "be": 0,
-      "tp1Hits": 19,
-      "newsIngested": 37470,
+      "tp1Hits": 20,
+      "newsIngested": 37530,
       "lessons": 2,
-      "backtests": 36490,
+      "backtests": 36550,
       "netR": -12.08,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -7691,7 +7691,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797047622874,
+      "fetchedAt": 1797049422949,
       "items": [
         {
           "source": "CoinDesk",
@@ -8012,7 +8012,7 @@
       "fearGreed": {
         "value": 7,
         "classification": "Extreme Fear",
-        "t": 1797047622873
+        "t": 1797049422949
       },
       "lastErrors": []
     },
@@ -11956,7 +11956,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1521,
-        "updatedAt": 1797047624491
+        "updatedAt": 1797049423398
       }
     },
     "champion": {
@@ -11972,8 +11972,8 @@
       "deflatedT": -5.77,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797047624490,
-      "gen": 227
+      "updatedAt": 1797049423398,
+      "gen": 228
     },
     "factory": {
       "updatedAt": 1797035085856,
