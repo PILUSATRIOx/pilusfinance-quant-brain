@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797096227388,
+  "updatedAt": 1797097125492,
   "brain": {
     "v": 1,
     "gen": 236,
-    "cycles": 1420,
+    "cycles": 1421,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1797092623191,
     "autoExecBursa": false,
@@ -3690,9 +3690,9 @@
         "tp1Hit": false,
         "beActive": false,
         "lockedR": 0,
-        "mfe": 0.31433240678641466,
+        "mfe": 0.3255585641716415,
         "mae": -0.2132969903193494,
-        "lastBarT": 1797096000000
+        "lastBarT": 1797096900000
       },
       {
         "id": "sig_XRPUSDT_1797084525161",
@@ -3752,9 +3752,9 @@
         "tp1Hit": false,
         "beActive": false,
         "lockedR": 0,
-        "mfe": 0.14826230095215595,
+        "mfe": 0.15814645434896563,
         "mae": -0.40525028926924017,
-        "lastBarT": 1797096000000
+        "lastBarT": 1797096900000
       },
       {
         "id": "sig_AVAXUSDT_1797012525864",
@@ -6129,6 +6129,16 @@
     ],
     "journal": [
       {
+        "t": 1797097125474,
+        "type": "CYCLE",
+        "text": "[CYCLE #1421] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797097122157,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797096227358,
         "type": "CYCLE",
         "text": "[CYCLE #1420] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7617,16 +7627,6 @@
         "t": 1796916236428,
         "type": "CYCLE",
         "text": "[CYCLE #1294] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796916232742,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796915332053,
-        "type": "CYCLE",
-        "text": "[CYCLE #1293] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -7808,9 +7808,9 @@
       "losses": 14,
       "be": 0,
       "tp1Hits": 20,
-      "newsIngested": 39090,
+      "newsIngested": 39120,
       "lessons": 2,
-      "backtests": 38110,
+      "backtests": 38140,
       "netR": -11.14,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -7823,8 +7823,15 @@
       }
     },
     "news": {
-      "fetchedAt": 1797096223155,
+      "fetchedAt": 1797097122157,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "DeFi protocol collected $2.68 million in fees as a hack wiped out $9.9 million in its deposits",
+          "link": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits",
+          "pubDate": "2026-12-12 17:16:39",
+          "summary": "The attacker netted $5.19 million while Hylo collected $2.68 million in fees, leaving depositors facing a multimillion-dollar shortfall."
+        },
         {
           "source": "CoinDesk",
           "title": "Australian crypto app Bamboo freezes withdrawals, leaving $18.5 million of customer funds in limbo",
@@ -7887,13 +7894,6 @@
           "link": "https://www.coindesk.com/opinion/2026/12/11/reports-of-bitcoin-s-death-have-always-been-greatly-exaggerated",
           "pubDate": "2026-12-11 14:45:41",
           "summary": ""
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Bitcoin trades at 33% below its long-term trend, other assets are faring worse",
-          "link": "https://www.coindesk.com/daybook-us/2026/12/11/bitcoin-trades-at-33-below-its-long-term-trend-other-assets-are-faring-worse",
-          "pubDate": "2026-12-11 12:15:38",
-          "summary": "Your day-ahead look for Dec. 11, 2026"
         },
         {
           "source": "CoinTelegraph",
@@ -8146,7 +8146,7 @@
       "fearGreed": {
         "value": 7,
         "classification": "Extreme Fear",
-        "t": 1797096223155
+        "t": 1797097122157
       },
       "lastErrors": []
     },
@@ -12111,7 +12111,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1525,
-        "updatedAt": 1797096224309
+        "updatedAt": 1797097122585
       }
     },
     "champion": {
@@ -12127,7 +12127,7 @@
       "deflatedT": -5.77,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797096224308,
+      "updatedAt": 1797097122584,
       "gen": 236
     },
     "factory": {
