@@ -1,6 +1,72 @@
 {
   "trades": [
     {
+      "id": "sig_AVAXUSDT_1797012525864",
+      "sym": "AVAXUSDT",
+      "side": "LONG",
+      "entry": 5.676,
+      "sl": 5.847893847790718,
+      "slInit": 5.547660412335716,
+      "risk": 0.1283395876642838,
+      "rsiAtEntry": 55,
+      "tp1": 5.778671670131427,
+      "tp2": 5.8813433402628545,
+      "tp3": 6.086686680525708,
+      "momentumBurst": true,
+      "lev": 5,
+      "conf": 89,
+      "techScore": 89,
+      "extScore": 0,
+      "regime": "RANGING",
+      "hurst": 0.52,
+      "kalmanPrice": 5.676,
+      "kalmanVelZ": 0.2216,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah LONG",
+        "[OK] Screen2: RSI 55 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.91x ATR",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.52)",
+        "[INFO] Screen6: berita netral",
+        "[OK] Screen8 (Momentum Burst): Vol 1.53x · Body 67% -> TP3 diperluas ke 3.2R",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "wyckoff",
+          "side": "LONG",
+          "note": "WYCKOFF SPRING: sweep bawah range lalu reclaim + volume",
+          "w": 0.51,
+          "barAge": 2
+        },
+        {
+          "strat": "statarb",
+          "side": "LONG",
+          "note": "D.E. Shaw Z-Score (0.93 sigma) mean-reversion deceleration (RSI 51)",
+          "w": 0.43,
+          "barAge": 2
+        }
+      ],
+      "atr": 0.06705307610464149,
+      "volPct": 1.181343835529272,
+      "metaP": 0.501,
+      "metaEV": -0.33,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1797012525866,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.39999999999999886,
+      "mfe": 2.3842993854744803,
+      "mae": -0.45971785536926374,
+      "lastBarT": 1797060900000,
+      "closedAt": 1797061120310,
+      "netR": 0.94,
+      "closeReason": "Trail/BE exit di 5.8479"
+    },
+    {
       "id": "sig_BTCUSDT_1797004093355",
       "sym": "BTCUSDT",
       "side": "SHORT",
@@ -2305,5 +2371,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1797060223470
+  "updatedAt": 1797061127000
 }
