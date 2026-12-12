@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797101626104,
+  "updatedAt": 1797102524911,
   "brain": {
     "v": 1,
     "gen": 237,
-    "cycles": 1426,
+    "cycles": 1427,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1797098023504,
     "autoExecBursa": false,
@@ -3698,9 +3698,9 @@
         "tp1Hit": false,
         "beActive": false,
         "lockedR": 0,
-        "mfe": 0.5759827312565893,
+        "mfe": 0.7824671066127112,
         "mae": -0.01086759870295315,
-        "lastBarT": 1797101400000
+        "lastBarT": 1797102300000
       },
       {
         "id": "sig_BNBUSDT_1797098925626",
@@ -3764,7 +3764,7 @@
         "lockedR": 0,
         "mfe": 0,
         "mae": -0.5939817346895674,
-        "lastBarT": 1797101400000
+        "lastBarT": 1797102300000
       },
       {
         "id": "sig_SOLUSDT_1797088133581",
@@ -3826,7 +3826,7 @@
         "lockedR": 0.39999999999999947,
         "mfe": 0.8644141186626404,
         "mae": -0.2132969903193494,
-        "lastBarT": 1797101400000
+        "lastBarT": 1797102300000
       },
       {
         "id": "sig_XRPUSDT_1797084525161",
@@ -3888,7 +3888,7 @@
         "lockedR": 0,
         "mfe": 0.5436284368245865,
         "mae": -0.40525028926924017,
-        "lastBarT": 1797101400000
+        "lastBarT": 1797102300000
       },
       {
         "id": "sig_AVAXUSDT_1797012525864",
@@ -6263,6 +6263,16 @@
     ],
     "journal": [
       {
+        "t": 1797102524892,
+        "type": "CYCLE",
+        "text": "[CYCLE #1427] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797102522774,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797101626085,
         "type": "CYCLE",
         "text": "[CYCLE #1426] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7751,16 +7761,6 @@
         "t": 1796927023260,
         "type": "GEN",
         "text": "[GEN #217] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: RSI Divergence Reversal (BELUM SIGNIFIKAN) (-61.27R, 233 trade, Win 49.8%, t=-4.07 vs hurdle 2.15)"
-      },
-      {
-        "t": 1796927022225,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796926125182,
-        "type": "CYCLE",
-        "text": "[CYCLE #1301] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -7942,9 +7942,9 @@
       "losses": 14,
       "be": 0,
       "tp1Hits": 21,
-      "newsIngested": 39270,
+      "newsIngested": 39300,
       "lessons": 2,
-      "backtests": 38290,
+      "backtests": 38320,
       "netR": -11.14,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -7957,8 +7957,15 @@
       }
     },
     "news": {
-      "fetchedAt": 1797101622886,
+      "fetchedAt": 1797102522774,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits",
+          "link": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+          "pubDate": "2026-12-12 18:55:27",
+          "summary": "Staked BTC dropped from roughly 41,600 to 5,400 in eight days, with Kraken withdrawing an estimated 33,000 bitcoin before discontinuing service."
+        },
         {
           "source": "CoinDesk",
           "title": "A bitcoin miner scoops up $1.1 million in misplaced BTC after apparent transfer error",
@@ -8021,13 +8028,6 @@
           "link": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
           "pubDate": "2026-12-11 15:54:34",
           "summary": "CoinDesk spoke to two of the world&#39;s leading computer scientists about the speed of AI&#39;s mathematical discoveries, a 55-year-old unsolved problem and what it could mean for the future of money."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Onchain perps are bound for a 2027 boom — via Wall Street’s rails, and with liquidity risks included",
-          "link": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
-          "pubDate": "2026-12-11 15:24:33",
-          "summary": "Perps are changing how markets work, and their adoption is accelerating."
         },
         {
           "source": "CoinTelegraph",
@@ -8280,7 +8280,7 @@
       "fearGreed": {
         "value": 7,
         "classification": "Extreme Fear",
-        "t": 1797101622886
+        "t": 1797102522774
       },
       "lastErrors": []
     },
@@ -12245,7 +12245,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1525,
-        "updatedAt": 1797101623967
+        "updatedAt": 1797102523179
       }
     },
     "champion": {
@@ -12261,7 +12261,7 @@
       "deflatedT": -5.84,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797101623966,
+      "updatedAt": 1797102523178,
       "gen": 237
     },
     "factory": {
