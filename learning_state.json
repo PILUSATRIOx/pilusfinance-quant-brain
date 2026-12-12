@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797117826106,
+  "updatedAt": 1797118723911,
   "brain": {
     "v": 1,
     "gen": 240,
-    "cycles": 1444,
+    "cycles": 1445,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1797114223523,
     "autoExecBursa": false,
@@ -3700,7 +3700,7 @@
         "lockedR": 0.4,
         "mfe": 0.8694078962363485,
         "mae": -0.1847491779502156,
-        "lastBarT": 1797117600000
+        "lastBarT": 1797118500000
       },
       {
         "id": "sig_BNBUSDT_1797098925626",
@@ -3764,14 +3764,14 @@
         "lockedR": 0,
         "mfe": 0.37097806587628257,
         "mae": -0.70235734943994,
-        "lastBarT": 1797117600000
+        "lastBarT": 1797118500000
       },
       {
         "id": "sig_SOLUSDT_1797088133581",
         "sym": "SOLUSDT",
         "side": "SHORT",
         "entry": 57.99,
-        "sl": 57.76372825035333,
+        "sl": 57.713728250353334,
         "slInit": 58.88077675083708,
         "risk": 0.890776750837078,
         "rsiAtEntry": 56,
@@ -3824,9 +3824,9 @@
         "tp1Hit": true,
         "beActive": true,
         "lockedR": 0.39999999999999947,
-        "mfe": 1.3022342566865739,
+        "mfe": 1.358365043612716,
         "mae": -0.2132969903193494,
-        "lastBarT": 1797117600000
+        "lastBarT": 1797118500000
       },
       {
         "id": "sig_XRPUSDT_1797084525161",
@@ -3888,7 +3888,7 @@
         "lockedR": 0.40000000000000274,
         "mfe": 0.9982994930778859,
         "mae": -0.40525028926924017,
-        "lastBarT": 1797117600000
+        "lastBarT": 1797118500000
       },
       {
         "id": "sig_AVAXUSDT_1797012525864",
@@ -6263,6 +6263,16 @@
     ],
     "journal": [
       {
+        "t": 1797118723897,
+        "type": "CYCLE",
+        "text": "[CYCLE #1445] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797118721861,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797117826076,
         "type": "CYCLE",
         "text": "[CYCLE #1444] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7751,16 +7761,6 @@
         "t": 1796943222595,
         "type": "GEN",
         "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (55 trade OOS, +0.022R/trade, win 65.5%, t=0.16) | Meta-model belum aktif (1493 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.25R)"
-      },
-      {
-        "t": 1796943222595,
-        "type": "GEN",
-        "text": "[GEN #220] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-64.75R, 313 trade, Win 57.2%, t=-4.02 vs hurdle 2.15)"
-      },
-      {
-        "t": 1796943222186,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7942,9 +7942,9 @@
       "losses": 14,
       "be": 0,
       "tp1Hits": 23,
-      "newsIngested": 39810,
+      "newsIngested": 39840,
       "lessons": 2,
-      "backtests": 38830,
+      "backtests": 38860,
       "netR": -11.14,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -7957,7 +7957,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797117823270,
+      "fetchedAt": 1797118721861,
       "items": [
         {
           "source": "CoinDesk",
@@ -8280,7 +8280,7 @@
       "fearGreed": {
         "value": 7,
         "classification": "Extreme Fear",
-        "t": 1797117823270
+        "t": 1797118721861
       },
       "lastErrors": []
     },
@@ -12245,7 +12245,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1525,
-        "updatedAt": 1797117824182
+        "updatedAt": 1797118722254
       }
     },
     "champion": {
@@ -12261,7 +12261,7 @@
       "deflatedT": -5.96,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797117824181,
+      "updatedAt": 1797118722253,
       "gen": 240
     },
     "factory": {
