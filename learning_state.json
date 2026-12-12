@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1797053924638,
+  "updatedAt": 1797054824447,
   "brain": {
     "v": 1,
-    "gen": 228,
-    "cycles": 1373,
+    "gen": 229,
+    "cycles": 1374,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1797049423398,
+    "lastOptAt": 1797054822554,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -39,9 +39,9 @@
       "donchian": 0.7,
       "bbrev": 0.76,
       "wyckoff": 0.72,
-      "rsidiv": 0.53,
+      "rsidiv": 0.52,
       "macdm": 0.79,
-      "smc": 0.55,
+      "smc": 0.54,
       "statarb": 0.63,
       "tsmom": 1.004,
       "emax": 0.67
@@ -3693,7 +3693,7 @@
         "lockedR": 0.39999999999999886,
         "mfe": 2.3842993854744803,
         "mae": -0.45971785536926374,
-        "lastBarT": 1797053700000
+        "lastBarT": 1797054600000
       },
       {
         "id": "sig_BTCUSDT_1797004093355",
@@ -6002,6 +6002,26 @@
     ],
     "journal": [
       {
+        "t": 1797054824434,
+        "type": "CYCLE",
+        "text": "[CYCLE #1374] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797054822554,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (55 trade OOS, +0.022R/trade, win 65.5%, t=0.16) | Meta-model belum aktif (1521 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.248R)"
+      },
+      {
+        "t": 1797054822554,
+        "type": "GEN",
+        "text": "[GEN #229] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-57.95R, 313 trade, Win 58.5%, t=-3.62 vs hurdle 2.15)"
+      },
+      {
+        "t": 1797054822141,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797053924624,
         "type": "CYCLE",
         "text": "[CYCLE #1373] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7480,26 +7500,6 @@
         "t": 1796805412308,
         "type": "CYCLE",
         "text": "[CYCLE #1248] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1796805362583,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (53 trade OOS, +0.063R/trade, win 67.9%, t=0.46) | Meta-model belum aktif (1475 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.269R)"
-      },
-      {
-        "t": 1796805362583,
-        "type": "GEN",
-        "text": "[GEN #208] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: MACD Momentum Trend (BELUM SIGNIFIKAN) (-3.07R, 53 trade, Win 56.6%, t=-0.45 vs hurdle 2.15)"
-      },
-      {
-        "t": 1796805360737,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1796805357658,
-        "type": "LOSS",
-        "text": "[LOSS] SOLUSDT LONG LOSS -1.11R — SL 59.0728 tersentuh | Akar: Entry Long di zona momentum jenuh (RSI 58) — terlambat di pucuk. | Dicatat sebagai bukti 3/5 — parameter belum diubah (hindari overfit pada satu kejadian)."
       }
     ],
     "accuracyHistory": [
@@ -7676,9 +7676,9 @@
       "losses": 14,
       "be": 0,
       "tp1Hits": 20,
-      "newsIngested": 37680,
+      "newsIngested": 37710,
       "lessons": 2,
-      "backtests": 36700,
+      "backtests": 36730,
       "netR": -12.08,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -7691,7 +7691,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797053922131,
+      "fetchedAt": 1797054822141,
       "items": [
         {
           "source": "CoinDesk",
@@ -8012,7 +8012,7 @@
       "fearGreed": {
         "value": 7,
         "classification": "Extreme Fear",
-        "t": 1797053922131
+        "t": 1797054822141
       },
       "lastErrors": []
     },
@@ -11961,7 +11961,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1521,
-        "updatedAt": 1797053922519
+        "updatedAt": 1797054822554
       }
     },
     "champion": {
@@ -11977,8 +11977,8 @@
       "deflatedT": -5.77,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797053922518,
-      "gen": 228
+      "updatedAt": 1797054822554,
+      "gen": 229
     },
     "factory": {
       "updatedAt": 1797035085856,
