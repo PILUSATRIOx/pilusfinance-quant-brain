@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797182625607,
+  "updatedAt": 1797183524302,
   "brain": {
     "v": 1,
     "gen": 252,
-    "cycles": 1516,
+    "cycles": 1517,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1797179022675,
     "autoExecBursa": false,
@@ -3699,7 +3699,7 @@
         "lockedR": 0.40000000000000163,
         "mfe": 1.0920936144616573,
         "mae": -0.29888877869476616,
-        "lastBarT": 1797182400000
+        "lastBarT": 1797183300000
       },
       {
         "id": "sig_ETHUSDT_1797142125213",
@@ -6427,6 +6427,21 @@
     ],
     "journal": [
       {
+        "t": 1797183524287,
+        "type": "CYCLE",
+        "text": "[CYCLE #1517] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797183521323,
+        "type": "CB",
+        "text": "[CIRCUIT BREAKER] AKTIF: BTC, SOL — Long baru diblokir (Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks)"
+      },
+      {
+        "t": 1797183521320,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797182625590,
         "type": "CYCLE",
         "text": "[CYCLE #1516] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7910,21 +7925,6 @@
         "t": 1797074625718,
         "type": "CYCLE",
         "text": "[CYCLE #1396] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797074622078,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797073726964,
-        "type": "CYCLE",
-        "text": "[CYCLE #1395] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797073721852,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -8131,9 +8131,9 @@
       "losses": 15,
       "be": 0,
       "tp1Hits": 25,
-      "newsIngested": 41970,
+      "newsIngested": 42000,
       "lessons": 2,
-      "backtests": 40990,
+      "backtests": 41020,
       "netR": -11.11,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -8146,8 +8146,15 @@
       }
     },
     "news": {
-      "fetchedAt": 1797182622451,
+      "fetchedAt": 1797183521320,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
+          "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
+          "pubDate": "2026-12-13 17:32:11",
+          "summary": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and blockchains actually may have "
+        },
         {
           "source": "CoinDesk",
           "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
@@ -8210,13 +8217,6 @@
           "link": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
           "pubDate": "2026-12-11 23:38:01",
           "summary": "Talent and capital is gravitating toward artificial intelligence, potentially setting up 2027 as a year for attrition and consolidation."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "AI agents went mainstream in 2026, but their use of crypto was mostly limited to micropayments. That might not change in 2027",
-          "link": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
-          "pubDate": "2026-12-11 19:29:53",
-          "summary": "When AI agents made big-ticket purchases this year, they mostly did it using mainstream payment methods."
         },
         {
           "source": "CoinTelegraph",
@@ -8369,8 +8369,8 @@
             "Decrypt"
           ],
           "multiSourced": true,
-          "critical": false,
-          "critHead": ""
+          "critical": true,
+          "critHead": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks"
         },
         "ETH": {
           "sentiment": "NEUTRAL",
@@ -8470,6 +8470,10 @@
       },
       "breaker": [
         {
+          "coin": "BTC",
+          "head": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks"
+        },
+        {
           "coin": "SOL",
           "head": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit"
         }
@@ -8477,20 +8481,20 @@
       "fearGreed": {
         "value": 7,
         "classification": "Extreme Fear",
-        "t": 1797182622451
+        "t": 1797183521320
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1797180823108,
+      "fetchedAt": 1797183521942,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
         "ARB": 20,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 8.91,
+        "ZRO": 8.66,
         "ETHFI": 20,
         "ENA": -20,
         "EIGEN": 20,
@@ -8502,84 +8506,84 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 374.84,
+          "pct": 371.6,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 637.02,
+          "pct": 631.51,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 24.94,
+          "pct": 24.22,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 89.12,
+          "pct": 86.54,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 444.64,
+          "pct": 431.79,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 8.91,
+          "pct": 8.66,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 53.04,
+          "pct": 51.51,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 24.11,
+          "pct": 23.41,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 77.6,
+          "pct": 75.36,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 123.3,
+          "pct": 119.74,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 214.11,
+          "pct": 215.17,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1269.14,
+          "pct": 1255.78,
           "lev": 10
         }
       ]
@@ -12456,7 +12460,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1532,
-        "updatedAt": 1797182623385
+        "updatedAt": 1797183522368
       }
     },
     "champion": {
@@ -12472,7 +12476,7 @@
       "deflatedT": -5.98,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797182623385,
+      "updatedAt": 1797183522367,
       "gen": 252
     },
     "factory": {
