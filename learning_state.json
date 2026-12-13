@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797176327669,
+  "updatedAt": 1797177226463,
   "brain": {
     "v": 1,
     "gen": 251,
-    "cycles": 1509,
+    "cycles": 1510,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1797173632966,
     "autoExecBursa": false,
@@ -192,19 +192,19 @@
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
-          "trades": 75,
-          "wins": 36,
+          "trades": 76,
+          "wins": 37,
           "losses": 39,
-          "winRate": 48,
-          "pf": 0.5445349643533687,
-          "exp": -0.2666029019186783,
-          "netR": -19.995217643900872,
-          "maxDD": 21.004359771418716,
-          "sumR2": 72.84697847117654,
-          "grossW": 23.90544668593803,
+          "winRate": 48.68421052631579,
+          "pf": 0.5685615861863557,
+          "exp": -0.24921622347145958,
+          "netR": -18.940432983830927,
+          "maxDD": 21.004359771418713,
+          "sumR2": 74.70711894989056,
+          "grossW": 24.960231346007973,
           "grossL": 43.900664329838904,
-          "sd": 0.9551863793141403,
-          "tStat": -2.417171044147536,
+          "sd": 0.9660010750218031,
+          "tStat": -2.2490830730771663,
           "atrMult": 1.888,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -3699,7 +3699,7 @@
         "lockedR": 0.40000000000000163,
         "mfe": 0.9656406696292559,
         "mae": -0.29888877869476616,
-        "lastBarT": 1797176100000
+        "lastBarT": 1797177000000
       },
       {
         "id": "sig_ETHUSDT_1797142125213",
@@ -6427,6 +6427,16 @@
     ],
     "journal": [
       {
+        "t": 1797177226446,
+        "type": "CYCLE",
+        "text": "[CYCLE #1510] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797177223189,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797176327567,
         "type": "CYCLE",
         "text": "[CYCLE #1509] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7915,16 +7925,6 @@
         "t": 1797068321479,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797067427263,
-        "type": "CYCLE",
-        "text": "[CYCLE #1388] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797067422112,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -8131,9 +8131,9 @@
       "losses": 15,
       "be": 0,
       "tp1Hits": 25,
-      "newsIngested": 41760,
+      "newsIngested": 41790,
       "lessons": 2,
-      "backtests": 40780,
+      "backtests": 40810,
       "netR": -11.11,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -8146,8 +8146,15 @@
       }
     },
     "news": {
-      "fetchedAt": 1797176322457,
+      "fetchedAt": 1797177223189,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Rare bitcoin collectibles linked to $30 million in transfers amid quantum debate",
+          "link": "https://www.coindesk.com/tech/2026/12/13/rare-bitcoin-collectibles-linked-to-usd30-million-in-transfers-amid-quantum-debate",
+          "pubDate": "2026-12-13 15:31:17",
+          "summary": "Addresses associated with 29 vintage physical bitcoins were spent from on Saturday, including three 100 BTC bars. Developers are debating how to protect sealed coins without forcing collectors to destroy them."
+        },
         {
           "source": "CoinDesk",
           "title": "Ethereum&#39;s 25-day staking wait has flipped from getting in to getting out",
@@ -8210,13 +8217,6 @@
           "link": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
           "pubDate": "2026-12-11 19:29:53",
           "summary": "When AI agents made big-ticket purchases this year, they mostly did it using mainstream payment methods."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Kraken owner Payward offered to buy FalconX for around $2 billion last year",
-          "link": "https://www.coindesk.com/business/2026/12/07/kraken-owner-payward-offered-to-buy-falconx-for-around-usd2-billion-last-year",
-          "pubDate": "2026-12-11 16:03:00",
-          "summary": "Sources say the crypto prime broker balked at Payward’s offer."
         },
         {
           "source": "CoinTelegraph",
@@ -8477,7 +8477,7 @@
       "fearGreed": {
         "value": 7,
         "classification": "Extreme Fear",
-        "t": 1797176322457
+        "t": 1797177223188
       },
       "lastErrors": []
     },
@@ -8785,17 +8785,12 @@
       "oosBySym": {
         "SUIUSDT": [
           [
-            0.518,
-            0.304,
-            10
-          ],
-          [
-            0.54,
+            0.541,
             0.399,
             61
           ],
           [
-            0.512,
+            0.503,
             0.503,
             34
           ],
@@ -8805,52 +8800,52 @@
             94
           ],
           [
-            0.545,
+            0.54,
             1.517,
             10
           ],
           [
-            0.494,
+            0.495,
             -1.105,
             27
           ],
           [
-            0.502,
+            0.504,
             1.511,
             35
           ],
           [
-            0.542,
+            0.539,
             0.317,
             10
           ],
           [
-            0.568,
+            0.563,
             0.276,
             2
           ],
           [
-            0.524,
+            0.519,
             -1.126,
             16
           ],
           [
-            0.512,
+            0.514,
             -1.155,
             61
           ],
           [
-            0.563,
+            0.556,
             0.26,
             10
           ],
           [
-            0.546,
+            0.548,
             -1.163,
             10
           ],
           [
-            0.5,
+            0.499,
             0.446,
             10
           ],
@@ -8860,32 +8855,32 @@
             90
           ],
           [
-            0.481,
+            0.475,
             -1.192,
             35
           ],
           [
-            0.54,
+            0.534,
             -1.152,
             41
           ],
           [
-            0.585,
+            0.58,
             0.84,
             10
           ],
           [
-            0.561,
+            0.553,
             0.915,
             15
           ],
           [
-            0.538,
+            0.54,
             0.173,
             69
           ],
           [
-            0.502,
+            0.498,
             0.185,
             10
           ],
@@ -8895,67 +8890,67 @@
             56
           ],
           [
-            0.534,
+            0.536,
             -1.126,
             61
           ],
           [
-            0.505,
+            0.506,
             0.733,
             2
           ],
           [
-            0.489,
+            0.483,
             -1.131,
             41
           ],
           [
-            0.509,
+            0.503,
             0.615,
             10
           ],
           [
-            0.565,
+            0.559,
             -1.126,
             35
           ],
           [
-            0.555,
+            0.553,
             -1.117,
             69
           ],
           [
-            0.536,
+            0.527,
             0.508,
             41
           ],
           [
-            0.456,
+            0.457,
             1.542,
             90
           ],
           [
-            0.493,
+            0.487,
             -1.108,
             46
           ],
           [
-            0.442,
+            0.444,
             -1.111,
             73
           ],
           [
-            0.514,
+            0.509,
             0.275,
             10
           ],
           [
-            0.513,
+            0.508,
             0.28,
             35
           ],
           [
-            0.559,
+            0.551,
             -1.117,
             35
           ],
@@ -8965,17 +8960,17 @@
             69
           ],
           [
-            0.507,
+            0.499,
             1.579,
             33
           ],
           [
-            0.537,
+            0.53,
             -1.128,
             2
           ],
           [
-            0.49,
+            0.491,
             -1.121,
             69
           ],
@@ -8985,72 +8980,72 @@
             10
           ],
           [
-            0.462,
+            0.466,
             0.711,
             61
           ],
           [
-            0.492,
+            0.486,
             0.856,
             10
           ],
           [
-            0.488,
+            0.491,
             0.235,
             90
           ],
           [
-            0.507,
+            0.502,
             1.521,
             10
           ],
           [
-            0.566,
+            0.565,
             0.275,
             2
           ],
           [
-            0.567,
+            0.561,
             -1.143,
             35
           ],
           [
-            0.526,
+            0.523,
             0.285,
             69
           ],
           [
-            0.605,
+            0.602,
             -1.067,
             10
           ],
           [
-            0.516,
+            0.517,
             0.325,
             10
           ],
           [
-            0.499,
+            0.5,
             0.335,
             35
           ],
           [
-            0.512,
+            0.505,
             0.277,
             35
           ],
           [
-            0.572,
+            0.565,
             -1.124,
             10
           ],
           [
-            0.498,
+            0.5,
             -1.132,
             69
           ],
           [
-            0.5,
+            0.495,
             0.312,
             33
           ]
@@ -12435,12 +12430,12 @@
       },
       "status": {
         "all": {
-          "n": 723,
-          "mean": -0.247,
+          "n": 722,
+          "mean": -0.248,
           "sd": 0.939,
-          "t": -7.08,
+          "t": -7.1,
           "winRate": 53.5,
-          "sum": -178.79
+          "sum": -179.1
         },
         "base": {
           "n": 58,
@@ -12471,7 +12466,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1532,
-        "updatedAt": 1797176324986
+        "updatedAt": 1797177224225
       }
     },
     "champion": {
@@ -12487,7 +12482,7 @@
       "deflatedT": -5.98,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797176324985,
+      "updatedAt": 1797177224224,
       "gen": 251
     },
     "factory": {
