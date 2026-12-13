@@ -1,6 +1,78 @@
 {
   "trades": [
     {
+      "id": "sig_SOLUSDT_1797142125559",
+      "sym": "SOLUSDT",
+      "side": "SHORT",
+      "entry": 58.02,
+      "sl": 57.98905842213032,
+      "slInit": 58.88988879654635,
+      "risk": 0.8698887965463484,
+      "rsiAtEntry": 58,
+      "tp1": 57.32408896276292,
+      "tp2": 56.62817792552585,
+      "tp3": 55.84527800863413,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 90,
+      "techScore": 90,
+      "extScore": 0,
+      "regime": "RANGING",
+      "hurst": 0.54,
+      "kalmanPrice": 58.02,
+      "kalmanVelZ": 0.2166,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 58 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.89x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[INFO] Screen6: berita netral",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "wyckoff",
+          "side": "SHORT",
+          "note": "WYCKOFF UPTHRUST: sweep atas range lalu reject + volume",
+          "w": 0.77,
+          "barAge": 0
+        },
+        {
+          "strat": "smc",
+          "side": "SHORT",
+          "note": "SMC Swing-Failure Pattern: sweep liquidity atas, wick reject + volume",
+          "w": 0.6,
+          "barAge": 0
+        },
+        {
+          "strat": "statarb",
+          "side": "SHORT",
+          "note": "D.E. Shaw Z-Score (+1.23 sigma) mean-reversion deceleration (RSI 58)",
+          "w": 0.66,
+          "barAge": 0
+        }
+      ],
+      "atr": 0.4595292110651603,
+      "volPct": 0.7920186333422273,
+      "metaP": 0.485,
+      "metaEV": -0.356,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1797142125559,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.40000000000000163,
+      "mfe": 1.0920936144616573,
+      "mae": -0.29888877869476616,
+      "lastBarT": 1797193500000,
+      "closedAt": 1797194319736,
+      "netR": 0.22,
+      "closeReason": "Trail/BE exit di 57.9891"
+    },
+    {
       "id": "sig_ETHUSDT_1797142125213",
       "sym": "ETHUSDT",
       "side": "LONG",
@@ -2724,5 +2796,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1797193426044
+  "updatedAt": 1797194323908
 }
