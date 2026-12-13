@@ -74,6 +74,73 @@
       "closeReason": "Trail/BE exit di 0.5824"
     },
     {
+      "id": "sig_BNBUSDT_1797098925626",
+      "sym": "BNBUSDT",
+      "side": "LONG",
+      "entry": 451.18,
+      "sl": 455.2505164162848,
+      "slInit": 446.3818726611358,
+      "risk": 4.798127338864246,
+      "rsiAtEntry": 62,
+      "tp1": 455.0185018710914,
+      "tp2": 458.8570037421828,
+      "tp3": 463.1753183471606,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 76,
+      "techScore": 76,
+      "extScore": 0,
+      "regime": "TREND_UP",
+      "hurst": 0.52,
+      "kalmanPrice": 451.18,
+      "kalmanVelZ": 0.0302,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah LONG",
+        "[NO] Screen2: RSI 62 di luar zona sehat",
+        "[OK] Screen3 (Williams): SL 1.91x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.52)",
+        "[INFO] Screen6: berita netral",
+        "[OK] Screen9 (VPIN+OBI): Order-Flow Imbalance +27.4% · VPIN 0.489",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "elder",
+          "side": "LONG",
+          "note": "Pullback ke EMA20 1H searah tren 4H (Layar 2 Elder), RSI 62",
+          "w": 0.66,
+          "barAge": 0
+        },
+        {
+          "strat": "statarb",
+          "side": "SHORT",
+          "note": "D.E. Shaw Z-Score (+1.61 sigma) mean-reversion deceleration (RSI 67)",
+          "w": 0.43,
+          "barAge": 2
+        }
+      ],
+      "atr": 2.5147417918575714,
+      "volPct": 0.5573699614028927,
+      "metaP": 0.457,
+      "metaEV": -0.404,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1797098925627,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.40000000000000135,
+      "mfe": 1.896573258131579,
+      "mae": -0.70235734943994,
+      "lastBarT": 1797152400000,
+      "closedAt": 1797152937531,
+      "netR": 0.54,
+      "closeReason": "Trail/BE exit di 455.2505"
+    },
+    {
       "id": "sig_SOLUSDT_1797088133581",
       "sym": "SOLUSDT",
       "side": "SHORT",
@@ -2574,5 +2641,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1797152027221
+  "updatedAt": 1797152948163
 }
