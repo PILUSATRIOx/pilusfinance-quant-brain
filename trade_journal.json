@@ -1,6 +1,89 @@
 {
   "trades": [
     {
+      "id": "sig_ETHUSDT_1797142125213",
+      "sym": "ETHUSDT",
+      "side": "LONG",
+      "entry": 1487.1,
+      "sl": 1469.3602031749385,
+      "slInit": 1469.3602031749385,
+      "risk": 17.739796825061397,
+      "rsiAtEntry": 69,
+      "tp1": 1501.291837460049,
+      "tp2": 1515.483674920098,
+      "tp3": 1543.8673498401963,
+      "momentumBurst": true,
+      "lev": 10,
+      "conf": 77,
+      "techScore": 69,
+      "extScore": 8,
+      "regime": "TREND_UP",
+      "hurst": 0.51,
+      "kalmanPrice": 1487.1,
+      "kalmanVelZ": 0.4449,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah LONG",
+        "[NO] Screen2: RSI 69 di luar zona sehat",
+        "[OK] Screen3 (Williams): SL 1.89x ATR",
+        "[OK] Screen5b (Whales): smart money net LONG +20.0",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.51)",
+        "[INFO] Screen6: berita netral",
+        "[OK] Screen9 (VPIN+OBI): Order-Flow Imbalance +22.0% · VPIN 0.667",
+        "[OK] Screen8 (Momentum Burst): Vol 3.21x · Body 55% -> TP3 diperluas ke 3.2R",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "elder",
+          "side": "LONG",
+          "note": "Pullback ke EMA20 1H searah tren 4H (Layar 2 Elder), RSI 58",
+          "w": 0.45,
+          "barAge": 2
+        },
+        {
+          "strat": "donchian",
+          "side": "LONG",
+          "note": "Breakout Donchian-20 + volume 3.2x (Williams/Steidlmayer)",
+          "w": 0.69,
+          "barAge": 0
+        },
+        {
+          "strat": "macdm",
+          "side": "LONG",
+          "note": "MACD histogram flip positif dalam tren EMA bullish",
+          "w": 0.55,
+          "barAge": 2
+        },
+        {
+          "strat": "statarb",
+          "side": "SHORT",
+          "note": "D.E. Shaw Z-Score (+1.41 sigma) mean-reversion deceleration (RSI 58)",
+          "w": 0.44,
+          "barAge": 2
+        }
+      ],
+      "atr": 9.371260869023454,
+      "volPct": 0.6301701882202578,
+      "metaP": 0.501,
+      "metaEV": -0.329,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "LOSS",
+      "createdAt": 1797142125215,
+      "tp1Hit": false,
+      "beActive": false,
+      "lockedR": 0,
+      "mfe": 0.5016968394715134,
+      "mae": -1.167995338634781,
+      "lastBarT": 1797163800000,
+      "closedAt": 1797164620980,
+      "netR": -1.25,
+      "closeReason": "SL 1469.3602 tersentuh",
+      "lossCause": "GIVEBACK"
+    },
+    {
       "id": "sig_SUIUSDT_1797098926468",
       "sym": "SUIUSDT",
       "side": "SHORT",
@@ -2641,5 +2724,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1797163729935
+  "updatedAt": 1797164630382
 }
