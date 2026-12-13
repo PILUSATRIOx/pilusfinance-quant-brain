@@ -74,6 +74,136 @@
       "closeReason": "Trail/BE exit di 0.5824"
     },
     {
+      "id": "sig_SOLUSDT_1797088133581",
+      "sym": "SOLUSDT",
+      "side": "SHORT",
+      "entry": 57.99,
+      "sl": 57.713728250353334,
+      "slInit": 58.88077675083708,
+      "risk": 0.890776750837078,
+      "rsiAtEntry": 56,
+      "tp1": 57.27737859933034,
+      "tp2": 56.56475719866068,
+      "tp3": 55.76305812290731,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 90,
+      "techScore": 90,
+      "extScore": 0,
+      "regime": "RANGING",
+      "hurst": 0.54,
+      "kalmanPrice": 57.99,
+      "kalmanVelZ": 0.058,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 56 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.91x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[INFO] Screen6: berita netral",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "wyckoff",
+          "side": "SHORT",
+          "note": "WYCKOFF UPTHRUST: sweep atas range lalu reject + volume",
+          "w": 0.76,
+          "barAge": 0
+        },
+        {
+          "strat": "smc",
+          "side": "SHORT",
+          "note": "SMC Swing-Failure Pattern: sweep liquidity atas, wick reject + volume",
+          "w": 0.55,
+          "barAge": 0
+        }
+      ],
+      "atr": 0.46686412517666565,
+      "volPct": 0.8050769532275662,
+      "metaP": 0.441,
+      "metaEV": -0.431,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1797088133582,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.39999999999999947,
+      "mfe": 1.358365043612716,
+      "mae": -0.2132969903193494,
+      "lastBarT": 1797131100000,
+      "closedAt": 1797131321442,
+      "netR": 0.36,
+      "closeReason": "Trail/BE exit di 57.7137"
+    },
+    {
+      "id": "sig_XRPUSDT_1797084525161",
+      "sym": "XRPUSDT",
+      "side": "SHORT",
+      "entry": 0.7837,
+      "sl": 0.7837,
+      "slInit": 0.793817204376074,
+      "risk": 0.010117204376073954,
+      "rsiAtEntry": 60,
+      "tp1": 0.7756062364991407,
+      "tp2": 0.7675124729982816,
+      "tp3": 0.7584069890598151,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 90,
+      "techScore": 90,
+      "extScore": 0,
+      "regime": "RANGING",
+      "hurst": 0.55,
+      "kalmanPrice": 0.7837,
+      "kalmanVelZ": 0.1465,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 60 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.91x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[INFO] Screen6: berita netral",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "smc",
+          "side": "SHORT",
+          "note": "SMC Swing-Failure Pattern: sweep liquidity atas, wick reject + volume",
+          "w": 0.55,
+          "barAge": 0
+        },
+        {
+          "strat": "statarb",
+          "side": "SHORT",
+          "note": "D.E. Shaw Z-Score (+1.47 sigma) mean-reversion deceleration (RSI 60)",
+          "w": 0.64,
+          "barAge": 0
+        }
+      ],
+      "atr": 0.0053025180168102485,
+      "volPct": 0.6766004870244033,
+      "metaP": 0.442,
+      "metaEV": -0.43,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1797084525172,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.40000000000000274,
+      "mfe": 0.9982994930778859,
+      "mae": -0.40525028926924017,
+      "lastBarT": 1797131400000,
+      "closedAt": 1797132222025,
+      "netR": 0.17,
+      "closeReason": "Trail/BE exit di 0.7837"
+    },
+    {
       "id": "sig_AVAXUSDT_1797012525864",
       "sym": "AVAXUSDT",
       "side": "LONG",
@@ -2444,5 +2574,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1797130425684
+  "updatedAt": 1797132229002
 }
