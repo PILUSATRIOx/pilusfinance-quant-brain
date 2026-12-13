@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797190726108,
+  "updatedAt": 1797191626012,
   "brain": {
     "v": 1,
     "gen": 254,
-    "cycles": 1525,
+    "cycles": 1526,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 3,
+    "optCursor": 6,
     "scanCursor": 0,
     "lastOptAt": 1797189822525,
     "autoExecBursa": false,
@@ -458,19 +458,19 @@
           "dataStatus": "LIVE"
         },
         "BNBUSDT": {
-          "trades": 94,
-          "wins": 55,
+          "trades": 93,
+          "wins": 54,
           "losses": 38,
-          "winRate": 58.51063829787234,
-          "pf": 0.6215384781525258,
-          "exp": -0.1795282364511553,
-          "netR": -16.875654226408596,
+          "winRate": 58.06451612903226,
+          "pf": 0.6207259217646692,
+          "exp": -0.1818484659990683,
+          "netR": -16.91190733791335,
           "maxDD": 18.231002316718566,
-          "sumR2": 81.0937613840746,
-          "grossW": 27.730633947016194,
+          "sumR2": 81.09244709598082,
+          "grossW": 27.69438083551144,
           "grossL": 44.6161177815464,
-          "sd": 0.9161871958662886,
-          "tStat": -1.8998200795828528,
+          "sd": 0.920875308378457,
+          "tStat": -1.9043654244626527,
           "atrMult": 1.888,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -3699,7 +3699,7 @@
         "lockedR": 0.40000000000000163,
         "mfe": 1.0920936144616573,
         "mae": -0.29888877869476616,
-        "lastBarT": 1797190500000
+        "lastBarT": 1797191400000
       },
       {
         "id": "sig_ETHUSDT_1797142125213",
@@ -6427,6 +6427,16 @@
     ],
     "journal": [
       {
+        "t": 1797191625997,
+        "type": "CYCLE",
+        "text": "[CYCLE #1526] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797191621794,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797190726093,
         "type": "CYCLE",
         "text": "[CYCLE #1525] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7915,16 +7925,6 @@
         "t": 1797082723120,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797081824946,
-        "type": "CYCLE",
-        "text": "[CYCLE #1404] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797081822857,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (56 trade OOS, +0.023R/trade, win 66.1%, t=0.18) | Meta-model belum aktif (1523 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.249R)"
       }
     ],
     "accuracyHistory": [
@@ -8131,9 +8131,9 @@
       "losses": 15,
       "be": 0,
       "tp1Hits": 25,
-      "newsIngested": 42210,
+      "newsIngested": 42240,
       "lessons": 2,
-      "backtests": 41260,
+      "backtests": 41290,
       "netR": -11.11,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -8146,8 +8146,15 @@
       }
     },
     "news": {
-      "fetchedAt": 1797190721449,
+      "fetchedAt": 1797191621794,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+          "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+          "pubDate": "2026-12-13 19:30:00",
+          "summary": "The prediction market provider said new CFTC rules should send some of the legal cases it&#39;s involved in back to appellate courts, though multiple states have now asked the Supreme Court to step in."
+        },
         {
           "source": "CoinDesk",
           "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
@@ -8210,13 +8217,6 @@
           "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
           "pubDate": "2026-12-12 15:00:00",
           "summary": "The next cycle will favor blockchains that prove actual real-world utility and bring in real revenue in a market where capital finally has to earn its keep, writes CoinDesk’s Omkar Godbole."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-          "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-          "pubDate": "2026-12-12 13:38:00",
-          "summary": "Derivatives traders drove the recovery, offsetting $197.2 million in net outflows from U.S. spot bitcoin ETFs on Friday."
         },
         {
           "source": "CoinTelegraph",
@@ -8481,7 +8481,7 @@
       "fearGreed": {
         "value": 7,
         "classification": "Extreme Fear",
-        "t": 1797190721448
+        "t": 1797191621794
       },
       "lastErrors": []
     },
@@ -12455,7 +12455,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1533,
-        "updatedAt": 1797190724020
+        "updatedAt": 1797191623841
       }
     },
     "champion": {
@@ -12471,7 +12471,7 @@
       "deflatedT": -5.92,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797190724019,
+      "updatedAt": 1797191623840,
       "gen": 254
     },
     "factory": {
