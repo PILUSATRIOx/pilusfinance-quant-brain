@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797204225731,
+  "updatedAt": 1797205124145,
   "brain": {
     "v": 1,
     "gen": 256,
-    "cycles": 1540,
+    "cycles": 1541,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1797200621868,
     "autoExecBursa": false,
@@ -6430,6 +6430,16 @@
     ],
     "journal": [
       {
+        "t": 1797205124128,
+        "type": "CYCLE",
+        "text": "[CYCLE #1541] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797205121581,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797204225715,
         "type": "CYCLE",
         "text": "[CYCLE #1540] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7918,16 +7928,6 @@
         "t": 1797095331916,
         "type": "CYCLE",
         "text": "[CYCLE #1419] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797095324767,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797094428126,
-        "type": "CYCLE",
-        "text": "[CYCLE #1418] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8139,9 +8139,9 @@
       "losses": 15,
       "be": 0,
       "tp1Hits": 25,
-      "newsIngested": 42660,
+      "newsIngested": 42690,
       "lessons": 2,
-      "backtests": 41710,
+      "backtests": 41740,
       "netR": -10.89,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -8154,7 +8154,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797204221887,
+      "fetchedAt": 1797205121581,
       "items": [
         {
           "source": "CoinDesk",
@@ -8228,6 +8228,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+          "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-13 23:16:27",
+          "summary": "    Vitalik Buterin is willing to risk his net worth on Ethereum vanquishing the AI threat, while two of Bitcoin’s most important contributors stressed the need for speed and P-521. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-13 14:25:00",
@@ -8288,13 +8295,6 @@
           "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-11 21:32:38",
           "summary": "    The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Ledger finds 7 more apps affected by private key vulnerability",
-          "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-11 19:59:39",
-          "summary": "    Ledger has expanded its security updates to seven more applications, including Kaspa and Qtum, following the disclosure of a Bitcoin Taproot vulnerability. "
         },
         {
           "source": "Decrypt",
@@ -8385,6 +8385,7 @@
           "impact": 0,
           "sources": [
             "CoinDesk",
+            "CoinTelegraph",
             "Decrypt"
           ],
           "multiSourced": true,
@@ -8489,7 +8490,7 @@
       "fearGreed": {
         "value": 7,
         "classification": "Extreme Fear",
-        "t": 1797204221887
+        "t": 1797205121581
       },
       "lastErrors": []
     },
@@ -12478,7 +12479,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1535,
-        "updatedAt": 1797204223513
+        "updatedAt": 1797205122021
       }
     },
     "champion": {
@@ -12494,7 +12495,7 @@
       "deflatedT": -5.84,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797204223512,
+      "updatedAt": 1797205122020,
       "gen": 256
     },
     "factory": {
