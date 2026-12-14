@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797248329649,
+  "updatedAt": 1797249229773,
   "brain": {
     "v": 1,
     "gen": 262,
-    "cycles": 1574,
+    "cycles": 1575,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 6,
+    "optCursor": 9,
     "scanCursor": 0,
     "lastOptAt": 1797246527294,
     "autoExecBursa": false,
@@ -2923,19 +2923,19 @@
           "dataStatus": "LIVE"
         },
         "LINKUSDT": {
-          "trades": 99,
+          "trades": 100,
           "wins": 56,
-          "losses": 43,
-          "winRate": 56.56565656565656,
-          "pf": 0.8156382197865806,
-          "exp": -0.09139324849429001,
-          "netR": -9.04793160093471,
+          "losses": 44,
+          "winRate": 56.00000000000001,
+          "pf": 0.796409280559692,
+          "exp": -0.10232874520890091,
+          "netR": -10.23287452089009,
           "maxDD": 14.838105428402274,
-          "sumR2": 98.60882723172844,
+          "sumR2": 100.01291695528083,
           "grossW": 40.02911457675304,
-          "grossL": 49.07704617768774,
-          "sd": 0.9988866627429581,
-          "tStat": -0.9103648840247079,
+          "grossL": 50.261989097643124,
+          "sd": 0.9998272565226638,
+          "tStat": -1.0234642488622867,
           "atrMult": 1.884,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -6565,6 +6565,16 @@
     ],
     "journal": [
       {
+        "t": 1797249229751,
+        "type": "CYCLE",
+        "text": "[CYCLE #1575] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797249224274,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797248329613,
         "type": "CYCLE",
         "text": "[CYCLE #1574] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8053,16 +8063,6 @@
         "t": 1797125027334,
         "type": "CYCLE",
         "text": "[CYCLE #1452] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797125025218,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (56 trade OOS, +0.023R/trade, win 66.1%, t=0.18) | Meta-model belum aktif (1525 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.249R)"
-      },
-      {
-        "t": 1797125025217,
-        "type": "GEN",
-        "text": "[GEN #242] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-61.73R, 310 trade, Win 57.7%, t=-3.89 vs hurdle 2.15)"
       }
     ],
     "accuracyHistory": [
@@ -8284,9 +8284,9 @@
       "losses": 17,
       "be": 0,
       "tp1Hits": 25,
-      "newsIngested": 43530,
+      "newsIngested": 43560,
       "lessons": 2,
-      "backtests": 42580,
+      "backtests": 42610,
       "netR": -13.33,
       "peakEquity": 2.22,
       "maxDrawdown": 15.55,
@@ -8299,7 +8299,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797248324755,
+      "fetchedAt": 1797249224274,
       "items": [
         {
           "source": "CoinDesk",
@@ -8317,7 +8317,7 @@
         },
         {
           "source": "CoinDesk",
-          "title": "Bitcoin slips below $47,000 after snapping a 9-week losing streak",
+          "title": "Live news: Bitcoin slips below $47,000 after snapping a 9-week losing streak",
           "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
           "pubDate": "2026-12-14 10:09:04",
           "summary": "Markets now see more than an 80% chance of a January Fed hike, while the Bank of England and European Central Bank are both expected to raise rates on Thursday."
@@ -8443,6 +8443,13 @@
         },
         {
           "source": "Decrypt",
+          "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+          "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
+          "pubDate": "2026-12-14 11:28:37",
+          "summary": "Bitcoin ETFs drew $571 million last week to end six weeks of outflows, though the buying faded as Bitcoin slipped back under $47,000."
+        },
+        {
+          "source": "Decrypt",
           "title": "Vitalik Buterin: Crypto Lets You &#39;Choose Your Own Reversibility&#39;",
           "link": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
           "pubDate": "2026-12-14 11:08:52",
@@ -8503,13 +8510,6 @@
           "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
           "pubDate": "2026-12-11 10:01:56",
           "summary": "Older versions of Ledger&#39;s Bitcoin app may expose keys of heavily used Taproot addresses, with Galaxy putting exposure at 1,211 BTC."
-        },
-        {
-          "source": "Decrypt",
-          "title": "A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike",
-          "link": "https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike",
-          "pubDate": "2026-12-10 22:16:03",
-          "summary": "CrowdStrike says the China-linked group used Artex, a free AI hacking framework, to hit about 290 organizations in nearly 60 countries since October, with much of the work driven by a single operator&#39;s prompts."
         }
       ],
       "perCoin": {
@@ -8627,20 +8627,20 @@
       "fearGreed": {
         "value": 6,
         "classification": "Extreme Fear",
-        "t": 1797248324755
+        "t": 1797249224274
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1797246526836,
+      "fetchedAt": 1797249224971,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
         "ARB": 20,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 8.14,
+        "ZRO": 8.53,
         "ETHFI": 20,
         "ENA": -20,
         "EIGEN": 20,
@@ -8652,84 +8652,84 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 384.37,
+          "pct": 373.72,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 653.22,
+          "pct": 635.12,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 22.77,
+          "pct": 23.87,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 81.36,
+          "pct": 85.29,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 405.96,
+          "pct": 425.55,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 8.14,
+          "pct": 8.53,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 48.42,
+          "pct": 50.76,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 22.01,
+          "pct": 23.08,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 70.85,
+          "pct": 74.27,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 112.57,
+          "pct": 118.01,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 213.03,
+          "pct": 219.16,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1331.48,
+          "pct": 1282.05,
           "lev": 10
         }
       ]
@@ -12591,7 +12591,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1547,
-        "updatedAt": 1797248327001
+        "updatedAt": 1797249226921
       }
     },
     "champion": {
@@ -12607,7 +12607,7 @@
       "deflatedT": -5.58,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797248327000,
+      "updatedAt": 1797249226920,
       "gen": 262
     },
     "factory": {
