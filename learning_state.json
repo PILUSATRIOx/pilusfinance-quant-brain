@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1797224952206,
+  "updatedAt": 1797225862492,
   "brain": {
     "v": 1,
-    "gen": 259,
-    "cycles": 1558,
+    "gen": 260,
+    "cycles": 1559,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1797216824702,
+    "lastOptAt": 1797225849073,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -35,16 +35,16 @@
       "volConfirmMult": 1.164
     },
     "weights": {
-      "elder": 0.64,
-      "donchian": 0.66,
-      "bbrev": 0.8,
-      "wyckoff": 0.75,
-      "rsidiv": 0.49,
-      "macdm": 0.77,
-      "smc": 0.56,
-      "statarb": 0.64,
+      "elder": 0.65,
+      "donchian": 0.65,
+      "bbrev": 0.78,
+      "wyckoff": 0.72,
+      "rsidiv": 0.47,
+      "macdm": 0.78,
+      "smc": 0.51,
+      "statarb": 0.6,
       "tsmom": 1.004,
-      "emax": 0.63
+      "emax": 0.61
     },
     "bayesian": {
       "elder": {
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.56,
+    "lastHurst": 0.5,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -5957,6 +5957,31 @@
     ],
     "journal": [
       {
+        "t": 1797225849074,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (60 trade OOS, -0.038R/trade, win 65%, t=-0.31) | Meta-model belum aktif (1544 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.246R)"
+      },
+      {
+        "t": 1797225849073,
+        "type": "GEN",
+        "text": "[GEN #260] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: MACD Momentum Trend (BELUM SIGNIFIKAN) (-62.73R, 315 trade, Win 54.9%, t=-3.74 vs hurdle 2.15)"
+      },
+      {
+        "t": 1797225840893,
+        "type": "CB",
+        "text": "[CIRCUIT BREAKER] AKTIF: BTC, SOL — Long baru diblokir (Bitcoin&#39;s &#39;SHRINCS&#39; quantum plan could actually shrink wallet securi)"
+      },
+      {
+        "t": 1797225840889,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1797224952516,
+        "type": "CYCLE",
+        "text": "[CYCLE #1559] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
         "t": 1797224929193,
         "type": "CB",
         "text": "[CIRCUIT BREAKER] AKTIF: BTC, SOL — Long baru diblokir (Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks)"
@@ -7430,31 +7455,6 @@
         "t": 1797112424456,
         "type": "CYCLE",
         "text": "[CYCLE #1438] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797112421943,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797111526022,
-        "type": "CYCLE",
-        "text": "[CYCLE #1437] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797111521773,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797110625640,
-        "type": "CYCLE",
-        "text": "[CYCLE #1436] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797110621928,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7666,9 +7666,9 @@
       "losses": 15,
       "be": 0,
       "tp1Hits": 25,
-      "newsIngested": 43170,
+      "newsIngested": 43200,
       "lessons": 2,
-      "backtests": 42220,
+      "backtests": 42250,
       "netR": -10.89,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -7681,8 +7681,15 @@
       }
     },
     "news": {
-      "fetchedAt": 1797224929189,
+      "fetchedAt": 1797225840889,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Bitcoin&#39;s &#39;SHRINCS&#39; quantum plan could actually shrink wallet security, one crypto CEO warns",
+          "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns",
+          "pubDate": "2026-12-14 05:16:13",
+          "summary": "BitGo CEO Mike Belshe warns that SHRINCS, a leading post-quantum proposal, could weaken Bitcoin by making wallet security depend on flawlessly tracking every one-time key."
+        },
         {
           "source": "CoinDesk",
           "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
@@ -7745,13 +7752,6 @@
           "link": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo",
           "pubDate": "2026-12-12 16:55:48",
           "summary": "Bamboo owned the assets it bought for users, leaving them as unsecured creditors after a service provider went bust."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "A &#39;Darwinian market&#39; is coming, and Fed is the reason",
-          "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
-          "pubDate": "2026-12-12 15:00:00",
-          "summary": "The next cycle will favor blockchains that prove actual real-world utility and bring in real revenue in a market where capital finally has to earn its keep, writes CoinDesk’s Omkar Godbole."
         },
         {
           "source": "CoinTelegraph",
@@ -7905,7 +7905,7 @@
           ],
           "multiSourced": true,
           "critical": true,
-          "critHead": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks"
+          "critHead": "Bitcoin&#39;s &#39;SHRINCS&#39; quantum plan could actually shrink wallet security, one crypto CEO warns"
         },
         "ETH": {
           "sentiment": "NEUTRAL",
@@ -8007,7 +8007,7 @@
       "breaker": [
         {
           "coin": "BTC",
-          "head": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks"
+          "head": "Bitcoin&#39;s &#39;SHRINCS&#39; quantum plan could actually shrink wallet security, one crypto CEO warns"
         },
         {
           "coin": "SOL",
@@ -8017,15 +8017,112 @@
       "fearGreed": {
         "value": 6,
         "classification": "Extreme Fear",
-        "t": 1797224929189
+        "t": 1797225840889
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1797223861746,
-      "bias": {},
-      "positions": []
+      "fetchedAt": 1797225846693,
+      "bias": {
+        "ETH": 20,
+        "HYPE": -40,
+        "ARB": 20,
+        "LDO": 20,
+        "AAVE": 20,
+        "ZRO": 7.81,
+        "ETHFI": 20,
+        "ENA": -20,
+        "EIGEN": 20,
+        "MEGA": 20,
+        "GRASS": 20
+      },
+      "positions": [
+        {
+          "whale": "0x37b81a",
+          "coin": "ETH",
+          "side": "LONG",
+          "pct": 376.21,
+          "lev": 20
+        },
+        {
+          "whale": "0x37b81a",
+          "coin": "HYPE",
+          "side": "SHORT",
+          "pct": 639.34,
+          "lev": 10
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "ARB",
+          "side": "LONG",
+          "pct": 21.84,
+          "lev": 10
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "LDO",
+          "side": "LONG",
+          "pct": 78.04,
+          "lev": 5
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "AAVE",
+          "side": "LONG",
+          "pct": 389.37,
+          "lev": 10
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "ZRO",
+          "side": "LONG",
+          "pct": 7.81,
+          "lev": 5
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "ETHFI",
+          "side": "LONG",
+          "pct": 46.45,
+          "lev": 5
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "ENA",
+          "side": "SHORT",
+          "pct": 21.11,
+          "lev": 10
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "EIGEN",
+          "side": "LONG",
+          "pct": 67.96,
+          "lev": 5
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "MEGA",
+          "side": "LONG",
+          "pct": 107.98,
+          "lev": 3
+        },
+        {
+          "whale": "0xfdf891",
+          "coin": "GRASS",
+          "side": "LONG",
+          "pct": 210.49,
+          "lev": 3
+        },
+        {
+          "whale": "0x03ef8f",
+          "coin": "HYPE",
+          "side": "SHORT",
+          "pct": 1268.48,
+          "lev": 10
+        }
+      ]
     },
     "learnLog": [
       {
@@ -8663,62 +8760,62 @@
         ],
         "MSFT": [
           [
-            0.479,
+            0.475,
             0.156,
             64
           ],
           [
-            0.466,
+            0.443,
             0.161,
             2
           ],
           [
-            0.498,
+            0.482,
             0.121,
             35
           ],
           [
-            0.484,
+            0.46,
             -1.203,
             27
           ],
           [
-            0.473,
+            0.45,
             -1.166,
             10
           ],
           [
-            0.471,
+            0.447,
             1.495,
             35
           ],
           [
-            0.471,
+            0.446,
             -1.163,
             10
           ],
           [
-            0.485,
+            0.482,
             0.231,
             69
           ],
           [
-            0.488,
+            0.486,
             -1.155,
             69
           ],
           [
-            0.472,
+            0.447,
             -1.13,
             10
           ],
           [
-            0.512,
+            0.487,
             -1.154,
             10
           ],
           [
-            0.509,
+            0.507,
             1.471,
             80
           ],
@@ -8730,119 +8827,119 @@
         ],
         "SPY": [
           [
-            0.436,
+            0.412,
             -1.545,
             46
           ],
           [
-            0.459,
+            0.455,
             -1.466,
             48
           ],
           [
-            0.442,
+            0.421,
             -0.206,
             41
           ],
           [
-            0.428,
+            0.423,
             -0.017,
             56
           ],
           [
-            0.479,
+            0.462,
             1.108,
             35
           ],
           [
-            0.461,
+            0.435,
             -1.406,
             10
           ],
           [
-            0.474,
+            0.456,
             1.353,
             2
           ],
           [
-            0.462,
+            0.455,
             -1.342,
             61
           ],
           [
-            0.493,
+            0.49,
             -1.215,
             61
           ],
           [
-            0.516,
+            0.498,
             0.541,
             10
           ],
           [
-            0.5,
+            0.479,
             -1.296,
             41
           ],
           [
-            0.465,
+            0.44,
             -1.254,
             10
           ]
         ],
         "QQQ": [
           [
-            0.483,
+            0.482,
             -1.334,
             61
           ],
           [
-            0.444,
+            0.421,
             -1.24,
             41
           ],
           [
-            0.469,
+            0.442,
             0.656,
             10
           ],
           [
-            0.41,
+            0.402,
             1.359,
             96
           ],
           [
-            0.477,
+            0.475,
             0.246,
             56
           ],
           [
-            0.489,
+            0.483,
             0.34,
             56
           ],
           [
-            0.468,
+            0.465,
             -0.504,
             61
           ],
           [
-            0.49,
+            0.472,
             -1.126,
             15
           ],
           [
-            0.438,
+            0.428,
             0.111,
             80
           ],
           [
-            0.523,
+            0.502,
             -1.324,
             27
           ],
           [
-            0.482,
+            0.458,
             0.208,
             2
           ]
@@ -11889,7 +11986,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1544,
-        "updatedAt": 1797224929678
+        "updatedAt": 1797225849074
       }
     },
     "champion": {
@@ -11905,8 +12002,8 @@
       "deflatedT": -5.89,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797224929677,
-      "gen": 259
+      "updatedAt": 1797225849073,
+      "gen": 260
     },
     "factory": {
       "updatedAt": 1797207826698,
