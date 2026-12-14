@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797271734279,
+  "updatedAt": 1797272629606,
   "brain": {
     "v": 1,
     "gen": 266,
-    "cycles": 1600,
+    "cycles": 1601,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1797268130504,
     "autoExecBursa": false,
@@ -6627,6 +6627,16 @@
     ],
     "journal": [
       {
+        "t": 1797272629546,
+        "type": "CYCLE",
+        "text": "[CYCLE #1601] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797272624264,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797271734217,
         "type": "CYCLE",
         "text": "[CYCLE #1600] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8115,16 +8125,6 @@
         "t": 1797147523202,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797146625662,
-        "type": "CYCLE",
-        "text": "[CYCLE #1476] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797146623297,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (58 trade OOS, +0.004R/trade, win 65.5%, t=0.03) | Meta-model belum aktif (1525 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.252R)"
       }
     ],
     "accuracyHistory": [
@@ -8346,9 +8346,9 @@
       "losses": 17,
       "be": 0,
       "tp1Hits": 25,
-      "newsIngested": 44310,
+      "newsIngested": 44340,
       "lessons": 2,
-      "backtests": 43360,
+      "backtests": 43390,
       "netR": -13.33,
       "peakEquity": 2.22,
       "maxDrawdown": 15.55,
@@ -8361,8 +8361,15 @@
       }
     },
     "news": {
-      "fetchedAt": 1797271726720,
+      "fetchedAt": 1797272624264,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "U.S. application window opens for stablecoin issuers, and OCC urges rapid action",
+          "link": "https://www.coindesk.com/policy/2026/12/14/u-s-application-window-opens-for-stablecoin-issuers-and-occ-urges-rapid-action",
+          "pubDate": "2026-12-14 18:00:00",
+          "summary": "The Office of the Comptroller of the Currency intends to meet a January deadline to get stablecoin oversight in place, so it&#39;s telling issuers to apply quickly for waivers."
+        },
         {
           "source": "CoinDesk",
           "title": "Massachusetts&#39; top court re-opens door for state to halt Kalshi sports betting",
@@ -8425,13 +8432,6 @@
           "link": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
           "pubDate": "2026-12-14 10:09:04",
           "summary": "Markets now see more than an 80% chance of a January Fed hike, while the Bank of England and European Central Bank are both expected to raise rates on Thursday."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "AI chip-backed debt climbs to $232 billion as tech stocks tumble",
-          "link": "https://www.coindesk.com/markets/2026/12/14/ai-chip-backed-debt-climbs-to-usd232-billion-as-tech-stocks-tumble",
-          "pubDate": "2026-12-14 09:14:58",
-          "summary": "SpaceX and Anthropic went public this year and are behind two of the largest chip financing deals, while markets now see an over 80% chance of a January Fed interest-rate increase."
         },
         {
           "source": "CoinTelegraph",
@@ -8690,7 +8690,7 @@
       "fearGreed": {
         "value": 6,
         "classification": "Extreme Fear",
-        "t": 1797271726720
+        "t": 1797272624264
       },
       "lastErrors": []
     },
@@ -12649,7 +12649,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1559,
-        "updatedAt": 1797271729432
+        "updatedAt": 1797272624752
       }
     },
     "champion": {
@@ -12665,7 +12665,7 @@
       "deflatedT": -5.77,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797271729427,
+      "updatedAt": 1797272624750,
       "gen": 266
     },
     "factory": {
