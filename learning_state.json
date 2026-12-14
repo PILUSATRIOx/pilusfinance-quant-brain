@@ -1,6 +1,6 @@
 {
   "version": "2.5",
-  "updatedAt": 1797207845473,
+  "updatedAt": 1797207866502,
   "brain": {
     "v": 1,
     "gen": 257,
@@ -12499,12 +12499,12 @@
       "gen": 257
     },
     "factory": {
-      "updatedAt": 1797121425592,
-      "day": "2026-12-13",
-      "dataUntil": "2026-12-12",
+      "updatedAt": 1797207826698,
+      "day": "2026-12-14",
+      "dataUntil": "2026-12-13",
       "universe": 20,
-      "nTrials": 151,
-      "hurdleSharpe": 3,
+      "nTrials": 155,
+      "hurdleSharpe": 3.03,
       "pbo": 0.171,
       "top": [
         {
@@ -12513,7 +12513,7 @@
           "family": "CARRY",
           "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
           "sharpe": 4.82,
-          "cagr": 0.0645,
+          "cagr": 0.0644,
           "mdd": -0.0111,
           "dsr": 1,
           "years": 6.97,
@@ -12548,9 +12548,9 @@
           "label": "Carry funding > 2%/th (long spot + short perpetual)",
           "family": "CARRY",
           "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
-          "sharpe": 4.38,
-          "cagr": 0.0622,
-          "mdd": -0.0744,
+          "sharpe": 4.37,
+          "cagr": 0.0621,
+          "mdd": -0.0747,
           "dsr": 1,
           "years": 6.97,
           "status": "KANDIDAT"
@@ -12587,19 +12587,7 @@
           "sharpe": 4.19,
           "cagr": 0.0532,
           "mdd": -0.0087,
-          "dsr": 0.9998,
-          "years": 6.97,
-          "status": "KANDIDAT"
-        },
-        {
-          "id": "CARRY|thr=0.23",
-          "label": "Carry funding > 23%/th (long spot + short perpetual)",
-          "family": "CARRY",
-          "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
-          "sharpe": 4.04,
-          "cagr": 0.0504,
-          "mdd": -0.0083,
-          "dsr": 0.9995,
+          "dsr": 0.9997,
           "years": 6.97,
           "status": "KANDIDAT"
         },
@@ -12611,7 +12599,19 @@
           "sharpe": 4,
           "cagr": 0.0495,
           "mdd": -0.0082,
-          "dsr": 0.9995,
+          "dsr": 0.9994,
+          "years": 6.97,
+          "status": "KANDIDAT"
+        },
+        {
+          "id": "CARRY|thr=0.23",
+          "label": "Carry funding > 23%/th (long spot + short perpetual)",
+          "family": "CARRY",
+          "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
+          "sharpe": 4.04,
+          "cagr": 0.0504,
+          "mdd": -0.0083,
+          "dsr": 0.9993,
           "years": 6.97,
           "status": "KANDIDAT"
         },
@@ -12623,7 +12623,7 @@
           "sharpe": 4.04,
           "cagr": 0.0572,
           "mdd": -0.0876,
-          "dsr": 0.9993,
+          "dsr": 0.9991,
           "years": 6.97,
           "status": "KANDIDAT"
         }
@@ -12636,11 +12636,11 @@
           "btSharpe": 4.67,
           "dsr": 1,
           "fwd": {
-            "days": 26,
+            "days": 27,
             "sharpe": 0,
             "ret": 0,
             "mdd": 0,
-            "z": -1.23
+            "z": -1.25
           }
         }
       ],
@@ -12664,6 +12664,11 @@
         "maxAssetPct": 25
       },
       "log": [
+        {
+          "t": 1797207826698,
+          "type": "EXPLORE",
+          "text": "4 kandidat baru diuji: Persilangan SMA 22/63 (long/short); Persilangan SMA 52/106 (long/flat); Carry funding > 40%/th (long spot + short perpetual); Momentum lintas koin 9 hari, 20% teratas vs terbawah (netral pasar)"
+        },
         {
           "t": 1797121425592,
           "type": "EXPLORE",
@@ -12783,11 +12788,6 @@
           "t": 1795191421281,
           "type": "EXPLORE",
           "text": "4 kandidat baru diuji: Breakout Donchian 88 hari (long/short); Carry funding > 30%/th (long spot + short perpetual); Momentum lintas koin 118 hari, 33% teratas (long-only); Breakout Donchian 104 hari (long/flat)"
-        },
-        {
-          "t": 1795049968680,
-          "type": "EXPLORE",
-          "text": "4 kandidat baru diuji: Harga vs SMA 56 hari (long/flat); Harga vs SMA 64 hari (long/short); Persilangan SMA 53/122 (long/short); Harga vs SMA 137 hari (long/flat)"
         }
       ],
       "lastError": null
