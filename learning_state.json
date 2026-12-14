@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797206926662,
+  "updatedAt": 1797207845473,
   "brain": {
     "v": 1,
     "gen": 257,
-    "cycles": 1543,
+    "cycles": 1544,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 3,
+    "optCursor": 6,
     "scanCursor": 0,
     "lastOptAt": 1797206022687,
     "autoExecBursa": false,
@@ -462,15 +462,15 @@
           "wins": 54,
           "losses": 38,
           "winRate": 58.06451612903226,
-          "pf": 0.6204935486155312,
-          "exp": -0.18205043348272565,
-          "netR": -16.930690313893486,
+          "pf": 0.620248608541963,
+          "exp": -0.1821679944714815,
+          "netR": -16.941623485847778,
           "maxDD": 18.264719943718045,
-          "sumR2": 81.16782390126636,
-          "grossW": 27.69641800427322,
+          "sumR2": 81.13877308484535,
+          "grossW": 27.685484832318927,
           "grossL": 44.6361095390444,
-          "sd": 0.9212797360575236,
-          "tStat": -1.9056435658812374,
+          "sd": 0.9210848489885594,
+          "tStat": -1.9072776199093504,
           "atrMult": 1.884,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -2182,15 +2182,15 @@
           "wins": 21,
           "losses": 17,
           "winRate": 55.26315789473685,
-          "pf": 0.5642677809526713,
-          "exp": -0.2229226074489443,
-          "netR": -8.471059083059883,
+          "pf": 0.5647262680846183,
+          "exp": -0.2226880433233928,
+          "netR": -8.462145646288926,
           "maxDD": 11.739857174235908,
-          "sumR2": 36.62556594743453,
-          "grossW": 10.969915700904316,
+          "sumR2": 36.649259729245806,
+          "grossW": 10.978829137675271,
           "grossL": 19.440974783964197,
-          "sd": 0.9689388925699718,
-          "tStat": -1.4182393270351583,
+          "sd": 0.9693246614365516,
+          "tStat": -1.4161831914211944,
           "atrMult": 1.884,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -6430,6 +6430,16 @@
     ],
     "journal": [
       {
+        "t": 1797207826665,
+        "type": "CYCLE",
+        "text": "[CYCLE #1544] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797207822157,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797206926646,
         "type": "CYCLE",
         "text": "[CYCLE #1543] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7918,16 +7928,6 @@
         "t": 1797098026359,
         "type": "CYCLE",
         "text": "[CYCLE #1422] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797098023505,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (56 trade OOS, +0.023R/trade, win 66.1%, t=0.18) | Meta-model belum aktif (1525 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.249R)"
-      },
-      {
-        "t": 1797098023505,
-        "type": "GEN",
-        "text": "[GEN #237] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-57.71R, 310 trade, Win 58.4%, t=-3.63 vs hurdle 2.15)"
       }
     ],
     "accuracyHistory": [
@@ -8139,9 +8139,9 @@
       "losses": 15,
       "be": 0,
       "tp1Hits": 25,
-      "newsIngested": 42750,
+      "newsIngested": 42780,
       "lessons": 2,
-      "backtests": 41800,
+      "backtests": 41830,
       "netR": -10.89,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -8154,7 +8154,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797206921447,
+      "fetchedAt": 1797207822157,
       "items": [
         {
           "source": "CoinDesk",
@@ -8228,6 +8228,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+          "link": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-14 00:02:43",
+          "summary": "    The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
           "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-13 23:16:27",
@@ -8288,13 +8295,6 @@
           "link": "https://cointelegraph.com/news/us-lawmaker-seeks-overturn-cftcs-new-prediction-market-rule?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-11 21:52:25",
           "summary": "    Rep. Dina Titus is seeking to overturn the CFTC’s entire event contracts rule, arguing that it undermines state and tribal authority over sports betting. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
-          "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-11 21:32:38",
-          "summary": "    The US crypto payments provider is seeking regulatory approval in Brazil to facilitate cross-border transfers and merchant payments. "
         },
         {
           "source": "Decrypt",
@@ -8490,7 +8490,7 @@
       "fearGreed": {
         "value": 6,
         "classification": "Extreme Fear",
-        "t": 1797206921447
+        "t": 1797207822157
       },
       "lastErrors": []
     },
@@ -12479,7 +12479,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1535,
-        "updatedAt": 1797206924266
+        "updatedAt": 1797207824347
       }
     },
     "champion": {
@@ -12495,7 +12495,7 @@
       "deflatedT": -5.84,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797206924265,
+      "updatedAt": 1797207824347,
       "gen": 257
     },
     "factory": {
