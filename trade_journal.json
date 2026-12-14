@@ -1,6 +1,73 @@
 {
   "trades": [
     {
+      "id": "sig_BNBUSDT_1797217726363",
+      "sym": "BNBUSDT",
+      "side": "LONG",
+      "entry": 450.61,
+      "sl": 445.2303343052549,
+      "slInit": 445.2303343052549,
+      "risk": 5.379665694745106,
+      "rsiAtEntry": 50,
+      "tp1": 454.9137325557961,
+      "tp2": 459.21746511159216,
+      "tp3": 464.0591642368628,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 96,
+      "techScore": 96,
+      "extScore": 0,
+      "regime": "RANGING",
+      "hurst": 0.55,
+      "kalmanPrice": 450.61,
+      "kalmanVelZ": 0.0715,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah LONG",
+        "[OK] Screen2: RSI 50 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.88x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.55)",
+        "[INFO] Screen6: berita netral",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "wyckoff",
+          "side": "LONG",
+          "note": "WYCKOFF SPRING: sweep bawah range lalu reclaim + volume",
+          "w": 0.79,
+          "barAge": 0
+        },
+        {
+          "strat": "statarb",
+          "side": "LONG",
+          "note": "D.E. Shaw Z-Score (-0.25 sigma) mean-reversion deceleration (RSI 50)",
+          "w": 0.68,
+          "barAge": 0
+        }
+      ],
+      "atr": 2.8554488825610966,
+      "volPct": 0.6336852006305002,
+      "metaP": 0.493,
+      "metaEV": -0.342,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "LOSS",
+      "createdAt": 1797217726363,
+      "tp1Hit": false,
+      "beActive": false,
+      "lockedR": 0,
+      "mfe": 0,
+      "mae": -1.141334861383223,
+      "lastBarT": 1797222900000,
+      "closedAt": 1797229171797,
+      "netR": -1.25,
+      "closeReason": "SL 445.2303 tersentuh",
+      "lossCause": "REGIME_FLIP"
+    },
+    {
       "id": "sig_SOLUSDT_1797142125559",
       "sym": "SOLUSDT",
       "side": "SHORT",
@@ -2796,5 +2863,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1797227655582
+  "updatedAt": 1797229177359
 }
