@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1797251026607,
+  "updatedAt": 1797251928476,
   "brain": {
     "v": 1,
-    "gen": 262,
-    "cycles": 1577,
+    "gen": 263,
+    "cycles": 1578,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1797246527294,
+    "lastOptAt": 1797251925918,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -37,14 +37,14 @@
     "weights": {
       "elder": 0.63,
       "donchian": 0.66,
-      "bbrev": 0.82,
-      "wyckoff": 0.69,
-      "rsidiv": 0.48,
-      "macdm": 0.8,
+      "bbrev": 0.81,
+      "wyckoff": 0.72,
+      "rsidiv": 0.49,
+      "macdm": 0.78,
       "smc": 0.55,
-      "statarb": 0.56,
+      "statarb": 0.59,
       "tsmom": 1.004,
-      "emax": 0.59
+      "emax": 0.6
     },
     "bayesian": {
       "elder": {
@@ -6565,6 +6565,26 @@
     ],
     "journal": [
       {
+        "t": 1797251928437,
+        "type": "CYCLE",
+        "text": "[CYCLE #1578] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797251925919,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (61 trade OOS, -0.082R/trade, win 62.3%, t=-0.66) | Meta-model belum aktif (1547 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.249R)"
+      },
+      {
+        "t": 1797251925918,
+        "type": "GEN",
+        "text": "[GEN #263] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-75.89R, 506 trade, Win 57.1%, t=-3.43 vs hurdle 2.15)"
+      },
+      {
+        "t": 1797251924800,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797251026578,
         "type": "CYCLE",
         "text": "[CYCLE #1577] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8043,26 +8063,6 @@
         "t": 1797128627173,
         "type": "CYCLE",
         "text": "[CYCLE #1456] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797128623235,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797127727538,
-        "type": "CYCLE",
-        "text": "[CYCLE #1455] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797127723005,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797126834293,
-        "type": "CYCLE",
-        "text": "[CYCLE #1454] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8284,9 +8284,9 @@
       "losses": 17,
       "be": 0,
       "tp1Hits": 25,
-      "newsIngested": 43620,
+      "newsIngested": 43650,
       "lessons": 2,
-      "backtests": 42670,
+      "backtests": 42700,
       "netR": -13.33,
       "peakEquity": 2.22,
       "maxDrawdown": 15.55,
@@ -8299,7 +8299,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797251023355,
+      "fetchedAt": 1797251924800,
       "items": [
         {
           "source": "CoinDesk",
@@ -8443,6 +8443,13 @@
         },
         {
           "source": "Decrypt",
+          "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
+          "link": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
+          "pubDate": "2026-12-14 12:20:45",
+          "summary": "Cybersecurity firm Huntress found three separate malware campaigns using GitHub repos that offered unofficial PC versions of GTA 6."
+        },
+        {
+          "source": "Decrypt",
           "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
           "link": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
           "pubDate": "2026-12-14 11:28:37",
@@ -8503,13 +8510,6 @@
           "link": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
           "pubDate": "2026-12-11 11:35:15",
           "summary": "Baltimore says Bitstop and Express BTM failed to stop scams at their kiosks, as cities and states move to curb or ban crypto ATMs."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
-          "link": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
-          "pubDate": "2026-12-11 10:01:56",
-          "summary": "Older versions of Ledger&#39;s Bitcoin app may expose keys of heavily used Taproot addresses, with Galaxy putting exposure at 1,211 BTC."
         }
       ],
       "perCoin": {
@@ -8627,20 +8627,20 @@
       "fearGreed": {
         "value": 6,
         "classification": "Extreme Fear",
-        "t": 1797251023355
+        "t": 1797251924800
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1797249224971,
+      "fetchedAt": 1797251925525,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
         "ARB": 20,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 8.53,
+        "ZRO": 8.52,
         "ETHFI": 20,
         "ENA": -20,
         "EIGEN": 20,
@@ -8652,84 +8652,84 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 373.72,
+          "pct": 359.35,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 635.12,
+          "pct": 610.69,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 23.87,
+          "pct": 23.85,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 85.29,
+          "pct": 85.2,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 425.55,
+          "pct": 425.08,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 8.53,
+          "pct": 8.52,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 50.76,
+          "pct": 50.7,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 23.08,
+          "pct": 23.05,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 74.27,
+          "pct": 74.19,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 118.01,
+          "pct": 117.88,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 219.16,
+          "pct": 224.61,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1282.05,
+          "pct": 1209.46,
           "lev": 10
         }
       ]
@@ -12591,7 +12591,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1547,
-        "updatedAt": 1797251023775
+        "updatedAt": 1797251925919
       }
     },
     "champion": {
@@ -12607,8 +12607,8 @@
       "deflatedT": -5.58,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797251023774,
-      "gen": 262
+      "updatedAt": 1797251925918,
+      "gen": 263
     },
     "factory": {
       "updatedAt": 1797207826698,
