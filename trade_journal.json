@@ -68,6 +68,74 @@
       "lossCause": "REGIME_FLIP"
     },
     {
+      "id": "sig_ETHUSDT_1797217725371",
+      "sym": "ETHUSDT",
+      "side": "LONG",
+      "entry": 1481.33,
+      "sl": 1457.496221767626,
+      "slInit": 1457.496221767626,
+      "risk": 23.833778232374055,
+      "rsiAtEntry": 55,
+      "tp1": 1500.397022585899,
+      "tp2": 1519.4640451717985,
+      "tp3": 1540.914445580935,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 100,
+      "techScore": 96,
+      "extScore": 8,
+      "regime": "RANGING",
+      "hurst": 0.51,
+      "kalmanPrice": 1481.33,
+      "kalmanVelZ": 0.1809,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah LONG",
+        "[OK] Screen2: RSI 55 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.88x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[OK] Screen5b (Whales): smart money net LONG +20.0",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.51)",
+        "[INFO] Screen6: berita netral",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "wyckoff",
+          "side": "LONG",
+          "note": "WYCKOFF SPRING: sweep bawah range lalu reclaim + volume",
+          "w": 0.79,
+          "barAge": 0
+        },
+        {
+          "strat": "statarb",
+          "side": "LONG",
+          "note": "D.E. Shaw Z-Score (0.66 sigma) mean-reversion deceleration (RSI 55)",
+          "w": 0.68,
+          "barAge": 0
+        }
+      ],
+      "atr": 12.650625388733575,
+      "volPct": 0.854004535703292,
+      "metaP": 0.496,
+      "metaEV": -0.337,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "LOSS",
+      "createdAt": 1797217725373,
+      "tp1Hit": false,
+      "beActive": false,
+      "lockedR": 0,
+      "mfe": 0.36251071549638564,
+      "mae": -1.0153656614597644,
+      "lastBarT": 1797243600000,
+      "closedAt": 1797244056954,
+      "netR": -1.19,
+      "closeReason": "SL 1457.4962 tersentuh",
+      "lossCause": "WICK_HUNT"
+    },
+    {
       "id": "sig_SOLUSDT_1797142125559",
       "sym": "SOLUSDT",
       "side": "SHORT",
@@ -2863,5 +2931,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1797231230147
+  "updatedAt": 1797244065316
 }
