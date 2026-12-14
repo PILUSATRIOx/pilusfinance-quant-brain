@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797250128886,
+  "updatedAt": 1797251026607,
   "brain": {
     "v": 1,
     "gen": 262,
-    "cycles": 1576,
+    "cycles": 1577,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1797246527294,
     "autoExecBursa": false,
@@ -6565,6 +6565,16 @@
     ],
     "journal": [
       {
+        "t": 1797251026578,
+        "type": "CYCLE",
+        "text": "[CYCLE #1577] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797251023355,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797250128857,
         "type": "CYCLE",
         "text": "[CYCLE #1576] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8053,16 +8063,6 @@
         "t": 1797126834293,
         "type": "CYCLE",
         "text": "[CYCLE #1454] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797126825599,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797125927193,
-        "type": "CYCLE",
-        "text": "[CYCLE #1453] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8284,9 +8284,9 @@
       "losses": 17,
       "be": 0,
       "tp1Hits": 25,
-      "newsIngested": 43590,
+      "newsIngested": 43620,
       "lessons": 2,
-      "backtests": 42640,
+      "backtests": 42670,
       "netR": -13.33,
       "peakEquity": 2.22,
       "maxDrawdown": 15.55,
@@ -8299,8 +8299,22 @@
       }
     },
     "news": {
-      "fetchedAt": 1797250125010,
+      "fetchedAt": 1797251023355,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "The bond market is trying to tell us something. Risk assets may not like it",
+          "link": "https://www.coindesk.com/daybook-us/2026/12/14/the-bond-market-is-trying-to-tell-us-something-risk-assets-may-not-like-it",
+          "pubDate": "2026-12-14 12:15:00",
+          "summary": "Your day-ahead look for Dec. 14, 2026"
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Cayman Islands court strips BitMart board of power and hands control to provisional liquidators",
+          "link": "https://www.coindesk.com/policy/2026/12/14/cayman-islands-court-strips-bitmart-board-of-power-and-hands-control-to-provisional-liquidators",
+          "pubDate": "2026-12-14 12:14:44",
+          "summary": "The move halts BitMart&#39;s proposed restructuring plan following its July shutdown."
+        },
         {
           "source": "CoinDesk",
           "title": "Kremlin-backed A7 took in $10.4 billion of Tether&#39;s USDT to pay for Russian imports",
@@ -8356,20 +8370,6 @@
           "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
           "pubDate": "2026-12-13 19:30:00",
           "summary": "The prediction market provider said new CFTC rules should send some of the legal cases it&#39;s involved in back to appellate courts, though multiple states have now asked the Supreme Court to step in."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Blockchain-based bank N3XT bets on full-reserve banking as AI threatens to speed up bank runs",
-          "link": "https://www.coindesk.com/business/2026/12/13/blockchain-based-bank-n3xt-bets-on-full-reserve-banking-as-ai-threatens-to-speed-up-bank-runs",
-          "pubDate": "2026-12-13 17:56:09",
-          "summary": "The Wyoming bank backs deposits 1:1 with cash and short-term Treasuries to support around-the-clock payments."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks",
-          "link": "https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks",
-          "pubDate": "2026-12-13 17:32:11",
-          "summary": "Advances in AI and quantum computing rattled crypto prices and raised questions about institutional blockchain adoption. But much of the modern financial system relies on the same tech, and blockchains actually may have "
         },
         {
           "source": "CoinTelegraph",
@@ -8627,7 +8627,7 @@
       "fearGreed": {
         "value": 6,
         "classification": "Extreme Fear",
-        "t": 1797250125010
+        "t": 1797251023355
       },
       "lastErrors": []
     },
@@ -12591,7 +12591,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1547,
-        "updatedAt": 1797250126132
+        "updatedAt": 1797251023775
       }
     },
     "champion": {
@@ -12607,7 +12607,7 @@
       "deflatedT": -5.58,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797250126131,
+      "updatedAt": 1797251023774,
       "gen": 262
     },
     "factory": {
