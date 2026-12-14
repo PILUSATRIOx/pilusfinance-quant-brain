@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1797210524073,
+  "updatedAt": 1797211424333,
   "brain": {
     "v": 1,
-    "gen": 257,
-    "cycles": 1547,
+    "gen": 258,
+    "cycles": 1548,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1797206022687,
+    "lastOptAt": 1797211422058,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -6430,6 +6430,26 @@
     ],
     "journal": [
       {
+        "t": 1797211424317,
+        "type": "CYCLE",
+        "text": "[CYCLE #1548] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797211422058,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (60 trade OOS, -0.038R/trade, win 65%, t=-0.31) | Meta-model belum aktif (1535 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.245R)"
+      },
+      {
+        "t": 1797211422058,
+        "type": "GEN",
+        "text": "[GEN #258] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-81.8R, 507 trade, Win 56.6%, t=-3.69 vs hurdle 2.15)"
+      },
+      {
+        "t": 1797211421626,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797210524059,
         "type": "CYCLE",
         "text": "[CYCLE #1547] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7908,26 +7928,6 @@
         "t": 1797101622886,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797100727787,
-        "type": "CYCLE",
-        "text": "[CYCLE #1425] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797100722816,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797099826448,
-        "type": "CYCLE",
-        "text": "[CYCLE #1424] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797099822141,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -8139,9 +8139,9 @@
       "losses": 15,
       "be": 0,
       "tp1Hits": 25,
-      "newsIngested": 42870,
+      "newsIngested": 42900,
       "lessons": 2,
-      "backtests": 41920,
+      "backtests": 41950,
       "netR": -10.89,
       "peakEquity": 2.22,
       "maxDrawdown": 15.2,
@@ -8154,7 +8154,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797210521446,
+      "fetchedAt": 1797211421626,
       "items": [
         {
           "source": "CoinDesk",
@@ -8490,7 +8490,7 @@
       "fearGreed": {
         "value": 6,
         "classification": "Extreme Fear",
-        "t": 1797210521446
+        "t": 1797211421626
       },
       "lastErrors": []
     },
@@ -12479,7 +12479,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1535,
-        "updatedAt": 1797210521901
+        "updatedAt": 1797211422058
       }
     },
     "champion": {
@@ -12495,8 +12495,8 @@
       "deflatedT": -5.84,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797210521900,
-      "gen": 257
+      "updatedAt": 1797211422058,
+      "gen": 258
     },
     "factory": {
       "updatedAt": 1797207826698,
