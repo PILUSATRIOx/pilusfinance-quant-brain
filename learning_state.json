@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797249229773,
+  "updatedAt": 1797250128886,
   "brain": {
     "v": 1,
     "gen": 262,
-    "cycles": 1575,
+    "cycles": 1576,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1797246527294,
     "autoExecBursa": false,
@@ -6565,6 +6565,16 @@
     ],
     "journal": [
       {
+        "t": 1797250128857,
+        "type": "CYCLE",
+        "text": "[CYCLE #1576] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797250125010,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797249229751,
         "type": "CYCLE",
         "text": "[CYCLE #1575] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8053,16 +8063,6 @@
         "t": 1797125927193,
         "type": "CYCLE",
         "text": "[CYCLE #1453] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797125922698,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797125027334,
-        "type": "CYCLE",
-        "text": "[CYCLE #1452] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8284,9 +8284,9 @@
       "losses": 17,
       "be": 0,
       "tp1Hits": 25,
-      "newsIngested": 43560,
+      "newsIngested": 43590,
       "lessons": 2,
-      "backtests": 42610,
+      "backtests": 42640,
       "netR": -13.33,
       "peakEquity": 2.22,
       "maxDrawdown": 15.55,
@@ -8299,7 +8299,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797249224274,
+      "fetchedAt": 1797250125010,
       "items": [
         {
           "source": "CoinDesk",
@@ -8373,6 +8373,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Vitalik Buterin floats 2-day window to cancel crypto transfers",
+          "link": "https://cointelegraph.com/news/vitalik-buterin-two-day-transfer-delay-fraud?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-14 11:49:54",
+          "summary": "    Vitalik Buterin outlined a wallet security model that could give users two days to cancel transfers, arguing that programmable wallets could offer better fraud protection than banks. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Bitwise lines up 10 crypto ETPs for Italy’s retail market",
           "link": "https://cointelegraph.com/news/bitwise-crypto-etps-italy-retail-market?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-14 10:50:07",
@@ -8433,13 +8440,6 @@
           "link": "https://cointelegraph.com/news/sports-betting-reportedly-linked-to-increases-in-us-bankruptcy-suicide?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-13 12:15:00",
           "summary": "    “For the average citizen, online sports betting is inescapable,” the report said. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
-          "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-13 10:11:00",
-          "summary": "    Blockchain security platform Immunefi said crypto hacks almost tripled during the first 11 months of 2026.  "
         },
         {
           "source": "Decrypt",
@@ -8627,7 +8627,7 @@
       "fearGreed": {
         "value": 6,
         "classification": "Extreme Fear",
-        "t": 1797249224274
+        "t": 1797250125010
       },
       "lastErrors": []
     },
@@ -12591,7 +12591,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1547,
-        "updatedAt": 1797249226921
+        "updatedAt": 1797250126132
       }
     },
     "champion": {
@@ -12607,7 +12607,7 @@
       "deflatedT": -5.58,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797249226920,
+      "updatedAt": 1797250126131,
       "gen": 262
     },
     "factory": {
