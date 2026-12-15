@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1797373424473,
+  "updatedAt": 1797374323987,
   "brain": {
     "v": 1,
-    "gen": 280,
-    "cycles": 1685,
+    "gen": 281,
+    "cycles": 1686,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1797368921455,
+    "lastOptAt": 1797374322072,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -39,9 +39,9 @@
       "donchian": 0.67,
       "bbrev": 0.72,
       "wyckoff": 0.71,
-      "rsidiv": 0.5,
+      "rsidiv": 0.49,
       "macdm": 0.72,
-      "smc": 0.44,
+      "smc": 0.43,
       "statarb": 0.58,
       "tsmom": 1.004,
       "emax": 0.66
@@ -3692,7 +3692,7 @@
         "lockedR": 0,
         "mfe": 0.3760864755165162,
         "mae": -0.08814526769918152,
-        "lastBarT": 1797373200000
+        "lastBarT": 1797374100000
       },
       {
         "id": "sig_TSLA_1797262728457",
@@ -6693,6 +6693,26 @@
     ],
     "journal": [
       {
+        "t": 1797374323958,
+        "type": "CYCLE",
+        "text": "[CYCLE #1686] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797374322073,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (57 trade OOS, -0.147R/trade, win 59.6%, t=-1.14) | Meta-model belum aktif (1570 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.27R)"
+      },
+      {
+        "t": 1797374322072,
+        "type": "GEN",
+        "text": "[GEN #281] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-87.12R, 526 trade, Win 56.5%, t=-3.87 vs hurdle 2.15)"
+      },
+      {
+        "t": 1797374321608,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797373424456,
         "type": "CYCLE",
         "text": "[CYCLE #1685] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8171,26 +8191,6 @@
         "t": 1797224952516,
         "type": "CYCLE",
         "text": "[CYCLE #1559] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797224929193,
-        "type": "CB",
-        "text": "[CIRCUIT BREAKER] AKTIF: BTC, SOL — Long baru diblokir (Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks)"
-      },
-      {
-        "t": 1797224929189,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797224192071,
-        "type": "CYCLE",
-        "text": "[CYCLE #1558] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797223861868,
-        "type": "CYCLE",
-        "text": "[CYCLE #1557] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8417,9 +8417,9 @@
       "losses": 18,
       "be": 0,
       "tp1Hits": 25,
-      "newsIngested": 46620,
+      "newsIngested": 46650,
       "lessons": 2,
-      "backtests": 45700,
+      "backtests": 45730,
       "netR": -14.54,
       "peakEquity": 2.22,
       "maxDrawdown": 16.76,
@@ -8432,7 +8432,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797373422025,
+      "fetchedAt": 1797374321608,
       "items": [
         {
           "source": "CoinDesk",
@@ -8506,6 +8506,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-15 22:31:49",
+          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
           "link": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-15 22:02:20",
@@ -8559,13 +8566,6 @@
           "link": "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-15 17:38:26",
           "summary": "    The tech giant is ending two developer-facing services four years after establishing a dedicated digital assets team to attract crypto businesses. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-15 13:46:23",
-          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
         },
         {
           "source": "CoinTelegraph",
@@ -8758,7 +8758,7 @@
       "fearGreed": {
         "value": 5,
         "classification": "Extreme Fear",
-        "t": 1797373422025
+        "t": 1797374321608
       },
       "lastErrors": []
     },
@@ -9506,37 +9506,37 @@
         ],
         "MSFT": [
           [
-            0.496,
+            0.497,
             0.156,
             64
           ],
           [
-            0.463,
+            0.465,
             0.161,
             2
           ],
           [
-            0.503,
+            0.506,
             0.121,
             35
           ],
           [
-            0.479,
+            0.481,
             -1.203,
             27
           ],
           [
-            0.471,
+            0.473,
             -1.166,
             10
           ],
           [
-            0.467,
+            0.47,
             1.495,
             35
           ],
           [
-            0.467,
+            0.47,
             -1.163,
             10
           ],
@@ -9551,12 +9551,12 @@
             69
           ],
           [
-            0.469,
+            0.471,
             -1.13,
             10
           ],
           [
-            0.507,
+            0.509,
             -1.154,
             10
           ],
@@ -9571,39 +9571,39 @@
             69
           ],
           [
-            0.547,
+            0.546,
             -1.195,
             48
           ]
         ],
         "SPY": [
           [
-            0.441,
+            0.444,
             -0.206,
             41
           ],
           [
-            0.444,
+            0.446,
             -0.017,
             56
           ],
           [
-            0.484,
+            0.487,
             1.108,
             35
           ],
           [
-            0.455,
+            0.458,
             -1.406,
             10
           ],
           [
-            0.478,
+            0.482,
             1.353,
             2
           ],
           [
-            0.46,
+            0.459,
             -1.342,
             61
           ],
@@ -9613,49 +9613,49 @@
             61
           ],
           [
-            0.519,
+            0.523,
             0.541,
             10
           ],
           [
-            0.499,
+            0.5,
             -1.296,
             41
           ],
           [
-            0.462,
+            0.465,
             -1.254,
             10
           ],
           [
-            0.487,
+            0.489,
             -1.253,
             10
           ]
         ],
         "QQQ": [
           [
-            0.442,
+            0.445,
             -1.24,
             41
           ],
           [
-            0.464,
+            0.466,
             0.656,
             10
           ],
           [
-            0.424,
+            0.427,
             1.359,
             96
           ],
           [
-            0.495,
+            0.496,
             0.246,
             56
           ],
           [
-            0.503,
+            0.505,
             0.34,
             56
           ],
@@ -9665,7 +9665,7 @@
             61
           ],
           [
-            0.495,
+            0.499,
             -1.126,
             15
           ],
@@ -9675,17 +9675,17 @@
             80
           ],
           [
-            0.52,
+            0.521,
             -1.324,
             27
           ],
           [
-            0.478,
+            0.48,
             0.208,
             2
           ],
           [
-            0.471,
+            0.473,
             -1.175,
             35
           ]
@@ -12772,7 +12772,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1570,
-        "updatedAt": 1797373422459
+        "updatedAt": 1797374322073
       }
     },
     "champion": {
@@ -12788,8 +12788,8 @@
       "deflatedT": -6.02,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797373422458,
-      "gen": 280
+      "updatedAt": 1797374322072,
+      "gen": 281
     },
     "factory": {
       "updatedAt": 1797294227071,
