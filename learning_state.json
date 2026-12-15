@@ -1,10 +1,10 @@
 {
   "version": "2.5",
-  "updatedAt": 1797312963645,
+  "updatedAt": 1797323122700,
   "brain": {
     "v": 1,
     "gen": 273,
-    "cycles": 1637,
+    "cycles": 1638,
     "firstBootAt": 1793623210734,
     "running": false,
     "optCursor": 0,
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.45,
+    "lastHurst": 0.57,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -5727,6 +5727,21 @@
     ],
     "journal": [
       {
+        "t": 1797323100670,
+        "type": "CB",
+        "text": "[CIRCUIT BREAKER] AKTIF: ETH — Long baru diblokir (‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security)"
+      },
+      {
+        "t": 1797323100658,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1797312969432,
+        "type": "CYCLE",
+        "text": "[CYCLE #1638] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
         "t": 1797312941565,
         "type": "GEN",
         "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (60 trade OOS, -0.099R/trade, win 61.7%, t=-0.79) | Meta-model belum aktif (1559 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.27R)"
@@ -7210,21 +7225,6 @@
         "t": 1797179024563,
         "type": "CYCLE",
         "text": "[CYCLE #1512] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797179022676,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (58 trade OOS, -0.024R/trade, win 65.5%, t=-0.19) | Meta-model belum aktif (1532 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.248R)"
-      },
-      {
-        "t": 1797179022675,
-        "type": "GEN",
-        "text": "[GEN #252] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-84.93R, 508 trade, Win 56.3%, t=-3.83 vs hurdle 2.15)"
-      },
-      {
-        "t": 1797179021466,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7446,7 +7446,7 @@
       "losses": 17,
       "be": 0,
       "tp1Hits": 25,
-      "newsIngested": 45360,
+      "newsIngested": 45390,
       "lessons": 2,
       "backtests": 44380,
       "netR": -13.33,
@@ -7461,14 +7461,21 @@
       }
     },
     "news": {
-      "fetchedAt": 1797312940302,
+      "fetchedAt": 1797323100658,
       "items": [
         {
           "source": "CoinDesk",
-          "title": "Bitcoin slips below $45,000 as the dollar &#39;wrecking-ball&#39; rally continues. China adds to bad news",
+          "title": "Quantum computers are prone to errors. Researchers may have a way to fix that.",
+          "link": "https://www.coindesk.com/tech/2026/12/15/quantum-computers-are-noisy-researchers-may-have-a-way-to-fix-that",
+          "pubDate": "2026-12-15 07:53:16",
+          "summary": "A technique suggested by MIT could help quantum computers overcome the noise that stand in the way of practical machines."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Bitcoin slips below $44,000 as the dollar &#39;wrecking-ball&#39; rally continues. China adds to bad news",
           "link": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
           "pubDate": "2026-12-15 04:42:43",
-          "summary": "Bitcoin slid below $45,000 as the dollar&#39;s continued rally signaled tighter global financial conditions."
+          "summary": "Bitcoin slid below $44,000 as the dollar&#39;s continued rally signaled tighter global financial conditions."
         },
         {
           "source": "CoinDesk",
@@ -7527,11 +7534,25 @@
           "summary": "The move halts BitMart&#39;s proposed restructuring plan following its July shutdown."
         },
         {
-          "source": "CoinDesk",
-          "title": "Kremlin-backed A7 took in $10.4 billion of Tether&#39;s USDT to pay for Russian imports",
-          "link": "https://www.coindesk.com/business/2026/12/14/kremlin-backed-a7-took-in-usd10-4-billion-of-tether-s-usdt-to-pay-for-russian-imports",
-          "pubDate": "2026-12-14 10:54:44",
-          "summary": "Despite Western sanctions, A7 expanded its operations using crypto exchanges in Kyrgyzstan and Hong Kong."
+          "source": "CoinTelegraph",
+          "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+          "link": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-15 07:49:13",
+          "summary": "    Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level. "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-15 05:43:28",
+          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+          "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-15 05:38:11",
+          "summary": "    Buterin says Ethereum should strive for at least 160 bits of security, as AI will make it easier to break cryptographic standards.  "
         },
         {
           "source": "CoinTelegraph",
@@ -7546,13 +7567,6 @@
           "link": "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-14 23:39:02",
           "summary": "    Trezor warned users to watch out for phishing by phone, text, email and post, as well as “potential risks to physical security.” "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-14 22:52:54",
-          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
         },
         {
           "source": "CoinTelegraph",
@@ -7588,20 +7602,6 @@
           "link": "https://cointelegraph.com/news/drifts-recovery-plan-falls-apart-successor-exchange-velocity-shuts-down?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-14 18:18:19",
           "summary": "    The decentralized exchange, relaunched as Velocity, is shutting down after failing to generate enough trading revenue to unlock recovery funding from Tether and other partners. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-          "link": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-14 17:27:42",
-          "summary": "    Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Strategy buys 500 Bitcoin, raises preferred stock buyback limit to $5B",
-          "link": "https://cointelegraph.com/news/strategy-500-bitcoin-buy-buyback-program-5-billion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-14 13:22:54",
-          "summary": "    Michael Saylor’s Strategy increased its Bitcoin holdings to 853,500 BTC as its board raised the preferred stock buyback authorization to $5 billion. "
         },
         {
           "source": "Decrypt",
@@ -7695,8 +7695,8 @@
             "Decrypt"
           ],
           "multiSourced": true,
-          "critical": false,
-          "critHead": ""
+          "critical": true,
+          "critHead": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security"
         },
         "SOL": {
           "sentiment": "NEUTRAL",
@@ -7779,29 +7779,33 @@
           "critHead": ""
         }
       },
-      "breaker": [],
+      "breaker": [
+        {
+          "coin": "ETH",
+          "head": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security"
+        }
+      ],
       "fearGreed": {
         "value": 5,
         "classification": "Extreme Fear",
-        "t": 1797312940302
+        "t": 1797323100657
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1797312941056,
+      "fetchedAt": 1797323117688,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
         "ARB": 20,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 12.52,
+        "ZRO": 12.25,
         "ETHFI": 20,
         "ENA": -20,
         "EIGEN": 20,
         "MEGA": 20,
-        "GRASS": 20,
         "BTC": 20
       },
       "positions": [
@@ -7809,91 +7813,84 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 389.19,
+          "pct": 400.54,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 661.4,
+          "pct": 680.68,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 35.04,
+          "pct": 34.28,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 125.17,
+          "pct": 122.48,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 624.54,
+          "pct": 611.09,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 12.52,
+          "pct": 12.25,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 74.5,
+          "pct": 72.89,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 33.87,
+          "pct": 33.14,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 109,
+          "pct": 106.65,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 173.19,
-          "lev": 3
-        },
-        {
-          "whale": "0xfdf891",
-          "coin": "GRASS",
-          "side": "LONG",
-          "pct": 241.63,
+          "pct": 169.46,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "BTC",
           "side": "LONG",
-          "pct": 50.66,
+          "pct": 72.98,
           "lev": 40
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1239.63,
+          "pct": 1246.42,
           "lev": 10
         }
       ]
