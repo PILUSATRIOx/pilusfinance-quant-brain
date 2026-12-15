@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797296929699,
+  "updatedAt": 1797297827465,
   "brain": {
     "v": 1,
     "gen": 271,
-    "cycles": 1628,
+    "cycles": 1629,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 6,
+    "optCursor": 9,
     "scanCursor": 0,
     "lastOptAt": 1797295124493,
     "autoExecBursa": false,
@@ -481,15 +481,15 @@
           "wins": 46,
           "losses": 43,
           "winRate": 51.68539325842697,
-          "pf": 0.5921630677674516,
-          "exp": -0.22338948130043432,
-          "netR": -19.881663835738653,
-          "maxDD": 21.347850817546245,
-          "sumR2": 82.9124780108589,
+          "pf": 0.5921354649045121,
+          "exp": -0.22341501473425932,
+          "netR": -19.88393631134908,
+          "maxDD": 21.35012329315667,
+          "sumR2": 82.91753513851995,
           "grossW": 28.86738821039175,
-          "grossL": 48.74905204613041,
-          "sd": 0.9443078480078053,
-          "tStat": -2.2317427056592556,
+          "grossL": 48.751324521740834,
+          "sd": 0.9443321667053247,
+          "tStat": -2.2319403150002493,
           "atrMult": 1.884,
           "window": "OOS_40",
           "regime": "CHAOS",
@@ -500,34 +500,34 @@
           "wins": 43,
           "losses": 50,
           "winRate": 46.236559139784944,
-          "pf": 0.4693358099972585,
-          "exp": -0.32617786124945386,
-          "netR": -30.334541096199207,
+          "pf": 0.48035126120359567,
+          "exp": -0.319256489340005,
+          "netR": -29.690853508620464,
           "maxDD": 31.26550343717854,
-          "sumR2": 92.81225011962768,
-          "grossW": 26.828805644877278,
-          "grossL": 57.16334674107648,
-          "sd": 0.9493578744219795,
-          "tStat": -3.3133399580980236,
+          "sumR2": 93.48656032375368,
+          "grossW": 27.44553746461575,
+          "grossL": 57.1363909732362,
+          "sd": 0.9555760990962191,
+          "tStat": -3.221928728949579,
           "atrMult": 1.884,
           "window": "OOS_40",
           "regime": "TREND_DOWN",
           "dataStatus": "LIVE"
         },
         "LINKUSDT": {
-          "trades": 77,
-          "wins": 38,
+          "trades": 76,
+          "wins": 37,
           "losses": 39,
-          "winRate": 49.35064935064935,
-          "pf": 0.5335559636155665,
-          "exp": -0.27236270213315045,
-          "netR": -20.971928064252584,
-          "maxDD": 24.250306348469564,
-          "sumR2": 77.46869679481551,
-          "grossW": 23.98936724313978,
-          "grossL": 44.96129530739237,
-          "sd": 0.9716827901709435,
-          "tStat": -2.4596226627126194,
+          "winRate": 48.68421052631579,
+          "pf": 0.5286878434661163,
+          "exp": -0.278483262936631,
+          "netR": -21.164727983183955,
+          "maxDD": 24.194977691361075,
+          "sumR2": 77.27627940520247,
+          "grossW": 23.74123866709992,
+          "grossL": 44.90596665028388,
+          "sd": 0.9755836331637876,
+          "tStat": -2.4885214539150557,
           "atrMult": 1.884,
           "window": "OOS_40",
           "regime": "CHAOS",
@@ -6627,6 +6627,16 @@
     ],
     "journal": [
       {
+        "t": 1797297827450,
+        "type": "CYCLE",
+        "text": "[CYCLE #1629] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797297822368,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797296929668,
         "type": "CYCLE",
         "text": "[CYCLE #1628] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8115,16 +8125,6 @@
         "t": 1797171822493,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797170927984,
-        "type": "CYCLE",
-        "text": "[CYCLE #1503] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797170922396,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -8346,9 +8346,9 @@
       "losses": 17,
       "be": 0,
       "tp1Hits": 25,
-      "newsIngested": 45150,
+      "newsIngested": 45180,
       "lessons": 2,
-      "backtests": 44200,
+      "backtests": 44230,
       "netR": -13.33,
       "peakEquity": 2.22,
       "maxDrawdown": 15.55,
@@ -8361,7 +8361,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797296924526,
+      "fetchedAt": 1797297822368,
       "items": [
         {
           "source": "CoinDesk",
@@ -8686,7 +8686,7 @@
       "fearGreed": {
         "value": 5,
         "classification": "Extreme Fear",
-        "t": 1797296924526
+        "t": 1797297822368
       },
       "lastErrors": []
     },
@@ -12718,7 +12718,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1559,
-        "updatedAt": 1797296926595
+        "updatedAt": 1797297824473
       }
     },
     "champion": {
@@ -12734,7 +12734,7 @@
       "deflatedT": -6.11,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797296926594,
+      "updatedAt": 1797297824472,
       "gen": 271
     },
     "factory": {
