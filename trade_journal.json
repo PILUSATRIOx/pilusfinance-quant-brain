@@ -1,6 +1,72 @@
 {
   "trades": [
     {
+      "id": "sig_TSLA_1797262728457",
+      "sym": "TSLA",
+      "side": "SHORT",
+      "entry": 364.4200134277344,
+      "sl": 374.70442832477414,
+      "slInit": 374.70442832477414,
+      "risk": 10.28441489703977,
+      "rsiAtEntry": 59,
+      "tp1": 356.19248151010254,
+      "tp2": 347.96494959247076,
+      "tp3": 338.70897618513493,
+      "momentumBurst": false,
+      "lev": 5,
+      "conf": 90,
+      "techScore": 90,
+      "extScore": 0,
+      "regime": "RANGING",
+      "hurst": 0.51,
+      "kalmanPrice": 364.4200134277344,
+      "kalmanVelZ": 0.4936,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 59 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.88x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[INFO] Screen6: berita netral",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "wyckoff",
+          "side": "SHORT",
+          "note": "WYCKOFF UPTHRUST: sweep atas range lalu reject + volume",
+          "w": 0.65,
+          "barAge": 1
+        },
+        {
+          "strat": "statarb",
+          "side": "SHORT",
+          "note": "D.E. Shaw Z-Score (+2.59 sigma) mean-reversion deceleration (RSI 59)",
+          "w": 0.64,
+          "barAge": 0
+        }
+      ],
+      "atr": 5.458818947473339,
+      "volPct": 1.49794707928571,
+      "metaP": 0.481,
+      "metaEV": -0.361,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "LOSS",
+      "createdAt": 1797262728457,
+      "tp1Hit": false,
+      "beActive": false,
+      "lockedR": 0,
+      "mfe": 0.31548692085592434,
+      "mae": -1.419621410853417,
+      "lastBarT": 1797348600000,
+      "closedAt": 1797349121492,
+      "netR": -1.21,
+      "closeReason": "SL 374.7044 tersentuh",
+      "lossCause": "WICK_HUNT"
+    },
+    {
       "id": "sig_BNBUSDT_1797217726363",
       "sym": "BNBUSDT",
       "side": "LONG",
@@ -2931,5 +2997,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1797348228687
+  "updatedAt": 1797349128783
 }
