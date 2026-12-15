@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797366225133,
+  "updatedAt": 1797367125819,
   "brain": {
     "v": 1,
     "gen": 279,
-    "cycles": 1677,
+    "cycles": 1678,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1797363522389,
     "autoExecBursa": false,
@@ -6631,6 +6631,16 @@
     ],
     "journal": [
       {
+        "t": 1797367125803,
+        "type": "CYCLE",
+        "text": "[CYCLE #1678] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797367121763,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797366225117,
         "type": "CYCLE",
         "text": "[CYCLE #1677] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8119,16 +8129,6 @@
         "t": 1797213225655,
         "type": "CYCLE",
         "text": "[CYCLE #1550] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797213221446,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797212327398,
-        "type": "CYCLE",
-        "text": "[CYCLE #1549] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8355,9 +8355,9 @@
       "losses": 18,
       "be": 0,
       "tp1Hits": 25,
-      "newsIngested": 46380,
+      "newsIngested": 46410,
       "lessons": 2,
-      "backtests": 45460,
+      "backtests": 45490,
       "netR": -14.54,
       "peakEquity": 2.22,
       "maxDrawdown": 16.76,
@@ -8370,7 +8370,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797366220968,
+      "fetchedAt": 1797367121763,
       "items": [
         {
           "source": "CoinDesk",
@@ -8514,6 +8514,13 @@
         },
         {
           "source": "Decrypt",
+          "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+          "link": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
+          "pubDate": "2026-12-15 20:26:28",
+          "summary": "The chipmaker&#39;s retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington&#39;s handling of restrictions on advanced AI chips."
+        },
+        {
+          "source": "Decrypt",
           "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
           "link": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
           "pubDate": "2026-12-15 19:16:03",
@@ -8574,13 +8581,6 @@
           "link": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
           "pubDate": "2026-12-15 11:50:46",
           "summary": "Ethereum&#39;s co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-          "link": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
-          "pubDate": "2026-12-15 11:11:07",
-          "summary": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized."
         }
       ],
       "perCoin": {
@@ -8697,20 +8697,20 @@
       "fearGreed": {
         "value": 5,
         "classification": "Extreme Fear",
-        "t": 1797366220968
+        "t": 1797367121763
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1797364422836,
+      "fetchedAt": 1797367122391,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
         "ARB": 20,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 10.33,
+        "ZRO": 9.87,
         "ETHFI": 20,
         "ENA": -20,
         "EIGEN": 20,
@@ -8722,84 +8722,84 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 420.08,
+          "pct": 393.99,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 713.9,
+          "pct": 669.55,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 28.9,
+          "pct": 27.63,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 103.26,
+          "pct": 98.71,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 515.21,
+          "pct": 492.5,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 10.33,
+          "pct": 9.87,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 61.46,
+          "pct": 58.75,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 27.94,
+          "pct": 26.71,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 89.92,
+          "pct": 85.95,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 142.87,
+          "pct": 136.57,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 240.03,
+          "pct": 247.11,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1214.37,
+          "pct": 1241.45,
           "lev": 10
         }
       ]
@@ -12716,7 +12716,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1569,
-        "updatedAt": 1797366222917
+        "updatedAt": 1797367123487
       }
     },
     "champion": {
@@ -12732,7 +12732,7 @@
       "deflatedT": -6.02,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797366222916,
+      "updatedAt": 1797367123486,
       "gen": 279
     },
     "factory": {
