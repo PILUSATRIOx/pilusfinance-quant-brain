@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797343732591,
+  "updatedAt": 1797344630343,
   "brain": {
     "v": 1,
     "gen": 275,
-    "cycles": 1653,
+    "cycles": 1654,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1797341590402,
     "autoExecBursa": false,
@@ -196,15 +196,15 @@
           "wins": 36,
           "losses": 40,
           "winRate": 47.368421052631575,
-          "pf": 0.518970161529807,
-          "exp": -0.2854623623707974,
-          "netR": -21.695139540180605,
-          "maxDD": 21.914242744165296,
-          "sumR2": 73.81941776419447,
+          "pf": 0.5189035412430599,
+          "exp": -0.28553855214771423,
+          "netR": -21.70092996322628,
+          "maxDD": 21.92003316721097,
+          "sumR2": 73.83241250927267,
           "grossW": 23.406302834323895,
-          "grossL": 45.10144237450452,
-          "sd": 0.9495702324672316,
-          "tStat": -2.6207678952312423,
+          "grossL": 45.107232797550196,
+          "sd": 0.9496382496320311,
+          "tStat": -2.621279616272996,
           "atrMult": 1.884,
           "window": "OOS_40",
           "regime": "CHAOS",
@@ -6327,6 +6327,16 @@
     ],
     "journal": [
       {
+        "t": 1797344630278,
+        "type": "CYCLE",
+        "text": "[CYCLE #1654] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797344624466,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797343732573,
         "type": "CYCLE",
         "text": "[CYCLE #1653] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7815,16 +7825,6 @@
         "t": 1797191625997,
         "type": "CYCLE",
         "text": "[CYCLE #1526] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797191621794,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797190726093,
-        "type": "CYCLE",
-        "text": "[CYCLE #1525] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8046,9 +8046,9 @@
       "losses": 17,
       "be": 0,
       "tp1Hits": 25,
-      "newsIngested": 45690,
+      "newsIngested": 45720,
       "lessons": 2,
-      "backtests": 44740,
+      "backtests": 44770,
       "netR": -13.33,
       "peakEquity": 2.22,
       "maxDrawdown": 15.55,
@@ -8061,8 +8061,15 @@
       }
     },
     "news": {
-      "fetchedAt": 1797343725212,
+      "fetchedAt": 1797344624466,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Treasury&#39;s financial surveillance dragnet just hit a wall",
+          "link": "https://www.coindesk.com/opinion/2026/12/15/treasury-s-financial-surveillance-dragnet-just-hit-a-wall",
+          "pubDate": "2026-12-15 14:00:00",
+          "summary": "Fighting crime is important, but sacrificing the principles that make this country great is not the way to do it, writes CATO Institute’s Nicholas Anthony."
+        },
         {
           "source": "CoinDesk",
           "title": "Kraken pulls backing from $345 million SPAC that relied on its crypto industry connections",
@@ -8125,13 +8132,6 @@
           "link": "https://www.coindesk.com/policy/2026/12/14/massachusetts-top-court-re-opens-door-for-state-to-halt-kalshi-sports-betting",
           "pubDate": "2026-12-14 16:45:07",
           "summary": "A ruling from the Supreme Judicial Court agreed with a lower court that state authorities should be able to halt event contracts on sporting matters."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "In the age of AI, cryptography cannot stand still",
-          "link": "https://www.coindesk.com/opinion/2026/12/14/in-the-age-of-ai-cryptography-cannot-stand-still",
-          "pubDate": "2026-12-14 16:33:08",
-          "summary": "We should not panic about quantum computing, writes Star Xu, CEO and Founder of OKX. We should prepare."
         },
         {
           "source": "CoinTelegraph",
@@ -8205,6 +8205,13 @@
         },
         {
           "source": "Decrypt",
+          "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+          "link": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+          "pubDate": "2026-12-15 14:01:02",
+          "summary": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code."
+        },
+        {
+          "source": "Decrypt",
           "title": "Morning Minute: Will Clavicular Save Bitcoin?",
           "link": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
           "pubDate": "2026-12-15 13:38:39",
@@ -8265,13 +8272,6 @@
           "link": "https://decrypt.co/385085/dario-amodei-consults-horse-big-decisions-internet-having-field-day",
           "pubDate": "2026-12-14 19:09:41",
           "summary": "Anthropic’s CEO told TIME that he talks through big decisions with his horse. Calypso now has a parody account with tens of thousands of followers and a thriving meme ecosystem."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-          "link": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
-          "pubDate": "2026-12-14 17:46:03",
-          "summary": "The hardware wallet maker disclosed two more sets of leaked customer records, some dating back to 2021, as third-party security incidents continue to plague the crypto self-custody industry."
         }
       ],
       "perCoin": {
@@ -8392,7 +8392,7 @@
       "fearGreed": {
         "value": 5,
         "classification": "Extreme Fear",
-        "t": 1797343725212
+        "t": 1797344624466
       },
       "lastErrors": []
     },
@@ -8700,37 +8700,37 @@
       "oosBySym": {
         "SUIUSDT": [
           [
-            0.466,
+            0.469,
             0.992,
             94
           ],
           [
-            0.503,
+            0.507,
             1.517,
             10
           ],
           [
-            0.473,
+            0.478,
             -1.105,
             27
           ],
           [
-            0.484,
+            0.488,
             1.511,
             35
           ],
           [
-            0.501,
+            0.506,
             0.317,
             10
           ],
           [
-            0.527,
+            0.531,
             0.276,
             2
           ],
           [
-            0.482,
+            0.487,
             -1.126,
             16
           ],
@@ -8740,57 +8740,57 @@
             61
           ],
           [
-            0.533,
+            0.537,
             0.259,
             10
           ],
           [
-            0.533,
+            0.536,
             -1.163,
             10
           ],
           [
-            0.488,
+            0.491,
             0.446,
             10
           ],
           [
-            0.486,
+            0.488,
             0.163,
             90
           ],
           [
-            0.443,
+            0.448,
             -1.192,
             35
           ],
           [
-            0.504,
+            0.509,
             -1.152,
             41
           ],
           [
-            0.562,
+            0.565,
             0.841,
             10
           ],
           [
-            0.534,
+            0.537,
             0.916,
             15
           ],
           [
-            0.557,
+            0.558,
             0.172,
             69
           ],
           [
-            0.457,
+            0.463,
             0.185,
             10
           ],
           [
-            0.555,
+            0.557,
             -1.142,
             56
           ],
@@ -8800,22 +8800,22 @@
             61
           ],
           [
-            0.484,
+            0.488,
             0.734,
             2
           ],
           [
-            0.451,
+            0.457,
             -1.131,
             41
           ],
           [
-            0.463,
+            0.468,
             0.615,
             10
           ],
           [
-            0.534,
+            0.538,
             -1.126,
             35
           ],
@@ -8825,147 +8825,147 @@
             69
           ],
           [
-            0.507,
+            0.511,
             0.509,
             41
           ],
           [
-            0.455,
+            0.459,
             1.542,
             90
           ],
           [
-            0.458,
+            0.464,
             -1.109,
             46
           ],
           [
-            0.445,
+            0.449,
             -1.111,
             73
           ],
           [
-            0.47,
+            0.476,
             0.274,
             10
           ],
           [
-            0.472,
+            0.478,
             0.279,
             35
           ],
           [
-            0.529,
+            0.533,
             -1.117,
             35
           ],
           [
-            0.516,
+            0.518,
             0.309,
             69
           ],
           [
-            0.468,
+            0.473,
             1.579,
             33
           ],
           [
-            0.506,
+            0.51,
             -1.129,
             2
           ],
           [
-            0.513,
+            0.515,
             -1.122,
             69
           ],
           [
-            0.543,
+            0.545,
             0.239,
             10
           ],
           [
-            0.482,
+            0.484,
             0.712,
             61
           ],
           [
-            0.453,
+            0.459,
             0.857,
             10
           ],
           [
-            0.493,
+            0.495,
             0.235,
             90
           ],
           [
-            0.465,
+            0.47,
             1.521,
             10
           ],
           [
-            0.553,
+            0.555,
             0.275,
             2
           ],
           [
-            0.538,
+            0.541,
             -1.144,
             35
           ],
           [
-            0.558,
+            0.559,
             0.285,
             69
           ],
           [
-            0.573,
+            0.576,
             -1.067,
             10
           ],
           [
-            0.491,
+            0.495,
             0.324,
             10
           ],
           [
-            0.48,
+            0.484,
             0.335,
             35
           ],
           [
-            0.485,
+            0.489,
             0.276,
             35
           ],
           [
-            0.539,
+            0.543,
             -1.124,
             10
           ],
           [
-            0.515,
+            0.517,
             -1.133,
             69
           ],
           [
-            0.461,
+            0.466,
             0.312,
             33
           ],
           [
-            0.519,
+            0.522,
             0.352,
             35
           ],
           [
-            0.529,
+            0.532,
             -1.181,
             35
           ],
           [
-            0.554,
+            0.555,
             0.25,
             69
           ]
@@ -12406,7 +12406,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1561,
-        "updatedAt": 1797343728622
+        "updatedAt": 1797344626801
       }
     },
     "champion": {
@@ -12422,7 +12422,7 @@
       "deflatedT": -5.99,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797343728621,
+      "updatedAt": 1797344626797,
       "gen": 275
     },
     "factory": {
