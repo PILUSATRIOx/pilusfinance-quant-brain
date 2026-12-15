@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1797294268149,
+  "updatedAt": 1797295127322,
   "brain": {
     "v": 1,
-    "gen": 270,
-    "cycles": 1625,
+    "gen": 271,
+    "cycles": 1626,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1797289722729,
+    "lastOptAt": 1797295124493,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -38,13 +38,13 @@
       "elder": 0.63,
       "donchian": 0.66,
       "bbrev": 0.76,
-      "wyckoff": 0.73,
-      "rsidiv": 0.5,
+      "wyckoff": 0.72,
+      "rsidiv": 0.49,
       "macdm": 0.72,
-      "smc": 0.56,
-      "statarb": 0.61,
+      "smc": 0.55,
+      "statarb": 0.6,
       "tsmom": 1.004,
-      "emax": 0.65
+      "emax": 0.66
     },
     "bayesian": {
       "elder": {
@@ -6627,6 +6627,26 @@
     ],
     "journal": [
       {
+        "t": 1797295127284,
+        "type": "CYCLE",
+        "text": "[CYCLE #1626] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797295124494,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (60 trade OOS, -0.099R/trade, win 61.7%, t=-0.79) | Meta-model belum aktif (1559 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.27R)"
+      },
+      {
+        "t": 1797295124494,
+        "type": "GEN",
+        "text": "[GEN #271] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-88.55R, 517 trade, Win 56.1%, t=-3.97 vs hurdle 2.15)"
+      },
+      {
+        "t": 1797295124179,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 5 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797294227035,
         "type": "CYCLE",
         "text": "[CYCLE #1625] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8105,26 +8125,6 @@
         "t": 1797169122840,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797168224568,
-        "type": "CYCLE",
-        "text": "[CYCLE #1500] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797168222546,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (58 trade OOS, -0.024R/trade, win 65.5%, t=-0.19) | Meta-model belum aktif (1526 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.255R)"
-      },
-      {
-        "t": 1797168222546,
-        "type": "GEN",
-        "text": "[GEN #250] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-84.93R, 508 trade, Win 56.3%, t=-3.83 vs hurdle 2.15)"
-      },
-      {
-        "t": 1797168221437,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 7 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -8346,9 +8346,9 @@
       "losses": 17,
       "be": 0,
       "tp1Hits": 25,
-      "newsIngested": 45060,
+      "newsIngested": 45090,
       "lessons": 2,
-      "backtests": 44110,
+      "backtests": 44140,
       "netR": -13.33,
       "peakEquity": 2.22,
       "maxDrawdown": 15.55,
@@ -8361,7 +8361,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797294223396,
+      "fetchedAt": 1797295124179,
       "items": [
         {
           "source": "CoinDesk",
@@ -8686,7 +8686,7 @@
       "fearGreed": {
         "value": 5,
         "classification": "Extreme Fear",
-        "t": 1797294223396
+        "t": 1797295124179
       },
       "lastErrors": []
     },
@@ -12718,7 +12718,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1559,
-        "updatedAt": 1797294224345
+        "updatedAt": 1797295124494
       }
     },
     "champion": {
@@ -12734,8 +12734,8 @@
       "deflatedT": -6.11,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797294224345,
-      "gen": 270
+      "updatedAt": 1797295124494,
+      "gen": 271
     },
     "factory": {
       "updatedAt": 1797294227071,
