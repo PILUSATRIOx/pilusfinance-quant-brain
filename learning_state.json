@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1797410330596,
+  "updatedAt": 1797412125980,
   "brain": {
     "v": 1,
-    "gen": 287,
-    "cycles": 1726,
+    "gen": 288,
+    "cycles": 1728,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1797406724066,
+    "lastOptAt": 1797412123505,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -6696,6 +6696,36 @@
     ],
     "journal": [
       {
+        "t": 1797412125963,
+        "type": "CYCLE",
+        "text": "[CYCLE #1728] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797412123506,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (58 trade OOS, -0.14R/trade, win 60.3%, t=-1.1) | Meta-model belum aktif (1571 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.272R)"
+      },
+      {
+        "t": 1797412123506,
+        "type": "GEN",
+        "text": "[GEN #288] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-85.8R, 525 trade, Win 56.6%, t=-3.83 vs hurdle 2.15)"
+      },
+      {
+        "t": 1797412123087,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1797411226813,
+        "type": "CYCLE",
+        "text": "[CYCLE #1727] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797411224093,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797410330547,
         "type": "CYCLE",
         "text": "[CYCLE #1726] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8164,36 +8194,6 @@
         "t": 1797270841427,
         "type": "CYCLE",
         "text": "[CYCLE #1599] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797270831449,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797269929970,
-        "type": "CYCLE",
-        "text": "[CYCLE #1598] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797269923035,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797269034020,
-        "type": "CYCLE",
-        "text": "[CYCLE #1597] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797269027282,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797268134098,
-        "type": "CYCLE",
-        "text": "[CYCLE #1596] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8425,9 +8425,9 @@
       "losses": 18,
       "be": 0,
       "tp1Hits": 26,
-      "newsIngested": 47820,
+      "newsIngested": 47880,
       "lessons": 2,
-      "backtests": 46930,
+      "backtests": 46990,
       "netR": -14.25,
       "peakEquity": 2.22,
       "maxDrawdown": 16.76,
@@ -8440,7 +8440,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797410326253,
+      "fetchedAt": 1797412123087,
       "items": [
         {
           "source": "CoinDesk",
@@ -8514,6 +8514,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+          "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-16 08:43:09",
+          "summary": "    Bitcoin trades near $44,000 after the Crypto Fear &amp;amp; Greed Index matched its record low, with analysts weighing a potential market bottom. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Zcash updates Zebra, clears key hurdle for quantum-resistant payments",
           "link": "https://cointelegraph.com/news/zcash-zebra-hurdle-quantum-resistant-upgrade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-16 08:07:29",
@@ -8574,13 +8581,6 @@
           "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-15 20:44:48",
           "summary": "    Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
-          "link": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-15 19:10:43",
-          "summary": "    The Glamsterdam upgrade could increase daily withdrawal capacity more than fivefold, as analysts weigh the potential impact on Ether’s price. "
         },
         {
           "source": "Decrypt",
@@ -8766,7 +8766,7 @@
       "fearGreed": {
         "value": 6,
         "classification": "Extreme Fear",
-        "t": 1797410326253
+        "t": 1797412123086
       },
       "lastErrors": []
     },
@@ -12795,7 +12795,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1571,
-        "updatedAt": 1797410328001
+        "updatedAt": 1797412123506
       }
     },
     "champion": {
@@ -12811,8 +12811,8 @@
       "deflatedT": -5.97,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797410328000,
-      "gen": 287
+      "updatedAt": 1797412123506,
+      "gen": 288
     },
     "factory": {
       "updatedAt": 1797380630923,
