@@ -1,6 +1,71 @@
 {
   "trades": [
     {
+      "id": "sig_LINKUSDT_1797368923001",
+      "sym": "LINKUSDT",
+      "side": "SHORT",
+      "entry": 7.075,
+      "sl": 7.069651409821839,
+      "slInit": 7.245173628052172,
+      "risk": 0.17017362805217237,
+      "rsiAtEntry": 58,
+      "tp1": 6.938861097558262,
+      "tp2": 6.802722195116524,
+      "tp3": 6.649565929869569,
+      "momentumBurst": false,
+      "lev": 5,
+      "conf": 90,
+      "techScore": 90,
+      "extScore": 0,
+      "regime": "RANGING",
+      "hurst": 0.57,
+      "kalmanPrice": 7.075,
+      "kalmanVelZ": 0.1755,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 58 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.88x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[INFO] Screen6: berita netral",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "wyckoff",
+          "side": "SHORT",
+          "note": "WYCKOFF UPTHRUST: sweep atas range lalu reject + volume",
+          "w": 0.61,
+          "barAge": 1
+        },
+        {
+          "strat": "statarb",
+          "side": "SHORT",
+          "note": "D.E. Shaw Z-Score (+1.62 sigma) mean-reversion deceleration (RSI 58)",
+          "w": 0.59,
+          "barAge": 0
+        }
+      ],
+      "atr": 0.09032570491091953,
+      "volPct": 1.2766884086349048,
+      "metaP": 0.506,
+      "metaEV": -0.319,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1797368923003,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.4000000000000006,
+      "mfe": 1.0930013194698738,
+      "mae": -0.08814526769918152,
+      "lastBarT": 1797392400000,
+      "closedAt": 1797393221882,
+      "netR": 0.29,
+      "closeReason": "Trail/BE exit di 7.0697"
+    },
+    {
       "id": "sig_TSLA_1797262728457",
       "sym": "TSLA",
       "side": "SHORT",
@@ -2997,5 +3062,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1797392328205
+  "updatedAt": 1797393228682
 }
