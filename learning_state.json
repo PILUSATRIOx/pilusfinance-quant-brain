@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797415726487,
+  "updatedAt": 1797416625363,
   "brain": {
     "v": 1,
     "gen": 288,
-    "cycles": 1732,
+    "cycles": 1733,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1797412123505,
     "autoExecBursa": false,
@@ -6696,6 +6696,16 @@
     ],
     "journal": [
       {
+        "t": 1797416625349,
+        "type": "CYCLE",
+        "text": "[CYCLE #1733] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797416622076,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797415726471,
         "type": "CYCLE",
         "text": "[CYCLE #1732] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8184,16 +8194,6 @@
         "t": 1797274430897,
         "type": "CYCLE",
         "text": "[CYCLE #1603] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797274423689,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797273527794,
-        "type": "CYCLE",
-        "text": "[CYCLE #1602] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8425,9 +8425,9 @@
       "losses": 18,
       "be": 0,
       "tp1Hits": 26,
-      "newsIngested": 48000,
+      "newsIngested": 48030,
       "lessons": 2,
-      "backtests": 47110,
+      "backtests": 47140,
       "netR": -14.25,
       "peakEquity": 2.22,
       "maxDrawdown": 16.76,
@@ -8440,7 +8440,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797415721774,
+      "fetchedAt": 1797416622076,
       "items": [
         {
           "source": "CoinDesk",
@@ -8514,6 +8514,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+          "link": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-16 10:05:34",
+          "summary": "    Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
           "link": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-16 08:43:09",
@@ -8574,13 +8581,6 @@
           "link": "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-15 21:10:26",
           "summary": "    Risk adviser LlamaRisk wants to halt new borrowing of four tokens, including LINK and GNO, across several Aave markets to limit exposure to bad debt. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Bank of England lays out final terms for sterling stablecoins",
-          "link": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-15 20:44:48",
-          "summary": "    Stablecoin issuers would gain access to central bank liquidity but face a $51.3 billion issuance cap and restrictions on income from reserves. "
         },
         {
           "source": "Decrypt",
@@ -8752,11 +8752,9 @@
           "critHead": ""
         },
         "GBP": {
-          "sentiment": "BEARISH",
-          "impact": -1,
-          "sources": [
-            "CoinTelegraph"
-          ],
+          "sentiment": "NEUTRAL",
+          "impact": 0,
+          "sources": [],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
@@ -8766,7 +8764,7 @@
       "fearGreed": {
         "value": 6,
         "classification": "Extreme Fear",
-        "t": 1797415721774
+        "t": 1797416622076
       },
       "lastErrors": []
     },
@@ -12808,7 +12806,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1571,
-        "updatedAt": 1797415723448
+        "updatedAt": 1797416622511
       }
     },
     "champion": {
@@ -12824,7 +12822,7 @@
       "deflatedT": -6.02,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797415723447,
+      "updatedAt": 1797416622510,
       "gen": 288
     },
     "factory": {
