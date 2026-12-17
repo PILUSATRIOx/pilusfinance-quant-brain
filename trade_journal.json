@@ -1,6 +1,73 @@
 {
   "trades": [
     {
+      "id": "sig_TSLA_1797446328137",
+      "sym": "TSLA",
+      "side": "SHORT",
+      "entry": 364.43499755859375,
+      "sl": 373.0058882839341,
+      "slInit": 373.0058882839341,
+      "risk": 8.570890725340327,
+      "rsiAtEntry": 53,
+      "tp1": 357.5782849783215,
+      "tp2": 350.7215723980492,
+      "tp3": 343.0077707452429,
+      "momentumBurst": false,
+      "lev": 5,
+      "conf": 95,
+      "techScore": 95,
+      "extScore": 0,
+      "regime": "TREND_UP",
+      "hurst": 0.49,
+      "kalmanPrice": 364.43499755859375,
+      "kalmanVelZ": 0.0281,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 53 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.88x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[INFO] Screen6: berita netral",
+        "[OK] Screen9 (VPIN+OBI): Order-Flow Imbalance -18.8% · VPIN 0.664",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "elder",
+          "side": "SHORT",
+          "note": "Pullback rally ke EMA20 melawan tren 4H bearish, RSI 49",
+          "w": 0.46,
+          "barAge": 2
+        },
+        {
+          "strat": "macdm",
+          "side": "SHORT",
+          "note": "MACD histogram flip negatif dalam tren EMA bearish",
+          "w": 0.52,
+          "barAge": 2
+        }
+      ],
+      "atr": 4.558984428372515,
+      "volPct": 1.2509732761435797,
+      "metaP": 0.501,
+      "metaEV": -0.327,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "LOSS",
+      "createdAt": 1797446328138,
+      "tp1Hit": false,
+      "beActive": false,
+      "lockedR": 0,
+      "mfe": 0.1429263471874428,
+      "mae": -1.945537322470837,
+      "lastBarT": 1797521400000,
+      "closedAt": 1797534806390,
+      "netR": -1.13,
+      "closeReason": "SL 373.0059 tersentuh",
+      "lossCause": "REGIME_FLIP"
+    },
+    {
       "id": "sig_LINKUSDT_1797368923001",
       "sym": "LINKUSDT",
       "side": "SHORT",
@@ -3062,5 +3129,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1797512928525
+  "updatedAt": 1797535426107
 }
