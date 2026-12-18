@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797587682752,
+  "updatedAt": 1797588647007,
   "brain": {
     "v": 1,
     "gen": 299,
     "cycles": 1795,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 3,
+    "optCursor": 6,
     "scanCursor": 0,
     "lastOptAt": 1797586736383,
     "autoExecBursa": false,
@@ -5563,6 +5563,11 @@
     ],
     "journal": [
       {
+        "t": 1797588623869,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797587666663,
         "type": "CYCLE",
         "text": "[CYCLE #1795] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7056,11 +7061,6 @@
         "t": 1797357225449,
         "type": "CYCLE",
         "text": "[CYCLE #1667] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797357222905,
-        "type": "CB",
-        "text": "[CIRCUIT BREAKER] AKTIF: ETH — Long baru diblokir (Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms)"
       }
     ],
     "accuracyHistory": [
@@ -7297,7 +7297,7 @@
       "losses": 19,
       "be": 0,
       "tp1Hits": 26,
-      "newsIngested": 49620,
+      "newsIngested": 49650,
       "lessons": 2,
       "backtests": 48460,
       "netR": -15.38,
@@ -7312,7 +7312,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797587628186,
+      "fetchedAt": 1797588623869,
       "items": [
         {
           "source": "CoinDesk",
@@ -7386,6 +7386,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+          "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-18 09:54:19",
+          "summary": "    The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
           "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-18 07:24:15",
@@ -7446,13 +7453,6 @@
           "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-17 20:05:06",
           "summary": "    S&amp;amp;P Global Ratings assessed four major blockchains, highlighting concerns over network security, reliability and centralization as DeFi faces market pressure. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Russia, Brazil move to close gaps in crypto regulation",
-          "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-17 18:45:33",
-          "summary": "    Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors. "
         },
         {
           "source": "Decrypt",
@@ -7648,22 +7648,22 @@
       "fearGreed": {
         "value": 10,
         "classification": "Extreme Fear",
-        "t": 1797587628185
+        "t": 1797588623869
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1797586730410,
+      "fetchedAt": 1797588624555,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 19.32,
+        "ARB": 19.9,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 6.9,
+        "ZRO": 7.11,
         "ETHFI": 20,
-        "ENA": -18.67,
+        "ENA": -19.24,
         "EIGEN": 20,
         "MEGA": 20,
         "GRASS": 20
@@ -7673,84 +7673,84 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 392.29,
+          "pct": 389.77,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 666.67,
+          "pct": 662.38,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 19.32,
+          "pct": 19.9,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 69.01,
+          "pct": 71.11,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 344.33,
+          "pct": 354.78,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 6.9,
+          "pct": 7.11,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 41.07,
+          "pct": 42.32,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 18.67,
+          "pct": 19.24,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 60.09,
+          "pct": 61.92,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 95.48,
+          "pct": 98.38,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 248.8,
+          "pct": 250.96,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1238.52,
+          "pct": 1236.96,
           "lev": 10
         }
       ]
@@ -11647,7 +11647,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1595,
-        "updatedAt": 1797587634859
+        "updatedAt": 1797588630994
       }
     },
     "champion": {
@@ -11663,7 +11663,7 @@
       "deflatedT": -2.69,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797587634858,
+      "updatedAt": 1797588630993,
       "gen": 299
     },
     "factory": {
