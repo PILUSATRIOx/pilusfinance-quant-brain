@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797628127576,
+  "updatedAt": 1797629026899,
   "brain": {
     "v": 1,
     "gen": 304,
-    "cycles": 1827,
+    "cycles": 1828,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1797625423982,
     "autoExecBursa": false,
@@ -196,15 +196,15 @@
           "wins": 40,
           "losses": 37,
           "winRate": 51.94805194805194,
-          "pf": 0.609203978939033,
-          "exp": -0.2115991015694347,
-          "netR": -16.29313082084647,
-          "maxDD": 20.004096324512446,
-          "sumR2": 71.22196383513567,
-          "grossW": 25.399030672027642,
+          "pf": 0.6137361823599594,
+          "exp": -0.2091451099208137,
+          "netR": -16.104173463902654,
+          "maxDD": 20.00409632451245,
+          "sumR2": 71.37166857766913,
+          "grossW": 25.587988028971466,
           "grossL": 41.69216149287411,
-          "sd": 0.9443345749067749,
-          "tStat": -1.9662253506489051,
+          "sd": 0.9459300592286586,
+          "tStat": -1.9401443832421024,
           "atrMult": 1.88,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -6763,6 +6763,16 @@
     ],
     "journal": [
       {
+        "t": 1797629026878,
+        "type": "CYCLE",
+        "text": "[CYCLE #1828] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797629022792,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797628127551,
         "type": "CYCLE",
         "text": "[CYCLE #1827] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8251,16 +8261,6 @@
         "t": 1797385126165,
         "type": "GEN",
         "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (57 trade OOS, -0.147R/trade, win 59.6%, t=-1.14) | Meta-model belum aktif (1570 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.27R)"
-      },
-      {
-        "t": 1797385126165,
-        "type": "GEN",
-        "text": "[GEN #283] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-87.12R, 526 trade, Win 56.5%, t=-3.87 vs hurdle 2.15)"
-      },
-      {
-        "t": 1797385125030,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -8497,9 +8497,9 @@
       "losses": 19,
       "be": 0,
       "tp1Hits": 26,
-      "newsIngested": 50520,
+      "newsIngested": 50550,
       "lessons": 2,
-      "backtests": 49330,
+      "backtests": 49360,
       "netR": -15.38,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
@@ -8512,7 +8512,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797628123053,
+      "fetchedAt": 1797629022792,
       "items": [
         {
           "source": "CoinDesk",
@@ -8586,6 +8586,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+          "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-18 21:09:22",
+          "summary": "    The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "French Parliament passes 2027 budget without stablecoin swap tax",
           "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-18 20:49:01",
@@ -8646,13 +8653,6 @@
           "link": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-18 09:54:19",
           "summary": "    The revised proposal would give Bitcoin users more control over how they protect their funds against future quantum computing attacks. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-          "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-18 07:24:15",
-          "summary": "    Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-month high and ETH ETF inflows rebounded. "
         },
         {
           "source": "Decrypt",
@@ -8739,8 +8739,8 @@
           "critHead": ""
         },
         "ETH": {
-          "sentiment": "BULLISH",
-          "impact": 0.5,
+          "sentiment": "NEUTRAL",
+          "impact": 0,
           "sources": [
             "CoinDesk",
             "CoinTelegraph"
@@ -8834,22 +8834,22 @@
       "fearGreed": {
         "value": 10,
         "classification": "Extreme Fear",
-        "t": 1797628123053
+        "t": 1797629022792
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1797626324915,
+      "fetchedAt": 1797629023441,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 16.76,
+        "ARB": 17.08,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 5.99,
+        "ZRO": 6.11,
         "ETHFI": 20,
-        "ENA": -16.2,
+        "ENA": -16.51,
         "EIGEN": 20,
         "MEGA": 20,
         "GRASS": 20
@@ -8859,84 +8859,84 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 366.1,
+          "pct": 362.87,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 622.16,
+          "pct": 616.67,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 16.76,
+          "pct": 17.08,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 59.87,
+          "pct": 61.03,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 298.73,
+          "pct": 304.5,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 5.99,
+          "pct": 6.11,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 35.63,
+          "pct": 36.32,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 16.2,
+          "pct": 16.51,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 52.14,
+          "pct": 53.14,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 82.84,
+          "pct": 84.44,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 207.65,
+          "pct": 204.36,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1233.77,
+          "pct": 1207.83,
           "lev": 10
         }
       ]
@@ -12833,7 +12833,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1612,
-        "updatedAt": 1797628125110
+        "updatedAt": 1797629024507
       }
     },
     "champion": {
@@ -12849,7 +12849,7 @@
       "deflatedT": -5.55,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797628125109,
+      "updatedAt": 1797629024507,
       "gen": 304
     },
     "factory": {
