@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1797700819816,
+  "updatedAt": 1797703727071,
   "brain": {
     "v": 1,
-    "gen": 305,
-    "cycles": 1833,
+    "gen": 306,
+    "cycles": 1838,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 6,
     "scanCursor": 0,
-    "lastOptAt": 1797661653818,
+    "lastOptAt": 1797701924655,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -35,16 +35,16 @@
       "volConfirmMult": 1.163
     },
     "weights": {
-      "elder": 0.64,
-      "donchian": 0.69,
+      "elder": 0.61,
+      "donchian": 0.7,
       "bbrev": 0.77,
-      "wyckoff": 0.76,
-      "rsidiv": 0.61,
-      "macdm": 0.73,
-      "smc": 0.42,
-      "statarb": 0.62,
+      "wyckoff": 0.77,
+      "rsidiv": 0.67,
+      "macdm": 0.75,
+      "smc": 0.39,
+      "statarb": 0.61,
       "tsmom": 1.004,
-      "emax": 0.69
+      "emax": 0.63
     },
     "bayesian": {
       "elder": {
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.54,
+    "lastHurst": 0.53,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -363,58 +363,118 @@
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 87,
+          "wins": 51,
+          "losses": 36,
+          "winRate": 58.620689655172406,
+          "pf": 0.6717114766325264,
+          "exp": -0.16271054192868498,
+          "netR": -14.155817147795593,
+          "maxDD": 16.137918968062237,
+          "sumR2": 81.87813879264282,
+          "grossW": 28.964231651321658,
+          "grossL": 43.12004879911727,
+          "sd": 0.9619193392735126,
+          "tStat": -1.5777444516798647,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 90,
+          "wins": 45,
+          "losses": 44,
+          "winRate": 50,
+          "pf": 0.5688132452670274,
+          "exp": -0.24779846693473032,
+          "netR": -22.30186202412573,
+          "maxDD": 23.748473792157444,
+          "sumR2": 93.4394951218676,
+          "grossW": 29.41592694070443,
+          "grossL": 51.71456042113651,
+          "sd": 0.9938752205184849,
+          "tStat": -2.3653096687616726,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "SOLUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 95,
+          "wins": 53,
+          "losses": 42,
+          "winRate": 55.78947368421052,
+          "pf": 0.639097310067578,
+          "exp": -0.18257219516796092,
+          "netR": -17.344358540956286,
+          "maxDD": 20.29298876691243,
+          "sumR2": 85.34221725376732,
+          "grossW": 30.713910418479756,
+          "grossL": 48.05826895943605,
+          "sd": 0.934991293856183,
+          "tStat": -1.9032194749571167,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "XRPUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 81,
+          "wins": 42,
+          "losses": 39,
+          "winRate": 51.85185185185185,
+          "pf": 0.6702315716485866,
+          "exp": -0.18650385114827114,
+          "netR": -15.106811943009962,
+          "maxDD": 22.21339590164995,
+          "sumR2": 89.89908176636078,
+          "grossW": 30.70355267719431,
+          "grossL": 45.81036462020426,
+          "sd": 1.0433216376099985,
+          "tStat": -1.608837198258021,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "DOGEUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 83,
+          "wins": 51,
+          "losses": 32,
+          "winRate": 61.44578313253012,
+          "pf": 0.8660363293235965,
+          "exp": -0.05936278591014496,
+          "netR": -4.927111230542032,
+          "maxDD": 11.006969639039271,
+          "sumR2": 73.47348263702847,
+          "grossW": 31.852347003651417,
+          "grossL": 36.77945823419344,
+          "sd": 0.9446963351818554,
+          "tStat": -0.572481016350328,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "BNBUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 94,
+          "wins": 58,
+          "losses": 35,
+          "winRate": 61.702127659574465,
+          "pf": 0.6917952008050098,
+          "exp": -0.1405670329050546,
+          "netR": -13.213301093075133,
+          "maxDD": 15.809345637622584,
+          "sumR2": 80.4674356932025,
+          "grossW": 29.676857061738954,
+          "grossL": 42.89832746339579,
+          "sd": 0.919385495824201,
+          "tStat": -1.4823465828547486,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "ADAUSDT": {
           "dataStatus": "OFFLINE",
@@ -617,58 +677,118 @@
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 69,
+          "wins": 39,
+          "losses": 30,
+          "winRate": 56.52173913043478,
+          "pf": 0.5718027202643629,
+          "exp": -0.21532140029864674,
+          "netR": -14.857176620606625,
+          "maxDD": 19.378272965252584,
+          "sumR2": 64.17904874668328,
+          "grossW": 19.839859824321834,
+          "grossL": 34.697036444928465,
+          "sd": 0.9469764630922642,
+          "tStat": -1.8887416441979834,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 67,
+          "wins": 45,
+          "losses": 22,
+          "winRate": 67.16417910447761,
+          "pf": 0.640917673021822,
+          "exp": -0.13717133479222457,
+          "netR": -9.190479431079046,
+          "maxDD": 13.241369875300665,
+          "sumR2": 39.81072217760175,
+          "grossW": 16.4038724503422,
+          "grossL": 25.594351881421247,
+          "sd": 0.7642589185913148,
+          "tStat": -1.4691300790215456,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "SOLUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 66,
+          "wins": 34,
+          "losses": 32,
+          "winRate": 51.515151515151516,
+          "pf": 0.5113822037398541,
+          "exp": -0.27538121338766114,
+          "netR": -18.175160083585634,
+          "maxDD": 19.229722161529942,
+          "sumR2": 61.83438186001901,
+          "grossW": 19.021929794632722,
+          "grossL": 37.19708987821835,
+          "sd": 0.9350383309517416,
+          "tStat": -2.39263726354345,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "XRPUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 57,
+          "wins": 33,
+          "losses": 24,
+          "winRate": 57.89473684210527,
+          "pf": 0.8213862042980021,
+          "exp": -0.08743502656132454,
+          "netR": -4.9837965139954985,
+          "maxDD": 11.821674182825268,
+          "sumR2": 60.9250090739653,
+          "grossW": 22.918843897445917,
+          "grossL": 27.902640411441425,
+          "sd": 1.0393099590369346,
+          "tStat": -0.6351521686496623,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "DOGEUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 65,
+          "wins": 42,
+          "losses": 23,
+          "winRate": 64.61538461538461,
+          "pf": 0.7858249399491506,
+          "exp": -0.08744331931883864,
+          "netR": -5.6838157557245115,
+          "maxDD": 11.802477732749171,
+          "sumR2": 50.754166326803336,
+          "grossW": 20.854361725701498,
+          "grossL": 26.538177481426015,
+          "sd": 0.8861535085935138,
+          "tStat": -0.7955625880601646,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "BNBUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 67,
+          "wins": 32,
+          "losses": 35,
+          "winRate": 47.76119402985074,
+          "pf": 0.4979715885862442,
+          "exp": -0.3097182968805837,
+          "netR": -20.75112589099911,
+          "maxDD": 22.752495599309576,
+          "sumR2": 76.72502164833114,
+          "grossW": 20.583438885050374,
+          "grossL": 41.33456477604948,
+          "sd": 1.0320472319986158,
+          "tStat": -2.456431683811251,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "ADAUSDT": {
           "dataStatus": "OFFLINE",
@@ -871,58 +991,118 @@
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 48,
+          "wins": 23,
+          "losses": 25,
+          "winRate": 47.91666666666667,
+          "pf": 0.47121136037729044,
+          "exp": -0.32139453362633524,
+          "netR": -15.426937614064093,
+          "maxDD": 18.869125498787017,
+          "sumR2": 48.7296743826368,
+          "grossW": 13.747171771249489,
+          "grossL": 29.17410938531358,
+          "sd": 0.9650437203510425,
+          "tStat": -2.3073427650022853,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 47,
+          "wins": 25,
+          "losses": 22,
+          "winRate": 53.191489361702125,
+          "pf": 0.6294368140692804,
+          "exp": -0.19824818379770684,
+          "netR": -9.317664638492221,
+          "maxDD": 13.545661382807499,
+          "sumR2": 45.178120958343186,
+          "grossW": 15.82693955387958,
+          "grossL": 25.1446041923718,
+          "sd": 0.9705546471916702,
+          "tStat": -1.400355020921861,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "SOLUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 47,
+          "wins": 25,
+          "losses": 22,
+          "winRate": 53.191489361702125,
+          "pf": 0.5238410138398488,
+          "exp": -0.25045087704195257,
+          "netR": -11.77119122097177,
+          "maxDD": 15.801180870858808,
+          "sumR2": 39.66693389730776,
+          "grossW": 12.949945128668912,
+          "grossL": 24.721136349640677,
+          "sd": 0.8934402090914944,
+          "tStat": -1.9217902775084363,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "XRPUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 49,
+          "wins": 26,
+          "losses": 23,
+          "winRate": 53.06122448979592,
+          "pf": 0.7426877843686266,
+          "exp": -0.13805024466835691,
+          "netR": -6.764461988749489,
+          "maxDD": 9.77294690592114,
+          "sumR2": 51.86328437895254,
+          "grossW": 19.524464761779463,
+          "grossL": 26.288926750528947,
+          "sd": 1.0300631933118216,
+          "tStat": -0.9381479883496465,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "DOGEUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 53,
+          "wins": 30,
+          "losses": 23,
+          "winRate": 56.60377358490566,
+          "pf": 0.6640389582173182,
+          "exp": -0.16621816053752556,
+          "netR": -8.809562508488854,
+          "maxDD": 10.402734403108514,
+          "sumR2": 46.11838965231286,
+          "grossW": 17.412413890153726,
+          "grossL": 26.221976398642582,
+          "sd": 0.9266781075122734,
+          "tStat": -1.3058325911635174,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "BNBUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 55,
+          "wins": 33,
+          "losses": 22,
+          "winRate": 60,
+          "pf": 0.7821914974206312,
+          "exp": -0.09911319566758774,
+          "netR": -5.451225761717326,
+          "maxDD": 10.899648787908337,
+          "sumR2": 49.40650187829506,
+          "grossW": 19.576381963242408,
+          "grossL": 25.02760772495973,
+          "sd": 0.9512780240943873,
+          "tStat": -0.7726901212302666,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "ADAUSDT": {
           "dataStatus": "OFFLINE",
@@ -1125,58 +1305,118 @@
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 47,
+          "wins": 19,
+          "losses": 28,
+          "winRate": 40.42553191489361,
+          "pf": 0.3597478493501789,
+          "exp": -0.4705062240088778,
+          "netR": -22.113792528417257,
+          "maxDD": 26.55022670862992,
+          "sumR2": 56.05637745267717,
+          "grossW": 12.425400359842408,
+          "grossL": 34.53919288825966,
+          "sd": 0.9962069414797902,
+          "tStat": -3.2379097402717956,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 49,
+          "wins": 23,
+          "losses": 25,
+          "winRate": 46.93877551020408,
+          "pf": 0.4247183790739224,
+          "exp": -0.34517423564362365,
+          "netR": -16.913537546537558,
+          "maxDD": 16.913537546537558,
+          "sumR2": 46.697311326046936,
+          "grossW": 12.494021319207086,
+          "grossL": 29.41719015421392,
+          "sd": 0.922623003671587,
+          "tStat": -2.6188591005101722,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "SOLUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 48,
+          "wins": 29,
+          "losses": 19,
+          "winRate": 60.416666666666664,
+          "pf": 0.8350384203420248,
+          "exp": -0.07509100039250334,
+          "netR": -3.6043680188401606,
+          "maxDD": 11.670640744166018,
+          "sumR2": 45.230448667742216,
+          "grossW": 18.245374365497526,
+          "grossL": 21.849742384337684,
+          "sd": 0.9780548767119877,
+          "tStat": -0.5319187336736324,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "XRPUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 59,
+          "wins": 28,
+          "losses": 31,
+          "winRate": 47.45762711864407,
+          "pf": 0.5090670593855064,
+          "exp": -0.30288636787128426,
+          "netR": -17.87029570440577,
+          "maxDD": 22.40823030711267,
+          "sumR2": 63.3943692012067,
+          "grossW": 18.530390063466694,
+          "grossL": 36.40068576787247,
+          "sd": 0.9998422310244185,
+          "tStat": -2.3268814463639744,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "DOGEUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 42,
+          "wins": 25,
+          "losses": 17,
+          "winRate": 59.523809523809526,
+          "pf": 0.9322568284835171,
+          "exp": -0.03190351199982702,
+          "netR": -1.3399475039927349,
+          "maxDD": 7.385801818713361,
+          "sumR2": 43.985954826325354,
+          "grossW": 18.439869029496652,
+          "grossL": 19.779816533489388,
+          "sd": 1.0352707410124196,
+          "tStat": -0.19971431669867135,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "BNBUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 47,
+          "wins": 29,
+          "losses": 18,
+          "winRate": 61.702127659574465,
+          "pf": 0.7282607560513245,
+          "exp": -0.12797033708895936,
+          "netR": -6.01460584318109,
+          "maxDD": 12.001934168181094,
+          "sumR2": 44.05098107977988,
+          "grossW": 16.119134413773086,
+          "grossL": 22.133740256954177,
+          "sd": 0.9699987667245721,
+          "tStat": -0.9044552016713119,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "ADAUSDT": {
           "dataStatus": "OFFLINE",
@@ -1379,58 +1619,118 @@
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 19,
+          "wins": 7,
+          "losses": 12,
+          "winRate": 36.84210526315789,
+          "pf": 0.25698684154821283,
+          "exp": -0.5577259995148625,
+          "netR": -10.596793990782386,
+          "maxDD": 10.596793990782386,
+          "sumR2": 19.609691256553262,
+          "grossW": 3.6651256942779336,
+          "grossL": 14.261919685060318,
+          "sd": 0.8724035679403536,
+          "tStat": -2.786636092983876,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 23,
+          "wins": 10,
+          "losses": 13,
+          "winRate": 43.47826086956522,
+          "pf": 0.2584775382587845,
+          "exp": -0.48764451679418214,
+          "netR": -11.21582388626619,
+          "maxDD": 12.59239819321125,
+          "sumR2": 20.35603051937142,
+          "grossW": 3.909576172323551,
+          "grossL": 15.125400058589742,
+          "sd": 0.822598308573745,
+          "tStat": -2.8430169639748035,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "SOLUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 28,
+          "wins": 12,
+          "losses": 16,
+          "winRate": 42.857142857142854,
+          "pf": 0.382773898124691,
+          "exp": -0.41025460643572026,
+          "netR": -11.487128980200167,
+          "maxDD": 13.003954426344956,
+          "sumR2": 29.043618552783546,
+          "grossW": 7.1237640868606595,
+          "grossL": 18.61089306706083,
+          "sd": 0.9492876661522102,
+          "tStat": -2.286834015756726,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "XRPUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 22,
+          "wins": 10,
+          "losses": 12,
+          "winRate": 45.45454545454545,
+          "pf": 0.5214426640505572,
+          "exp": -0.29941041839956994,
+          "netR": -6.5870292047905386,
+          "maxDD": 8.276076000723313,
+          "sumR2": 23.837116399831714,
+          "grossW": 7.177317739598219,
+          "grossL": 13.764346944388754,
+          "sd": 1.020384876724632,
+          "tStat": -1.37630356657634,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "DOGEUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 20,
+          "wins": 12,
+          "losses": 8,
+          "winRate": 60,
+          "pf": 0.7881016021576626,
+          "exp": -0.09980411503176297,
+          "netR": -1.9960823006352593,
+          "maxDD": 4.364613735531323,
+          "sumR2": 18.205532461302525,
+          "grossW": 7.4239148345976425,
+          "grossL": 9.419997135232903,
+          "sd": 0.9734992561767509,
+          "tStat": -0.45848784008667287,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "BNBUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 19,
+          "wins": 10,
+          "losses": 9,
+          "winRate": 52.63157894736842,
+          "pf": 0.644196297176543,
+          "exp": -0.21033636536124747,
+          "netR": -3.996390941863702,
+          "maxDD": 3.996390941863702,
+          "sumR2": 22.52175343099949,
+          "grossW": 7.235619602575838,
+          "grossL": 11.23201054443954,
+          "sd": 1.0975013815664618,
+          "tStat": -0.8353838784719614,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "ADAUSDT": {
           "dataStatus": "OFFLINE",
@@ -1633,58 +1933,118 @@
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 45,
+          "wins": 20,
+          "losses": 25,
+          "winRate": 44.44444444444444,
+          "pf": 0.4047363584013027,
+          "exp": -0.362302388800276,
+          "netR": -16.303607496012418,
+          "maxDD": 16.971934110281776,
+          "sumR2": 48.135170560316375,
+          "grossW": 11.08527762424435,
+          "grossL": 27.38888512025677,
+          "sd": 0.9796605931096863,
+          "tStat": -2.480857479006314,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 42,
+          "wins": 27,
+          "losses": 15,
+          "winRate": 64.28571428571429,
+          "pf": 0.8078188969956848,
+          "exp": -0.07949712126324562,
+          "netR": -3.338879093056316,
+          "maxDD": 6.341791569008489,
+          "sumR2": 33.67532538872403,
+          "grossW": 14.034728617902362,
+          "grossL": 17.373607710958677,
+          "sd": 0.9027045287138468,
+          "tStat": -0.5707296383136867,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "SOLUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 45,
+          "wins": 23,
+          "losses": 22,
+          "winRate": 51.11111111111111,
+          "pf": 0.6290937025145603,
+          "exp": -0.209940348131994,
+          "netR": -9.44731566593973,
+          "maxDD": 11.754704544352736,
+          "sumR2": 49.18871690988027,
+          "grossW": 16.023580164052465,
+          "grossL": 25.470895829992195,
+          "sd": 1.0357841141559028,
+          "tStat": -1.3596681486827213,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "XRPUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 46,
+          "wins": 28,
+          "losses": 18,
+          "winRate": 60.86956521739131,
+          "pf": 0.7983946981597131,
+          "exp": -0.09159582371642061,
+          "netR": -4.213407890955348,
+          "maxDD": 9.807974463101207,
+          "sumR2": 42.344946106214785,
+          "grossW": 16.685883211484207,
+          "grossL": 20.899291102439555,
+          "sd": 0.9656203019566629,
+          "tStat": -0.6433513258390635,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "DOGEUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 42,
+          "wins": 25,
+          "losses": 17,
+          "winRate": 59.523809523809526,
+          "pf": 0.6236568730131696,
+          "exp": -0.17688048959379626,
+          "netR": -7.428980562939444,
+          "maxDD": 9.77895512734537,
+          "sumR2": 34.25814931643006,
+          "grossW": 12.310932378793137,
+          "grossL": 19.739912941732577,
+          "sd": 0.8963898813829394,
+          "tStat": -1.2788147339373133,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "BNBUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 37,
+          "wins": 22,
+          "losses": 15,
+          "winRate": 59.45945945945946,
+          "pf": 0.5795391733503483,
+          "exp": -0.21836683629670123,
+          "netR": -8.079572942977945,
+          "maxDD": 11.13227609501929,
+          "sumR2": 36.57214838524604,
+          "grossW": 11.136421582262892,
+          "grossL": 19.215994525240834,
+          "sd": 0.9833027905293285,
+          "tStat": -1.35082867909925,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "ADAUSDT": {
           "dataStatus": "OFFLINE",
@@ -1887,58 +2247,118 @@
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 27,
+          "wins": 11,
+          "losses": 16,
+          "winRate": 40.74074074074074,
+          "pf": 0.23046804930393558,
+          "exp": -0.5601068291545245,
+          "netR": -15.12288438717216,
+          "maxDD": 17.211240505315022,
+          "sumR2": 28.613436952668017,
+          "grossW": 4.529170830929004,
+          "grossL": 19.652055218101168,
+          "sd": 0.8801880509496591,
+          "tStat": -3.3065666525984994,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 25,
+          "wins": 11,
+          "losses": 14,
+          "winRate": 44,
+          "pf": 0.3120578056126092,
+          "exp": -0.45892216412843323,
+          "netR": -11.473054103210831,
+          "maxDD": 12.220451852984802,
+          "sumR2": 23.912948560966242,
+          "grossW": 5.20429785573905,
+          "grossL": 16.67735195894988,
+          "sd": 0.8814691747011096,
+          "tStat": -2.603166266614176,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "SOLUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 27,
+          "wins": 16,
+          "losses": 11,
+          "winRate": 59.25925925925925,
+          "pf": 0.7291016492772848,
+          "exp": -0.12768140262359967,
+          "netR": -3.4473978708371913,
+          "maxDD": 8.965831480257329,
+          "sumR2": 23.657658020377152,
+          "grossW": 9.278400797335074,
+          "grossL": 12.725798668172267,
+          "sd": 0.9449763819764746,
+          "tStat": -0.7020831866607594,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "XRPUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 33,
+          "wins": 14,
+          "losses": 19,
+          "winRate": 42.42424242424242,
+          "pf": 0.3234820986811864,
+          "exp": -0.45492154251686745,
+          "netR": -15.012410903056626,
+          "maxDD": 18.052962947281674,
+          "sumR2": 33.043174560159144,
+          "grossW": 7.178296650714264,
+          "grossL": 22.190707553770892,
+          "sd": 0.9050846893254587,
+          "tStat": -2.8873820660865634,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "DOGEUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 31,
+          "wins": 19,
+          "losses": 12,
+          "winRate": 61.29032258064516,
+          "pf": 0.5501137887258284,
+          "exp": -0.20232196510170192,
+          "netR": -6.271980918152759,
+          "maxDD": 7.490452480745909,
+          "sumR2": 21.748864773302103,
+          "grossW": 7.669279696146136,
+          "grossL": 13.941260614298896,
+          "sd": 0.8262345362922294,
+          "tStat": -1.3633913587855304,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "BNBUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 32,
+          "wins": 14,
+          "losses": 18,
+          "winRate": 43.75,
+          "pf": 0.2966799667952113,
+          "exp": -0.4837198636475888,
+          "netR": -15.479035636722841,
+          "maxDD": 16.799013532660915,
+          "sumR2": 32.56849716948721,
+          "grossW": 6.5294880878043475,
+          "grossL": 22.00852372452719,
+          "sd": 0.8994797808679061,
+          "tStat": -3.04212815500806,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "ADAUSDT": {
           "dataStatus": "OFFLINE",
@@ -2141,58 +2561,118 @@
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 101,
+          "wins": 44,
+          "losses": 55,
+          "winRate": 43.56435643564357,
+          "pf": 0.37537617194203887,
+          "exp": -0.39825564756600035,
+          "netR": -40.223820404166034,
+          "maxDD": 41.94995296928767,
+          "sumR2": 101.51042107966892,
+          "grossW": 24.167444094936368,
+          "grossL": 64.38193444699526,
+          "sd": 0.9246137433384238,
+          "tStat": -4.328747817435706,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 100,
+          "wins": 48,
+          "losses": 52,
+          "winRate": 48,
+          "pf": 0.48398376989900854,
+          "exp": -0.31011735110146277,
+          "netR": -31.011735110146276,
+          "maxDD": 31.011735110146276,
+          "sumR2": 97.82716609211377,
+          "grossW": 29.086636416030068,
+          "grossL": 60.098371526176365,
+          "sd": 0.9439327196678506,
+          "tStat": -3.285375584931374,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "SOLUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 102,
+          "wins": 53,
+          "losses": 49,
+          "winRate": 51.9607843137255,
+          "pf": 0.579360654846115,
+          "exp": -0.23169850828256125,
+          "netR": -23.63324784482125,
+          "maxDD": 24.03086959154827,
+          "sumR2": 98.21822485925722,
+          "grossW": 32.55086359671631,
+          "grossL": 56.18411144153758,
+          "sd": 0.9582494176430624,
+          "tStat": -2.441994939445394,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "XRPUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 102,
+          "wins": 49,
+          "losses": 53,
+          "winRate": 48.03921568627451,
+          "pf": 0.4719504307206697,
+          "exp": -0.3193495035542429,
+          "netR": -32.57364936253278,
+          "maxDD": 32.57364936253278,
+          "sumR2": 101.47786486820439,
+          "grossW": 29.113077144958805,
+          "grossL": 61.68672650749158,
+          "sd": 0.9495985921906117,
+          "tStat": -3.396458161094398,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "DOGEUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 105,
+          "wins": 52,
+          "losses": 53,
+          "winRate": 49.523809523809526,
+          "pf": 0.5573422351393924,
+          "exp": -0.2589633516786835,
+          "netR": -27.19115192626177,
+          "maxDD": 27.65947230059245,
+          "sumR2": 107.11037879340932,
+          "grossW": 34.235878354849916,
+          "grossL": 61.42703028111166,
+          "sd": 0.9809182656032261,
+          "tStat": -2.7052047126551373,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "BNBUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 103,
+          "wins": 59,
+          "losses": 44,
+          "winRate": 57.28155339805825,
+          "pf": 0.521498769434403,
+          "exp": -0.25066810903392417,
+          "netR": -25.81881523049419,
+          "maxDD": 27.19689079689686,
+          "sumR2": 92.62706509472068,
+          "grossW": 28.138862579395433,
+          "grossL": 53.957677809889624,
+          "sd": 0.9190527492563477,
+          "tStat": -2.7680712118760233,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "ADAUSDT": {
           "dataStatus": "OFFLINE",
@@ -2395,58 +2875,118 @@
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
-          "dataStatus": "OFFLINE",
           "trades": 0,
+          "wins": 0,
+          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0
+          "maxDD": 0,
+          "sumR2": 0,
+          "grossW": 0,
+          "grossL": 0,
+          "sd": 0,
+          "tStat": 0,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "dataStatus": "OFFLINE",
           "trades": 0,
+          "wins": 0,
+          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0
+          "maxDD": 0,
+          "sumR2": 0,
+          "grossW": 0,
+          "grossL": 0,
+          "sd": 0,
+          "tStat": 0,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "SOLUSDT": {
-          "dataStatus": "OFFLINE",
           "trades": 0,
+          "wins": 0,
+          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0
+          "maxDD": 0,
+          "sumR2": 0,
+          "grossW": 0,
+          "grossL": 0,
+          "sd": 0,
+          "tStat": 0,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "XRPUSDT": {
-          "dataStatus": "OFFLINE",
           "trades": 0,
+          "wins": 0,
+          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0
+          "maxDD": 0,
+          "sumR2": 0,
+          "grossW": 0,
+          "grossL": 0,
+          "sd": 0,
+          "tStat": 0,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "DOGEUSDT": {
-          "dataStatus": "OFFLINE",
           "trades": 0,
+          "wins": 0,
+          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0
+          "maxDD": 0,
+          "sumR2": 0,
+          "grossW": 0,
+          "grossL": 0,
+          "sd": 0,
+          "tStat": 0,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "BNBUSDT": {
-          "dataStatus": "OFFLINE",
           "trades": 0,
+          "wins": 0,
+          "losses": 0,
           "winRate": 0,
           "pf": 0,
           "exp": 0,
           "netR": 0,
-          "maxDD": 0
+          "maxDD": 0,
+          "sumR2": 0,
+          "grossW": 0,
+          "grossL": 0,
+          "sd": 0,
+          "tStat": 0,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "ADAUSDT": {
           "dataStatus": "OFFLINE",
@@ -2649,58 +3189,118 @@
           "dataStatus": "LIVE"
         },
         "BTCUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 31,
+          "wins": 19,
+          "losses": 12,
+          "winRate": 61.29032258064516,
+          "pf": 0.4436531475776785,
+          "exp": -0.25547665564532923,
+          "netR": -7.9197763250052065,
+          "maxDD": 9.893820320030274,
+          "sumR2": 22.166307189602303,
+          "grossW": 6.315545202424457,
+          "grossL": 14.235321527429665,
+          "sd": 0.8194101378559033,
+          "tStat": -1.735924115558358,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 27,
+          "wins": 17,
+          "losses": 10,
+          "winRate": 62.96296296296296,
+          "pf": 0.6294327239388507,
+          "exp": -0.16564138420161192,
+          "netR": -4.472317373443522,
+          "maxDD": 5.927559743236574,
+          "sumR2": 20.451512518928304,
+          "grossW": 7.596523191705356,
+          "grossL": 12.068840565148877,
+          "sd": 0.8706918486645283,
+          "tStat": -0.9885218072729506,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "SOLUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 25,
+          "wins": 15,
+          "losses": 10,
+          "winRate": 60,
+          "pf": 0.7199516234472266,
+          "exp": -0.12852482687362482,
+          "netR": -3.2131206718406204,
+          "maxDD": 4.814779611014071,
+          "sumR2": 22.252266406678523,
+          "grossW": 8.260327992251632,
+          "grossL": 11.473448664092254,
+          "sd": 0.9539239275357632,
+          "tStat": -0.673663922057382,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "TREND_UP",
+          "dataStatus": "LIVE"
         },
         "XRPUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 24,
+          "wins": 14,
+          "losses": 10,
+          "winRate": 58.333333333333336,
+          "pf": 0.7959271656352143,
+          "exp": -0.1010671735570926,
+          "netR": -2.4256121653702225,
+          "maxDD": 5.012359365763796,
+          "sumR2": 23.83525047448813,
+          "grossW": 9.4603998700895,
+          "grossL": 11.886012035459721,
+          "sd": 1.0127470328547106,
+          "tStat": -0.4888940612590294,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "DOGEUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 27,
+          "wins": 19,
+          "losses": 8,
+          "winRate": 70.37037037037037,
+          "pf": 0.912288247962036,
+          "exp": -0.030722086598296314,
+          "netR": -0.8294963381540005,
+          "maxDD": 3.4064049888220946,
+          "sumR2": 17.79310552972486,
+          "grossW": 8.627575478117224,
+          "grossL": 9.457071816271224,
+          "sd": 0.8266620012340437,
+          "tStat": -0.19310993425370254,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "BNBUSDT": {
-          "dataStatus": "OFFLINE",
-          "trades": 0,
-          "winRate": 0,
-          "pf": 0,
-          "exp": 0,
-          "netR": 0,
-          "maxDD": 0
+          "trades": 32,
+          "wins": 16,
+          "losses": 16,
+          "winRate": 50,
+          "pf": 0.3313947442830515,
+          "exp": -0.421677865018817,
+          "netR": -13.493691680602144,
+          "maxDD": 16.300646516972748,
+          "sumR2": 31.4562881278851,
+          "grossW": 6.688159367117779,
+          "grossL": 20.181851047719924,
+          "sd": 0.9116857308833688,
+          "tStat": -2.616439132306358,
+          "atrMult": 1.88,
+          "window": "OOS_40",
+          "regime": "RANGING",
+          "dataStatus": "LIVE"
         },
         "ADAUSDT": {
           "dataStatus": "OFFLINE",
@@ -5863,6 +6463,56 @@
     ],
     "journal": [
       {
+        "t": 1797703727039,
+        "type": "CYCLE",
+        "text": "[CYCLE #1838] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797703722584,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1797702828291,
+        "type": "CYCLE",
+        "text": "[CYCLE #1837] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797702822460,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1797701927045,
+        "type": "CYCLE",
+        "text": "[CYCLE #1836] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797701924656,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (57 trade OOS, -0.168R/trade, win 57.9%, t=-1.29) | Meta-model belum aktif (1614 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.26R)"
+      },
+      {
+        "t": 1797701924655,
+        "type": "GEN",
+        "text": "[GEN #306] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: RSI Divergence Reversal (BELUM SIGNIFIKAN) (-3.32R, 44 trade, Win 56.8%, t=-0.47 vs hurdle 2.15)"
+      },
+      {
+        "t": 1797701924161,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1797701076057,
+        "type": "CYCLE",
+        "text": "[CYCLE #1835] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797700832845,
+        "type": "CYCLE",
+        "text": "[CYCLE #1834] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
         "t": 1797700762683,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
@@ -7311,56 +7961,6 @@
         "t": 1797393221882,
         "type": "WIN",
         "text": "[WIN] LINKUSDT SHORT +0.29R — Trail/BE exit di 7.0697 (MFE 1.09R)"
-      },
-      {
-        "t": 1797392328189,
-        "type": "CYCLE",
-        "text": "[CYCLE #1706] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797392323520,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797391427954,
-        "type": "CYCLE",
-        "text": "[CYCLE #1705] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797391423422,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797390527035,
-        "type": "CYCLE",
-        "text": "[CYCLE #1704] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797390524711,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (57 trade OOS, -0.147R/trade, win 59.6%, t=-1.14) | Meta-model belum aktif (1570 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.27R)"
-      },
-      {
-        "t": 1797390524711,
-        "type": "GEN",
-        "text": "[GEN #284] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Wyckoff Spring & Upthrust (BELUM SIGNIFIKAN) (-85.9R, 525 trade, Win 56.6%, t=-3.82 vs hurdle 2.15)"
-      },
-      {
-        "t": 1797390523490,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797389626263,
-        "type": "CYCLE",
-        "text": "[CYCLE #1703] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797389623527,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 6 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7597,9 +8197,9 @@
       "losses": 19,
       "be": 0,
       "tp1Hits": 26,
-      "newsIngested": 50610,
+      "newsIngested": 50700,
       "lessons": 2,
-      "backtests": 49430,
+      "backtests": 49570,
       "netR": -15.38,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
@@ -7612,7 +8212,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797700762683,
+      "fetchedAt": 1797703722584,
       "items": [
         {
           "source": "CoinDesk",
@@ -7935,22 +8535,22 @@
       "fearGreed": {
         "value": 12,
         "classification": "Extreme Fear",
-        "t": 1797700762683
+        "t": 1797703722584
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1797700763565,
+      "fetchedAt": 1797702823120,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 15.74,
+        "ARB": 16.25,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 5.63,
+        "ZRO": 5.81,
         "ETHFI": 20,
-        "ENA": -15.21,
+        "ENA": -15.71,
         "EIGEN": 20,
         "MEGA": 20,
         "GRASS": 20
@@ -7960,84 +8560,84 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 349.35,
+          "pct": 350.54,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 593.7,
+          "pct": 595.71,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 15.74,
+          "pct": 16.25,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 56.23,
+          "pct": 58.05,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 280.57,
+          "pct": 289.64,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 5.63,
+          "pct": 5.81,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 33.47,
+          "pct": 34.55,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 15.21,
+          "pct": 15.71,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 48.97,
+          "pct": 50.55,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 77.81,
+          "pct": 80.32,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 206.58,
+          "pct": 211.35,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1200.85,
+          "pct": 1204.23,
           "lev": 10
         }
       ]
@@ -8168,74 +8768,74 @@
       "v": 1,
       "nf": 23,
       "w": [
-        0.04448901669863523,
-        -0.026181132064974334,
-        0.006653960768135898,
-        0.1334822602232212,
-        0.006332593895451579,
-        -0.02658067154186351,
-        -0.025193338127017986,
-        0.029424136117580012,
-        -0.032095858353671715,
-        0.16842789867984814,
-        -0.07268413708020811,
-        0.08748030693137585,
-        -0.05733566719435416,
-        -0.07928811544101642,
-        0.10488680957140029,
-        0.12340091280036293,
-        -0.012888320070438506,
-        0.061860037602448285,
-        -0.021996033649801627,
-        -0.06007351597214281,
-        0.054625462851081726,
-        0.16842345147483342,
-        -0.26532290961647603
+        0.037682345773498924,
+        -0.022506948108187708,
+        -0.0038324346363723906,
+        0.13344597082289686,
+        0.003143979618053839,
+        -0.04053001675146558,
+        -0.03395080722474,
+        0.024163712090928102,
+        -0.04219740336325248,
+        0.16536989435536806,
+        -0.08385149135024526,
+        0.08598480382356227,
+        -0.06371626184288792,
+        -0.09254944356851134,
+        0.09788808246830798,
+        0.12194117787626726,
+        -0.01965218937745703,
+        0.049188404522127076,
+        -0.012326484250721819,
+        -0.06710704914644393,
+        0.05147713027216951,
+        0.17369768287385653,
+        -0.2745871789901497
       ],
       "g2": [
-        1595.2051759853896,
-        1595.2129098612227,
-        247.2394375129232,
-        233.48430050628014,
-        1114.4919336955277,
-        320.149336740556,
-        293.87803261024953,
-        1259.9919664794388,
-        38.6961880859698,
-        59.59115810839602,
-        195.7193711187144,
-        62.23922558128521,
-        1595.2151962087287,
-        20.727974241330195,
-        4.106768956025901,
-        45.86540479704039,
-        75.6796540918911,
-        169.23213610305788,
-        97.58302948295622,
-        340.43336071398704,
-        664.0941325560269,
-        931.0541333718265,
-        101.45584315852743
+        1601.4799839171665,
+        1601.4878686791033,
+        248.60334344137456,
+        235.4150054393226,
+        1117.4721788979684,
+        322.2571333038679,
+        295.33245334901557,
+        1263.3847408822128,
+        38.882284247129824,
+        59.697606442081465,
+        196.83722233031864,
+        62.580730113820586,
+        1601.489394325119,
+        20.881765920901245,
+        4.1132114297318845,
+        45.99297443069893,
+        75.88811931614369,
+        170.59640045842406,
+        98.00479380378262,
+        342.6559336088837,
+        665.5950340581427,
+        935.8267952300446,
+        101.98905207905497
       ],
-      "nTrain": 1612,
-      "sumWinR": 450.7989999999998,
-      "nWin": 858,
-      "sumLossR": 892.1609999999997,
-      "nLoss": 754,
+      "nTrain": 1619,
+      "sumWinR": 451.5549999999998,
+      "nWin": 860,
+      "sumLossR": 898.6339999999997,
+      "nLoss": 759,
       "lastTrainT": {
         "SUIUSDT": 1792353600000,
-        "NVDA": 1791811800000,
+        "NVDA": 1792071000000,
         "AAPL": 1791984600000,
         "TSLA": 1792161000000,
         "MSFT": 1791898200000,
         "SPY": 1792168200000,
-        "QQQ": 1792171800000,
-        "BTCUSDT": 1792353600000,
+        "QQQ": 1792416600000,
+        "BTCUSDT": 1792483200000,
         "ETHUSDT": 1792375200000,
         "SOLUSDT": 1792350000000,
         "XRPUSDT": 1792353600000,
-        "DOGEUSDT": 1792350000000,
-        "BNBUSDT": 1792357200000,
+        "DOGEUSDT": 1792504800000,
+        "BNBUSDT": 1792504800000,
         "ADAUSDT": 1792357200000,
         "AVAXUSDT": 1792353600000,
         "LINKUSDT": 1792368000000
@@ -8517,11 +9117,6 @@
         "GBPUSDT": [],
         "NVDA": [
           [
-            0.468,
-            0.235,
-            41
-          ],
-          [
             0.475,
             1.468,
             95
@@ -8569,134 +9164,129 @@
         ],
         "AAPL": [
           [
-            0.455,
-            0.175,
-            90
-          ],
-          [
-            0.437,
+            0.439,
             0.431,
             73
           ],
           [
-            0.511,
+            0.514,
             -1.247,
             35
           ],
           [
-            0.483,
+            0.488,
             -3.453,
             10
           ],
           [
-            0.498,
+            0.501,
             -1.207,
             10
           ],
           [
-            0.486,
+            0.489,
             0.068,
             10
           ],
           [
-            0.471,
+            0.475,
             0.612,
             10
           ],
           [
-            0.488,
+            0.492,
             -1.227,
             35
           ],
           [
-            0.433,
+            0.435,
             -1.178,
             81
           ],
           [
-            0.519,
+            0.525,
             0.164,
             10
           ],
           [
-            0.503,
+            0.504,
             -1.271,
             61
           ],
           [
-            0.485,
+            0.49,
             -1.215,
             10
           ],
           [
-            0.521,
+            0.528,
             -1.222,
             10
           ],
           [
-            0.511,
+            0.518,
             -1.218,
             2
           ]
         ],
         "TSLA": [
           [
-            0.489,
+            0.493,
             1.515,
             10
           ],
           [
-            0.514,
+            0.518,
             -1.108,
             10
           ],
           [
-            0.449,
+            0.451,
             0.261,
             95
           ],
           [
-            0.493,
+            0.496,
             1.521,
             10
           ],
           [
-            0.511,
+            0.516,
             -0.202,
             2
           ],
           [
-            0.457,
+            0.458,
             0.274,
             61
           ],
           [
-            0.498,
+            0.499,
             -1.128,
             69
           ],
           [
-            0.505,
+            0.508,
             0.294,
             49
           ],
           [
-            0.497,
+            0.501,
             0.291,
             35
           ],
           [
-            0.493,
+            0.496,
             -1.504,
             35
           ],
           [
-            0.522,
+            0.528,
             -1.099,
             10
           ],
           [
-            0.48,
+            0.485,
             0.867,
             16
           ],
@@ -8706,74 +9296,74 @@
             95
           ],
           [
-            0.521,
+            0.524,
             -1.109,
             2
           ]
         ],
         "MSFT": [
           [
-            0.483,
+            0.485,
             0.156,
             64
           ],
           [
-            0.474,
+            0.479,
             0.16,
             2
           ],
           [
-            0.521,
+            0.523,
             0.121,
             35
           ],
           [
-            0.492,
+            0.496,
             -1.203,
             27
           ],
           [
-            0.483,
+            0.487,
             -1.166,
             10
           ],
           [
-            0.48,
+            0.484,
             1.495,
             35
           ],
           [
-            0.479,
+            0.483,
             -1.164,
             10
           ],
           [
-            0.488,
+            0.49,
             0.231,
             69
           ],
           [
-            0.488,
+            0.489,
             -1.155,
             69
           ],
           [
-            0.481,
+            0.486,
             -1.13,
             10
           ],
           [
-            0.516,
+            0.522,
             -1.154,
             10
           ],
           [
-            0.517,
+            0.518,
             1.47,
             80
           ],
           [
-            0.486,
+            0.487,
             -1.291,
             69
           ],
@@ -8785,161 +9375,151 @@
         ],
         "SPY": [
           [
-            0.44,
+            0.441,
             -0.017,
             56
           ],
           [
-            0.505,
+            0.507,
             1.107,
             35
           ],
           [
-            0.471,
+            0.476,
             -1.407,
             10
           ],
           [
-            0.494,
+            0.498,
             1.352,
             2
           ],
           [
-            0.459,
+            0.46,
             -1.342,
             61
           ],
           [
-            0.498,
+            0.499,
             -1.216,
             61
           ],
           [
-            0.542,
+            0.544,
             0.542,
             10
           ],
           [
-            0.515,
+            0.517,
             -1.297,
             41
           ],
           [
-            0.475,
+            0.479,
             -1.254,
             10
           ],
           [
-            0.506,
+            0.51,
             -1.253,
             10
           ],
           [
-            0.488,
+            0.493,
             1.379,
             10
           ]
         ],
         "QQQ": [
           [
-            0.481,
+            0.486,
             0.656,
             10
           ],
           [
-            0.432,
+            0.433,
             1.359,
             96
           ],
           [
-            0.477,
+            0.479,
             0.246,
             56
           ],
           [
-            0.492,
+            0.494,
             0.34,
             56
           ],
           [
-            0.472,
+            0.474,
             -0.506,
             61
           ],
           [
-            0.511,
+            0.514,
             -1.126,
             15
           ],
           [
-            0.435,
+            0.437,
             0.111,
             80
           ],
           [
-            0.538,
+            0.541,
             -1.327,
             27
           ],
           [
-            0.491,
+            0.495,
             0.207,
             2
           ],
           [
-            0.481,
+            0.485,
             -1.175,
             35
           ],
           [
-            0.481,
+            0.485,
             1.458,
             27
           ],
           [
-            0.515,
+            0.519,
             -1.17,
             2
           ]
         ],
         "BTCUSDT": [
           [
-            0.494,
-            -1.348,
-            100
-          ],
-          [
-            0.488,
-            -1.261,
-            35
-          ],
-          [
-            0.512,
+            0.513,
             -1.341,
             2
           ],
           [
-            0.484,
+            0.486,
             1.343,
             10
           ],
           [
-            0.546,
+            0.545,
             -1.309,
             35
           ],
           [
-            0.458,
+            0.459,
             0.033,
             48
           ],
           [
-            0.458,
+            0.459,
             -1.321,
             61
           ],
           [
-            0.493,
+            0.492,
             -1.316,
             33
           ],
@@ -8949,7 +9529,7 @@
             10
           ],
           [
-            0.501,
+            0.5,
             -1.321,
             35
           ],
@@ -8959,27 +9539,27 @@
             10
           ],
           [
-            0.449,
+            0.448,
             -1.381,
             61
           ],
           [
-            0.545,
+            0.544,
             0.625,
             35
           ],
           [
-            0.504,
+            0.503,
             1.389,
             27
           ],
           [
-            0.529,
+            0.528,
             -1.504,
             90
           ],
           [
-            0.524,
+            0.523,
             -1.474,
             90
           ],
@@ -8989,12 +9569,12 @@
             10
           ],
           [
-            0.564,
+            0.565,
             1.377,
             10
           ],
           [
-            0.54,
+            0.539,
             -1.233,
             10
           ],
@@ -9004,12 +9584,12 @@
             10
           ],
           [
-            0.52,
+            0.519,
             -1.351,
             56
           ],
           [
-            0.522,
+            0.523,
             -1.324,
             48
           ],
@@ -9019,22 +9599,22 @@
             10
           ],
           [
-            0.505,
+            0.504,
             0.175,
             35
           ],
           [
-            0.467,
+            0.466,
             -1.226,
             41
           ],
           [
-            0.481,
+            0.482,
             0.353,
             2
           ],
           [
-            0.559,
+            0.56,
             -1.178,
             10
           ],
@@ -9054,7 +9634,7 @@
             35
           ],
           [
-            0.467,
+            0.466,
             -1.164,
             18
           ],
@@ -9064,7 +9644,7 @@
             10
           ],
           [
-            0.47,
+            0.471,
             -1.209,
             10
           ],
@@ -9074,12 +9654,12 @@
             10
           ],
           [
-            0.534,
+            0.533,
             -1.164,
             10
           ],
           [
-            0.495,
+            0.496,
             0.351,
             56
           ],
@@ -9089,17 +9669,17 @@
             10
           ],
           [
-            0.43,
+            0.429,
             -1.153,
             69
           ],
           [
-            0.529,
+            0.532,
             -1.144,
             10
           ],
           [
-            0.51,
+            0.513,
             1.485,
             2
           ],
@@ -9109,7 +9689,7 @@
             10
           ],
           [
-            0.577,
+            0.576,
             0.177,
             10
           ],
@@ -9119,7 +9699,7 @@
             10
           ],
           [
-            0.47,
+            0.469,
             -1.252,
             41
           ],
@@ -9159,12 +9739,12 @@
             56
           ],
           [
-            0.542,
+            0.544,
             1.607,
             10
           ],
           [
-            0.507,
+            0.508,
             -1.13,
             2
           ],
@@ -9179,7 +9759,7 @@
             10
           ],
           [
-            0.497,
+            0.498,
             -1.138,
             69
           ],
@@ -9189,7 +9769,7 @@
             41
           ],
           [
-            0.564,
+            0.563,
             -1.193,
             41
           ],
@@ -9199,12 +9779,12 @@
             10
           ],
           [
-            0.594,
+            0.596,
             -1.149,
             10
           ],
           [
-            0.587,
+            0.59,
             -1.147,
             10
           ],
@@ -9214,7 +9794,7 @@
             10
           ],
           [
-            0.527,
+            0.529,
             1.527,
             10
           ],
@@ -9222,46 +9802,46 @@
             0.434,
             -1.142,
             61
+          ],
+          [
+            0.478,
+            1.52,
+            33
           ]
         ],
         "ETHUSDT": [
           [
-            0.501,
-            -1.176,
-            10
-          ],
-          [
-            0.474,
+            0.472,
             -1.229,
             10
           ],
           [
-            0.491,
+            0.492,
             1.437,
             10
           ],
           [
-            0.523,
+            0.522,
             -1.226,
             10
           ],
           [
-            0.531,
+            0.533,
             0.206,
             10
           ],
           [
-            0.557,
+            0.556,
             -1.207,
             35
           ],
           [
-            0.479,
+            0.474,
             0.145,
             56
           ],
           [
-            0.485,
+            0.48,
             -1.205,
             56
           ],
@@ -9271,7 +9851,7 @@
             2
           ],
           [
-            0.56,
+            0.559,
             -1.237,
             35
           ],
@@ -9281,57 +9861,57 @@
             10
           ],
           [
-            0.569,
+            0.568,
             -1.253,
             10
           ],
           [
-            0.461,
+            0.456,
             -1.272,
             61
           ],
           [
-            0.535,
+            0.534,
             0.666,
             35
           ],
           [
-            0.5,
+            0.499,
             1.446,
             35
           ],
           [
-            0.535,
+            0.531,
             0.628,
             56
           ],
           [
-            0.519,
+            0.515,
             -1.36,
             90
           ],
           [
-            0.538,
+            0.533,
             0.034,
             65
           ],
           [
-            0.553,
+            0.551,
             -1.361,
             35
           ],
           [
-            0.57,
+            0.569,
             -1.325,
             10
           ],
           [
-            0.509,
+            0.506,
             -1.305,
             56
           ],
           [
-            0.538,
+            0.535,
             0.101,
             33
           ],
@@ -9346,22 +9926,22 @@
             15
           ],
           [
-            0.509,
+            0.504,
             1.453,
             100
           ],
           [
-            0.477,
+            0.476,
             -1.17,
             10
           ],
           [
-            0.534,
+            0.529,
             -1.174,
             56
           ],
           [
-            0.489,
+            0.486,
             0.884,
             80
           ],
@@ -9371,17 +9951,17 @@
             10
           ],
           [
-            0.517,
+            0.518,
             0.352,
             2
           ],
           [
-            0.492,
+            0.487,
             0.195,
             69
           ],
           [
-            0.476,
+            0.477,
             -1.175,
             10
           ],
@@ -9391,42 +9971,42 @@
             10
           ],
           [
-            0.525,
+            0.527,
             -1.134,
             10
           ],
           [
-            0.565,
+            0.564,
             -1.14,
             10
           ],
           [
-            0.49,
+            0.486,
             0.261,
             56
           ],
           [
-            0.482,
+            0.481,
             0.362,
             35
           ],
           [
-            0.484,
+            0.481,
             -1.152,
             41
           ],
           [
-            0.476,
+            0.475,
             -1.18,
             40
           ],
           [
-            0.476,
+            0.477,
             -1.159,
             10
           ],
           [
-            0.495,
+            0.496,
             0.257,
             10
           ],
@@ -9436,37 +10016,37 @@
             10
           ],
           [
-            0.492,
+            0.493,
             -1.149,
             10
           ],
           [
-            0.568,
+            0.567,
             -1.126,
             35
           ],
           [
-            0.492,
+            0.487,
             0.927,
             56
           ],
           [
-            0.523,
+            0.521,
             -1.14,
             10
           ],
           [
-            0.579,
+            0.577,
             -1.161,
             10
           ],
           [
-            0.429,
+            0.425,
             -1.141,
             69
           ],
           [
-            0.493,
+            0.492,
             1.533,
             15
           ],
@@ -9476,7 +10056,7 @@
             10
           ],
           [
-            0.482,
+            0.478,
             -1.149,
             48
           ],
@@ -9486,37 +10066,37 @@
             41
           ],
           [
-            0.51,
+            0.509,
             0.287,
             34
           ],
           [
-            0.555,
+            0.552,
             1.466,
             10
           ],
           [
-            0.49,
+            0.491,
             -1.134,
             10
           ],
           [
-            0.475,
+            0.474,
             -1.213,
             10
           ],
           [
-            0.503,
+            0.502,
             0.17,
             10
           ],
           [
-            0.474,
+            0.472,
             0.196,
             41
           ],
           [
-            0.455,
+            0.454,
             0.221,
             26
           ],
@@ -9526,7 +10106,7 @@
             10
           ],
           [
-            0.49,
+            0.488,
             0.382,
             41
           ],
@@ -9536,7 +10116,7 @@
             35
           ],
           [
-            0.549,
+            0.543,
             1.24,
             56
           ],
@@ -9546,79 +10126,79 @@
             35
           ],
           [
-            0.586,
+            0.588,
             -1.081,
             10
           ],
           [
-            0.507,
+            0.504,
             -1.079,
             65
           ],
           [
-            0.513,
+            0.509,
             -1.101,
             61
           ],
           [
-            0.495,
+            0.491,
             -1.13,
             61
           ],
           [
-            0.569,
+            0.568,
             1.509,
             35
           ],
           [
-            0.441,
+            0.437,
             -1.123,
             56
           ],
           [
-            0.522,
+            0.52,
             0.269,
             10
           ],
           [
-            0.49,
+            0.489,
             0.582,
             35
           ],
           [
-            0.527,
+            0.523,
             -1.187,
             96
           ],
           [
-            0.492,
+            0.493,
             -1.165,
             10
           ],
           [
-            0.55,
+            0.551,
             -1.16,
             10
           ],
           [
-            0.598,
+            0.601,
             0.275,
+            10
+          ],
+          [
+            0.519,
+            -1.11,
             10
           ]
         ],
         "SOLUSDT": [
           [
-            0.496,
-            -1.153,
-            27
-          ],
-          [
-            0.443,
+            0.44,
             -1.189,
             69
           ],
           [
-            0.519,
+            0.52,
             0.215,
             10
           ],
@@ -9628,57 +10208,57 @@
             35
           ],
           [
-            0.557,
+            0.558,
             -1.195,
             10
           ],
           [
-            0.51,
+            0.512,
             0.645,
             10
           ],
           [
-            0.549,
+            0.547,
             0.203,
             41
           ],
           [
-            0.468,
+            0.464,
             0.331,
             100
           ],
           [
-            0.462,
+            0.46,
             0.624,
             26
           ],
           [
-            0.439,
+            0.433,
             0.157,
             96
           ],
           [
-            0.537,
+            0.535,
             0.699,
             35
           ],
           [
-            0.534,
+            0.535,
             -1.303,
             10
           ],
           [
-            0.58,
+            0.582,
             0.139,
             10
           ],
           [
-            0.547,
+            0.546,
             0.149,
             41
           ],
           [
-            0.483,
+            0.482,
             -1.225,
             35
           ],
@@ -9688,7 +10268,7 @@
             10
           ],
           [
-            0.5,
+            0.501,
             0.242,
             10
           ],
@@ -9698,37 +10278,37 @@
             10
           ],
           [
-            0.544,
+            0.542,
             1.491,
             46
           ],
           [
-            0.483,
+            0.479,
             -1.157,
             48
           ],
           [
-            0.547,
+            0.543,
             -1.282,
             69
           ],
           [
-            0.541,
+            0.536,
             -1.17,
             56
           ],
           [
-            0.554,
+            0.551,
             -1.146,
             61
           ],
           [
-            0.497,
+            0.496,
             -1.182,
             10
           ],
           [
-            0.486,
+            0.485,
             -1.17,
             10
           ],
@@ -9738,12 +10318,12 @@
             10
           ],
           [
-            0.516,
+            0.519,
             0.288,
             10
           ],
           [
-            0.475,
+            0.471,
             0.256,
             90
           ],
@@ -9753,22 +10333,22 @@
             35
           ],
           [
-            0.478,
+            0.479,
             -1.158,
             10
           ],
           [
-            0.583,
+            0.578,
             0.243,
             69
           ],
           [
-            0.574,
+            0.568,
             -1.133,
             69
           ],
           [
-            0.548,
+            0.543,
             -1.125,
             80
           ],
@@ -9778,22 +10358,22 @@
             2
           ],
           [
-            0.432,
+            0.43,
             -1.14,
             61
           ],
           [
-            0.454,
+            0.45,
             -1.117,
             96
           ],
           [
-            0.487,
+            0.485,
             0.239,
             35
           ],
           [
-            0.463,
+            0.458,
             0.259,
             94
           ],
@@ -9803,27 +10383,27 @@
             10
           ],
           [
-            0.492,
+            0.487,
             0.3,
             56
           ],
           [
-            0.543,
+            0.541,
             1.569,
             33
           ],
           [
-            0.503,
+            0.505,
             -1.129,
             10
           ],
           [
-            0.498,
+            0.497,
             -1.121,
             35
           ],
           [
-            0.528,
+            0.529,
             -1.112,
             10
           ],
@@ -9833,32 +10413,32 @@
             10
           ],
           [
-            0.593,
+            0.592,
             -1.121,
             10
           ],
           [
-            0.51,
+            0.506,
             0.224,
             61
           ],
           [
-            0.488,
+            0.483,
             0.208,
             69
           ],
           [
-            0.571,
+            0.569,
             -1.149,
             35
           ],
           [
-            0.475,
+            0.474,
             -1.188,
             35
           ],
           [
-            0.493,
+            0.491,
             -1.085,
             61
           ],
@@ -9868,42 +10448,42 @@
             10
           ],
           [
-            0.515,
+            0.512,
             -1.131,
             35
           ],
           [
-            0.511,
+            0.509,
             -1.126,
             2
           ],
           [
-            0.513,
+            0.512,
             0.503,
             10
           ],
           [
-            0.502,
+            0.503,
             -1.125,
             10
           ],
           [
-            0.563,
+            0.559,
             0.486,
             61
           ],
           [
-            0.463,
+            0.458,
             0.359,
             90
           ],
           [
-            0.527,
+            0.522,
             0.216,
             90
           ],
           [
-            0.558,
+            0.557,
             -1.172,
             41
           ],
@@ -9913,74 +10493,69 @@
             35
           ],
           [
-            0.54,
+            0.541,
             -1.152,
             10
           ],
           [
-            0.586,
+            0.588,
             0.274,
             10
           ],
           [
-            0.571,
+            0.57,
             0.27,
             35
           ],
           [
-            0.527,
+            0.529,
             1.518,
             2
           ],
           [
-            0.467,
+            0.463,
             0.265,
             81
           ]
         ],
         "XRPUSDT": [
           [
-            0.496,
-            -1.168,
-            35
-          ],
-          [
-            0.494,
+            0.49,
             1.081,
             56
           ],
           [
-            0.521,
+            0.523,
             -1.192,
             10
           ],
           [
-            0.558,
+            0.559,
             -1.196,
             10
           ],
           [
-            0.505,
+            0.507,
             1.45,
             10
           ],
           [
-            0.566,
+            0.565,
             0.201,
             10
           ],
           [
-            0.583,
+            0.581,
             0.215,
             35
           ],
           [
-            0.49,
+            0.487,
             -1.19,
             10
           ],
           [
-            0.511,
+            0.508,
             -1.215,
             80
           ],
@@ -9995,7 +10570,7 @@
             10
           ],
           [
-            0.557,
+            0.558,
             -1.127,
             2
           ],
@@ -10010,22 +10585,22 @@
             35
           ],
           [
-            0.427,
+            0.423,
             -1.235,
             69
           ],
           [
-            0.562,
+            0.561,
             0.656,
             27
           ],
           [
-            0.464,
+            0.46,
             -1.198,
             61
           ],
           [
-            0.505,
+            0.507,
             -1.141,
             2
           ],
@@ -10045,7 +10620,7 @@
             27
           ],
           [
-            0.498,
+            0.496,
             -1.143,
             35
           ],
@@ -10055,12 +10630,12 @@
             10
           ],
           [
-            0.499,
+            0.5,
             0.379,
             10
           ],
           [
-            0.561,
+            0.56,
             -1.144,
             35
           ],
@@ -10070,7 +10645,7 @@
             10
           ],
           [
-            0.572,
+            0.567,
             -1.135,
             69
           ],
@@ -10080,37 +10655,37 @@
             10
           ],
           [
-            0.505,
+            0.503,
             -1.133,
             10
           ],
           [
-            0.48,
+            0.476,
             0.27,
             61
           ],
           [
-            0.501,
+            0.498,
             1.537,
             61
           ],
           [
-            0.496,
+            0.494,
             0.241,
             35
           ],
           [
-            0.458,
+            0.453,
             -1.137,
             100
           ],
           [
-            0.536,
+            0.534,
             0.627,
             10
           ],
           [
-            0.491,
+            0.489,
             0.243,
             35
           ],
@@ -10120,27 +10695,27 @@
             10
           ],
           [
-            0.485,
+            0.484,
             -1.128,
             10
           ],
           [
-            0.527,
+            0.529,
             -1.101,
             2
           ],
           [
-            0.567,
+            0.565,
             1.563,
             41
           ],
           [
-            0.426,
+            0.422,
             0.256,
             69
           ],
           [
-            0.413,
+            0.41,
             -1.114,
             61
           ],
@@ -10150,7 +10725,7 @@
             33
           ],
           [
-            0.493,
+            0.488,
             -1.147,
             56
           ],
@@ -10160,52 +10735,52 @@
             10
           ],
           [
-            0.595,
+            0.594,
             0.265,
             10
           ],
           [
-            0.573,
+            0.572,
             -1.197,
             10
           ],
           [
-            0.529,
+            0.527,
             1.46,
             10
           ],
           [
-            0.488,
+            0.483,
             0.458,
             69
           ],
           [
-            0.476,
+            0.474,
             0.17,
             41
           ],
           [
-            0.487,
+            0.486,
             0.201,
             35
           ],
           [
-            0.538,
+            0.539,
             0.217,
             27
           ],
           [
-            0.516,
+            0.514,
             0.218,
             10
           ],
           [
-            0.548,
+            0.547,
             0.336,
             10
           ],
           [
-            0.483,
+            0.482,
             -1.21,
             35
           ],
@@ -10215,52 +10790,52 @@
             10
           ],
           [
-            0.543,
+            0.537,
             1.294,
             69
           ],
           [
-            0.493,
+            0.49,
             -1.081,
             65
           ],
           [
-            0.548,
+            0.546,
             0.535,
             10
           ],
           [
-            0.494,
+            0.492,
             0.256,
             10
           ],
           [
-            0.454,
+            0.449,
             -1.134,
             81
           ],
           [
-            0.51,
+            0.507,
             -1.15,
             35
           ],
           [
-            0.512,
+            0.511,
             0.706,
             2
           ],
           [
-            0.555,
+            0.551,
             0.399,
             61
           ],
           [
-            0.457,
+            0.452,
             0.164,
             90
           ],
           [
-            0.562,
+            0.56,
             -1.204,
             35
           ],
@@ -10270,69 +10845,64 @@
             10
           ],
           [
-            0.489,
+            0.49,
             -1.201,
             10
           ],
           [
-            0.54,
+            0.539,
             -1.17,
             10
           ],
           [
-            0.48,
+            0.481,
             1.489,
+            10
+          ],
+          [
+            0.586,
+            -1.136,
             10
           ]
         ],
         "DOGEUSDT": [
           [
-            0.426,
-            -1.191,
-            69
-          ],
-          [
-            0.496,
-            -1.164,
-            35
-          ],
-          [
-            0.478,
+            0.475,
             -1.228,
             10
           ],
           [
-            0.501,
+            0.5,
             1.446,
             10
           ],
           [
-            0.567,
+            0.566,
             -1.192,
             10
           ],
           [
-            0.54,
+            0.542,
             0.626,
             10
           ],
           [
-            0.561,
+            0.562,
             0.224,
             10
           ],
           [
-            0.469,
+            0.465,
             -1.191,
             95
           ],
           [
-            0.507,
+            0.505,
             -1.215,
             35
           ],
           [
-            0.521,
+            0.52,
             0.152,
             10
           ],
@@ -10342,32 +10912,32 @@
             10
           ],
           [
-            0.512,
+            0.51,
             1.491,
             35
           ],
           [
-            0.508,
+            0.509,
             0.059,
             10
           ],
           [
-            0.542,
+            0.54,
             0.098,
             41
           ],
           [
-            0.532,
+            0.527,
             0.137,
             95
           ],
           [
-            0.498,
+            0.499,
             0.395,
             10
           ],
           [
-            0.576,
+            0.577,
             1.465,
             10
           ],
@@ -10377,22 +10947,22 @@
             10
           ],
           [
-            0.534,
+            0.53,
             0.11,
             61
           ],
           [
-            0.465,
+            0.462,
             -1.315,
             41
           ],
           [
-            0.539,
+            0.534,
             -1.168,
             56
           ],
           [
-            0.556,
+            0.553,
             -1.145,
             61
           ],
@@ -10402,7 +10972,7 @@
             10
           ],
           [
-            0.487,
+            0.488,
             0.269,
             10
           ],
@@ -10412,12 +10982,12 @@
             10
           ],
           [
-            0.505,
+            0.506,
             0.253,
             10
           ],
           [
-            0.575,
+            0.57,
             -1.124,
             69
           ],
@@ -10437,87 +11007,87 @@
             35
           ],
           [
-            0.487,
+            0.483,
             0.301,
             69
           ],
           [
-            0.529,
+            0.527,
             1.571,
             10
           ],
           [
-            0.431,
+            0.426,
             0.256,
             69
           ],
           [
-            0.489,
+            0.488,
             -1.125,
             35
           ],
           [
-            0.553,
+            0.547,
             0.698,
             69
           ],
           [
-            0.509,
+            0.51,
             1.519,
             10
           ],
           [
-            0.488,
+            0.486,
             0.217,
             10
           ],
           [
-            0.484,
+            0.482,
             -1.17,
             41
           ],
           [
-            0.514,
+            0.511,
             0.421,
             61
           ],
           [
-            0.486,
+            0.483,
             -1.146,
             26
           ],
           [
-            0.481,
+            0.476,
             0.209,
             69
           ],
           [
-            0.487,
+            0.481,
             -1.206,
             61
           ],
           [
-            0.444,
+            0.44,
             0.357,
             56
           ],
           [
-            0.517,
+            0.515,
             -1.137,
             35
           ],
           [
-            0.533,
+            0.53,
             -1.131,
             69
           ],
           [
-            0.523,
+            0.52,
             1.477,
             10
           ],
           [
-            0.546,
+            0.54,
             0.251,
             56
           ],
@@ -10527,12 +11097,12 @@
             26
           ],
           [
-            0.564,
+            0.563,
             0.245,
             35
           ],
           [
-            0.499,
+            0.496,
             -1.146,
             35
           ],
@@ -10542,7 +11112,7 @@
             10
           ],
           [
-            0.515,
+            0.514,
             0.273,
             35
           ],
@@ -10557,22 +11127,22 @@
             35
           ],
           [
-            0.501,
+            0.496,
             -1.137,
             56
           ],
           [
-            0.503,
+            0.502,
             0.675,
             33
           ],
           [
-            0.501,
+            0.497,
             1.471,
             61
           ],
           [
-            0.515,
+            0.516,
             0.265,
             10
           ],
@@ -10582,114 +11152,109 @@
             10
           ],
           [
-            0.524,
+            0.522,
             -1.132,
             35
           ],
           [
-            0.519,
+            0.513,
             0.277,
             69
+          ],
+          [
+            0.511,
+            -1.126,
+            10
+          ],
+          [
+            0.568,
+            -1.129,
+            10
           ]
         ],
         "BNBUSDT": [
           [
-            0.559,
-            -1.353,
-            41
-          ],
-          [
-            0.422,
-            -1.341,
-            69
-          ],
-          [
-            0.485,
-            -1.306,
-            35
-          ],
-          [
-            0.514,
+            0.507,
             0.294,
             82
           ],
           [
-            0.474,
+            0.47,
             1.291,
             10
           ],
           [
-            0.501,
+            0.499,
             -1.344,
             2
           ],
           [
-            0.513,
+            0.514,
             1.317,
             10
           ],
           [
-            0.509,
+            0.507,
             0.575,
             10
           ],
           [
-            0.474,
+            0.463,
             0.058,
             56
           ],
           [
-            0.501,
+            0.499,
             1.353,
             33
           ],
           [
-            0.561,
+            0.558,
             0.125,
             35
           ],
           [
-            0.514,
+            0.506,
             -1.265,
             88
           ],
           [
-            0.508,
+            0.504,
             0.134,
             35
           ],
           [
-            0.446,
+            0.437,
             -1.264,
             100
           ],
           [
-            0.491,
+            0.488,
             0.226,
             40
           ],
           [
-            0.489,
+            0.488,
             0.084,
             10
           ],
           [
-            0.482,
+            0.479,
             0.11,
             10
           ],
           [
-            0.476,
+            0.471,
             -1.273,
             41
           ],
           [
-            0.464,
+            0.458,
             0.208,
             65
           ],
           [
-            0.465,
+            0.461,
             -1.335,
             35
           ],
@@ -10699,12 +11264,12 @@
             10
           ],
           [
-            0.57,
+            0.571,
             0.144,
             2
           ],
           [
-            0.54,
+            0.537,
             1.427,
             41
           ],
@@ -10719,7 +11284,7 @@
             2
           ],
           [
-            0.519,
+            0.507,
             -1.338,
             56
           ],
@@ -10734,32 +11299,32 @@
             10
           ],
           [
-            0.508,
+            0.505,
             0.175,
             27
           ],
           [
-            0.463,
+            0.459,
             -1.269,
             41
           ],
           [
-            0.481,
+            0.48,
             0.185,
             10
           ],
           [
-            0.5,
+            0.499,
             -1.293,
             2
           ],
           [
-            0.58,
+            0.57,
             0.184,
             69
           ],
           [
-            0.569,
+            0.558,
             0.221,
             56
           ],
@@ -10769,162 +11334,162 @@
             10
           ],
           [
-            0.568,
+            0.569,
             -1.156,
             10
           ],
           [
-            0.476,
+            0.473,
             0.355,
             35
           ],
           [
-            0.489,
+            0.488,
             0.174,
             10
           ],
           [
-            0.494,
+            0.492,
             0.318,
             10
           ],
           [
-            0.564,
+            0.563,
             -1.173,
             10
           ],
           [
-            0.483,
+            0.481,
             -1.179,
             10
           ],
           [
-            0.525,
+            0.527,
             -1.126,
             10
           ],
           [
-            0.506,
+            0.503,
             -1.168,
             10
           ],
           [
-            0.437,
+            0.424,
             0.235,
             69
           ],
           [
-            0.491,
+            0.488,
             1.508,
             15
           ],
           [
-            0.533,
+            0.53,
             -1.203,
             35
           ],
           [
-            0.49,
+            0.479,
             0.214,
             69
           ],
           [
-            0.485,
+            0.482,
             0.243,
             41
           ],
           [
-            0.585,
+            0.584,
             0.243,
             10
           ],
           [
-            0.576,
+            0.575,
             -1.251,
             10
           ],
           [
-            0.552,
+            0.551,
             1.403,
             10
           ],
           [
-            0.487,
+            0.485,
             -1.181,
             27
           ],
           [
-            0.502,
+            0.5,
             0.087,
             10
           ],
           [
-            0.471,
+            0.467,
             0.112,
             41
           ],
           [
-            0.488,
+            0.484,
             -1.25,
             40
           ],
           [
-            0.537,
+            0.536,
             0.405,
             10
           ],
           [
-            0.496,
+            0.485,
             -1.209,
             69
           ],
           [
-            0.519,
+            0.515,
             1.449,
             35
           ],
           [
-            0.528,
+            0.526,
             -1.093,
             2
           ],
           [
-            0.493,
+            0.491,
             0.283,
             35
           ],
           [
-            0.49,
+            0.487,
             -1.113,
             35
           ],
           [
-            0.503,
+            0.5,
             1.495,
             41
           ],
           [
-            0.509,
+            0.508,
             0.664,
             10
           ],
           [
-            0.564,
+            0.562,
             0.908,
             35
           ],
           [
-            0.525,
+            0.519,
             -1.252,
             96
           ],
           [
-            0.56,
+            0.559,
             0.159,
             10
           ],
           [
-            0.486,
+            0.484,
             -1.216,
             35
           ],
@@ -10939,9 +11504,14 @@
             10
           ],
           [
-            0.421,
+            0.412,
             -1.185,
             61
+          ],
+          [
+            0.5,
+            -1.158,
+            15
           ]
         ],
         "ADAUSDT": [
@@ -11908,20 +12478,20 @@
       },
       "status": {
         "all": {
-          "n": 725,
-          "mean": -0.261,
-          "sd": 0.954,
-          "t": -7.36,
-          "winRate": 52.1,
-          "sum": -188.88
+          "n": 720,
+          "mean": -0.25,
+          "sd": 0.955,
+          "t": -7.03,
+          "winRate": 52.5,
+          "sum": -180.15
         },
         "base": {
-          "n": 58,
-          "mean": -0.162,
-          "sd": 0.971,
-          "t": -1.27,
-          "winRate": 58.6,
-          "sum": -9.38
+          "n": 56,
+          "mean": -0.147,
+          "sd": 0.974,
+          "t": -1.13,
+          "winRate": 58.9,
+          "sum": -8.2
         },
         "taken": {
           "n": 0,
@@ -11934,34 +12504,34 @@
         "metaActive": false,
         "policy": "SCORE",
         "chosen": {
-          "n": 58,
-          "mean": -0.162,
-          "sd": 0.971,
-          "t": -1.27,
-          "winRate": 58.6,
-          "sum": -9.38
+          "n": 56,
+          "mean": -0.147,
+          "sd": 0.974,
+          "t": -1.13,
+          "winRate": 58.9,
+          "sum": -8.2
         },
         "significant": false,
         "symbols": 18,
-        "nTrain": 1612,
-        "updatedAt": 1797671320583
+        "nTrain": 1619,
+        "updatedAt": 1797703724788
       }
     },
     "champion": {
-      "id": "rsidiv",
-      "name": "RSI Divergence Reversal",
-      "book": "Wilder / Elder",
-      "netR": -3.32,
-      "trades": 44,
-      "winRate": 56.8,
-      "pf": 0.84,
-      "expPerTrade": -0.075,
-      "tStat": -0.47,
-      "deflatedT": -2.61,
+      "id": "macdm",
+      "name": "MACD Momentum Trend",
+      "book": "Appel / Elder",
+      "netR": -56.5,
+      "trades": 349,
+      "winRate": 57.3,
+      "pf": 0.67,
+      "expPerTrade": -0.162,
+      "tStat": -3.15,
+      "deflatedT": -5.29,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797671320582,
-      "gen": 305
+      "updatedAt": 1797703724787,
+      "gen": 306
     },
     "factory": {
       "updatedAt": 1797661346406,
