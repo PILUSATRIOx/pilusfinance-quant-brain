@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1797755027689,
+  "updatedAt": 1797755928957,
   "brain": {
     "v": 1,
-    "gen": 315,
-    "cycles": 1895,
+    "gen": 316,
+    "cycles": 1896,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1797750523945,
+    "lastOptAt": 1797755927084,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.5,
+    "lastHurst": 0.56,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -3692,7 +3692,7 @@
         "lockedR": 0,
         "mfe": 0.5047776878851014,
         "mae": 0,
-        "lastBarT": 1797754800000
+        "lastBarT": 1797755700000
       },
       {
         "id": "sig_BNBUSDT_1797739724402",
@@ -3754,7 +3754,7 @@
         "lockedR": 0,
         "mfe": 0.43983066811904054,
         "mae": -0.3405140656405478,
-        "lastBarT": 1797754800000
+        "lastBarT": 1797755700000
       },
       {
         "id": "sig_DOGEUSDT_1797739724029",
@@ -3814,9 +3814,9 @@
         "tp1Hit": false,
         "beActive": false,
         "lockedR": 0,
-        "mfe": 0.7032865087427485,
+        "mfe": 0.7582307672382778,
         "mae": -0.2087881822830081,
-        "lastBarT": 1797754800000
+        "lastBarT": 1797755700000
       },
       {
         "id": "sig_TSLA_1797446328137",
@@ -6949,6 +6949,26 @@
     ],
     "journal": [
       {
+        "t": 1797755928928,
+        "type": "CYCLE",
+        "text": "[CYCLE #1896] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797755927084,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (54 trade OOS, -0.137R/trade, win 59.3%, t=-1.02) | Meta-model belum aktif (1624 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.252R)"
+      },
+      {
+        "t": 1797755927084,
+        "type": "GEN",
+        "text": "[GEN #316] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Bollinger Mean Reversion (BELUM SIGNIFIKAN) (-71.55R, 538 trade, Win 57.1%, t=-3.2 vs hurdle 2.15)"
+      },
+      {
+        "t": 1797755926654,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797755027667,
         "type": "CYCLE",
         "text": "[CYCLE #1895] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8427,26 +8447,6 @@
         "t": 1797512923670,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797512029583,
-        "type": "CYCLE",
-        "text": "[CYCLE #1766] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797512023742,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797511127897,
-        "type": "CYCLE",
-        "text": "[CYCLE #1765] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797511123418,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -8683,9 +8683,9 @@
       "losses": 19,
       "be": 0,
       "tp1Hits": 26,
-      "newsIngested": 52410,
+      "newsIngested": 52440,
       "lessons": 2,
-      "backtests": 51280,
+      "backtests": 51310,
       "netR": -15.38,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
@@ -8698,7 +8698,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797755024968,
+      "fetchedAt": 1797755926654,
       "items": [
         {
           "source": "CoinDesk",
@@ -9020,7 +9020,7 @@
       "fearGreed": {
         "value": 13,
         "classification": "Extreme Fear",
-        "t": 1797755024967
+        "t": 1797755926654
       },
       "lastErrors": []
     },
@@ -9788,191 +9788,191 @@
         ],
         "MSFT": [
           [
-            0.457,
+            0.455,
             0.156,
             64
           ],
           [
-            0.463,
+            0.459,
             0.16,
             2
           ],
           [
-            0.504,
+            0.499,
             0.121,
             35
           ],
           [
-            0.481,
+            0.477,
             -1.203,
             27
           ],
           [
-            0.471,
+            0.467,
             -1.166,
             10
           ],
           [
-            0.469,
+            0.465,
             1.495,
             35
           ],
           [
-            0.467,
+            0.463,
             -1.164,
             10
           ],
           [
-            0.464,
+            0.461,
             0.231,
             69
           ],
           [
-            0.464,
+            0.462,
             -1.155,
             69
           ],
           [
-            0.47,
+            0.466,
             -1.13,
             10
           ],
           [
-            0.508,
+            0.505,
             -1.154,
             10
           ],
           [
-            0.502,
+            0.5,
             1.47,
             80
           ],
           [
-            0.462,
+            0.46,
             -1.291,
             69
           ],
           [
-            0.525,
+            0.523,
             -1.195,
             48
           ]
         ],
         "SPY": [
           [
-            0.413,
+            0.41,
             -0.017,
             56
           ],
           [
-            0.489,
+            0.484,
             1.107,
             35
           ],
           [
-            0.461,
+            0.457,
             -1.407,
             10
           ],
           [
-            0.477,
+            0.472,
             1.352,
             2
           ],
           [
-            0.449,
+            0.448,
             -1.342,
             61
           ],
           [
-            0.48,
+            0.478,
             -1.216,
             61
           ],
           [
-            0.529,
+            0.524,
             0.542,
             10
           ],
           [
-            0.503,
+            0.5,
             -1.297,
             41
           ],
           [
-            0.461,
+            0.457,
             -1.254,
             10
           ],
           [
-            0.497,
+            0.493,
             -1.253,
             10
           ],
           [
-            0.479,
+            0.475,
             1.379,
             10
           ]
         ],
         "QQQ": [
           [
-            0.47,
+            0.466,
             0.656,
             10
           ],
           [
-            0.407,
+            0.403,
             1.359,
             96
           ],
           [
-            0.451,
+            0.448,
             0.246,
             56
           ],
           [
-            0.468,
+            0.465,
             0.34,
             56
           ],
           [
-            0.45,
+            0.448,
             -0.506,
             61
           ],
           [
-            0.494,
+            0.489,
             -1.126,
             15
           ],
           [
-            0.42,
+            0.419,
             0.111,
             80
           ],
           [
-            0.53,
+            0.526,
             -1.327,
             27
           ],
           [
-            0.479,
+            0.475,
             0.207,
             2
           ],
           [
-            0.469,
+            0.465,
             -1.175,
             35
           ],
           [
-            0.468,
+            0.464,
             1.458,
             27
           ],
           [
-            0.5,
+            0.496,
             -1.17,
             2
           ]
@@ -12994,7 +12994,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1624,
-        "updatedAt": 1797755025999
+        "updatedAt": 1797755927084
       }
     },
     "champion": {
@@ -13010,8 +13010,8 @@
       "deflatedT": -5.34,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797755025999,
-      "gen": 315
+      "updatedAt": 1797755927084,
+      "gen": 316
     },
     "factory": {
       "updatedAt": 1797726229582,
