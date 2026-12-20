@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797769427370,
+  "updatedAt": 1797770325170,
   "brain": {
     "v": 1,
     "gen": 318,
-    "cycles": 1911,
+    "cycles": 1912,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1797766722457,
     "autoExecBursa": false,
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.54,
+    "lastHurst": 0.5,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -3692,7 +3692,7 @@
         "lockedR": 0.4000000000000016,
         "mfe": 0.8447300082975258,
         "mae": 0,
-        "lastBarT": 1797769200000
+        "lastBarT": 1797770100000
       },
       {
         "id": "sig_BNBUSDT_1797739724402",
@@ -3754,7 +3754,7 @@
         "lockedR": 0,
         "mfe": 0.43983066811904054,
         "mae": -0.3405140656405478,
-        "lastBarT": 1797769200000
+        "lastBarT": 1797770100000
       },
       {
         "id": "sig_DOGEUSDT_1797739724029",
@@ -3816,7 +3816,7 @@
         "lockedR": 0.39999999999999825,
         "mfe": 1.0659186148132354,
         "mae": -0.2087881822830081,
-        "lastBarT": 1797769200000
+        "lastBarT": 1797770100000
       },
       {
         "id": "sig_TSLA_1797446328137",
@@ -6949,6 +6949,16 @@
     ],
     "journal": [
       {
+        "t": 1797770325122,
+        "type": "CYCLE",
+        "text": "[CYCLE #1912] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797770322339,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797769427350,
         "type": "CYCLE",
         "text": "[CYCLE #1911] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8437,16 +8447,6 @@
         "t": 1797576861530,
         "type": "CYCLE",
         "text": "[CYCLE #1783] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797576824028,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797575954082,
-        "type": "CYCLE",
-        "text": "[CYCLE #1782] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8683,9 +8683,9 @@
       "losses": 19,
       "be": 0,
       "tp1Hits": 28,
-      "newsIngested": 52890,
+      "newsIngested": 52920,
       "lessons": 2,
-      "backtests": 51760,
+      "backtests": 51790,
       "netR": -15.38,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
@@ -8698,7 +8698,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797769422780,
+      "fetchedAt": 1797770322339,
       "items": [
         {
           "source": "CoinDesk",
@@ -8772,6 +8772,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-20 12:15:00",
+          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Microsoft accelerates post-quantum encryption development: Reuters",
           "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-20 11:53:00",
@@ -8797,13 +8804,6 @@
           "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-18 22:05:48",
           "summary": "    The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-18 21:58:56",
-          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
         },
         {
           "source": "CoinTelegraph",
@@ -9021,7 +9021,7 @@
       "fearGreed": {
         "value": 13,
         "classification": "Extreme Fear",
-        "t": 1797769422780
+        "t": 1797770322339
       },
       "lastErrors": []
     },
@@ -12990,7 +12990,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1625,
-        "updatedAt": 1797769425420
+        "updatedAt": 1797770323273
       }
     },
     "champion": {
@@ -13006,7 +13006,7 @@
       "deflatedT": -5.34,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797769425420,
+      "updatedAt": 1797770323272,
       "gen": 318
     },
     "factory": {
