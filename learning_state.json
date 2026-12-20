@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797747830088,
+  "updatedAt": 1797748726645,
   "brain": {
     "v": 1,
     "gen": 314,
-    "cycles": 1887,
+    "cycles": 1888,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1797745124083,
     "autoExecBursa": false,
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.51,
+    "lastHurst": 0.5,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -2604,15 +2604,15 @@
           "wins": 53,
           "losses": 44,
           "winRate": 54.63917525773196,
-          "pf": 0.6566454351311278,
-          "exp": -0.17544456976239928,
-          "netR": -17.01812326695273,
+          "pf": 0.6566403572201595,
+          "exp": -0.17544852119534157,
+          "netR": -17.018506555948132,
           "maxDD": 21.366035015853257,
-          "sumR2": 87.68373667419428,
+          "sumR2": 87.68457663175717,
           "grossW": 32.546161027482064,
-          "grossL": 49.5642842944348,
-          "sd": 0.939292726822179,
-          "tStat": -1.839606089076305,
+          "grossL": 49.5646675834302,
+          "sd": 0.9392966385788072,
+          "tStat": -1.8396398601008643,
           "atrMult": 1.88,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -3690,9 +3690,9 @@
         "tp1Hit": false,
         "beActive": false,
         "lockedR": 0,
-        "mfe": 0.2781428076101567,
+        "mfe": 0.3193491494783278,
         "mae": 0,
-        "lastBarT": 1797747600000
+        "lastBarT": 1797748500000
       },
       {
         "id": "sig_BNBUSDT_1797739724402",
@@ -3752,9 +3752,9 @@
         "tp1Hit": false,
         "beActive": false,
         "lockedR": 0,
-        "mfe": 0.37066374853579714,
+        "mfe": 0.43983066811904054,
         "mae": -0.3405140656405478,
-        "lastBarT": 1797747600000
+        "lastBarT": 1797748500000
       },
       {
         "id": "sig_DOGEUSDT_1797739724029",
@@ -3816,7 +3816,7 @@
         "lockedR": 0,
         "mfe": 0.43955406796421875,
         "mae": -0.2087881822830081,
-        "lastBarT": 1797747600000
+        "lastBarT": 1797748500000
       },
       {
         "id": "sig_TSLA_1797446328137",
@@ -6949,6 +6949,16 @@
     ],
     "journal": [
       {
+        "t": 1797748726627,
+        "type": "CYCLE",
+        "text": "[CYCLE #1888] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797748723748,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797747830048,
         "type": "CYCLE",
         "text": "[CYCLE #1887] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8437,16 +8447,6 @@
         "t": 1797467924422,
         "type": "GEN",
         "text": "[GEN #293] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-60.31R, 317 trade, Win 58.4%, t=-3.77 vs hurdle 2.15)"
-      },
-      {
-        "t": 1797467924101,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 8 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797467028150,
-        "type": "CYCLE",
-        "text": "[CYCLE #1757] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8683,9 +8683,9 @@
       "losses": 19,
       "be": 0,
       "tp1Hits": 26,
-      "newsIngested": 52170,
+      "newsIngested": 52200,
       "lessons": 2,
-      "backtests": 51040,
+      "backtests": 51070,
       "netR": -15.38,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
@@ -8698,7 +8698,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797747825363,
+      "fetchedAt": 1797748723748,
       "items": [
         {
           "source": "CoinDesk",
@@ -9021,7 +9021,7 @@
       "fearGreed": {
         "value": 13,
         "classification": "Extreme Fear",
-        "t": 1797747825363
+        "t": 1797748723748
       },
       "lastErrors": []
     },
@@ -13000,7 +13000,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1623,
-        "updatedAt": 1797747828161
+        "updatedAt": 1797748724859
       }
     },
     "champion": {
@@ -13016,7 +13016,7 @@
       "deflatedT": -5.47,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797747828160,
+      "updatedAt": 1797748724858,
       "gen": 314
     },
     "factory": {
