@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1797860337365,
+  "updatedAt": 1797862132803,
   "brain": {
     "v": 1,
-    "gen": 323,
-    "cycles": 1942,
+    "gen": 324,
+    "cycles": 1944,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1797856731321,
+    "lastOptAt": 1797862129398,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -38,11 +38,11 @@
       "elder": 0.64,
       "donchian": 0.68,
       "bbrev": 0.77,
-      "wyckoff": 0.8,
+      "wyckoff": 0.79,
       "rsidiv": 0.55,
       "macdm": 0.72,
       "smc": 0.45,
-      "statarb": 0.63,
+      "statarb": 0.62,
       "tsmom": 1.004,
       "emax": 0.7
     },
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.47,
+    "lastHurst": 0.49,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -3691,8 +3691,8 @@
         "beActive": false,
         "lockedR": 0,
         "mfe": 0.5032107011187963,
-        "mae": -0.9015858395045062,
-        "lastBarT": 1797860100000
+        "mae": -0.9295419895666647,
+        "lastBarT": 1797861900000
       },
       {
         "id": "sig_SOLUSDT_1797746925398",
@@ -7020,6 +7020,36 @@
     ],
     "journal": [
       {
+        "t": 1797862132782,
+        "type": "CYCLE",
+        "text": "[CYCLE #1944] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797862129399,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (59 trade OOS, -0.158R/trade, win 59.3%, t=-1.28) | Meta-model belum aktif (1650 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.257R)"
+      },
+      {
+        "t": 1797862129398,
+        "type": "GEN",
+        "text": "[GEN #324] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Bollinger Mean Reversion (BELUM SIGNIFIKAN) (-72.06R, 535 trade, Win 57.2%, t=-3.24 vs hurdle 2.15)"
+      },
+      {
+        "t": 1797862128894,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 14 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1797861227481,
+        "type": "CYCLE",
+        "text": "[CYCLE #1943] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797861224422,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 14 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797860337184,
         "type": "CYCLE",
         "text": "[CYCLE #1942] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8488,36 +8518,6 @@
         "t": 1797618223046,
         "type": "GEN",
         "text": "[GEN #303] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Bollinger Mean Reversion (BELUM SIGNIFIKAN) (-76.51R, 542 trade, Win 56.6%, t=-3.4 vs hurdle 2.15)"
-      },
-      {
-        "t": 1797618222023,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797617325084,
-        "type": "CYCLE",
-        "text": "[CYCLE #1817] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797617321925,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797616426786,
-        "type": "CYCLE",
-        "text": "[CYCLE #1816] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797616422943,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797615527656,
-        "type": "CYCLE",
-        "text": "[CYCLE #1815] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8769,9 +8769,9 @@
       "losses": 19,
       "be": 0,
       "tp1Hits": 29,
-      "newsIngested": 53760,
+      "newsIngested": 53820,
       "lessons": 2,
-      "backtests": 52690,
+      "backtests": 52750,
       "netR": -13.58,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
@@ -8784,7 +8784,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797860331629,
+      "fetchedAt": 1797862128894,
       "items": [
         {
           "source": "CoinDesk",
@@ -8858,6 +8858,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+          "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-21 13:28:07",
+          "summary": "    Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
           "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-21 12:53:55",
@@ -8920,11 +8927,18 @@
           "summary": "    Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model.  "
         },
         {
-          "source": "CoinTelegraph",
-          "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-          "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-20 19:00:00",
-          "summary": "    It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review. "
+          "source": "Decrypt",
+          "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+          "link": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+          "pubDate": "2026-12-21 13:35:36",
+          "summary": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he&#39;s right?"
+        },
+        {
+          "source": "Decrypt",
+          "title": "&#39;An Orange Dot for Christmas&#39;: Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+          "link": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+          "pubDate": "2026-12-21 13:27:48",
+          "summary": "Michael Saylor&#39;s firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales."
         },
         {
           "source": "Decrypt",
@@ -8981,20 +8995,6 @@
           "link": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
           "pubDate": "2026-12-18 17:52:03",
           "summary": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-          "link": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-          "pubDate": "2026-12-18 17:08:44",
-          "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there&#39;s no evidence the whale actually sold them."
-        },
-        {
-          "source": "Decrypt",
-          "title": "North Korean Hackers Posed as Crypto Firm &#39;CITA Lab&#39; to Target DevOps Staff: FBI",
-          "link": "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
-          "pubDate": "2026-12-18 13:18:36",
-          "summary": "The FBI said North Korea&#39;s TraderTraitor used fake job listings and &quot;code review tests&quot; to plant malware and steal crypto from companies."
         }
       ],
       "perCoin": {
@@ -9116,7 +9116,7 @@
       "fearGreed": {
         "value": 14,
         "classification": "Extreme Fear",
-        "t": 1797860331628
+        "t": 1797862128894
       },
       "lastErrors": []
     },
@@ -9349,67 +9349,67 @@
       "v": 1,
       "nf": 23,
       "w": [
-        0.028597419001136153,
-        -0.0017226623638248828,
-        0.013355915054928304,
-        0.13339379666617976,
-        -0.015833364501522652,
-        -0.04549321711169002,
-        -0.04510583644195609,
-        0.010199009796114773,
-        -0.04507555292769484,
-        0.152635515051001,
-        -0.08339583841218669,
-        0.07414527508693146,
-        -0.05145595451824073,
-        -0.09267648615172279,
-        0.08262618307839319,
-        0.10746290456809765,
-        -0.012081908242829467,
-        0.050625330467287184,
-        -0.013310433243927553,
-        -0.09643473793405119,
-        0.058020494181619725,
-        0.1946958841491594,
-        -0.2772402443980614
+        0.02648617046819908,
+        -0.0038338930491694867,
+        0.013355748381235582,
+        0.13339205787898417,
+        -0.01836007023836173,
+        -0.047426091412067696,
+        -0.04674367142956297,
+        0.0078217705343121,
+        -0.04469424196437567,
+        0.15180821080711465,
+        -0.08334089761428695,
+        0.07615470337167361,
+        -0.04934446198086903,
+        -0.09399138474926343,
+        0.08261806028023266,
+        0.10533087047027227,
+        -0.012023369221951352,
+        0.05062455924410385,
+        -0.01226745324144708,
+        -0.09741975700225489,
+        0.058865896279987215,
+        0.19736610737494795,
+        -0.28081217418574744
       ],
       "g2": [
-        1630.199278929499,
-        1630.2076036138462,
-        256.84381228883586,
-        235.4150075754334,
-        1137.9508486691952,
-        326.7907718341701,
-        300.7588680116704,
-        1285.7606618451773,
-        39.48733152973461,
-        60.62402574485324,
-        199.2105421321925,
-        63.69063107676604,
-        1630.2098515579107,
-        21.059484342850443,
-        4.138586354137712,
-        46.88036573619017,
-        77.07934994154589,
-        172.35767162718213,
-        99.33044260959346,
-        350.0478775014835,
-        680.3989179168024,
-        949.7362469670355,
-        103.37265640289398
+        1630.9261280448752,
+        1630.934444154603,
+        256.84381228954936,
+        235.4150076466083,
+        1138.6776405592802,
+        326.91289055766913,
+        300.83956091510777,
+        1286.4875427013505,
+        39.48790567793361,
+        60.62817526189089,
+        199.2106022642226,
+        63.71635481269635,
+        1630.9368734584734,
+        21.0631258653303,
+        4.138586381444044,
+        46.901681776858965,
+        77.07937635545723,
+        172.35767163743373,
+        99.34124867525125,
+        350.08184368877147,
+        680.4475489370296,
+        950.4137257030279,
+        103.50465280290713
       ],
-      "nTrain": 1649,
+      "nTrain": 1650,
       "sumWinR": 463.6069999999997,
       "nWin": 872,
-      "sumLossR": 920.0669999999999,
-      "nLoss": 777,
+      "sumLossR": 920.2779999999999,
+      "nLoss": 778,
       "lastTrainT": {
         "SUIUSDT": 1792605600000,
         "NVDA": 1792503000000,
         "AAPL": 1792510200000,
         "TSLA": 1792161000000,
         "MSFT": 1791898200000,
-        "SPY": 1792168200000,
+        "SPY": 1792416600000,
         "QQQ": 1792416600000,
         "BTCUSDT": 1792594800000,
         "ETHUSDT": 1792594800000,
@@ -9802,11 +9802,6 @@
         ],
         "TSLA": [
           [
-            0.46,
-            1.514,
-            10
-          ],
-          [
             0.483,
             -1.109,
             10
@@ -9873,11 +9868,6 @@
           ]
         ],
         "MSFT": [
-          [
-            0.447,
-            0.154,
-            64
-          ],
           [
             0.453,
             0.159,
@@ -9946,11 +9936,6 @@
         ],
         "SPY": [
           [
-            0.4,
-            -0.02,
-            56
-          ],
-          [
             0.476,
             1.103,
             35
@@ -10003,62 +9988,62 @@
         ],
         "QQQ": [
           [
-            0.46,
+            0.456,
             0.658,
             10
           ],
           [
-            0.393,
+            0.391,
             1.357,
             96
           ],
           [
-            0.438,
+            0.437,
             0.245,
             56
           ],
           [
-            0.457,
+            0.455,
             0.339,
             56
           ],
           [
-            0.439,
+            0.438,
             -0.512,
             61
           ],
           [
-            0.478,
+            0.475,
             -1.127,
             15
           ],
           [
-            0.421,
+            0.419,
             0.109,
             80
           ],
           [
-            0.524,
+            0.52,
             -1.336,
             27
           ],
           [
-            0.469,
+            0.465,
             0.206,
             2
           ],
           [
-            0.461,
+            0.457,
             -1.176,
             35
           ],
           [
-            0.458,
+            0.454,
             1.456,
             27
           ],
           [
-            0.495,
+            0.493,
             -1.171,
             2
           ]
@@ -13034,12 +13019,12 @@
       },
       "status": {
         "all": {
-          "n": 715,
-          "mean": -0.253,
-          "sd": 0.94,
-          "t": -7.2,
-          "winRate": 53,
-          "sum": -181.02
+          "n": 712,
+          "mean": -0.257,
+          "sd": 0.939,
+          "t": -7.29,
+          "winRate": 52.9,
+          "sum": -182.67
         },
         "base": {
           "n": 59,
@@ -13069,8 +13054,8 @@
         },
         "significant": false,
         "symbols": 18,
-        "nTrain": 1649,
-        "updatedAt": 1797860333941
+        "nTrain": 1650,
+        "updatedAt": 1797862129399
       }
     },
     "champion": {
@@ -13086,8 +13071,8 @@
       "deflatedT": -5.38,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797860333941,
-      "gen": 323
+      "updatedAt": 1797862129398,
+      "gen": 324
     },
     "factory": {
       "updatedAt": 1797829495996,
