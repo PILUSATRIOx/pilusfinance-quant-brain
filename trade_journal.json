@@ -1,6 +1,72 @@
 {
   "trades": [
     {
+      "id": "sig_LINKUSDT_1797829491338",
+      "sym": "LINKUSDT",
+      "side": "LONG",
+      "entry": 7.811,
+      "sl": 7.667918782053082,
+      "slInit": 7.667918782053082,
+      "risk": 0.1430812179469183,
+      "rsiAtEntry": 45,
+      "tp1": 7.925464974357535,
+      "tp2": 8.03992994871507,
+      "tp3": 8.168703044867296,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 90,
+      "techScore": 90,
+      "extScore": 0,
+      "regime": "RANGING",
+      "hurst": 0.55,
+      "kalmanPrice": 7.811,
+      "kalmanVelZ": -0.0201,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah LONG",
+        "[OK] Screen2: RSI 45 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.87x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[INFO] Screen6: berita netral",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "rsidiv",
+          "side": "LONG",
+          "note": "Bullish RSI divergence: harga lower-low, momentum higher-low",
+          "w": 0.5,
+          "barAge": 1
+        },
+        {
+          "strat": "statarb",
+          "side": "LONG",
+          "note": "D.E. Shaw Z-Score (-1.45 sigma) mean-reversion deceleration (RSI 42)",
+          "w": 0.58,
+          "barAge": 1
+        }
+      ],
+      "atr": 0.07659594108507403,
+      "volPct": 0.9806163242231984,
+      "metaP": 0.521,
+      "metaEV": -0.294,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "LOSS",
+      "createdAt": 1797829491338,
+      "tp1Hit": false,
+      "beActive": false,
+      "lockedR": 0,
+      "mfe": 0.5032107011187963,
+      "mae": -1.0064214022375926,
+      "lastBarT": 1797864000000,
+      "closedAt": 1797864822694,
+      "netR": -1.16,
+      "closeReason": "SL 7.6679 tersentuh",
+      "lossCause": "GIVEBACK"
+    },
+    {
       "id": "sig_SOLUSDT_1797746925398",
       "sym": "SOLUSDT",
       "side": "LONG",
@@ -3324,5 +3390,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1797863928671
+  "updatedAt": 1797864829728
 }
