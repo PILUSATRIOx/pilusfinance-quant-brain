@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797875630134,
+  "updatedAt": 1797876529322,
   "brain": {
     "v": 1,
     "gen": 326,
-    "cycles": 1959,
+    "cycles": 1960,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1797872926439,
     "autoExecBursa": false,
@@ -188,23 +188,23 @@
         }
       }
     },
-    "lastHurst": 0.42,
+    "lastHurst": 0.48,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
-          "trades": 78,
+          "trades": 80,
           "wins": 39,
-          "losses": 39,
-          "winRate": 50,
-          "pf": 0.554644679297496,
-          "exp": -0.25183378669916273,
-          "netR": -19.643035362534693,
-          "maxDD": 21.856734437341288,
-          "sumR2": 73.35412070477149,
-          "grossW": 24.463399318765962,
-          "grossL": 44.10643468130067,
-          "sd": 0.9425534586593134,
-          "tStat": -2.3596919217212644,
+          "losses": 41,
+          "winRate": 48.75,
+          "pf": 0.5278222405359093,
+          "exp": -0.27345706795421465,
+          "netR": -21.876565436337174,
+          "maxDD": 21.876565436337174,
+          "sumR2": 75.80200961568649,
+          "grossW": 24.454641398068805,
+          "grossL": 46.33120683440599,
+          "sd": 0.9401030658185748,
+          "tStat": -2.6017087492039184,
           "atrMult": 1.868,
           "window": "OOS_40",
           "regime": "TREND_DOWN",
@@ -3691,9 +3691,9 @@
         "tp1Hit": false,
         "beActive": false,
         "lockedR": 0,
-        "mfe": 0.21280112897750425,
+        "mfe": 0.35144428876588113,
         "mae": -0.3562806780608292,
-        "lastBarT": 1797875400000
+        "lastBarT": 1797876300000
       },
       {
         "id": "sig_LINKUSDT_1797829491338",
@@ -7087,6 +7087,16 @@
     ],
     "journal": [
       {
+        "t": 1797876529304,
+        "type": "CYCLE",
+        "text": "[CYCLE #1960] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797876525428,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 14 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797875630116,
         "type": "CYCLE",
         "text": "[CYCLE #1959] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8575,16 +8585,6 @@
         "t": 1797702822460,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797701927045,
-        "type": "CYCLE",
-        "text": "[CYCLE #1836] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797701924656,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (57 trade OOS, -0.168R/trade, win 57.9%, t=-1.29) | Meta-model belum aktif (1614 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.26R)"
       }
     ],
     "accuracyHistory": [
@@ -8841,9 +8841,9 @@
       "losses": 20,
       "be": 0,
       "tp1Hits": 29,
-      "newsIngested": 54270,
+      "newsIngested": 54300,
       "lessons": 2,
-      "backtests": 53200,
+      "backtests": 53230,
       "netR": -14.74,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
@@ -8856,7 +8856,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797875624372,
+      "fetchedAt": 1797876525428,
       "items": [
         {
           "source": "CoinDesk",
@@ -9010,7 +9010,7 @@
           "title": "Tom Lee&#39;s Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
           "link": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
           "pubDate": "2026-12-21 14:28:41",
-          "summary": "Bitmine now holds 6.1 million ETH, 17 months after launching its treasury strategy. It hasn&#39;t said whether its weekly buying will stop."
+          "summary": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy."
         },
         {
           "source": "Decrypt",
@@ -9192,7 +9192,7 @@
       "fearGreed": {
         "value": 14,
         "classification": "Extreme Fear",
-        "t": 1797875624372
+        "t": 1797876525428
       },
       "lastErrors": []
     },
@@ -9500,12 +9500,12 @@
       "oosBySym": {
         "SUIUSDT": [
           [
-            0.539,
+            0.535,
             0.275,
             2
           ],
           [
-            0.484,
+            0.481,
             -1.127,
             16
           ],
@@ -9515,57 +9515,57 @@
             61
           ],
           [
-            0.545,
+            0.541,
             0.258,
             10
           ],
           [
-            0.541,
+            0.539,
             -1.165,
             10
           ],
           [
-            0.48,
+            0.476,
             0.447,
             10
           ],
           [
-            0.477,
+            0.475,
             0.161,
             90
           ],
           [
-            0.427,
+            0.423,
             -1.194,
             35
           ],
           [
-            0.512,
+            0.509,
             -1.154,
             41
           ],
           [
-            0.569,
+            0.565,
             0.845,
             10
           ],
           [
-            0.538,
+            0.534,
             0.921,
             15
           ],
           [
-            0.527,
+            0.528,
             0.17,
             69
           ],
           [
-            0.453,
+            0.449,
             0.183,
             10
           ],
           [
-            0.513,
+            0.514,
             -1.143,
             56
           ],
@@ -9575,22 +9575,22 @@
             61
           ],
           [
-            0.468,
+            0.465,
             0.737,
             2
           ],
           [
-            0.434,
+            0.43,
             -1.133,
             41
           ],
           [
-            0.451,
+            0.447,
             0.617,
             10
           ],
           [
-            0.542,
+            0.538,
             -1.127,
             35
           ],
@@ -9600,37 +9600,37 @@
             69
           ],
           [
-            0.507,
+            0.502,
             0.51,
             41
           ],
           [
-            0.431,
+            0.429,
             1.541,
             90
           ],
           [
-            0.438,
+            0.434,
             -1.11,
             46
           ],
           [
-            0.416,
+            0.415,
             -1.112,
             73
           ],
           [
-            0.463,
+            0.46,
             0.273,
             10
           ],
           [
-            0.466,
+            0.463,
             0.278,
             35
           ],
           [
-            0.539,
+            0.535,
             -1.118,
             35
           ],
@@ -9640,12 +9640,12 @@
             69
           ],
           [
-            0.458,
+            0.453,
             1.579,
             33
           ],
           [
-            0.504,
+            0.5,
             -1.13,
             2
           ],
@@ -9655,7 +9655,7 @@
             69
           ],
           [
-            0.552,
+            0.549,
             0.238,
             10
           ],
@@ -9665,27 +9665,27 @@
             61
           ],
           [
-            0.444,
+            0.44,
             0.861,
             10
           ],
           [
-            0.488,
+            0.487,
             0.234,
             90
           ],
           [
-            0.455,
+            0.451,
             1.52,
             10
           ],
           [
-            0.565,
+            0.561,
             0.274,
             2
           ],
           [
-            0.548,
+            0.545,
             -1.145,
             35
           ],
@@ -9695,27 +9695,27 @@
             69
           ],
           [
-            0.579,
+            0.576,
             -1.067,
             10
           ],
           [
-            0.479,
+            0.476,
             0.324,
             10
           ],
           [
-            0.467,
+            0.465,
             0.334,
             35
           ],
           [
-            0.476,
+            0.472,
             0.275,
             35
           ],
           [
-            0.553,
+            0.549,
             -1.125,
             10
           ],
@@ -9725,32 +9725,32 @@
             69
           ],
           [
-            0.448,
+            0.444,
             0.311,
             33
           ],
           [
-            0.516,
+            0.513,
             0.352,
             35
           ],
           [
-            0.535,
+            0.531,
             -1.182,
             35
           ],
           [
-            0.522,
+            0.523,
             0.249,
             69
           ],
           [
-            0.467,
+            0.462,
             -1.127,
             10
           ],
           [
-            0.474,
+            0.471,
             -1.119,
             2
           ],
@@ -9760,7 +9760,7 @@
             69
           ],
           [
-            0.552,
+            0.548,
             -1.142,
             10
           ]
@@ -13096,7 +13096,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1654,
-        "updatedAt": 1797875626924
+        "updatedAt": 1797876526637
       }
     },
     "champion": {
@@ -13112,7 +13112,7 @@
       "deflatedT": -5.44,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797875626923,
+      "updatedAt": 1797876526636,
       "gen": 326
     },
     "factory": {
