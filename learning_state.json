@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1797940449986,
+  "updatedAt": 1797942251779,
   "brain": {
     "v": 1,
-    "gen": 334,
-    "cycles": 2009,
+    "gen": 335,
+    "cycles": 2010,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 3,
     "scanCursor": 0,
-    "lastOptAt": 1797935929603,
+    "lastOptAt": 1797941327674,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -36,15 +36,15 @@
     },
     "weights": {
       "elder": 0.68,
-      "donchian": 0.69,
-      "bbrev": 0.74,
-      "wyckoff": 0.72,
-      "rsidiv": 0.54,
-      "macdm": 0.71,
-      "smc": 0.4,
-      "statarb": 0.58,
+      "donchian": 0.7,
+      "bbrev": 0.72,
+      "wyckoff": 0.74,
+      "rsidiv": 0.57,
+      "macdm": 0.73,
+      "smc": 0.38,
+      "statarb": 0.57,
       "tsmom": 1.004,
-      "emax": 0.7
+      "emax": 0.63
     },
     "bayesian": {
       "elder": {
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.52,
+    "lastHurst": 0.55,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -6022,6 +6022,31 @@
     ],
     "journal": [
       {
+        "t": 1797942228354,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1797941349738,
+        "type": "CYCLE",
+        "text": "[CYCLE #2010] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797941327675,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (59 trade OOS, -0.159R/trade, win 59.3%, t=-1.28) | Meta-model belum aktif (1655 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.268R)"
+      },
+      {
+        "t": 1797941327674,
+        "type": "GEN",
+        "text": "[GEN #335] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: RSI Divergence Reversal (BELUM SIGNIFIKAN) (-4.58R, 35 trade, Win 54.3%, t=-0.68 vs hurdle 2.15)"
+      },
+      {
+        "t": 1797941327309,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797940449968,
         "type": "CYCLE",
         "text": "[CYCLE #2009] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7495,31 +7520,6 @@
         "t": 1797748726627,
         "type": "CYCLE",
         "text": "[CYCLE #1888] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797748723748,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797747830048,
-        "type": "CYCLE",
-        "text": "[CYCLE #1887] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797747825363,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797746927261,
-        "type": "CYCLE",
-        "text": "[CYCLE #1886] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797746925399,
-        "type": "SIGNAL",
-        "text": "[SIGNAL] LONG SOLUSDT @ 59.3100 | Skor 90/100 | P(menang) 52% | EV -0.297R | rezim RANGING (H=0.58) | 2 strategi: wyckoff+statarb | PAPER"
       }
     ],
     "accuracyHistory": [
@@ -7781,9 +7781,9 @@
       "losses": 20,
       "be": 0,
       "tp1Hits": 31,
-      "newsIngested": 55590,
+      "newsIngested": 55650,
       "lessons": 2,
-      "backtests": 54490,
+      "backtests": 54520,
       "netR": -14.55,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
@@ -7796,8 +7796,15 @@
       }
     },
     "news": {
-      "fetchedAt": 1797940427739,
+      "fetchedAt": 1797942228354,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+          "link": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+          "pubDate": "2026-12-22 11:55:12",
+          "summary": "The payout follows Galaxy&#39;s decision to pull out of a $1.2 million acquisition in 2022 as crypto markets crumbled."
+        },
         {
           "source": "CoinDesk",
           "title": "Binance responds to Coinbase&#39;s Armstrong: What looked like noise was actually progress in technology",
@@ -7862,11 +7869,11 @@
           "summary": "The Ethereum treasury&#39;s 76-week ether buying spree is over, Lee confirmed to CoinDesk."
         },
         {
-          "source": "CoinDesk",
-          "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
-          "link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
-          "pubDate": "2026-12-21 13:59:30",
-          "summary": "A new proposal would allow bitcoin holders to keep using today&#39;s cheaper digital signatures while keeping quantum-resistant methods in reserve, an approach some developers say could leave funds vulnerable."
+          "source": "CoinTelegraph",
+          "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+          "link": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-22 12:01:57",
+          "summary": "    Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack. "
         },
         {
           "source": "CoinTelegraph",
@@ -7930,13 +7937,6 @@
           "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-21 23:56:36",
           "summary": "    Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-          "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-21 23:08:15",
-          "summary": "    An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority. "
         },
         {
           "source": "Decrypt",
@@ -8011,16 +8011,16 @@
       ],
       "perCoin": {
         "BTC": {
-          "sentiment": "BEARISH",
-          "impact": -0.17,
+          "sentiment": "BULLISH",
+          "impact": 0.33,
           "sources": [
             "CoinDesk",
             "CoinTelegraph",
             "Decrypt"
           ],
           "multiSourced": true,
-          "critical": true,
-          "critHead": "Bitcoin developers propose new ways to protect BTC without retiring existing security"
+          "critical": false,
+          "critHead": ""
         },
         "ETH": {
           "sentiment": "BULLISH",
@@ -8099,11 +8099,9 @@
           "critHead": ""
         },
         "EUR": {
-          "sentiment": "BEARISH",
-          "impact": -1,
-          "sources": [
-            "CoinTelegraph"
-          ],
+          "sentiment": "NEUTRAL",
+          "impact": 0,
+          "sources": [],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
@@ -8117,31 +8115,26 @@
           "critHead": ""
         }
       },
-      "breaker": [
-        {
-          "coin": "BTC",
-          "head": "Bitcoin developers propose new ways to protect BTC without retiring existing security"
-        }
-      ],
+      "breaker": [],
       "fearGreed": {
         "value": 12,
         "classification": "Extreme Fear",
-        "t": 1797940427739
+        "t": 1797942228354
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1797939528556,
+      "fetchedAt": 1797942229032,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
         "ARB": 20,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 7.2,
+        "ZRO": 7.58,
         "ETHFI": 20,
-        "ENA": -19.46,
+        "ENA": -20,
         "EIGEN": 20,
         "MEGA": 20,
         "GRASS": 20
@@ -8151,84 +8144,84 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 391.36,
+          "pct": 387.87,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 665.08,
+          "pct": 659.16,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 20.14,
+          "pct": 21.21,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 71.94,
+          "pct": 75.78,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 358.95,
+          "pct": 378.12,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 7.2,
+          "pct": 7.58,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 42.82,
+          "pct": 45.1,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 19.46,
+          "pct": 20.5,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 62.65,
+          "pct": 65.99,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 99.54,
+          "pct": 104.85,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 220.52,
+          "pct": 228.53,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1193.92,
+          "pct": 1200.79,
           "lev": 10
         }
       ]
@@ -12080,7 +12073,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1655,
-        "updatedAt": 1797940428136
+        "updatedAt": 1797942235474
       }
     },
     "champion": {
@@ -12096,8 +12089,8 @@
       "deflatedT": -2.82,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797940428135,
-      "gen": 334
+      "updatedAt": 1797942235473,
+      "gen": 335
     },
     "factory": {
       "updatedAt": 1797899027803,
