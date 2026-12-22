@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797944056378,
+  "updatedAt": 1797944959745,
   "brain": {
     "v": 1,
     "gen": 335,
-    "cycles": 2013,
+    "cycles": 2014,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1797941327674,
     "autoExecBursa": false,
@@ -6022,6 +6022,21 @@
     ],
     "journal": [
       {
+        "t": 1797944959728,
+        "type": "CYCLE",
+        "text": "[CYCLE #2014] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797944928086,
+        "type": "CB",
+        "text": "[CIRCUIT BREAKER] AKTIF: BTC — Long baru diblokir (Live updates: Bitcoin steady near $45,000 as tech sector stumbles)"
+      },
+      {
+        "t": 1797944928084,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797944056362,
         "type": "CYCLE",
         "text": "[CYCLE #2013] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7505,21 +7520,6 @@
         "t": 1797751427533,
         "type": "CYCLE",
         "text": "[CYCLE #1891] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797751423291,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797750525539,
-        "type": "CYCLE",
-        "text": "[CYCLE #1890] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797750523945,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (54 trade OOS, -0.137R/trade, win 59.3%, t=-1.02) | Meta-model belum aktif (1623 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.25R)"
       }
     ],
     "accuracyHistory": [
@@ -7781,7 +7781,7 @@
       "losses": 20,
       "be": 0,
       "tp1Hits": 31,
-      "newsIngested": 55710,
+      "newsIngested": 55740,
       "lessons": 2,
       "backtests": 54520,
       "netR": -14.55,
@@ -7796,8 +7796,15 @@
       }
     },
     "news": {
-      "fetchedAt": 1797944027965,
+      "fetchedAt": 1797944928084,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles",
+          "link": "https://www.coindesk.com/tech/2026/12/22/live-updates-bitcoin-steady-near-usd45-000-as-tech-sector-stumbles",
+          "pubDate": "2026-12-22 12:58:36",
+          "summary": "After a dramatic four-day run higher, Nasdaq-100 futures are down nearly 1.5%, led by declines of 4%- 5% in Anthropic, Nvidia, Broadcom, and Micron."
+        },
         {
           "source": "CoinDesk",
           "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
@@ -7860,13 +7867,6 @@
           "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
           "pubDate": "2026-12-21 20:52:58",
           "summary": "The legislation is on its way to President Trump&#39;s desk, but it doesn&#39;t address popular sports betting, focusing only on death, war, terrorism and assassination."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
-          "link": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
-          "pubDate": "2026-12-21 20:34:32",
-          "summary": "The SEC&#39;s overhaul could make it easier for onchain markets to compete with traditional platforms."
         },
         {
           "source": "CoinTelegraph",
@@ -7940,6 +7940,13 @@
         },
         {
           "source": "Decrypt",
+          "title": "Galaxy Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
+          "link": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+          "pubDate": "2026-12-22 12:56:57",
+          "summary": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal."
+        },
+        {
+          "source": "Decrypt",
           "title": "DOJ Seizes 48 Domains Behind &#39;PO Wealth Sharing&#39; Crypto Ponzi Scheme",
           "link": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
           "pubDate": "2026-12-22 10:05:07",
@@ -8000,27 +8007,20 @@
           "link": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
           "pubDate": "2026-12-21 09:50:01",
           "summary": "OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access."
-        },
-        {
-          "source": "Decrypt",
-          "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
-          "link": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
-          "pubDate": "2026-12-20 15:01:04",
-          "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October&#39;s Binance haul."
         }
       ],
       "perCoin": {
         "BTC": {
-          "sentiment": "BULLISH",
-          "impact": 0.33,
+          "sentiment": "BEARISH",
+          "impact": -0.17,
           "sources": [
             "CoinDesk",
             "CoinTelegraph",
             "Decrypt"
           ],
           "multiSourced": true,
-          "critical": false,
-          "critHead": ""
+          "critical": true,
+          "critHead": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles"
         },
         "ETH": {
           "sentiment": "BULLISH",
@@ -8115,24 +8115,29 @@
           "critHead": ""
         }
       },
-      "breaker": [],
+      "breaker": [
+        {
+          "coin": "BTC",
+          "head": "Live updates: Bitcoin steady near $45,000 as tech sector stumbles"
+        }
+      ],
       "fearGreed": {
         "value": 12,
         "classification": "Extreme Fear",
-        "t": 1797944027965
+        "t": 1797944928084
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1797942229032,
+      "fetchedAt": 1797944929197,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
         "ARB": 20,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 7.58,
+        "ZRO": 7.7,
         "ETHFI": 20,
         "ENA": -20,
         "EIGEN": 20,
@@ -8144,84 +8149,84 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 387.87,
+          "pct": 370.3,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 659.16,
+          "pct": 629.29,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 21.21,
+          "pct": 21.53,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 75.78,
+          "pct": 76.93,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 378.12,
+          "pct": 383.82,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 7.58,
+          "pct": 7.7,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 45.1,
+          "pct": 45.78,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 20.5,
+          "pct": 20.81,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 65.99,
+          "pct": 66.99,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 104.85,
+          "pct": 106.44,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 228.53,
+          "pct": 226.57,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1200.79,
+          "pct": 1211.39,
           "lev": 10
         }
       ]
@@ -12073,7 +12078,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1655,
-        "updatedAt": 1797944034361
+        "updatedAt": 1797944936456
       }
     },
     "champion": {
@@ -12089,7 +12094,7 @@
       "deflatedT": -2.82,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797944034360,
+      "updatedAt": 1797944936455,
       "gen": 335
     },
     "factory": {
