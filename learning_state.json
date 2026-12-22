@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1797909827243,
+  "updatedAt": 1797910724671,
   "brain": {
     "v": 1,
-    "gen": 331,
-    "cycles": 1991,
+    "gen": 332,
+    "cycles": 1992,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1797905324965,
+    "lastOptAt": 1797910722505,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -44,7 +44,7 @@
       "smc": 0.45,
       "statarb": 0.61,
       "tsmom": 1.004,
-      "emax": 0.71
+      "emax": 0.72
     },
     "bayesian": {
       "elder": {
@@ -3699,7 +3699,7 @@
         "lockedR": 0,
         "mfe": 0.1856786392251606,
         "mae": -0.7427145569006562,
-        "lastBarT": 1797909600000
+        "lastBarT": 1797910500000
       },
       {
         "id": "sig_BNBUSDT_1797869328017",
@@ -7159,6 +7159,26 @@
     ],
     "journal": [
       {
+        "t": 1797910724649,
+        "type": "CYCLE",
+        "text": "[CYCLE #1992] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797910722505,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (59 trade OOS, -0.159R/trade, win 59.3%, t=-1.28) | Meta-model belum aktif (1655 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.266R)"
+      },
+      {
+        "t": 1797910722505,
+        "type": "GEN",
+        "text": "[GEN #332] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-47.92R, 321 trade, Win 60.4%, t=-2.93 vs hurdle 2.15)"
+      },
+      {
+        "t": 1797910722084,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797909827221,
         "type": "CYCLE",
         "text": "[CYCLE #1991] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8637,26 +8657,6 @@
         "t": 1797733425989,
         "type": "CYCLE",
         "text": "[CYCLE #1871] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797733423418,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797732526759,
-        "type": "CYCLE",
-        "text": "[CYCLE #1870] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797732523436,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797731628378,
-        "type": "CYCLE",
-        "text": "[CYCLE #1869] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8918,9 +8918,9 @@
       "losses": 20,
       "be": 0,
       "tp1Hits": 30,
-      "newsIngested": 55170,
+      "newsIngested": 55200,
       "lessons": 2,
-      "backtests": 54130,
+      "backtests": 54160,
       "netR": -14.55,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
@@ -8933,7 +8933,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797909823889,
+      "fetchedAt": 1797910722084,
       "items": [
         {
           "source": "CoinDesk",
@@ -9269,7 +9269,7 @@
       "fearGreed": {
         "value": 12,
         "classification": "Extreme Fear",
-        "t": 1797909823889
+        "t": 1797910722084
       },
       "lastErrors": []
     },
@@ -13213,7 +13213,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1655,
-        "updatedAt": 1797909824979
+        "updatedAt": 1797910722505
       }
     },
     "champion": {
@@ -13229,8 +13229,8 @@
       "deflatedT": -5.08,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797909824978,
-      "gen": 331
+      "updatedAt": 1797910722505,
+      "gen": 332
     },
     "factory": {
       "updatedAt": 1797899027803,
