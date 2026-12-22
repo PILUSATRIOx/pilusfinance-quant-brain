@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1797934863623,
+  "updatedAt": 1797935951873,
   "brain": {
     "v": 1,
-    "gen": 333,
-    "cycles": 2002,
+    "gen": 334,
+    "cycles": 2004,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1797916124324,
+    "lastOptAt": 1797935929603,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -35,16 +35,16 @@
       "volConfirmMult": 1.16
     },
     "weights": {
-      "elder": 0.67,
+      "elder": 0.68,
       "donchian": 0.69,
-      "bbrev": 0.76,
-      "wyckoff": 0.75,
+      "bbrev": 0.74,
+      "wyckoff": 0.72,
       "rsidiv": 0.54,
-      "macdm": 0.72,
-      "smc": 0.44,
-      "statarb": 0.6,
+      "macdm": 0.71,
+      "smc": 0.4,
+      "statarb": 0.58,
       "tsmom": 1.004,
-      "emax": 0.72
+      "emax": 0.7
     },
     "bayesian": {
       "elder": {
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.45,
+    "lastHurst": 0.55,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -6622,6 +6622,31 @@
     ],
     "journal": [
       {
+        "t": 1797935951823,
+        "type": "CYCLE",
+        "text": "[CYCLE #2004] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1797935929604,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (59 trade OOS, -0.159R/trade, win 59.3%, t=-1.28) | Meta-model belum aktif (1655 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.268R)"
+      },
+      {
+        "t": 1797935929604,
+        "type": "GEN",
+        "text": "[GEN #334] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-39.44R, 211 trade, Win 59.7%, t=-2.98 vs hurdle 2.15)"
+      },
+      {
+        "t": 1797935929098,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1797935068266,
+        "type": "CYCLE",
+        "text": "[CYCLE #2003] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
         "t": 1797934863548,
         "type": "CYCLE",
         "text": "[CYCLE #2002] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8095,31 +8120,6 @@
         "t": 1797744222213,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797743324818,
-        "type": "CYCLE",
-        "text": "[CYCLE #1882] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797743321978,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797742426825,
-        "type": "CYCLE",
-        "text": "[CYCLE #1881] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797742422208,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797741526745,
-        "type": "CYCLE",
-        "text": "[CYCLE #1880] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8381,9 +8381,9 @@
       "losses": 20,
       "be": 0,
       "tp1Hits": 31,
-      "newsIngested": 55470,
+      "newsIngested": 55500,
       "lessons": 2,
-      "backtests": 54400,
+      "backtests": 54460,
       "netR": -14.55,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
@@ -8396,7 +8396,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1797934781320,
+      "fetchedAt": 1797935929098,
       "items": [
         {
           "source": "CoinDesk",
@@ -8470,6 +8470,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+          "link": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-22 10:14:15",
+          "summary": "    Bitcoin declined after the US passed a bill limiting China’s access to advanced AI chips and to renting US computing power, despite snapping a 45-day loss-selling streak. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
           "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-22 09:27:56",
@@ -8530,13 +8537,6 @@
           "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-21 21:00:29",
           "summary": "    Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
-          "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-21 20:38:35",
-          "summary": "    The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients. "
         },
         {
           "source": "Decrypt",
@@ -8726,7 +8726,7 @@
       "fearGreed": {
         "value": 12,
         "classification": "Extreme Fear",
-        "t": 1797934781320
+        "t": 1797935929098
       },
       "lastErrors": []
     },
@@ -12583,7 +12583,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1655,
-        "updatedAt": 1797934801383
+        "updatedAt": 1797935929604
       }
     },
     "champion": {
@@ -12599,8 +12599,8 @@
       "deflatedT": -5.13,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797934801377,
-      "gen": 333
+      "updatedAt": 1797935929604,
+      "gen": 334
     },
     "factory": {
       "updatedAt": 1797899027803,
