@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1797942257417,
+  "updatedAt": 1797943151292,
   "brain": {
     "v": 1,
     "gen": 335,
     "cycles": 2011,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 3,
+    "optCursor": 6,
     "scanCursor": 0,
     "lastOptAt": 1797941327674,
     "autoExecBursa": false,
@@ -6022,6 +6022,11 @@
     ],
     "journal": [
       {
+        "t": 1797943127959,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1797942257398,
         "type": "CYCLE",
         "text": "[CYCLE #2011] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7515,11 +7520,6 @@
         "t": 1797749625123,
         "type": "CYCLE",
         "text": "[CYCLE #1889] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797749622347,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -7781,7 +7781,7 @@
       "losses": 20,
       "be": 0,
       "tp1Hits": 31,
-      "newsIngested": 55650,
+      "newsIngested": 55680,
       "lessons": 2,
       "backtests": 54520,
       "netR": -14.55,
@@ -7796,8 +7796,15 @@
       }
     },
     "news": {
-      "fetchedAt": 1797942228354,
+      "fetchedAt": 1797943127959,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+          "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+          "pubDate": "2026-12-22 12:23:21",
+          "summary": "The U.S. asset manager&#39;s fund would issue shares on Ethereum through Superstate, joining a growing number of traditional financial firms looking to manage the assets backing digital dollars."
+        },
         {
           "source": "CoinDesk",
           "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
@@ -7862,11 +7869,11 @@
           "summary": "The SEC&#39;s overhaul could make it easier for onchain markets to compete with traditional platforms."
         },
         {
-          "source": "CoinDesk",
-          "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
-          "link": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
-          "pubDate": "2026-12-21 16:45:59",
-          "summary": "The Ethereum treasury&#39;s 76-week ether buying spree is over, Lee confirmed to CoinDesk."
+          "source": "CoinTelegraph",
+          "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+          "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-22 12:21:50",
+          "summary": "    Russian lawmakers have approved criminal penalties for illegal crypto mining, including fines of up to $18,000 for unregistered operators under the basic offense. "
         },
         {
           "source": "CoinTelegraph",
@@ -7930,13 +7937,6 @@
           "link": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-22 00:25:54",
           "summary": "    Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.  "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Bangladesh banks begin restoring online services after cyberattack fears",
-          "link": "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-21 23:56:36",
-          "summary": "    Dozens of lenders suspended or restricted digital banking services as a precaution, though the central bank says no major cyberattacks or financial losses have been reported. "
         },
         {
           "source": "Decrypt",
@@ -8119,7 +8119,7 @@
       "fearGreed": {
         "value": 12,
         "classification": "Extreme Fear",
-        "t": 1797942228354
+        "t": 1797943127959
       },
       "lastErrors": []
     },
@@ -12073,7 +12073,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1655,
-        "updatedAt": 1797942235474
+        "updatedAt": 1797943134340
       }
     },
     "champion": {
@@ -12089,7 +12089,7 @@
       "deflatedT": -2.82,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1797942235473,
+      "updatedAt": 1797943134339,
       "gen": 335
     },
     "factory": {
