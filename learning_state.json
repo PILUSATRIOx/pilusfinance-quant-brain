@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1798011693586,
+  "updatedAt": 1798011997200,
   "brain": {
     "v": 1,
-    "gen": 345,
-    "cycles": 2075,
+    "gen": 346,
+    "cycles": 2076,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1797998025436,
+    "lastOptAt": 1798011993155,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -35,13 +35,13 @@
       "volConfirmMult": 1.16
     },
     "weights": {
-      "elder": 0.67,
+      "elder": 0.66,
       "donchian": 0.75,
       "bbrev": 0.72,
       "wyckoff": 0.74,
-      "rsidiv": 0.56,
+      "rsidiv": 0.55,
       "macdm": 0.7,
-      "smc": 0.41,
+      "smc": 0.44,
       "statarb": 0.58,
       "tsmom": 1.004,
       "emax": 0.74
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.44,
+    "lastHurst": 0.55,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -3394,7 +3394,7 @@
         "lockedR": 0.3999999999999987,
         "mfe": 0.9566006158260558,
         "mae": 0,
-        "lastBarT": 1798011600000
+        "lastBarT": 1798011900000
       },
       {
         "id": "sig_AAPL_1797957532629",
@@ -7180,6 +7180,21 @@
     ],
     "journal": [
       {
+        "t": 1798011997168,
+        "type": "CYCLE",
+        "text": "[CYCLE #2076] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798011993156,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (59 trade OOS, -0.159R/trade, win 59.3%, t=-1.28) | Meta-model belum aktif (1670 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.262R)"
+      },
+      {
+        "t": 1798011993155,
+        "type": "GEN",
+        "text": "[GEN #346] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-35.66R, 235 trade, Win 60%, t=-2.55 vs hurdle 2.15)"
+      },
+      {
         "t": 1798011693427,
         "type": "CYCLE",
         "text": "[CYCLE #2075] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8663,21 +8678,6 @@
         "t": 1797869323331,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 14 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797868466991,
-        "type": "CYCLE",
-        "text": "[CYCLE #1951] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797868460806,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 14 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797867551945,
-        "type": "CYCLE",
-        "text": "[CYCLE #1950] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8951,7 +8951,7 @@
       "tp1Hits": 33,
       "newsIngested": 57450,
       "lessons": 2,
-      "backtests": 56320,
+      "backtests": 56350,
       "netR": -13.87,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
@@ -13300,7 +13300,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1670,
-        "updatedAt": 1798011690791
+        "updatedAt": 1798011993156
       }
     },
     "champion": {
@@ -13316,8 +13316,8 @@
       "deflatedT": -4.7,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798011690789,
-      "gen": 345
+      "updatedAt": 1798011993155,
+      "gen": 346
     },
     "factory": {
       "updatedAt": 1797985426410,
