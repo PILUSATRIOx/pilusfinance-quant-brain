@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798004326668,
+  "updatedAt": 1798011693586,
   "brain": {
     "v": 1,
     "gen": 345,
-    "cycles": 2074,
+    "cycles": 2075,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1797998025436,
     "autoExecBursa": false,
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.5,
+    "lastHurst": 0.44,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -3394,7 +3394,7 @@
         "lockedR": 0.3999999999999987,
         "mfe": 0.9566006158260558,
         "mae": 0,
-        "lastBarT": 1798004100000
+        "lastBarT": 1798011600000
       },
       {
         "id": "sig_AAPL_1797957532629",
@@ -7180,6 +7180,16 @@
     ],
     "journal": [
       {
+        "t": 1798011693427,
+        "type": "CYCLE",
+        "text": "[CYCLE #2075] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798011689280,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798004326632,
         "type": "CYCLE",
         "text": "[CYCLE #2074] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8668,16 +8678,6 @@
         "t": 1797867551945,
         "type": "CYCLE",
         "text": "[CYCLE #1950] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797867533580,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (59 trade OOS, -0.158R/trade, win 59.3%, t=-1.28) | Meta-model belum aktif (1650 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.258R)"
-      },
-      {
-        "t": 1797867533579,
-        "type": "GEN",
-        "text": "[GEN #325] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-53.33R, 317 trade, Win 59.6%, t=-3.29 vs hurdle 2.15)"
       }
     ],
     "accuracyHistory": [
@@ -8949,9 +8949,9 @@
       "losses": 20,
       "be": 0,
       "tp1Hits": 33,
-      "newsIngested": 57420,
+      "newsIngested": 57450,
       "lessons": 2,
-      "backtests": 56290,
+      "backtests": 56320,
       "netR": -13.87,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
@@ -8964,8 +8964,22 @@
       }
     },
     "news": {
-      "fetchedAt": 1798004235148,
+      "fetchedAt": 1798011689280,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Inside Claude&#39;s review of bitcoin&#39;s quantum defenses and the gaps it found",
+          "link": "https://www.coindesk.com/tech/2026/12/23/anthropic-s-claude-flags-gaps-in-bitcoin-s-plan-to-guard-against-quantum-computers",
+          "pubDate": "2026-12-23 06:43:02",
+          "summary": "The review says wallets could sidestep the proposed protection and warns that one poorly designed rule change could make blocks take ten times longer to check."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Ethereum&#39;s plan to survive quantum computers favors its biggest ETH stakers",
+          "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
+          "pubDate": "2026-12-23 06:02:31",
+          "summary": "Developers agreed to adopt a proposal that would concentrate the power to finalize transactions among up to 6,144 large validators as Ethereum prepares for quantum-resistant cryptography."
+        },
         {
           "source": "CoinDesk",
           "title": "Zcash outperformed bitcoin in crypto&#39;s latest bounce. That&#39;s only half the story.",
@@ -9023,18 +9037,11 @@
           "summary": "The payout follows Galaxy&#39;s decision to pull out of a $1.2 billion acquisition in 2022 as crypto markets crumbled."
         },
         {
-          "source": "CoinDesk",
-          "title": "Binance responds to Coinbase&#39;s Armstrong: What looked like noise was actually progress in technology",
-          "link": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
-          "pubDate": "2026-12-22 09:32:09",
-          "summary": "In an exclusive interview, Binance&#39;s Catherine Chen said frothy early cycles built real technological foundations and argues tokens tied to genuine usage will endure alongside bitcoin and stablecoins."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
-          "link": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
-          "pubDate": "2026-12-22 08:10:47",
-          "summary": "The U.S. Department of Justice&#39;s Scam Center Strike Force has seized 48 web domains linked to a multi-year cryptocurrency Ponzi scheme operating as PO Wealth Sharing and Vantapeak."
+          "source": "CoinTelegraph",
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-23 05:57:22",
+          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
         },
         {
           "source": "CoinTelegraph",
@@ -9052,17 +9059,10 @@
         },
         {
           "source": "CoinTelegraph",
-          "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+          "title": "Crypto exchange Paribu to cover losses after hot wallet theft",
           "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-22 23:02:28",
-          "summary": "    Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wallets.  "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-22 22:41:22",
-          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
+          "summary": "    Paribu confirmed the incident involved unauthorized withdrawals and has pledged to cover all losses. "
         },
         {
           "source": "CoinTelegraph",
@@ -9286,15 +9286,112 @@
       "fearGreed": {
         "value": 10,
         "classification": "Extreme Fear",
-        "t": 1798004235148
+        "t": 1798011689280
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1798003894821,
-      "bias": {},
-      "positions": []
+      "fetchedAt": 1798011690106,
+      "bias": {
+        "ETH": 20,
+        "HYPE": -40,
+        "ARB": 20,
+        "LDO": 20,
+        "AAVE": 20,
+        "ZRO": 8.16,
+        "ETHFI": 20,
+        "ENA": -20,
+        "EIGEN": 20,
+        "MEGA": 20,
+        "GRASS": 20
+      },
+      "positions": [
+        {
+          "whale": "0x37b81a",
+          "coin": "ETH",
+          "side": "LONG",
+          "pct": 356.79,
+          "lev": 20
+        },
+        {
+          "whale": "0x37b81a",
+          "coin": "HYPE",
+          "side": "SHORT",
+          "pct": 606.34,
+          "lev": 10
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "ARB",
+          "side": "LONG",
+          "pct": 22.82,
+          "lev": 10
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "LDO",
+          "side": "LONG",
+          "pct": 81.53,
+          "lev": 5
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "AAVE",
+          "side": "LONG",
+          "pct": 406.8,
+          "lev": 10
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "ZRO",
+          "side": "LONG",
+          "pct": 8.16,
+          "lev": 5
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "ETHFI",
+          "side": "LONG",
+          "pct": 48.52,
+          "lev": 5
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "ENA",
+          "side": "SHORT",
+          "pct": 22.06,
+          "lev": 10
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "EIGEN",
+          "side": "LONG",
+          "pct": 71,
+          "lev": 5
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "MEGA",
+          "side": "LONG",
+          "pct": 112.81,
+          "lev": 3
+        },
+        {
+          "whale": "0xfdf891",
+          "coin": "GRASS",
+          "side": "LONG",
+          "pct": 236.64,
+          "lev": 3
+        },
+        {
+          "whale": "0x03ef8f",
+          "coin": "HYPE",
+          "side": "SHORT",
+          "pct": 1209.34,
+          "lev": 10
+        }
+      ]
     },
     "learnLog": [
       {
@@ -13203,7 +13300,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1670,
-        "updatedAt": 1798004324493
+        "updatedAt": 1798011690791
       }
     },
     "champion": {
@@ -13219,7 +13316,7 @@
       "deflatedT": -4.7,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798004324492,
+      "updatedAt": 1798011690789,
       "gen": 345
     },
     "factory": {
