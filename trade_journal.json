@@ -1,6 +1,73 @@
 {
   "trades": [
     {
+      "id": "sig_SUIUSDT_1797988127710",
+      "sym": "SUIUSDT",
+      "side": "SHORT",
+      "entry": 0.5687,
+      "sl": 0.5687,
+      "slInit": 0.5847986724712712,
+      "risk": 0.016098672471271166,
+      "rsiAtEntry": 54,
+      "tp1": 0.5558210620229831,
+      "tp2": 0.5429421240459661,
+      "tp3": 0.5284533188218221,
+      "momentumBurst": false,
+      "lev": 5,
+      "conf": 88,
+      "techScore": 88,
+      "extScore": 0,
+      "regime": "RANGING",
+      "hurst": 0.54,
+      "kalmanPrice": 0.5687,
+      "kalmanVelZ": -0.0128,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 54 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.86x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.54)",
+        "[INFO] Screen6: berita netral",
+        "[WARN] Screen9 (VPIN Toxicity): VPIN 0.787 tinggi",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "bbrev",
+          "side": "SHORT",
+          "note": "Touch Upper BB + RSI 71 overbought (mean reversion)",
+          "w": 0.53,
+          "barAge": 2
+        },
+        {
+          "strat": "statarb",
+          "side": "SHORT",
+          "note": "D.E. Shaw Z-Score (+2.91 sigma) mean-reversion deceleration (RSI 71)",
+          "w": 0.42,
+          "barAge": 2
+        }
+      ],
+      "atr": 0.00865985608997911,
+      "volPct": 1.5227459275503974,
+      "metaP": 0.542,
+      "metaEV": -0.252,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1797988127712,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.3999999999999987,
+      "mfe": 0.9566006158260558,
+      "mae": 0,
+      "lastBarT": 1798017000000,
+      "closedAt": 1798029426672,
+      "netR": 0.29,
+      "closeReason": "Trail/BE exit di 0.5687"
+    },
+    {
       "id": "sig_SUIUSDT_1797912526873",
       "sym": "SUIUSDT",
       "side": "SHORT",
@@ -3594,5 +3661,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1798016024461
+  "updatedAt": 1798029431901
 }
