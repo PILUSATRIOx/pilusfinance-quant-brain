@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798142067709,
+  "updatedAt": 1798142956468,
   "brain": {
     "v": 1,
     "gen": 366,
-    "cycles": 2200,
+    "cycles": 2201,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1798138454294,
     "autoExecBursa": false,
@@ -3632,6 +3632,74 @@
       }
     },
     "signals": [
+      {
+        "id": "sig_DOGEUSDT_1798142954891",
+        "sym": "DOGEUSDT",
+        "side": "SHORT",
+        "entry": 0.0493,
+        "sl": 0.05030945575148113,
+        "slInit": 0.05030945575148113,
+        "risk": 0.0010094557514811304,
+        "rsiAtEntry": 40,
+        "tp1": 0.04849243539881509,
+        "tp2": 0.04768487079763019,
+        "tp3": 0.04677636062129717,
+        "momentumBurst": false,
+        "lev": 5,
+        "conf": 81,
+        "techScore": 81,
+        "extScore": 0,
+        "regime": "RANGING",
+        "hurst": 0.57,
+        "kalmanPrice": 0.0493,
+        "kalmanVelZ": -0.4186,
+        "bayesProb": 0.55,
+        "factors": [
+          "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+          "[OK] Screen2: RSI 40 zona momentum sehat",
+          "[OK] Screen3 (Williams): SL 1.86x ATR",
+          "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.57)",
+          "[INFO] Screen6: berita netral",
+          "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+        ],
+        "votes": [
+          {
+            "strat": "wyckoff",
+            "side": "SHORT",
+            "note": "WYCKOFF UPTHRUST: sweep atas range lalu reject + volume",
+            "w": 0.55,
+            "barAge": 2
+          },
+          {
+            "strat": "smc",
+            "side": "SHORT",
+            "note": "SMC Swing-Failure Pattern: sweep liquidity atas, wick reject + volume",
+            "w": 0.42,
+            "barAge": 2
+          },
+          {
+            "strat": "statarb",
+            "side": "LONG",
+            "note": "D.E. Shaw Z-Score (-2.13 sigma) mean-reversion deceleration (RSI 40)",
+            "w": 0.55,
+            "barAge": 0
+          }
+        ],
+        "atr": 0.0005438877971342297,
+        "volPct": 1.103220683842251,
+        "metaP": 0.481,
+        "metaEV": -0.358,
+        "riskMult": 0,
+        "policy": "SCORE",
+        "systemVerified": false,
+        "status": "OPEN",
+        "createdAt": 1798142954893,
+        "tp1Hit": false,
+        "beActive": false,
+        "lockedR": 0,
+        "mfe": 0,
+        "mae": 0
+      },
       {
         "id": "sig_BTCUSDT_1798132131915",
         "sym": "BTCUSDT",
@@ -7551,6 +7619,21 @@
     ],
     "journal": [
       {
+        "t": 1798142956421,
+        "type": "CYCLE",
+        "text": "[CYCLE #2201] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798142954895,
+        "type": "SIGNAL",
+        "text": "[SIGNAL] SHORT DOGEUSDT @ 0.0493 | Skor 81/100 | P(menang) 48% | EV -0.358R | rezim RANGING (H=0.57) | 3 strategi: wyckoff+smc+statarb | PAPER"
+      },
+      {
+        "t": 1798142952502,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798142066169,
         "type": "CYCLE",
         "text": "[CYCLE #2200] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9034,21 +9117,6 @@
         "t": 1798003894891,
         "type": "CYCLE",
         "text": "[CYCLE #2072] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797998927669,
-        "type": "CYCLE",
-        "text": "[CYCLE #2071] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797998923463,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797998027232,
-        "type": "CYCLE",
-        "text": "[CYCLE #2070] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -9330,9 +9398,9 @@
       "losses": 21,
       "be": 0,
       "tp1Hits": 36,
-      "newsIngested": 60990,
+      "newsIngested": 61020,
       "lessons": 2,
-      "backtests": 59740,
+      "backtests": 59770,
       "netR": -14.75,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
@@ -9345,7 +9413,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798142047044,
+      "fetchedAt": 1798142952502,
       "items": [
         {
           "source": "CoinDesk",
@@ -9673,7 +9741,7 @@
       "fearGreed": {
         "value": 13,
         "classification": "Extreme Fear",
-        "t": 1798142047044
+        "t": 1798142952502
       },
       "lastErrors": []
     },
@@ -13697,7 +13765,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1695,
-        "updatedAt": 1798142050267
+        "updatedAt": 1798142952967
       }
     },
     "champion": {
@@ -13713,7 +13781,7 @@
       "deflatedT": -4.69,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798142050266,
+      "updatedAt": 1798142952961,
       "gen": 366
     },
     "factory": {
