@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1798115053927,
+  "updatedAt": 1798115947771,
   "brain": {
     "v": 1,
-    "gen": 361,
-    "cycles": 2170,
+    "gen": 362,
+    "cycles": 2171,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1798104224250,
+    "lastOptAt": 1798115924605,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -35,16 +35,16 @@
       "volConfirmMult": 1.16
     },
     "weights": {
-      "elder": 0.65,
-      "donchian": 0.75,
-      "bbrev": 0.75,
-      "wyckoff": 0.75,
-      "rsidiv": 0.53,
-      "macdm": 0.7,
+      "elder": 0.66,
+      "donchian": 0.79,
+      "bbrev": 0.71,
+      "wyckoff": 0.76,
+      "rsidiv": 0.54,
+      "macdm": 0.74,
       "smc": 0.5,
-      "statarb": 0.59,
+      "statarb": 0.55,
       "tsmom": 1.004,
-      "emax": 0.74
+      "emax": 0.7
     },
     "bayesian": {
       "elder": {
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.42,
+    "lastHurst": 0.55,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -6283,6 +6283,26 @@
     ],
     "journal": [
       {
+        "t": 1798115924605,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (59 trade OOS, -0.159R/trade, win 59.3%, t=-1.28) | Meta-model belum aktif (1694 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.255R)"
+      },
+      {
+        "t": 1798115924605,
+        "type": "GEN",
+        "text": "[GEN #362] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: MACD Momentum Trend (BELUM SIGNIFIKAN) (-5.33R, 51 trade, Win 58.8%, t=-0.76 vs hurdle 2.15)"
+      },
+      {
+        "t": 1798115924357,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1798115059235,
+        "type": "CYCLE",
+        "text": "[CYCLE #2171] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
         "t": 1798115030994,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
@@ -7761,26 +7781,6 @@
         "t": 1797973722353,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797972827632,
-        "type": "CYCLE",
-        "text": "[CYCLE #2042] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797972822418,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797971928392,
-        "type": "CYCLE",
-        "text": "[CYCLE #2041] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797971923438,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -8057,9 +8057,9 @@
       "losses": 20,
       "be": 0,
       "tp1Hits": 34,
-      "newsIngested": 60180,
+      "newsIngested": 60210,
       "lessons": 2,
-      "backtests": 59080,
+      "backtests": 59110,
       "netR": -13.58,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
@@ -8072,7 +8072,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798115030994,
+      "fetchedAt": 1798115924357,
       "items": [
         {
           "source": "CoinDesk",
@@ -8146,6 +8146,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+          "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-24 12:24:16",
+          "summary": "    Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "US Treasury finalizes rules for state oversight of stablecoins",
           "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-24 10:56:22",
@@ -8206,13 +8213,6 @@
           "link": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-23 18:08:28",
           "summary": "    The new rules are set to take effect in July 2027, introducing authorization requirements for crypto businesses and a tax framework for investors’ profits. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
-          "link": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-23 17:40:18",
-          "summary": "    Traders are pricing in an 85% chance of a January rate hike, while US spot Bitcoin ETF net outflows have reached $2 billion in December. "
         },
         {
           "source": "Decrypt",
@@ -8299,10 +8299,11 @@
           "critHead": ""
         },
         "ETH": {
-          "sentiment": "NEUTRAL",
-          "impact": 0,
+          "sentiment": "BEARISH",
+          "impact": -0.17,
           "sources": [
             "CoinDesk",
+            "CoinTelegraph",
             "Decrypt"
           ],
           "multiSourced": true,
@@ -8399,7 +8400,7 @@
       "fearGreed": {
         "value": 13,
         "classification": "Extreme Fear",
-        "t": 1798115030994
+        "t": 1798115924357
       },
       "lastErrors": []
     },
@@ -12358,7 +12359,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1694,
-        "updatedAt": 1798115031967
+        "updatedAt": 1798115924605
       }
     },
     "champion": {
@@ -12374,8 +12375,8 @@
       "deflatedT": -2.9,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798115031966,
-      "gen": 361
+      "updatedAt": 1798115924605,
+      "gen": 362
     },
     "factory": {
       "updatedAt": 1798071825978,
