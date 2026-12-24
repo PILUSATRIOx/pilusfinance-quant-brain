@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798118731189,
+  "updatedAt": 1798119603289,
   "brain": {
     "v": 1,
     "gen": 362,
-    "cycles": 2175,
+    "cycles": 2176,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1798115924605,
     "autoExecBursa": false,
@@ -6283,6 +6283,16 @@
     ],
     "journal": [
       {
+        "t": 1798119603005,
+        "type": "CYCLE",
+        "text": "[CYCLE #2176] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798119559824,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798118731126,
         "type": "CYCLE",
         "text": "[CYCLE #2175] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7771,16 +7781,6 @@
         "t": 1797976434164,
         "type": "CYCLE",
         "text": "[CYCLE #2046] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797976431037,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (59 trade OOS, -0.159R/trade, win 59.3%, t=-1.28) | Meta-model belum aktif (1667 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.269R)"
-      },
-      {
-        "t": 1797976431036,
-        "type": "GEN",
-        "text": "[GEN #341] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-48.34R, 319 trade, Win 60.5%, t=-2.97 vs hurdle 2.15)"
       }
     ],
     "accuracyHistory": [
@@ -8057,7 +8057,7 @@
       "losses": 20,
       "be": 0,
       "tp1Hits": 34,
-      "newsIngested": 60300,
+      "newsIngested": 60330,
       "lessons": 2,
       "backtests": 59110,
       "netR": -13.58,
@@ -8072,7 +8072,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798118684869,
+      "fetchedAt": 1798119559824,
       "items": [
         {
           "source": "CoinDesk",
@@ -8146,6 +8146,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Here’s what happened in crypto today",
+          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-24 13:25:01",
+          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Russia’s largest bank Sberbank rolls out crypto trading",
           "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-24 12:24:16",
@@ -8164,13 +8171,6 @@
           "link": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-24 09:08:08",
           "summary": "    Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-24 06:00:00",
-          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
         },
         {
           "source": "CoinTelegraph",
@@ -8400,13 +8400,13 @@
       "fearGreed": {
         "value": 13,
         "classification": "Extreme Fear",
-        "t": 1798118684869
+        "t": 1798119559824
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1798117725806,
+      "fetchedAt": 1798119561160,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
@@ -8425,14 +8425,14 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 347.45,
+          "pct": 352.88,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 590.46,
+          "pct": 599.69,
           "lev": 10
         },
         {
@@ -8453,7 +8453,7 @@
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 301.81,
+          "pct": 301.83,
           "lev": 10
         },
         {
@@ -8481,28 +8481,28 @@
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 52.67,
+          "pct": 52.68,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 83.69,
+          "pct": 83.7,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 193.64,
+          "pct": 192.97,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1146.22,
+          "pct": 1156.59,
           "lev": 10
         }
       ]
@@ -12359,7 +12359,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1694,
-        "updatedAt": 1798118697886
+        "updatedAt": 1798119573727
       }
     },
     "champion": {
@@ -12375,7 +12375,7 @@
       "deflatedT": -2.9,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798118697881,
+      "updatedAt": 1798119573726,
       "gen": 362
     },
     "factory": {
