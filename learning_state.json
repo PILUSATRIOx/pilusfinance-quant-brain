@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1798081726582,
+  "updatedAt": 1798082627507,
   "brain": {
     "v": 1,
-    "gen": 356,
-    "cycles": 2141,
+    "gen": 357,
+    "cycles": 2142,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1798077223300,
+    "lastOptAt": 1798082625377,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.42,
+    "lastHurst": 0.55,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -7483,6 +7483,26 @@
     ],
     "journal": [
       {
+        "t": 1798082627482,
+        "type": "CYCLE",
+        "text": "[CYCLE #2142] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798082625377,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (59 trade OOS, -0.159R/trade, win 59.3%, t=-1.28) | Meta-model belum aktif (1687 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.257R)"
+      },
+      {
+        "t": 1798082625377,
+        "type": "GEN",
+        "text": "[GEN #357] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-49.48R, 324 trade, Win 60.5%, t=-3.03 vs hurdle 2.15)"
+      },
+      {
+        "t": 1798082625091,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798081726557,
         "type": "CYCLE",
         "text": "[CYCLE #2141] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8961,26 +8981,6 @@
         "t": 1797950692779,
         "type": "WIN",
         "text": "[WIN] SOLUSDT SHORT +0.23R — Trail/BE exit di 57.5473 (MFE 1.07R)"
-      },
-      {
-        "t": 1797950692779,
-        "type": "TP1",
-        "text": "[TP1 LOCKED] TP1 SOLUSDT tercapai -> 50% ditutup, SL digeser ke breakeven"
-      },
-      {
-        "t": 1797950692671,
-        "type": "WIN",
-        "text": "[WIN] SUIUSDT SHORT +0.45R — Trail/BE exit di 0.5577 (MFE 1.50R)"
-      },
-      {
-        "t": 1797945851366,
-        "type": "CYCLE",
-        "text": "[CYCLE #2015] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797945828457,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -9257,9 +9257,9 @@
       "losses": 20,
       "be": 0,
       "tp1Hits": 34,
-      "newsIngested": 59370,
+      "newsIngested": 59400,
       "lessons": 2,
-      "backtests": 58300,
+      "backtests": 58330,
       "netR": -13.58,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
@@ -9272,7 +9272,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798081724297,
+      "fetchedAt": 1798082625091,
       "items": [
         {
           "source": "CoinDesk",
@@ -9599,7 +9599,7 @@
       "fearGreed": {
         "value": 13,
         "classification": "Extreme Fear",
-        "t": 1798081724297
+        "t": 1798082625091
       },
       "lastErrors": []
     },
@@ -13563,7 +13563,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1687,
-        "updatedAt": 1798081724601
+        "updatedAt": 1798082625377
       }
     },
     "champion": {
@@ -13579,8 +13579,8 @@
       "deflatedT": -5.18,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798081724600,
-      "gen": 356
+      "updatedAt": 1798082625377,
+      "gen": 357
     },
     "factory": {
       "updatedAt": 1798071825978,
