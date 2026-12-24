@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1798132134584,
+  "updatedAt": 1798133031945,
   "brain": {
     "v": 1,
-    "gen": 364,
-    "cycles": 2189,
+    "gen": 365,
+    "cycles": 2190,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1798127623344,
+    "lastOptAt": 1798133029433,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -36,15 +36,15 @@
     },
     "weights": {
       "elder": 0.66,
-      "donchian": 0.82,
-      "bbrev": 0.68,
-      "wyckoff": 0.78,
+      "donchian": 0.8,
+      "bbrev": 0.69,
+      "wyckoff": 0.76,
       "rsidiv": 0.54,
-      "macdm": 0.78,
-      "smc": 0.69,
-      "statarb": 0.52,
+      "macdm": 0.75,
+      "smc": 0.6,
+      "statarb": 0.54,
       "tsmom": 1.004,
-      "emax": 0.64
+      "emax": 0.68
     },
     "bayesian": {
       "elder": {
@@ -329,15 +329,15 @@
           "wins": 11,
           "losses": 11,
           "winRate": 50,
-          "pf": 0.3558883513036492,
-          "exp": -0.4570961743048833,
-          "netR": -10.056115834707432,
-          "maxDD": 12.688098760842394,
-          "sumR2": 31.494806354788267,
+          "pf": 0.35276262514841855,
+          "exp": -0.4633842070414406,
+          "netR": -10.194452554911694,
+          "maxDD": 12.826435481046655,
+          "sumR2": 32.01301985407004,
           "grossW": 5.5562641852169055,
-          "grossL": 15.612380019924336,
-          "sd": 1.1317536808901556,
-          "tStat": -1.894379612733691,
+          "grossL": 15.750716740128597,
+          "sd": 1.139947190520573,
+          "tStat": -1.9066362070403569,
           "atrMult": 1.856,
           "window": "OOS_40",
           "regime": "TREND_UP",
@@ -1682,19 +1682,19 @@
           "dataStatus": "LIVE"
         },
         "MSFT": {
-          "trades": 5,
+          "trades": 4,
           "wins": 2,
-          "losses": 3,
-          "winRate": 40,
-          "pf": 0.6672199294663209,
-          "exp": -0.2962277588238714,
-          "netR": -1.4811387941193572,
-          "maxDD": 4.450803774829593,
-          "sumR2": 11.280665819648092,
+          "losses": 2,
+          "winRate": 50,
+          "pf": 0.9355653111373263,
+          "exp": -0.05113203663617738,
+          "netR": -0.20452814654470952,
+          "maxDD": 3.1741931272549455,
+          "sumR2": 9.650931074147131,
           "grossW": 2.969664980710236,
-          "grossL": 4.450803774829593,
-          "sd": 1.6463528930760123,
-          "tStat": -0.4023350086961018,
+          "grossL": 3.1741931272549455,
+          "sd": 1.792621277483979,
+          "tStat": -0.05704722718447635,
           "atrMult": 1.856,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -3692,8 +3692,9 @@
         "tp1Hit": false,
         "beActive": false,
         "lockedR": 0,
-        "mfe": 0,
-        "mae": 0
+        "mfe": 0.11148972244494336,
+        "mae": -0.0680879561378534,
+        "lastBarT": 1798132800000
       },
       {
         "id": "sig_SUIUSDT_1797988127710",
@@ -7546,6 +7547,26 @@
     ],
     "journal": [
       {
+        "t": 1798133031896,
+        "type": "CYCLE",
+        "text": "[CYCLE #2190] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798133029434,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (59 trade OOS, -0.159R/trade, win 59.3%, t=-1.28) | Meta-model belum aktif (1694 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.263R)"
+      },
+      {
+        "t": 1798133029433,
+        "type": "GEN",
+        "text": "[GEN #365] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-44.72R, 325 trade, Win 60.9%, t=-2.72 vs hurdle 2.15)"
+      },
+      {
+        "t": 1798133029122,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798132134549,
         "type": "CYCLE",
         "text": "[CYCLE #2189] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9024,26 +9045,6 @@
         "t": 1797989929893,
         "type": "CYCLE",
         "text": "[CYCLE #2061] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797989925168,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797989030632,
-        "type": "CYCLE",
-        "text": "[CYCLE #2060] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797989024656,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797988128264,
-        "type": "CYCLE",
-        "text": "[CYCLE #2059] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -9320,9 +9321,9 @@
       "losses": 20,
       "be": 0,
       "tp1Hits": 36,
-      "newsIngested": 60660,
+      "newsIngested": 60690,
       "lessons": 2,
-      "backtests": 59410,
+      "backtests": 59440,
       "netR": -13.58,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
@@ -9335,7 +9336,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798132130267,
+      "fetchedAt": 1798133029122,
       "items": [
         {
           "source": "CoinDesk",
@@ -9663,7 +9664,7 @@
       "fearGreed": {
         "value": 13,
         "classification": "Extreme Fear",
-        "t": 1798132130267
+        "t": 1798133029122
       },
       "lastErrors": []
     },
@@ -13672,7 +13673,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1694,
-        "updatedAt": 1798132131311
+        "updatedAt": 1798133029434
       }
     },
     "champion": {
@@ -13688,8 +13689,8 @@
       "deflatedT": -4.86,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798132131309,
-      "gen": 364
+      "updatedAt": 1798133029433,
+      "gen": 365
     },
     "factory": {
       "updatedAt": 1798071825978,
