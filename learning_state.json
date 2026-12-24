@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1798087127535,
+  "updatedAt": 1798088025584,
   "brain": {
     "v": 1,
-    "gen": 357,
-    "cycles": 2147,
+    "gen": 358,
+    "cycles": 2148,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1798082625377,
+    "lastOptAt": 1798088023396,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.42,
+    "lastHurst": 0.55,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -7483,6 +7483,26 @@
     ],
     "journal": [
       {
+        "t": 1798088025560,
+        "type": "CYCLE",
+        "text": "[CYCLE #2148] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798088023396,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (59 trade OOS, -0.159R/trade, win 59.3%, t=-1.28) | Meta-model belum aktif (1687 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.257R)"
+      },
+      {
+        "t": 1798088023396,
+        "type": "GEN",
+        "text": "[GEN #358] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-49.48R, 324 trade, Win 60.5%, t=-3.03 vs hurdle 2.15)"
+      },
+      {
+        "t": 1798088023107,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798087127511,
         "type": "CYCLE",
         "text": "[CYCLE #2147] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8961,26 +8981,6 @@
         "t": 1797954825102,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797953928120,
-        "type": "CYCLE",
-        "text": "[CYCLE #2021] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797953925424,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797953028728,
-        "type": "CYCLE",
-        "text": "[CYCLE #2020] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797953024409,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -9257,9 +9257,9 @@
       "losses": 20,
       "be": 0,
       "tp1Hits": 34,
-      "newsIngested": 59550,
+      "newsIngested": 59580,
       "lessons": 2,
-      "backtests": 58480,
+      "backtests": 58510,
       "netR": -13.58,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
@@ -9272,7 +9272,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798087125229,
+      "fetchedAt": 1798088023107,
       "items": [
         {
           "source": "CoinDesk",
@@ -9599,7 +9599,7 @@
       "fearGreed": {
         "value": 13,
         "classification": "Extreme Fear",
-        "t": 1798087125229
+        "t": 1798088023106
       },
       "lastErrors": []
     },
@@ -13563,7 +13563,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1687,
-        "updatedAt": 1798087125539
+        "updatedAt": 1798088023396
       }
     },
     "champion": {
@@ -13579,8 +13579,8 @@
       "deflatedT": -5.18,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798087125538,
-      "gen": 357
+      "updatedAt": 1798088023396,
+      "gen": 358
     },
     "factory": {
       "updatedAt": 1798071825978,
