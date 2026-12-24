@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798115954069,
+  "updatedAt": 1798117760913,
   "brain": {
     "v": 1,
     "gen": 362,
-    "cycles": 2172,
+    "cycles": 2174,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 0,
+    "optCursor": 6,
     "scanCursor": 0,
     "lastOptAt": 1798115924605,
     "autoExecBursa": false,
@@ -6283,6 +6283,26 @@
     ],
     "journal": [
       {
+        "t": 1798117760891,
+        "type": "CYCLE",
+        "text": "[CYCLE #2174] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798117725028,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1798116865238,
+        "type": "CYCLE",
+        "text": "[CYCLE #2173] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798116826454,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798115954030,
         "type": "CYCLE",
         "text": "[CYCLE #2172] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -7761,26 +7781,6 @@
         "t": 1797975528112,
         "type": "CYCLE",
         "text": "[CYCLE #2045] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797975524549,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797974626363,
-        "type": "CYCLE",
-        "text": "[CYCLE #2044] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797974622453,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1797973727899,
-        "type": "CYCLE",
-        "text": "[CYCLE #2043] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8057,7 +8057,7 @@
       "losses": 20,
       "be": 0,
       "tp1Hits": 34,
-      "newsIngested": 60210,
+      "newsIngested": 60270,
       "lessons": 2,
       "backtests": 59110,
       "netR": -13.58,
@@ -8072,8 +8072,15 @@
       }
     },
     "news": {
-      "fetchedAt": 1798115924357,
+      "fetchedAt": 1798117725028,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Bitcoin coils in a &#39;tight triangle&#39; after its plunge from $60,000. Here&#39;s what happens next",
+          "link": "https://www.coindesk.com/markets/2026/12/24/bitcoin-coils-in-a-tight-triangle-after-its-plunge-from-usd60-000-here-s-what-happens-next",
+          "pubDate": "2026-12-24 07:41:12",
+          "summary": "Buyers and sellers are locked in a standoff, and a break either way could set bitcoin&#39;s next big move, with bears holding a slight edge."
+        },
         {
           "source": "CoinDesk",
           "title": "Experimental crypto projects are ditching decimals to let miners train AI",
@@ -8136,13 +8143,6 @@
           "link": "https://www.coindesk.com/markets/2026/12/23/zcash-outperformed-bitcoin-in-crypto-s-latest-bounce-that-s-only-half-the-story",
           "pubDate": "2026-12-23 05:21:39",
           "summary": "Most major tokens are seeing traders shy away from fresh leverage on this bounce, while Zcash is pulling in new bets that could make its swings much rougher."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Bitcoin jumps to $48,000 as Anthropic&#39;s Claude has good things to say on cryptography upgrades",
-          "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-          "pubDate": "2026-12-22 22:04:29",
-          "summary": "The notes examine a proposed Bitcoin upgrade and the future of private payments on Zcash, weeks after Anthropic and OpenAI warned that AI had uncovered weaknesses in some of the cryptography protecting the internet."
         },
         {
           "source": "CoinTelegraph",
@@ -8287,8 +8287,8 @@
       ],
       "perCoin": {
         "BTC": {
-          "sentiment": "BULLISH",
-          "impact": 0.17,
+          "sentiment": "BEARISH",
+          "impact": -0.67,
           "sources": [
             "CoinDesk",
             "CoinTelegraph",
@@ -8400,22 +8400,22 @@
       "fearGreed": {
         "value": 13,
         "classification": "Extreme Fear",
-        "t": 1798115924357
+        "t": 1798117725028
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1798115031640,
+      "fetchedAt": 1798117725806,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 16.62,
+        "ARB": 16.93,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 5.94,
+        "ZRO": 6.05,
         "ETHFI": 20,
-        "ENA": -16.06,
+        "ENA": -16.37,
         "EIGEN": 20,
         "MEGA": 20,
         "GRASS": 20
@@ -8425,84 +8425,84 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 348.02,
+          "pct": 347.45,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 591.44,
+          "pct": 590.46,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 16.62,
+          "pct": 16.93,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 59.38,
+          "pct": 60.49,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 296.26,
+          "pct": 301.81,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 5.94,
+          "pct": 6.05,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 35.34,
+          "pct": 36,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 16.06,
+          "pct": 16.37,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 51.7,
+          "pct": 52.67,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 82.15,
+          "pct": 83.69,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 200.02,
+          "pct": 193.64,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1176.44,
+          "pct": 1146.22,
           "lev": 10
         }
       ]
@@ -12359,7 +12359,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1694,
-        "updatedAt": 1798115924605
+        "updatedAt": 1798117732774
       }
     },
     "champion": {
@@ -12375,7 +12375,7 @@
       "deflatedT": -2.9,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798115924605,
+      "updatedAt": 1798117732774,
       "gen": 362
     },
     "factory": {
