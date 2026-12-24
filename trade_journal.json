@@ -1,6 +1,79 @@
 {
   "trades": [
     {
+      "id": "sig_DOGEUSDT_1798142954891",
+      "sym": "DOGEUSDT",
+      "side": "SHORT",
+      "entry": 0.0493,
+      "sl": 0.05030945575148113,
+      "slInit": 0.05030945575148113,
+      "risk": 0.0010094557514811304,
+      "rsiAtEntry": 40,
+      "tp1": 0.04849243539881509,
+      "tp2": 0.04768487079763019,
+      "tp3": 0.04677636062129717,
+      "momentumBurst": false,
+      "lev": 5,
+      "conf": 81,
+      "techScore": 81,
+      "extScore": 0,
+      "regime": "RANGING",
+      "hurst": 0.57,
+      "kalmanPrice": 0.0493,
+      "kalmanVelZ": -0.4186,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 40 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.86x ATR",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.57)",
+        "[INFO] Screen6: berita netral",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "wyckoff",
+          "side": "SHORT",
+          "note": "WYCKOFF UPTHRUST: sweep atas range lalu reject + volume",
+          "w": 0.55,
+          "barAge": 2
+        },
+        {
+          "strat": "smc",
+          "side": "SHORT",
+          "note": "SMC Swing-Failure Pattern: sweep liquidity atas, wick reject + volume",
+          "w": 0.42,
+          "barAge": 2
+        },
+        {
+          "strat": "statarb",
+          "side": "LONG",
+          "note": "D.E. Shaw Z-Score (-2.13 sigma) mean-reversion deceleration (RSI 40)",
+          "w": 0.55,
+          "barAge": 0
+        }
+      ],
+      "atr": 0.0005438877971342297,
+      "volPct": 1.103220683842251,
+      "metaP": 0.481,
+      "metaEV": -0.358,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "LOSS",
+      "createdAt": 1798142954893,
+      "tp1Hit": false,
+      "beActive": false,
+      "lockedR": 0,
+      "mfe": 0.22784554911151395,
+      "mae": -1.0698834480019235,
+      "lastBarT": 1798151100000,
+      "closedAt": 1798151923329,
+      "netR": -1.15,
+      "closeReason": "SL 0.0503 tersentuh",
+      "lossCause": "WICK_HUNT"
+    },
+    {
       "id": "sig_BTCUSDT_1798132131915",
       "sym": "BTCUSDT",
       "side": "LONG",
@@ -3729,5 +3802,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1798151028319
+  "updatedAt": 1798151930396
 }
