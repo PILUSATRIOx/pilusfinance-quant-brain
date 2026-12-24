@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798135733945,
+  "updatedAt": 1798136691549,
   "brain": {
     "v": 1,
     "gen": 365,
-    "cycles": 2193,
+    "cycles": 2194,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1798133029433,
     "autoExecBursa": false,
@@ -36,13 +36,13 @@
     },
     "weights": {
       "elder": 0.66,
-      "donchian": 0.8,
+      "donchian": 0.725,
       "bbrev": 0.69,
       "wyckoff": 0.76,
       "rsidiv": 0.54,
       "macdm": 0.75,
       "smc": 0.6,
-      "statarb": 0.54,
+      "statarb": 0.489,
       "tsmom": 1.004,
       "emax": 0.68
     },
@@ -64,7 +64,7 @@
       "donchian": {
         "TREND_UP": {
           "alpha": 3,
-          "beta": 4
+          "beta": 5
         },
         "TREND_DOWN": {
           "alpha": 3,
@@ -148,7 +148,7 @@
       "statarb": {
         "TREND_UP": {
           "alpha": 4,
-          "beta": 4
+          "beta": 5
         },
         "TREND_DOWN": {
           "alpha": 9,
@@ -536,19 +536,19 @@
       },
       "donchian": {
         "SUIUSDT": {
-          "trades": 66,
-          "wins": 39,
+          "trades": 67,
+          "wins": 40,
           "losses": 27,
-          "winRate": 59.09090909090909,
-          "pf": 0.7024857010794979,
-          "exp": -0.13792746578004444,
-          "netR": -9.103212741482933,
+          "winRate": 59.70149253731343,
+          "pf": 0.7150920160418882,
+          "exp": -0.13011179425652245,
+          "netR": -8.717490215187004,
           "maxDD": 13.276203754958026,
-          "sumR2": 55.986013840660114,
-          "grossW": 21.494351054653716,
+          "sumR2": 56.13479570795223,
+          "grossW": 21.880073580949645,
           "grossL": 30.597563796136647,
-          "sd": 0.9176091909603645,
-          "tStat": -1.2211386286120947,
+          "sd": 0.9128754720631692,
+          "tStat": -1.1666552211813916,
           "atrMult": 1.856,
           "window": "OOS_40",
           "regime": "TREND_UP",
@@ -3288,19 +3288,19 @@
       },
       "emax": {
         "SUIUSDT": {
-          "trades": 33,
-          "wins": 17,
+          "trades": 34,
+          "wins": 18,
           "losses": 16,
-          "winRate": 51.515151515151516,
-          "pf": 0.6184826685196635,
-          "exp": -0.21443247897786938,
-          "netR": -7.076271806269689,
+          "winRate": 52.94117647058824,
+          "pf": 0.6490729003579893,
+          "exp": -0.19143803349774915,
+          "netR": -6.508893138923471,
           "maxDD": 9.04220136674698,
-          "sumR2": 33.545735017702846,
-          "grossW": 11.471435525433538,
+          "sumR2": 33.86765356986242,
+          "grossW": 12.038814192779755,
           "grossL": 18.547707331703226,
-          "sd": 1.0004429099210763,
-          "tStat": -1.231275464821872,
+          "sd": 0.9942501951310744,
+          "tStat": -1.1227213931016615,
           "atrMult": 1.856,
           "window": "OOS_40",
           "regime": "TREND_UP",
@@ -3687,14 +3687,18 @@
         "riskMult": 0,
         "policy": "SCORE",
         "systemVerified": false,
-        "status": "OPEN",
+        "status": "LOSS",
         "createdAt": 1798132131915,
         "tp1Hit": false,
         "beActive": false,
         "lockedR": 0,
         "mfe": 0.11148972244494336,
-        "mae": -0.6741052116109894,
-        "lastBarT": 1798135500000
+        "mae": -1.1101896254584707,
+        "lastBarT": 1798136400000,
+        "closedAt": 1798136681559,
+        "netR": -1.17,
+        "closeReason": "SL 48906.9677 tersentuh",
+        "lossCause": "LATE_LONG"
       },
       {
         "id": "sig_SUIUSDT_1797988127710",
@@ -7547,6 +7551,21 @@
     ],
     "journal": [
       {
+        "t": 1798136691166,
+        "type": "CYCLE",
+        "text": "[CYCLE #2194] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798136683609,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1798136681560,
+        "type": "LOSS",
+        "text": "[LOSS] BTCUSDT LONG LOSS -1.17R — SL 48906.9677 tersentuh | Akar: Entry Long di zona momentum jenuh (RSI 85) — terlambat di pucuk. | Dicatat sebagai bukti 2/5 — parameter belum diubah (hindari overfit pada satu kejadian)."
+      },
+      {
         "t": 1798135733880,
         "type": "CYCLE",
         "text": "[CYCLE #2193] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9030,21 +9049,6 @@
         "t": 1797993523261,
         "type": "TP1",
         "text": "[TP1 LOCKED] TP1 SUIUSDT tercapai -> 50% ditutup, SL digeser ke breakeven"
-      },
-      {
-        "t": 1797992625257,
-        "type": "CYCLE",
-        "text": "[CYCLE #2064] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1797992623145,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (59 trade OOS, -0.159R/trade, win 59.3%, t=-1.28) | Meta-model belum aktif (1669 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.262R)"
-      },
-      {
-        "t": 1797992623145,
-        "type": "GEN",
-        "text": "[GEN #344] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-48.69R, 323 trade, Win 60.7%, t=-2.98 vs hurdle 2.15)"
       }
     ],
     "accuracyHistory": [
@@ -9312,22 +9316,27 @@
         "t": 1798029426672,
         "acc": 62.264150943396224,
         "eq": -13.58
+      },
+      {
+        "t": 1798136681560,
+        "acc": 61.111111111111114,
+        "eq": -14.75
       }
     ],
-    "equityR": -13.58,
+    "equityR": -14.75,
     "stats": {
-      "closed": 53,
+      "closed": 54,
       "wins": 33,
-      "losses": 20,
+      "losses": 21,
       "be": 0,
       "tp1Hits": 36,
-      "newsIngested": 60780,
+      "newsIngested": 60810,
       "lessons": 2,
-      "backtests": 59530,
-      "netR": -13.58,
+      "backtests": 59560,
+      "netR": -14.75,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
-      "consecutiveLosses": 0,
+      "consecutiveLosses": 1,
       "defensiveMode": true,
       "backtestOOS": {
         "trades": 0,
@@ -9336,7 +9345,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798135727433,
+      "fetchedAt": 1798136683609,
       "items": [
         {
           "source": "CoinDesk",
@@ -9664,22 +9673,22 @@
       "fearGreed": {
         "value": 13,
         "classification": "Extreme Fear",
-        "t": 1798135727433
+        "t": 1798136683609
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1798133932347,
+      "fetchedAt": 1798136684335,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 16.47,
+        "ARB": 17.32,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 5.89,
+        "ZRO": 6.19,
         "ETHFI": 20,
-        "ENA": -15.92,
+        "ENA": -16.74,
         "EIGEN": 20,
         "MEGA": 20,
         "GRASS": 20
@@ -9689,93 +9698,89 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 347.19,
+          "pct": 340.44,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 590.02,
+          "pct": 578.56,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 16.47,
+          "pct": 17.32,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 58.85,
+          "pct": 61.87,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 293.63,
+          "pct": 308.71,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 5.89,
+          "pct": 6.19,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 35.02,
+          "pct": 36.82,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 15.92,
+          "pct": 16.74,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 51.24,
+          "pct": 53.88,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 81.42,
+          "pct": 85.61,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 194.88,
+          "pct": 206.96,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1133.85,
+          "pct": 1180.5,
           "lev": 10
         }
       ]
     },
     "learnLog": [
-      {
-        "t": 1796398721166,
-        "cause": "OK"
-      },
       {
         "t": 1796660019061,
         "cause": "GIVEBACK"
@@ -9891,68 +9896,72 @@
       {
         "t": 1798029426672,
         "cause": "OK"
+      },
+      {
+        "t": 1798136681560,
+        "cause": "LATE_LONG"
       }
     ],
     "meta": {
       "v": 1,
       "nf": 23,
       "w": [
-        0.0447632383933841,
-        -0.013875711445667183,
-        0.01991270870514222,
-        0.20259228609169444,
-        -0.03147148733932532,
-        -0.03464512636893598,
-        -0.021954156372189237,
-        0.013206845243379743,
-        -0.060093895256223426,
-        0.16751393313115426,
-        -0.09299815638173832,
-        0.06724906821652099,
-        -0.04390985663069283,
-        -0.09659886401570458,
-        0.09385205333198593,
-        0.12997508085917747,
-        -0.03968776430075878,
-        0.061183388365621365,
-        0.012786891809069627,
-        -0.06969274217013367,
-        0.007834207790363056,
-        0.16164899860283308,
-        -0.2653399230684964
+        0.042162436195463844,
+        -0.011274852652482731,
+        0.019912460742095222,
+        0.19592037786659647,
+        -0.03147130279579179,
+        -0.03820680601732634,
+        -0.024978466829714052,
+        0.01244625658280205,
+        -0.0633480437102574,
+        0.16474478233783446,
+        -0.09625437179551022,
+        0.06241866590183741,
+        -0.04651043094350639,
+        -0.09964882023528097,
+        0.0948689156199239,
+        0.12706690122911354,
+        -0.0435584516120139,
+        0.061182469503164943,
+        0.014228701971024707,
+        -0.0708960515657159,
+        0.003814897584504864,
+        0.16164796282938193,
+        -0.2669704836191634
       ],
       "g2": [
-        1675.4408209196001,
-        1675.449048443146,
-        257.9542498365806,
-        254.18056588979212,
-        1163.3086394976638,
-        332.2281071061137,
-        309.664096680039,
-        1317.9489721297284,
-        41.13892459456896,
-        61.99257038030268,
-        206.52561014864014,
-        65.43134141790625,
-        1675.4520296913004,
-        21.747384891271405,
-        4.308379997920966,
-        48.49180901351986,
-        80.80424926864028,
-        177.34589243371687,
-        102.0159825792626,
-        362.82202911528344,
-        701.125121963806,
-        974.2589205695416,
-        105.76578037835857
+        1676.5746152532142,
+        1676.5828977219612,
+        257.9542498381666,
+        255.3152125951333,
+        1163.3086395016255,
+        332.6498985012561,
+        309.94749609704456,
+        1318.0252187524104,
+        41.18251815041834,
+        62.04013105339606,
+        206.74473677503485,
+        65.58423660542697,
+        1676.5856328600491,
+        21.767626913346174,
+        4.3088255240752185,
+        48.53284335385973,
+        80.92542747288766,
+        177.34589244869028,
+        102.03719291388907,
+        362.8745696203727,
+        702.2589432440883,
+        974.2589206740627,
+        105.79390573180167
       ],
-      "nTrain": 1694,
+      "nTrain": 1695,
       "sumWinR": 477.1109999999996,
       "nWin": 898,
-      "sumLossR": 940.7849999999999,
-      "nLoss": 796,
+      "sumLossR": 941.9429999999999,
+      "nLoss": 797,
       "lastTrainT": {
-        "SUIUSDT": 1792864800000,
+        "SUIUSDT": 1792908000000,
         "NVDA": 1792596600000,
         "AAPL": 1792593000000,
         "TSLA": 1792675800000,
@@ -13672,24 +13681,24 @@
         },
         "significant": false,
         "symbols": 18,
-        "nTrain": 1694,
-        "updatedAt": 1798135730818
+        "nTrain": 1695,
+        "updatedAt": 1798136686886
       }
     },
     "champion": {
       "id": "emax",
       "name": "EMA Cross Naive (CONTROL)",
       "book": "Baseline Penelitian",
-      "netR": -43.83,
-      "trades": 326,
-      "winRate": 61,
+      "netR": -43.26,
+      "trades": 327,
+      "winRate": 61.2,
       "pf": 0.71,
-      "expPerTrade": -0.134,
-      "tStat": -2.66,
-      "deflatedT": -4.8,
+      "expPerTrade": -0.132,
+      "tStat": -2.62,
+      "deflatedT": -4.76,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798135730817,
+      "updatedAt": 1798136686885,
       "gen": 365
     },
     "factory": {
