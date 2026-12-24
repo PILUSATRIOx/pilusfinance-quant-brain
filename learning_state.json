@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798143892288,
+  "updatedAt": 1798145631641,
   "brain": {
     "v": 1,
     "gen": 367,
-    "cycles": 2201,
+    "cycles": 2204,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 0,
+    "optCursor": 6,
     "scanCursor": 0,
     "lastOptAt": 1798143871435,
     "autoExecBursa": false,
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.54,
+    "lastHurst": 0.56,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -3554,19 +3554,19 @@
           "dataStatus": "LIVE"
         },
         "BNBUSDT": {
-          "trades": 35,
-          "wins": 19,
+          "trades": 34,
+          "wins": 18,
           "losses": 16,
-          "winRate": 54.285714285714285,
-          "pf": 0.3983031051399043,
-          "exp": -0.34788269327747484,
-          "netR": -12.17589426471162,
-          "maxDD": 16.364016946071523,
-          "sumR2": 32.345317173732816,
-          "grossW": 8.060032443108126,
+          "winRate": 52.94117647058824,
+          "pf": 0.3330295776706665,
+          "exp": -0.3969636641923522,
+          "netR": -13.496764582539974,
+          "maxDD": 16.364016946071526,
+          "sumR2": 30.60061877721284,
+          "grossW": 6.739162125279771,
           "grossL": 20.235926707819747,
-          "sd": 0.9092584936908299,
-          "tStat": -2.2634946859115277,
+          "sd": 0.8746062950418633,
+          "tStat": -2.646534838622831,
           "atrMult": 1.856,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -3698,8 +3698,8 @@
         "beActive": false,
         "lockedR": 0,
         "mfe": 0.22784554911151395,
-        "mae": 0,
-        "lastBarT": 1798143600000
+        "mae": -0.08915695400016659,
+        "lastBarT": 1798145400000
       },
       {
         "id": "sig_BTCUSDT_1798132131915",
@@ -7620,6 +7620,31 @@
     ],
     "journal": [
       {
+        "t": 1798145631602,
+        "type": "CYCLE",
+        "text": "[CYCLE #2204] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798145625797,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1798144741430,
+        "type": "CYCLE",
+        "text": "[CYCLE #2203] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798144734347,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1798143893681,
+        "type": "CYCLE",
+        "text": "[CYCLE #2202] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
         "t": 1798143871437,
         "type": "GEN",
         "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (59 trade OOS, -0.159R/trade, win 59.3%, t=-1.28) | Meta-model belum aktif (1695 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.262R)"
@@ -9093,31 +9118,6 @@
         "t": 1798011997168,
         "type": "CYCLE",
         "text": "[CYCLE #2076] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798011993156,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (59 trade OOS, -0.159R/trade, win 59.3%, t=-1.28) | Meta-model belum aktif (1670 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.262R)"
-      },
-      {
-        "t": 1798011993155,
-        "type": "GEN",
-        "text": "[GEN #346] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-35.66R, 235 trade, Win 60%, t=-2.55 vs hurdle 2.15)"
-      },
-      {
-        "t": 1798011693427,
-        "type": "CYCLE",
-        "text": "[CYCLE #2075] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798011689280,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798004326632,
-        "type": "CYCLE",
-        "text": "[CYCLE #2074] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -9399,9 +9399,9 @@
       "losses": 21,
       "be": 0,
       "tp1Hits": 36,
-      "newsIngested": 61050,
+      "newsIngested": 61110,
       "lessons": 2,
-      "backtests": 59800,
+      "backtests": 59860,
       "netR": -14.75,
       "peakEquity": 2.22,
       "maxDrawdown": 17.6,
@@ -9414,7 +9414,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798143867941,
+      "fetchedAt": 1798145625797,
       "items": [
         {
           "source": "CoinDesk",
@@ -9742,7 +9742,7 @@
       "fearGreed": {
         "value": 13,
         "classification": "Extreme Fear",
-        "t": 1798143867940
+        "t": 1798145625797
       },
       "lastErrors": []
     },
@@ -13766,23 +13766,23 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1695,
-        "updatedAt": 1798143871437
+        "updatedAt": 1798145628726
       }
     },
     "champion": {
       "id": "emax",
       "name": "EMA Cross Naive (CONTROL)",
       "book": "Baseline Penelitian",
-      "netR": -41.88,
-      "trades": 326,
-      "winRate": 61.3,
-      "pf": 0.72,
-      "expPerTrade": -0.128,
-      "tStat": -2.54,
-      "deflatedT": -4.69,
+      "netR": -43.2,
+      "trades": 325,
+      "winRate": 61.2,
+      "pf": 0.71,
+      "expPerTrade": -0.133,
+      "tStat": -2.63,
+      "deflatedT": -4.78,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798143871435,
+      "updatedAt": 1798145628725,
       "gen": 367
     },
     "factory": {
