@@ -1,6 +1,74 @@
 {
   "trades": [
     {
+      "id": "sig_BTCUSDT_1798132131915",
+      "sym": "BTCUSDT",
+      "side": "LONG",
+      "entry": 49777.9,
+      "sl": 48906.96770354595,
+      "slInit": 48906.96770354595,
+      "risk": 870.9322964540445,
+      "rsiAtEntry": 85,
+      "tp1": 50474.64583716324,
+      "tp2": 51171.39167432647,
+      "tp3": 52564.88334865295,
+      "momentumBurst": true,
+      "lev": 10,
+      "conf": 79,
+      "techScore": 69,
+      "extScore": 10,
+      "regime": "TREND_UP",
+      "hurst": 0.56,
+      "kalmanPrice": 49777.9,
+      "kalmanVelZ": 0.5653,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah LONG",
+        "[NO] Screen2: RSI 85 di luar zona sehat",
+        "[OK] Screen3 (Williams): SL 1.86x ATR",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.56)",
+        "[OK] Screen6: sentimen BULLISH multi-sumber",
+        "[OK] Screen9 (VPIN+OBI): Order-Flow Imbalance +50.6% · VPIN 0.653",
+        "[OK] Screen8 (Momentum Burst): Vol 1.69x · Body 69% -> TP3 diperluas ke 3.2R",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "donchian",
+          "side": "LONG",
+          "note": "Breakout Donchian-20 + volume 3.1x (Williams/Steidlmayer)",
+          "w": 0.63,
+          "barAge": 2
+        },
+        {
+          "strat": "statarb",
+          "side": "SHORT",
+          "note": "D.E. Shaw Z-Score (+2.22 sigma) mean-reversion deceleration (RSI 83)",
+          "w": 0.44,
+          "barAge": 1
+        }
+      ],
+      "atr": 469.2523148998084,
+      "volPct": 0.9426920679655196,
+      "metaP": 0.461,
+      "metaEV": -0.392,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "LOSS",
+      "createdAt": 1798132131915,
+      "tp1Hit": false,
+      "beActive": false,
+      "lockedR": 0,
+      "mfe": 0.11148972244494336,
+      "mae": -1.1101896254584707,
+      "lastBarT": 1798136400000,
+      "closedAt": 1798136681559,
+      "netR": -1.17,
+      "closeReason": "SL 48906.9677 tersentuh",
+      "lossCause": "LATE_LONG"
+    },
+    {
       "id": "sig_SUIUSDT_1797988127710",
       "sym": "SUIUSDT",
       "side": "SHORT",
@@ -3661,5 +3729,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1798133942027
+  "updatedAt": 1798136691549
 }
