@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798241942518,
+  "updatedAt": 1798242832813,
   "brain": {
     "v": 1,
     "gen": 378,
-    "cycles": 2271,
+    "cycles": 2272,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1798239228527,
     "autoExecBursa": false,
@@ -196,15 +196,15 @@
           "wins": 44,
           "losses": 41,
           "winRate": 51.76470588235295,
-          "pf": 0.5837144807126778,
-          "exp": -0.22726661553768324,
-          "netR": -19.317662320703075,
-          "maxDD": 20.789236358539792,
-          "sumR2": 79.10394965826117,
+          "pf": 0.5836913723260823,
+          "exp": -0.22728822931591428,
+          "netR": -19.319499491852714,
+          "maxDD": 20.79050704001575,
+          "sumR2": 79.10813233245828,
           "grossW": 27.08717624724608,
-          "grossL": 46.40483856794915,
-          "sd": 0.9431058739897604,
-          "tStat": -2.221696124894362,
+          "grossL": 46.406675739098795,
+          "sd": 0.9431270018861354,
+          "tStat": -2.221857640176485,
           "atrMult": 1.856,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -7624,6 +7624,16 @@
     ],
     "journal": [
       {
+        "t": 1798242832779,
+        "type": "CYCLE",
+        "text": "[CYCLE #2272] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798242828945,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798241942487,
         "type": "CYCLE",
         "text": "[CYCLE #2271] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9112,16 +9122,6 @@
         "t": 1798084428274,
         "type": "CYCLE",
         "text": "[CYCLE #2144] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798084424038,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798083530783,
-        "type": "CYCLE",
-        "text": "[CYCLE #2143] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -9408,9 +9408,9 @@
       "losses": 22,
       "be": 0,
       "tp1Hits": 36,
-      "newsIngested": 63090,
+      "newsIngested": 63120,
       "lessons": 2,
-      "backtests": 61870,
+      "backtests": 61900,
       "netR": -15.9,
       "peakEquity": 2.22,
       "maxDrawdown": 18.12,
@@ -9423,7 +9423,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798241936823,
+      "fetchedAt": 1798242828945,
       "items": [
         {
           "source": "CoinDesk",
@@ -9763,7 +9763,7 @@
       "fearGreed": {
         "value": 15,
         "classification": "Extreme Fear",
-        "t": 1798241936823
+        "t": 1798242828944
       },
       "lastErrors": []
     },
@@ -10354,6 +10354,11 @@
             0.452,
             0.339,
             61
+          ],
+          [
+            0.522,
+            0.652,
+            2
           ]
         ],
         "EURUSDT": [],
@@ -13731,12 +13736,12 @@
       },
       "status": {
         "all": {
-          "n": 725,
-          "mean": -0.261,
+          "n": 726,
+          "mean": -0.26,
           "sd": 0.947,
-          "t": -7.41,
-          "winRate": 52.1,
-          "sum": -189.13
+          "t": -7.38,
+          "winRate": 52.2,
+          "sum": -188.48
         },
         "base": {
           "n": 52,
@@ -13767,7 +13772,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1709,
-        "updatedAt": 1798241940205
+        "updatedAt": 1798242830632
       }
     },
     "champion": {
@@ -13783,7 +13788,7 @@
       "deflatedT": -4.54,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798241940204,
+      "updatedAt": 1798242830631,
       "gen": 378
     },
     "factory": {
