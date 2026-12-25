@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798235629762,
+  "updatedAt": 1798236528610,
   "brain": {
     "v": 1,
     "gen": 377,
-    "cycles": 2264,
+    "cycles": 2265,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 6,
+    "optCursor": 9,
     "scanCursor": 0,
     "lastOptAt": 1798233822831,
     "autoExecBursa": false,
@@ -481,34 +481,34 @@
           "wins": 48,
           "losses": 45,
           "winRate": 51.61290322580645,
-          "pf": 0.6151819586118397,
-          "exp": -0.2116859753591268,
-          "netR": -19.686795708398794,
-          "maxDD": 20.204868917129303,
-          "sumR2": 89.86107704237911,
+          "pf": 0.6151639802610722,
+          "exp": -0.21170205201118078,
+          "netR": -19.688290837039812,
+          "maxDD": 20.2048689171293,
+          "sumR2": 89.86457383407921,
           "grossW": 31.471917218319252,
-          "grossL": 51.15871292671805,
-          "sd": 0.9651180288889137,
-          "tStat": -2.1152082504496965,
+          "grossL": 51.160208055359064,
+          "sd": 0.965134155257393,
+          "tStat": -2.115333545974157,
           "atrMult": 1.856,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "AVAXUSDT": {
-          "trades": 105,
-          "wins": 50,
+          "trades": 104,
+          "wins": 49,
           "losses": 55,
-          "winRate": 47.61904761904761,
-          "pf": 0.49600075982363695,
-          "exp": -0.3031369326489252,
-          "netR": -31.829377928137145,
-          "maxDD": 35.936035940157495,
-          "sumR2": 104.71342689457666,
-          "grossW": 31.324244916609974,
-          "grossL": 63.15362284474713,
-          "sd": 0.9560775581133861,
-          "tStat": -3.2489301708190115,
+          "winRate": 47.11538461538461,
+          "pf": 0.49218068124876585,
+          "exp": -0.30840613667791994,
+          "netR": -32.07423821450367,
+          "maxDD": 35.94314178406414,
+          "sumR2": 104.67351161643653,
+          "grossW": 31.086490474150086,
+          "grossL": 63.160728688653776,
+          "sd": 0.9592757164714364,
+          "tStat": -3.2786588506940535,
           "atrMult": 1.856,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -519,15 +519,15 @@
           "wins": 41,
           "losses": 35,
           "winRate": 53.94736842105263,
-          "pf": 0.6507593768176017,
-          "exp": -0.18446214048871104,
-          "netR": -14.01912267714204,
-          "maxDD": 16.312161162242276,
-          "sumR2": 72.87834232301256,
+          "pf": 0.6506712866484408,
+          "exp": -0.18453364744475134,
+          "netR": -14.024557205801102,
+          "maxDD": 16.31759569090134,
+          "sumR2": 72.89110805961519,
           "grossW": 26.122606968725247,
-          "grossL": 40.141729645867294,
-          "sd": 0.9681070529386242,
-          "tStat": -1.6610804081198425,
+          "grossL": 40.14716417452635,
+          "sd": 0.9681811494731148,
+          "tStat": -1.661597153244244,
           "atrMult": 1.856,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -7624,6 +7624,21 @@
     ],
     "journal": [
       {
+        "t": 1798236528571,
+        "type": "CYCLE",
+        "text": "[CYCLE #2265] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798236523450,
+        "type": "CB",
+        "text": "[CIRCUIT BREAKER] AKTIF: ETH, XRP — Long baru diblokir (Lido operator Launchnodes to exit Ethereum validators following security breach)"
+      },
+      {
+        "t": 1798236523445,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798235629740,
         "type": "CYCLE",
         "text": "[CYCLE #2264] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9107,21 +9122,6 @@
         "t": 1798078128217,
         "type": "CYCLE",
         "text": "[CYCLE #2137] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798078123193,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798077225423,
-        "type": "CYCLE",
-        "text": "[CYCLE #2136] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798077223301,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (59 trade OOS, -0.159R/trade, win 59.3%, t=-1.28) | Meta-model belum aktif (1687 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.257R)"
       }
     ],
     "accuracyHistory": [
@@ -9408,9 +9408,9 @@
       "losses": 22,
       "be": 0,
       "tp1Hits": 36,
-      "newsIngested": 62880,
+      "newsIngested": 62910,
       "lessons": 2,
-      "backtests": 61660,
+      "backtests": 61690,
       "netR": -15.9,
       "peakEquity": 2.22,
       "maxDrawdown": 18.12,
@@ -9423,7 +9423,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798235624321,
+      "fetchedAt": 1798236523445,
       "items": [
         {
           "source": "CoinDesk",
@@ -9497,6 +9497,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+          "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-25 21:50:46",
+          "summary": "    An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Bitcoin went mainstream, but can it stay revolutionary?",
           "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-25 18:00:00",
@@ -9557,13 +9564,6 @@
           "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-24 17:31:54",
           "summary": "    A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-          "link": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-24 16:26:00",
-          "summary": "    Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk. "
         },
         {
           "source": "Decrypt",
@@ -9638,8 +9638,8 @@
       ],
       "perCoin": {
         "BTC": {
-          "sentiment": "BULLISH",
-          "impact": 0.83,
+          "sentiment": "BEARISH",
+          "impact": -0.17,
           "sources": [
             "CoinDesk",
             "CoinTelegraph",
@@ -9651,14 +9651,15 @@
         },
         "ETH": {
           "sentiment": "BEARISH",
-          "impact": -0.5,
+          "impact": -1,
           "sources": [
             "CoinDesk",
+            "CoinTelegraph",
             "Decrypt"
           ],
           "multiSourced": true,
-          "critical": false,
-          "critHead": ""
+          "critical": true,
+          "critHead": "Lido operator Launchnodes to exit Ethereum validators following security breach"
         },
         "SOL": {
           "sentiment": "NEUTRAL",
@@ -9751,6 +9752,10 @@
       },
       "breaker": [
         {
+          "coin": "ETH",
+          "head": "Lido operator Launchnodes to exit Ethereum validators following security breach"
+        },
+        {
           "coin": "XRP",
           "head": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target"
         }
@@ -9758,7 +9763,7 @@
       "fearGreed": {
         "value": 15,
         "classification": "Extreme Fear",
-        "t": 1798235624321
+        "t": 1798236523445
       },
       "lastErrors": []
     },
@@ -13737,7 +13742,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1709,
-        "updatedAt": 1798235627659
+        "updatedAt": 1798236526375
       }
     },
     "champion": {
@@ -13753,7 +13758,7 @@
       "deflatedT": -4.69,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798235627657,
+      "updatedAt": 1798236526373,
       "gen": 377
     },
     "factory": {
