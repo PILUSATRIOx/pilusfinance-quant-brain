@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1798227574247,
+  "updatedAt": 1798228431883,
   "brain": {
     "v": 1,
-    "gen": 375,
-    "cycles": 2255,
+    "gen": 376,
+    "cycles": 2256,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1798223031381,
+    "lastOptAt": 1798228429423,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -7624,6 +7624,26 @@
     ],
     "journal": [
       {
+        "t": 1798228431794,
+        "type": "CYCLE",
+        "text": "[CYCLE #2256] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798228429424,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (52 trade OOS, -0.14R/trade, win 59.6%, t=-1.05) | Meta-model belum aktif (1709 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.266R)"
+      },
+      {
+        "t": 1798228429424,
+        "type": "GEN",
+        "text": "[GEN #376] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-38.6R, 320 trade, Win 61.9%, t=-2.37 vs hurdle 2.15)"
+      },
+      {
+        "t": 1798228428940,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798227573568,
         "type": "CYCLE",
         "text": "[CYCLE #2255] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9102,26 +9122,6 @@
         "t": 1798070923892,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798070027461,
-        "type": "CYCLE",
-        "text": "[CYCLE #2128] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798070024272,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798069127721,
-        "type": "CYCLE",
-        "text": "[CYCLE #2127] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798069123725,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -9408,9 +9408,9 @@
       "losses": 22,
       "be": 0,
       "tp1Hits": 36,
-      "newsIngested": 62610,
+      "newsIngested": 62640,
       "lessons": 2,
-      "backtests": 61390,
+      "backtests": 61420,
       "netR": -15.9,
       "peakEquity": 2.22,
       "maxDrawdown": 18.12,
@@ -9423,7 +9423,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798227568221,
+      "fetchedAt": 1798228428940,
       "items": [
         {
           "source": "CoinDesk",
@@ -9758,7 +9758,7 @@
       "fearGreed": {
         "value": 15,
         "classification": "Extreme Fear",
-        "t": 1798227568221
+        "t": 1798228428940
       },
       "lastErrors": []
     },
@@ -10525,11 +10525,6 @@
           ]
         ],
         "MSFT": [
-          [
-            0.525,
-            0.117,
-            35
-          ],
           [
             0.514,
             -1.206,
@@ -13706,12 +13701,12 @@
       },
       "status": {
         "all": {
-          "n": 721,
-          "mean": -0.265,
-          "sd": 0.948,
+          "n": 720,
+          "mean": -0.266,
+          "sd": 0.949,
           "t": -7.51,
-          "winRate": 51.9,
-          "sum": -191.19
+          "winRate": 51.8,
+          "sum": -191.3
         },
         "base": {
           "n": 52,
@@ -13742,7 +13737,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1709,
-        "updatedAt": 1798227569838
+        "updatedAt": 1798228429424
       }
     },
     "champion": {
@@ -13758,8 +13753,8 @@
       "deflatedT": -4.52,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798227569830,
-      "gen": 375
+      "updatedAt": 1798228429424,
+      "gen": 376
     },
     "factory": {
       "updatedAt": 1798158230168,
