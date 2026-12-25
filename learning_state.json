@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798230234868,
+  "updatedAt": 1798231132356,
   "brain": {
     "v": 1,
     "gen": 376,
-    "cycles": 2258,
+    "cycles": 2259,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 6,
+    "optCursor": 9,
     "scanCursor": 0,
     "lastOptAt": 1798228429423,
     "autoExecBursa": false,
@@ -477,19 +477,19 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "trades": 92,
-          "wins": 49,
-          "losses": 43,
-          "winRate": 53.2608695652174,
-          "pf": 0.6491093832464766,
-          "exp": -0.18627717903682287,
-          "netR": -17.137500471387703,
-          "maxDD": 20.20486891712931,
-          "sumR2": 87.2258794183677,
-          "grossW": 31.702507363377563,
-          "grossL": 48.84000783476526,
-          "sd": 0.9609607953879786,
-          "tStat": -1.8592932647952185,
+          "trades": 93,
+          "wins": 48,
+          "losses": 45,
+          "winRate": 51.61290322580645,
+          "pf": 0.6151819586118397,
+          "exp": -0.2116859753591268,
+          "netR": -19.686795708398794,
+          "maxDD": 20.204868917129303,
+          "sumR2": 89.86107704237911,
+          "grossW": 31.471917218319252,
+          "grossL": 51.15871292671805,
+          "sd": 0.9651180288889137,
+          "tStat": -2.1152082504496965,
           "atrMult": 1.856,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -500,15 +500,15 @@
           "wins": 50,
           "losses": 55,
           "winRate": 47.61904761904761,
-          "pf": 0.4967200245306828,
-          "exp": -0.30270432148669363,
-          "netR": -31.78395375610283,
-          "maxDD": 35.93603594015749,
-          "sumR2": 104.7370898473741,
-          "grossW": 31.369669088644287,
+          "pf": 0.49600075982363695,
+          "exp": -0.3031369326489252,
+          "netR": -31.829377928137145,
+          "maxDD": 35.936035940157495,
+          "sumR2": 104.71342689457666,
+          "grossW": 31.324244916609974,
           "grossL": 63.15362284474713,
-          "sd": 0.9563348991546025,
-          "tStat": -3.243420564970844,
+          "sd": 0.9560775581133861,
+          "tStat": -3.2489301708190115,
           "atrMult": 1.856,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -519,15 +519,15 @@
           "wins": 41,
           "losses": 35,
           "winRate": 53.94736842105263,
-          "pf": 0.650775808782087,
-          "exp": -0.18444880402841451,
-          "netR": -14.018109106159503,
-          "maxDD": 16.31114759125974,
-          "sumR2": 72.87596797501317,
+          "pf": 0.6507593768176017,
+          "exp": -0.18446214048871104,
+          "netR": -14.01912267714204,
+          "maxDD": 16.312161162242276,
+          "sumR2": 72.87834232301256,
           "grossW": 26.122606968725247,
-          "grossL": 40.14071607488476,
-          "sd": 0.9680932772940303,
-          "tStat": -1.660983948290774,
+          "grossL": 40.141729645867294,
+          "sd": 0.9681070529386242,
+          "tStat": -1.6610804081198425,
           "atrMult": 1.856,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -7624,6 +7624,16 @@
     ],
     "journal": [
       {
+        "t": 1798231132312,
+        "type": "CYCLE",
+        "text": "[CYCLE #2259] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798231127422,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798230234829,
         "type": "CYCLE",
         "text": "[CYCLE #2258] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9112,16 +9122,6 @@
         "t": 1798072723951,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798071825956,
-        "type": "CYCLE",
-        "text": "[CYCLE #2130] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798071823795,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (59 trade OOS, -0.159R/trade, win 59.3%, t=-1.28) | Meta-model belum aktif (1687 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.257R)"
       }
     ],
     "accuracyHistory": [
@@ -9408,9 +9408,9 @@
       "losses": 22,
       "be": 0,
       "tp1Hits": 36,
-      "newsIngested": 62700,
+      "newsIngested": 62730,
       "lessons": 2,
-      "backtests": 61480,
+      "backtests": 61510,
       "netR": -15.9,
       "peakEquity": 2.22,
       "maxDrawdown": 18.12,
@@ -9423,7 +9423,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798230228482,
+      "fetchedAt": 1798231127422,
       "items": [
         {
           "source": "CoinDesk",
@@ -9758,7 +9758,7 @@
       "fearGreed": {
         "value": 15,
         "classification": "Extreme Fear",
-        "t": 1798230228482
+        "t": 1798231127422
       },
       "lastErrors": []
     },
@@ -13737,7 +13737,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1709,
-        "updatedAt": 1798230232746
+        "updatedAt": 1798231130209
       }
     },
     "champion": {
@@ -13753,7 +13753,7 @@
       "deflatedT": -4.69,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798230232745,
+      "updatedAt": 1798231130207,
       "gen": 376
     },
     "factory": {
