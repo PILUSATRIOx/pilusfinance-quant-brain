@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798287827769,
+  "updatedAt": 1798288739686,
   "brain": {
     "v": 1,
     "gen": 387,
-    "cycles": 2322,
+    "cycles": 2323,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 0,
+    "optCursor": 3,
     "scanCursor": 0,
     "lastOptAt": 1798287825018,
     "autoExecBursa": false,
@@ -367,15 +367,15 @@
           "wins": 52,
           "losses": 43,
           "winRate": 53.608247422680414,
-          "pf": 0.5896655424892217,
-          "exp": -0.20733164301694662,
-          "netR": -20.111169372643822,
-          "maxDD": 22.376023231259428,
-          "sumR2": 87.57442419579158,
-          "grossW": 28.90186964354963,
+          "pf": 0.5888889523725489,
+          "exp": -0.20772405323954898,
+          "netR": -20.14923316423625,
+          "maxDD": 22.37602323125942,
+          "sumR2": 87.51563095176326,
+          "grossW": 28.863805851957203,
           "grossL": 49.014004653456446,
-          "sd": 0.9320940940004464,
-          "tStat": -2.1907443497712813,
+          "sd": 0.9316771982627361,
+          "tStat": -2.1958728475740865,
           "atrMult": 1.856,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -7624,6 +7624,16 @@
     ],
     "journal": [
       {
+        "t": 1798288739581,
+        "type": "CYCLE",
+        "text": "[CYCLE #2323] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798288727833,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798287827733,
         "type": "CYCLE",
         "text": "[CYCLE #2322] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9112,16 +9122,6 @@
         "t": 1798138459781,
         "type": "CYCLE",
         "text": "[CYCLE #2196] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798138454301,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (59 trade OOS, -0.159R/trade, win 59.3%, t=-1.28) | Meta-model belum aktif (1695 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.263R)"
-      },
-      {
-        "t": 1798138454300,
-        "type": "GEN",
-        "text": "[GEN #366] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-43.26R, 327 trade, Win 61.2%, t=-2.62 vs hurdle 2.15)"
       }
     ],
     "accuracyHistory": [
@@ -9408,9 +9408,9 @@
       "losses": 22,
       "be": 0,
       "tp1Hits": 36,
-      "newsIngested": 64590,
+      "newsIngested": 64620,
       "lessons": 2,
-      "backtests": 63370,
+      "backtests": 63400,
       "netR": -15.9,
       "peakEquity": 2.22,
       "maxDrawdown": 18.12,
@@ -9423,7 +9423,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798287824701,
+      "fetchedAt": 1798288727833,
       "items": [
         {
           "source": "CoinDesk",
@@ -9497,6 +9497,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+          "link": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-26 12:00:00",
+          "summary": "    ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
           "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-25 21:50:46",
@@ -9557,13 +9564,6 @@
           "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-24 18:00:00",
           "summary": "    AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-          "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-24 17:31:54",
-          "summary": "    A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets. "
         },
         {
           "source": "Decrypt",
@@ -9767,22 +9767,22 @@
       "fearGreed": {
         "value": 15,
         "classification": "Extreme Fear",
-        "t": 1798287824700
+        "t": 1798288727833
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1798286029361,
+      "fetchedAt": 1798288728475,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 18.23,
+        "ARB": 18.72,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 6.52,
+        "ZRO": 6.69,
         "ETHFI": 20,
-        "ENA": -17.62,
+        "ENA": -18.1,
         "EIGEN": 20,
         "MEGA": 20,
         "GRASS": 20
@@ -9792,84 +9792,84 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 349.33,
+          "pct": 348.91,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 593.66,
+          "pct": 592.96,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 18.23,
+          "pct": 18.72,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 65.13,
+          "pct": 66.89,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 324.97,
+          "pct": 333.75,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 6.52,
+          "pct": 6.69,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 38.76,
+          "pct": 39.81,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 17.62,
+          "pct": 18.1,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 56.72,
+          "pct": 58.25,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 90.12,
+          "pct": 92.55,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 227.89,
+          "pct": 228.77,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1157.78,
+          "pct": 1170.54,
           "lev": 10
         }
       ]
@@ -10000,58 +10000,58 @@
       "v": 1,
       "nf": 23,
       "w": [
-        0.055521058765076556,
-        0.006248160849439453,
-        0.01990898958363469,
-        0.19588604880578597,
-        -0.015453606076352478,
-        -0.04252083713371321,
-        -0.012760379504982693,
-        0.0274989411790655,
-        -0.0783168173089323,
-        0.17713757379124367,
-        -0.11073172304738242,
-        0.052099804886626654,
-        -0.06875474986083274,
-        -0.11412589242039928,
-        0.10175072124536232,
-        0.13849041015436894,
-        -0.054597708858448314,
-        0.06116960687764613,
-        0.007467531648295967,
-        -0.057482018875526376,
-        0.017873707658633362,
-        0.16761836883213208,
-        -0.25687030929307525
+        0.05815482906724379,
+        0.003614371501495282,
+        0.019908741666900077,
+        0.19588359696020216,
+        -0.01229716797485336,
+        -0.03655062606705115,
+        -0.010716245600912916,
+        0.030466082402495234,
+        -0.07813417685406655,
+        0.17954929128420427,
+        -0.11054672536766275,
+        0.05282659003664572,
+        -0.06612065697699411,
+        -0.11363435343908286,
+        0.09966283492642064,
+        0.1414415683168932,
+        -0.05296350875619107,
+        0.06116868822216301,
+        0.0037826323294118235,
+        -0.05592405812612179,
+        0.014347692635641977,
+        0.16589038841343012,
+        -0.25494087244584857
       ],
       "g2": [
-        1689.1976621794654,
-        1689.206032368471,
-        257.954249860367,
-        255.31521474431187,
-        1175.9322198393238,
-        334.79766436883847,
-        311.6168565456389,
-        1330.6478447100587,
-        41.328760780039936,
-        62.31647669301206,
-        207.3564485951838,
-        65.92396559456185,
-        1689.2065895308292,
-        21.827456050456746,
-        4.341633265159063,
-        48.94364738937699,
-        81.29358241135053,
-        177.34589265827177,
-        103.15316356414297,
-        364.66614274221746,
-        706.6183339282095,
-        982.520688807414,
-        106.55441288559261
+        1690.3699399403206,
+        1690.3783329115008,
+        257.95424986195246,
+        255.3152148977958,
+        1177.1045594013601,
+        335.9936811151907,
+        311.7471008941272,
+        1331.8199985613378,
+        41.328898644640994,
+        62.3527360080819,
+        207.3571582654307,
+        65.92744796892612,
+        1690.379160797845,
+        21.827983439603475,
+        4.343526441368582,
+        48.98629785877828,
+        81.31529666927077,
+        177.34589267323847,
+        103.29335088604144,
+        364.75467063079157,
+        707.49755274549,
+        982.8141199203441,
+        106.59408994016756
       ],
-      "nTrain": 1709,
-      "sumWinR": 478.8789999999995,
-      "nWin": 908,
+      "nTrain": 1710,
+      "sumWinR": 479.2089999999995,
+      "nWin": 909,
       "sumLossR": 947.039,
       "nLoss": 801,
       "lastTrainT": {
@@ -10064,7 +10064,7 @@
         "QQQ": 1792416600000,
         "BTCUSDT": 1792976400000,
         "ETHUSDT": 1792976400000,
-        "SOLUSDT": 1792987200000,
+        "SOLUSDT": 1793030400000,
         "XRPUSDT": 1792983600000,
         "DOGEUSDT": 1792792800000,
         "BNBUSDT": 1793019600000,
@@ -11444,11 +11444,6 @@
           ]
         ],
         "SOLUSDT": [
-          [
-            0.467,
-            0.627,
-            26
-          ],
           [
             0.424,
             0.153,
@@ -13735,12 +13730,12 @@
       },
       "status": {
         "all": {
-          "n": 725,
-          "mean": -0.26,
+          "n": 724,
+          "mean": -0.261,
           "sd": 0.948,
-          "t": -7.39,
+          "t": -7.42,
           "winRate": 52.1,
-          "sum": -188.7
+          "sum": -189.32
         },
         "base": {
           "n": 52,
@@ -13770,8 +13765,8 @@
         },
         "significant": false,
         "symbols": 18,
-        "nTrain": 1709,
-        "updatedAt": 1798287825019
+        "nTrain": 1710,
+        "updatedAt": 1798288735429
       }
     },
     "champion": {
@@ -13787,7 +13782,7 @@
       "deflatedT": -4.28,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798287825018,
+      "updatedAt": 1798288735428,
       "gen": 387
     },
     "factory": {
