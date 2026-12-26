@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798248248228,
+  "updatedAt": 1798249141427,
   "brain": {
     "v": 1,
     "gen": 379,
-    "cycles": 2278,
+    "cycles": 2279,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1798244628679,
     "autoExecBursa": false,
@@ -7624,6 +7624,16 @@
     ],
     "journal": [
       {
+        "t": 1798249141404,
+        "type": "CYCLE",
+        "text": "[CYCLE #2279] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798249138170,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798248247953,
         "type": "CYCLE",
         "text": "[CYCLE #2278] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9112,16 +9122,6 @@
         "t": 1798090728590,
         "type": "CYCLE",
         "text": "[CYCLE #2151] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798090724246,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798089826984,
-        "type": "CYCLE",
-        "text": "[CYCLE #2150] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -9408,9 +9408,9 @@
       "losses": 22,
       "be": 0,
       "tp1Hits": 36,
-      "newsIngested": 63300,
+      "newsIngested": 63330,
       "lessons": 2,
-      "backtests": 62080,
+      "backtests": 62110,
       "netR": -15.9,
       "peakEquity": 2.22,
       "maxDrawdown": 18.12,
@@ -9423,7 +9423,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798248238899,
+      "fetchedAt": 1798249138170,
       "items": [
         {
           "source": "CoinDesk",
@@ -9763,22 +9763,22 @@
       "fearGreed": {
         "value": 15,
         "classification": "Extreme Fear",
-        "t": 1798248238899
+        "t": 1798249138170
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1798247329115,
+      "fetchedAt": 1798249138865,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 17.01,
+        "ARB": 16.61,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 6.08,
+        "ZRO": 5.94,
         "ETHFI": 20,
-        "ENA": -16.44,
+        "ENA": -16.05,
         "EIGEN": 20,
         "MEGA": 20,
         "GRASS": 20
@@ -9788,84 +9788,84 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 340.88,
+          "pct": 343.02,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 579.3,
+          "pct": 582.94,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 17.01,
+          "pct": 16.61,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 60.76,
+          "pct": 59.34,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 303.16,
+          "pct": 296.06,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 6.08,
+          "pct": 5.94,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 36.16,
+          "pct": 35.31,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 16.44,
+          "pct": 16.05,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 52.91,
+          "pct": 51.67,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 84.07,
+          "pct": 82.1,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 207.59,
+          "pct": 204.31,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1147.67,
+          "pct": 1147.17,
           "lev": 10
         }
       ]
@@ -13767,7 +13767,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1709,
-        "updatedAt": 1798248243656
+        "updatedAt": 1798249139253
       }
     },
     "champion": {
@@ -13783,7 +13783,7 @@
       "deflatedT": -4.47,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798248243639,
+      "updatedAt": 1798249139249,
       "gen": 379
     },
     "factory": {
