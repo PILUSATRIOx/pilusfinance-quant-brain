@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1798286034272,
+  "updatedAt": 1798287827769,
   "brain": {
     "v": 1,
-    "gen": 386,
-    "cycles": 2320,
+    "gen": 387,
+    "cycles": 2322,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1798282422462,
+    "lastOptAt": 1798287825018,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -39,9 +39,9 @@
       "donchian": 0.79,
       "bbrev": 0.69,
       "wyckoff": 0.74,
-      "rsidiv": 0.52,
+      "rsidiv": 0.53,
       "macdm": 0.72,
-      "smc": 0.49,
+      "smc": 0.48,
       "statarb": 0.58,
       "tsmom": 1.004,
       "emax": 0.77
@@ -7624,6 +7624,36 @@
     ],
     "journal": [
       {
+        "t": 1798287827733,
+        "type": "CYCLE",
+        "text": "[CYCLE #2322] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798287825019,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (52 trade OOS, -0.14R/trade, win 59.6%, t=-1.05) | Meta-model belum aktif (1709 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.26R)"
+      },
+      {
+        "t": 1798287825018,
+        "type": "GEN",
+        "text": "[GEN #387] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-34.12R, 312 trade, Win 62.5%, t=-2.13 vs hurdle 2.15)"
+      },
+      {
+        "t": 1798287824701,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1798286932852,
+        "type": "CYCLE",
+        "text": "[CYCLE #2321] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798286928115,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798286034218,
         "type": "CYCLE",
         "text": "[CYCLE #2320] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9092,36 +9122,6 @@
         "t": 1798138454300,
         "type": "GEN",
         "text": "[GEN #366] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-43.26R, 327 trade, Win 61.2%, t=-2.62 vs hurdle 2.15)"
-      },
-      {
-        "t": 1798138443163,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798137559918,
-        "type": "CYCLE",
-        "text": "[CYCLE #2195] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798137556140,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798136691166,
-        "type": "CYCLE",
-        "text": "[CYCLE #2194] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798136683609,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798136681560,
-        "type": "LOSS",
-        "text": "[LOSS] BTCUSDT LONG LOSS -1.17R — SL 48906.9677 tersentuh | Akar: Entry Long di zona momentum jenuh (RSI 85) — terlambat di pucuk. | Dicatat sebagai bukti 2/5 — parameter belum diubah (hindari overfit pada satu kejadian)."
       }
     ],
     "accuracyHistory": [
@@ -9408,9 +9408,9 @@
       "losses": 22,
       "be": 0,
       "tp1Hits": 36,
-      "newsIngested": 64530,
+      "newsIngested": 64590,
       "lessons": 2,
-      "backtests": 63310,
+      "backtests": 63370,
       "netR": -15.9,
       "peakEquity": 2.22,
       "maxDrawdown": 18.12,
@@ -9423,7 +9423,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798286028515,
+      "fetchedAt": 1798287824701,
       "items": [
         {
           "source": "CoinDesk",
@@ -9767,7 +9767,7 @@
       "fearGreed": {
         "value": 15,
         "classification": "Extreme Fear",
-        "t": 1798286028515
+        "t": 1798287824700
       },
       "lastErrors": []
     },
@@ -13771,7 +13771,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1709,
-        "updatedAt": 1798286030715
+        "updatedAt": 1798287825019
       }
     },
     "champion": {
@@ -13787,8 +13787,8 @@
       "deflatedT": -4.28,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798286030714,
-      "gen": 386
+      "updatedAt": 1798287825018,
+      "gen": 387
     },
     "factory": {
       "updatedAt": 1798244631258,
