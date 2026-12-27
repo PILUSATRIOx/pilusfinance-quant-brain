@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1798334639629,
+  "updatedAt": 1798335528057,
   "brain": {
     "v": 1,
-    "gen": 394,
-    "cycles": 2369,
+    "gen": 395,
+    "cycles": 2370,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1798330126736,
+    "lastOptAt": 1798335526161,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -41,7 +41,7 @@
       "wyckoff": 0.73,
       "rsidiv": 0.53,
       "macdm": 0.72,
-      "smc": 0.47,
+      "smc": 0.46,
       "statarb": 0.58,
       "tsmom": 1.004,
       "emax": 0.79
@@ -3693,7 +3693,7 @@
         "lockedR": 0.39999999999999986,
         "mfe": 1.1751953988954613,
         "mae": 0,
-        "lastBarT": 1798334400000
+        "lastBarT": 1798335300000
       },
       {
         "id": "sig_AVAXUSDT_1798318375187",
@@ -3756,7 +3756,7 @@
         "lockedR": 0,
         "mfe": 0.7124779779656624,
         "mae": -0.15832843954791848,
-        "lastBarT": 1798334400000
+        "lastBarT": 1798335300000
       },
       {
         "id": "sig_DOGEUSDT_1798142954891",
@@ -7750,6 +7750,26 @@
     ],
     "journal": [
       {
+        "t": 1798335528026,
+        "type": "CYCLE",
+        "text": "[CYCLE #2370] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798335526162,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (52 trade OOS, -0.14R/trade, win 59.6%, t=-1.05) | Meta-model belum aktif (1719 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.261R)"
+      },
+      {
+        "t": 1798335526162,
+        "type": "GEN",
+        "text": "[GEN #395] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-34.27R, 312 trade, Win 62.5%, t=-2.14 vs hurdle 2.15)"
+      },
+      {
+        "t": 1798335525771,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 16 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798334639591,
         "type": "CYCLE",
         "text": "[CYCLE #2369] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9228,26 +9248,6 @@
         "t": 1798217627571,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798216735650,
-        "type": "CYCLE",
-        "text": "[CYCLE #2243] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798216732588,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798215834143,
-        "type": "CYCLE",
-        "text": "[CYCLE #2242] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798215830264,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -9534,9 +9534,9 @@
       "losses": 22,
       "be": 0,
       "tp1Hits": 37,
-      "newsIngested": 65910,
+      "newsIngested": 65940,
       "lessons": 2,
-      "backtests": 64770,
+      "backtests": 64800,
       "netR": -15.9,
       "peakEquity": 2.22,
       "maxDrawdown": 18.12,
@@ -9549,7 +9549,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798334636409,
+      "fetchedAt": 1798335525771,
       "items": [
         {
           "source": "CoinDesk",
@@ -9894,7 +9894,7 @@
       "fearGreed": {
         "value": 16,
         "classification": "Extreme Fear",
-        "t": 1798334636408
+        "t": 1798335525771
       },
       "lastErrors": []
     },
@@ -13868,7 +13868,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1719,
-        "updatedAt": 1798334637675
+        "updatedAt": 1798335526162
       }
     },
     "champion": {
@@ -13884,8 +13884,8 @@
       "deflatedT": -4.29,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798334637672,
-      "gen": 394
+      "updatedAt": 1798335526162,
+      "gen": 395
     },
     "factory": {
       "updatedAt": 1798331029360,
