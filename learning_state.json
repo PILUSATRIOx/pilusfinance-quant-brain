@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1798413826759,
+  "updatedAt": 1798414726178,
   "brain": {
     "v": 1,
-    "gen": 407,
-    "cycles": 2447,
+    "gen": 408,
+    "cycles": 2448,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1798409324678,
+    "lastOptAt": 1798414724383,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -39,10 +39,10 @@
       "donchian": 0.8,
       "bbrev": 0.68,
       "wyckoff": 0.73,
-      "rsidiv": 0.55,
-      "macdm": 0.73,
+      "rsidiv": 0.54,
+      "macdm": 0.72,
       "smc": 0.47,
-      "statarb": 0.56,
+      "statarb": 0.57,
       "tsmom": 1.004,
       "emax": 0.76
     },
@@ -3637,7 +3637,7 @@
         "sym": "LINKUSDT",
         "side": "SHORT",
         "entry": 7.829,
-        "sl": 7.778439535557705,
+        "sl": 7.7494395355577055,
         "slInit": 7.945219729694214,
         "risk": 0.11621972969421439,
         "rsiAtEntry": 47,
@@ -3692,16 +3692,16 @@
         "tp1Hit": true,
         "beActive": true,
         "lockedR": 0.400000000000001,
-        "mfe": 1.5143728217495735,
+        "mfe": 1.7639001616969456,
         "mae": -0.1462746475553594,
-        "lastBarT": 1798413600000
+        "lastBarT": 1798414500000
       },
       {
         "id": "sig_SUIUSDT_1798402128770",
         "sym": "SUIUSDT",
         "side": "SHORT",
         "entry": 0.5748,
-        "sl": 0.5710414829301387,
+        "sl": 0.5685414829301387,
         "slInit": 0.5841960839347735,
         "risk": 0.009396083934773532,
         "rsiAtEntry": 53,
@@ -3754,9 +3754,9 @@
         "tp1Hit": true,
         "beActive": true,
         "lockedR": 0.40000000000000135,
-        "mfe": 1.4793397011448735,
+        "mfe": 1.7454079927176862,
         "mae": -0.0744991216403928,
-        "lastBarT": 1798413600000
+        "lastBarT": 1798414500000
       },
       {
         "id": "sig_SUIUSDT_1798318375681",
@@ -7883,6 +7883,26 @@
     ],
     "journal": [
       {
+        "t": 1798414726155,
+        "type": "CYCLE",
+        "text": "[CYCLE #2448] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798414724383,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (51 trade OOS, -0.146R/trade, win 58.8%, t=-1.07) | Meta-model belum aktif (1738 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.266R)"
+      },
+      {
+        "t": 1798414724383,
+        "type": "GEN",
+        "text": "[GEN #408] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-37.2R, 318 trade, Win 62.3%, t=-2.3 vs hurdle 2.15)"
+      },
+      {
+        "t": 1798414724139,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 16 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798413826719,
         "type": "CYCLE",
         "text": "[CYCLE #2447] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9361,26 +9381,6 @@
         "t": 1798287825018,
         "type": "GEN",
         "text": "[GEN #387] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-34.12R, 312 trade, Win 62.5%, t=-2.13 vs hurdle 2.15)"
-      },
-      {
-        "t": 1798287824701,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798286932852,
-        "type": "CYCLE",
-        "text": "[CYCLE #2321] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798286928115,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798286034218,
-        "type": "CYCLE",
-        "text": "[CYCLE #2320] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -9677,9 +9677,9 @@
       "losses": 23,
       "be": 0,
       "tp1Hits": 39,
-      "newsIngested": 67980,
+      "newsIngested": 68010,
       "lessons": 2,
-      "backtests": 66870,
+      "backtests": 66900,
       "netR": -16.81,
       "peakEquity": 2.22,
       "maxDrawdown": 19.03,
@@ -9692,7 +9692,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798413824554,
+      "fetchedAt": 1798414724139,
       "items": [
         {
           "source": "CoinDesk",
@@ -10036,7 +10036,7 @@
       "fearGreed": {
         "value": 16,
         "classification": "Extreme Fear",
-        "t": 1798413824554
+        "t": 1798414724139
       },
       "lastErrors": []
     },
@@ -14015,7 +14015,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1738,
-        "updatedAt": 1798413824927
+        "updatedAt": 1798414724383
       }
     },
     "champion": {
@@ -14031,8 +14031,8 @@
       "deflatedT": -4.45,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798413824926,
-      "gen": 407
+      "updatedAt": 1798414724383,
+      "gen": 408
     },
     "factory": {
       "updatedAt": 1798331029360,
