@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1798386831071,
+  "updatedAt": 1798387814320,
   "brain": {
     "v": 1,
-    "gen": 402,
-    "cycles": 2417,
+    "gen": 403,
+    "cycles": 2418,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1798381722791,
+    "lastOptAt": 1798387810176,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -35,16 +35,16 @@
       "volConfirmMult": 1.16
     },
     "weights": {
-      "elder": 0.7,
-      "donchian": 0.85,
-      "bbrev": 0.68,
+      "elder": 0.69,
+      "donchian": 0.82,
+      "bbrev": 0.67,
       "wyckoff": 0.79,
-      "rsidiv": 0.72,
-      "macdm": 0.84,
-      "smc": 0.43,
-      "statarb": 0.59,
+      "rsidiv": 0.74,
+      "macdm": 0.82,
+      "smc": 0.58,
+      "statarb": 0.58,
       "tsmom": 1.004,
-      "emax": 0.66
+      "emax": 0.62
     },
     "bayesian": {
       "elder": {
@@ -3759,7 +3759,7 @@
         "lockedR": 0,
         "mfe": 0.7784481611106294,
         "mae": -0.8708064175135809,
-        "lastBarT": 1798386600000
+        "lastBarT": 1798387500000
       },
       {
         "id": "sig_DOGEUSDT_1798142954891",
@@ -7753,6 +7753,26 @@
     ],
     "journal": [
       {
+        "t": 1798387814174,
+        "type": "CYCLE",
+        "text": "[CYCLE #2418] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798387810176,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (9 trade OOS, +0.314R/trade, win 77.8%, t=0.93) | Meta-model belum aktif (1723 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.239R)"
+      },
+      {
+        "t": 1798387810176,
+        "type": "GEN",
+        "text": "[GEN #403] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: RSI Divergence Reversal (BELUM SIGNIFIKAN) (-3.62R, 41 trade, Win 53.7%, t=-0.56 vs hurdle 2.15)"
+      },
+      {
+        "t": 1798387809448,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 16 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798386831035,
         "type": "CYCLE",
         "text": "[CYCLE #2417] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9231,26 +9251,6 @@
         "t": 1798259924788,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798259038262,
-        "type": "CYCLE",
-        "text": "[CYCLE #2290] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798259031714,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798258131154,
-        "type": "CYCLE",
-        "text": "[CYCLE #2289] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798258125744,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -9542,9 +9542,9 @@
       "losses": 22,
       "be": 0,
       "tp1Hits": 37,
-      "newsIngested": 67190,
+      "newsIngested": 67210,
       "lessons": 2,
-      "backtests": 65970,
+      "backtests": 66000,
       "netR": -15.58,
       "peakEquity": 2.22,
       "maxDrawdown": 18.12,
@@ -9557,7 +9557,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798386773754,
+      "fetchedAt": 1798387809448,
       "items": [
         {
           "source": "CoinDesk",
@@ -9701,73 +9701,11 @@
         },
         {
           "source": "Decrypt",
-          "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
-          "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
-          "pubDate": "2026-12-27 15:01:03",
-          "summary": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure."
-        },
-        {
-          "source": "Decrypt",
-          "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-          "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
-          "pubDate": "2026-12-26 17:01:03",
-          "summary": "Ripple won a federal bank charter, a Moody&#39;s rating and Robinhood&#39;s business. XRP holders got a 79% drawdown."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Every AI Tool You Need in 2027",
-          "link": "https://decrypt.co/385526/every-ai-tool-you-need-2027",
-          "pubDate": "2026-12-26 15:01:03",
-          "summary": "From autonomous agents that learn your habits to software that runs AI models without an internet connection, these five tools could change how you work, create, and learn in 2027."
-        },
-        {
-          "source": "Decrypt",
-          "title": "The 10 Most-Hyped Crypto Projects of 2026",
-          "link": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
-          "pubDate": "2026-12-25 18:01:02",
-          "summary": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins."
-        },
-        {
-          "source": "Decrypt",
-          "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-          "link": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
-          "pubDate": "2026-12-25 16:01:04",
-          "summary": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up."
-        },
-        {
-          "source": "Decrypt",
-          "title": "The Year in Dogecoin 2026: DOGE Gets Wall Street&#39;s Stamp—And a Cold Shoulder",
-          "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
-          "pubDate": "2026-12-25 14:01:03",
-          "summary": "Regulators called it a commodity and its backers built it a company, but DOGE still ended the year below a nickel."
-        },
-        {
-          "source": "Decrypt",
-          "title": "The Best AI Large Language Models of 2026",
-          "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
-          "pubDate": "2026-12-24 18:01:03",
-          "summary": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry giants."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Decrypt&#39;s Top 10 WTF Moments in Crypto and Tech 2026",
-          "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-          "pubDate": "2026-12-24 16:01:02",
-          "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech."
-        },
-        {
-          "source": "Decrypt",
-          "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
-          "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
-          "pubDate": "2026-12-24 14:01:03",
-          "summary": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn&#39;t escape the market&#39;s slide."
-        },
-        {
-          "source": "Decrypt",
-          "title": "The Year in Ethereum 2026: A Smaller &#39;Ship of Theseus&#39; Races Quantum and AI Threats",
-          "link": "https://decrypt.co/385622/the-year-in-ethereum-2026-a-smaller-ship-of-theseus-races-quantum-and-ai-threats",
-          "pubDate": "2026-12-23 21:01:03",
-          "summary": "Ethereum&#39;s developers spent 2026 planning to rebuild almost the entire protocol, as quantum computing and AI jumped up the threat list."
+          "title": "[OFFLINE] Decrypt feed tidak terjangkau",
+          "link": "",
+          "pubDate": "",
+          "summary": "Periksa koneksi — engine tetap jalan dengan sumber lain.",
+          "offline": true
         }
       ],
       "perCoin": {
@@ -9776,8 +9714,7 @@
           "impact": 0.33,
           "sources": [
             "CoinDesk",
-            "CoinTelegraph",
-            "Decrypt"
+            "CoinTelegraph"
           ],
           "multiSourced": true,
           "critical": true,
@@ -9788,8 +9725,7 @@
           "impact": -1,
           "sources": [
             "CoinDesk",
-            "CoinTelegraph",
-            "Decrypt"
+            "CoinTelegraph"
           ],
           "multiSourced": true,
           "critical": true,
@@ -9798,30 +9734,25 @@
         "SOL": {
           "sentiment": "NEUTRAL",
           "impact": 0,
-          "sources": [
-            "Decrypt"
-          ],
+          "sources": [],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
         },
         "XRP": {
           "sentiment": "BEARISH",
-          "impact": -0.67,
+          "impact": -0.17,
           "sources": [
-            "CoinDesk",
-            "Decrypt"
+            "CoinDesk"
           ],
-          "multiSourced": true,
+          "multiSourced": false,
           "critical": true,
           "critHead": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target"
         },
         "DOGE": {
           "sentiment": "NEUTRAL",
           "impact": 0,
-          "sources": [
-            "Decrypt"
-          ],
+          "sources": [],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
@@ -9902,7 +9833,7 @@
       "fearGreed": {
         "value": 16,
         "classification": "Extreme Fear",
-        "t": 1798386773753
+        "t": 1798387809448
       },
       "lastErrors": []
     },
@@ -10877,7 +10808,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1723,
-        "updatedAt": 1798386827543
+        "updatedAt": 1798387810176
       }
     },
     "champion": {
@@ -10893,8 +10824,8 @@
       "deflatedT": -2.7,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798386827543,
-      "gen": 402
+      "updatedAt": 1798387810176,
+      "gen": 403
     },
     "factory": {
       "updatedAt": 1798331029360,
