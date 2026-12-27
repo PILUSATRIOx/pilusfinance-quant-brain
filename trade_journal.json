@@ -67,6 +67,73 @@
       "closeReason": "Trail/BE exit di 0.5704"
     },
     {
+      "id": "sig_AVAXUSDT_1798318375187",
+      "sym": "AVAXUSDT",
+      "side": "SHORT",
+      "entry": 5.753,
+      "sl": 5.82879181626664,
+      "slInit": 5.82879181626664,
+      "risk": 0.07579181626663944,
+      "rsiAtEntry": 43,
+      "tp1": 5.692366546986689,
+      "tp2": 5.631733093973377,
+      "tp3": 5.563520459333401,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 95,
+      "techScore": 95,
+      "extScore": 0,
+      "regime": "TREND_DOWN",
+      "hurst": 0.59,
+      "kalmanPrice": 5.753,
+      "kalmanVelZ": 0.1029,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 43 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.86x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[INFO] Screen6: berita netral",
+        "[OK] Screen9 (VPIN+OBI): Order-Flow Imbalance -31.3% · VPIN 0.71",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "elder",
+          "side": "SHORT",
+          "note": "Pullback rally ke EMA20 melawan tren 4H bearish, RSI 43",
+          "w": 0.73,
+          "barAge": 1
+        },
+        {
+          "strat": "statarb",
+          "side": "LONG",
+          "note": "D.E. Shaw Z-Score (-0.65 sigma) mean-reversion deceleration (RSI 37)",
+          "w": 0.45,
+          "barAge": 2
+        }
+      ],
+      "atr": 0.04083610790228418,
+      "volPct": 0.7098228385587377,
+      "metaP": 0.554,
+      "metaEV": -0.236,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "LOSS",
+      "createdAt": 1798318375187,
+      "tp1Hit": false,
+      "beActive": false,
+      "lockedR": 0,
+      "mfe": 0.7784481611106294,
+      "mae": -1.002746783803515,
+      "lastBarT": 1798395300000,
+      "closedAt": 1798395822914,
+      "netR": -1.23,
+      "closeReason": "SL 5.8288 tersentuh",
+      "lossCause": "GIVEBACK"
+    },
+    {
       "id": "sig_DOGEUSDT_1798142954891",
       "sym": "DOGEUSDT",
       "side": "SHORT",
@@ -3868,5 +3935,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1798394937196
+  "updatedAt": 1798395830630
 }
