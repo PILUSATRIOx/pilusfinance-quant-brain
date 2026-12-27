@@ -1,6 +1,72 @@
 {
   "trades": [
     {
+      "id": "sig_SUIUSDT_1798318375681",
+      "sym": "SUIUSDT",
+      "side": "SHORT",
+      "entry": 0.5724,
+      "sl": 0.57043619845879,
+      "slInit": 0.5812495921697572,
+      "risk": 0.008849592169757201,
+      "rsiAtEntry": 43,
+      "tp1": 0.5653203262641943,
+      "tp2": 0.5582406525283885,
+      "tp3": 0.550276019575607,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 95,
+      "techScore": 95,
+      "extScore": 0,
+      "regime": "TREND_DOWN",
+      "hurst": 0.56,
+      "kalmanPrice": 0.5724,
+      "kalmanVelZ": 0.061,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 43 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.86x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[INFO] Screen6: berita netral",
+        "[OK] Screen9 (VPIN+OBI): Order-Flow Imbalance -25.6% · VPIN 0.583",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "elder",
+          "side": "SHORT",
+          "note": "Pullback rally ke EMA20 melawan tren 4H bearish, RSI 44",
+          "w": 0.73,
+          "barAge": 1
+        },
+        {
+          "strat": "statarb",
+          "side": "LONG",
+          "note": "D.E. Shaw Z-Score (-1.17 sigma) mean-reversion deceleration (RSI 34)",
+          "w": 0.45,
+          "barAge": 2
+        }
+      ],
+      "atr": 0.004768099229395043,
+      "volPct": 0.8330012629970376,
+      "metaP": 0.55,
+      "metaEV": -0.243,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1798318375681,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.39999999999999986,
+      "mfe": 1.2994949122401853,
+      "mae": -0.11299955758610253,
+      "lastBarT": 1798355100000,
+      "closedAt": 1798355324302,
+      "netR": 0.32,
+      "closeReason": "Trail/BE exit di 0.5704"
+    },
+    {
       "id": "sig_DOGEUSDT_1798142954891",
       "sym": "DOGEUSDT",
       "side": "SHORT",
@@ -3802,5 +3868,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1798354433777
+  "updatedAt": 1798355329880
 }
