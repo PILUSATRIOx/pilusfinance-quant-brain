@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798471431639,
+  "updatedAt": 1798472328242,
   "brain": {
     "v": 1,
     "gen": 413,
-    "cycles": 2481,
+    "cycles": 2482,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1798468741614,
     "autoExecBursa": false,
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.57,
+    "lastHurst": 0.5,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -2604,15 +2604,15 @@
           "wins": 55,
           "losses": 51,
           "winRate": 51.886792452830186,
-          "pf": 0.5356036906072725,
-          "exp": -0.25342898913415274,
-          "netR": -26.86347284822019,
-          "maxDD": 29.432385116978026,
-          "sumR2": 93.3984756766459,
-          "grossW": 30.98253562533653,
+          "pf": 0.5299027848121419,
+          "exp": -0.2565400706901157,
+          "netR": -27.193247493152263,
+          "maxDD": 29.43238511697803,
+          "sumR2": 93.12999665127369,
+          "grossW": 30.65276098040446,
           "grossL": 57.84600847355671,
-          "sd": 0.9081141784100809,
-          "tStat": -2.873219250576658,
+          "sd": 0.9058215897977271,
+          "tStat": -2.9158519888644836,
           "atrMult": 1.848,
           "window": "OOS_40",
           "regime": "CHAOS",
@@ -3691,8 +3691,8 @@
         "beActive": false,
         "lockedR": 0,
         "mfe": 0.05764898125295428,
-        "mae": -0.24107755796691052,
-        "lastBarT": 1798471200000
+        "mae": -0.5013714430181425,
+        "lastBarT": 1798472100000
       },
       {
         "id": "sig_LINKUSDT_1798405740334",
@@ -4172,7 +4172,7 @@
         "sym": "AAPL",
         "side": "LONG",
         "entry": 341.2250061035156,
-        "sl": 341.4153374764852,
+        "sl": 343.5753411385946,
         "slInit": 337.12158976898775,
         "risk": 4.10341633452788,
         "rsiAtEntry": 62,
@@ -4226,16 +4226,16 @@
         "tp1Hit": true,
         "beActive": true,
         "lockedR": 0.3999999999999998,
-        "mfe": 1.1222308665103629,
+        "mfe": 1.6486224110227221,
         "mae": -0.2059262701649178,
-        "lastBarT": 1798137000000
+        "lastBarT": 1798471800000
       },
       {
         "id": "sig_MSFT_1797956634165",
         "sym": "MSFT",
         "side": "LONG",
         "entry": 457.1900939941406,
-        "sl": 458.94928181131996,
+        "sl": 459.18927204569496,
         "slInit": 449.85567484169314,
         "risk": 7.334419152447456,
         "rsiAtEntry": 60,
@@ -4288,9 +4288,9 @@
         "tp1Hit": true,
         "beActive": true,
         "lockedR": 0.4000000000000006,
-        "mfe": 1.3157009632494046,
+        "mfe": 1.348422059410771,
         "mae": -0.3531415149297408,
-        "lastBarT": 1798137000000
+        "lastBarT": 1798471800000
       },
       {
         "id": "sig_SPY_1797952132035",
@@ -4353,7 +4353,7 @@
         "lockedR": 0.39999999999999886,
         "mfe": 2.3877025559926297,
         "mae": -0.24381874739368511,
-        "lastBarT": 1798137000000
+        "lastBarT": 1798471800000
       },
       {
         "id": "sig_SUIUSDT_1797912526873",
@@ -7951,6 +7951,16 @@
     ],
     "journal": [
       {
+        "t": 1798472328213,
+        "type": "CYCLE",
+        "text": "[CYCLE #2482] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798472324876,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798471431607,
         "type": "CYCLE",
         "text": "[CYCLE #2481] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9439,16 +9449,6 @@
         "t": 1798322924047,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798322032328,
-        "type": "CYCLE",
-        "text": "[CYCLE #2355] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798322026256,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -9755,9 +9755,9 @@
       "losses": 23,
       "be": 0,
       "tp1Hits": 39,
-      "newsIngested": 68820,
+      "newsIngested": 68850,
       "lessons": 2,
-      "backtests": 67500,
+      "backtests": 67530,
       "netR": -13.54,
       "peakEquity": 2.22,
       "maxDrawdown": 19.03,
@@ -9770,7 +9770,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798471426165,
+      "fetchedAt": 1798472324876,
       "items": [
         {
           "source": "CoinDesk",
@@ -9914,6 +9914,13 @@
         },
         {
           "source": "Decrypt",
+          "title": "The Year in Quantum Computing 2026: Forcing Crypto&#39;s Hand",
+          "link": "https://decrypt.co/385036/the-year-in-quantum-computing-2026-forcing-cryptos-hand",
+          "pubDate": "2026-12-28 15:01:03",
+          "summary": "In 2026, quantum computers got more reliable and estimates for cracking modern cryptography fell sharply, pushing crypto to prepare."
+        },
+        {
+          "source": "Decrypt",
           "title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
           "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
           "pubDate": "2026-12-28 12:01:03",
@@ -9974,13 +9981,6 @@
           "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
           "pubDate": "2026-12-24 18:01:03",
           "summary": "From building apps with natural language to writing fiction and running autonomous agents, these are our favorite AI models of 2026, including affordable and uncensored alternatives to the industry giants."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Decrypt&#39;s Top 10 WTF Moments in Crypto and Tech 2026",
-          "link": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
-          "pubDate": "2026-12-24 16:01:02",
-          "summary": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech."
         }
       ],
       "perCoin": {
@@ -9989,8 +9989,7 @@
           "impact": -0.5,
           "sources": [
             "CoinDesk",
-            "CoinTelegraph",
-            "Decrypt"
+            "CoinTelegraph"
           ],
           "multiSourced": true,
           "critical": false,
@@ -10096,7 +10095,7 @@
       "fearGreed": {
         "value": 13,
         "classification": "Extreme Fear",
-        "t": 1798471426165
+        "t": 1798472324876
       },
       "lastErrors": []
     },
@@ -10404,27 +10403,27 @@
       "oosBySym": {
         "SUIUSDT": [
           [
-            0.521,
+            0.522,
             0.159,
             90
           ],
           [
-            0.528,
+            0.533,
             -1.196,
             35
           ],
           [
-            0.589,
+            0.593,
             -1.155,
             41
           ],
           [
-            0.636,
+            0.638,
             0.85,
             10
           ],
           [
-            0.599,
+            0.603,
             0.926,
             15
           ],
@@ -10434,7 +10433,7 @@
             69
           ],
           [
-            0.558,
+            0.563,
             0.181,
             10
           ],
@@ -10444,82 +10443,82 @@
             56
           ],
           [
-            0.573,
+            0.572,
             -1.129,
             61
           ],
           [
-            0.567,
+            0.571,
             0.74,
             2
           ],
           [
-            0.531,
+            0.535,
             -1.134,
             41
           ],
           [
-            0.565,
+            0.57,
             0.62,
             10
           ],
           [
-            0.613,
+            0.616,
             -1.129,
             35
           ],
           [
-            0.582,
+            0.581,
             -1.12,
             69
           ],
           [
-            0.573,
+            0.577,
             0.511,
             41
           ],
           [
-            0.512,
+            0.515,
             1.54,
             90
           ],
           [
-            0.535,
+            0.539,
             -1.111,
             46
           ],
           [
-            0.496,
+            0.498,
             -1.113,
             73
           ],
           [
-            0.569,
+            0.573,
             0.272,
             10
           ],
           [
-            0.568,
+            0.572,
             0.277,
             35
           ],
           [
-            0.606,
+            0.609,
             -1.119,
             35
           ],
           [
-            0.513,
+            0.512,
             0.307,
             69
           ],
           [
-            0.553,
+            0.557,
             1.578,
             33
           ],
           [
-            0.574,
+            0.578,
             -1.131,
             2
           ],
@@ -10529,7 +10528,7 @@
             69
           ],
           [
-            0.61,
+            0.612,
             0.236,
             10
           ],
@@ -10539,92 +10538,92 @@
             61
           ],
           [
-            0.535,
+            0.539,
             0.866,
             10
           ],
           [
-            0.548,
+            0.55,
             0.232,
             90
           ],
           [
-            0.556,
+            0.56,
             1.519,
             10
           ],
           [
-            0.628,
+            0.631,
             0.272,
             2
           ],
           [
-            0.611,
+            0.614,
             -1.147,
             35
           ],
           [
-            0.544,
+            0.543,
             0.283,
             69
           ],
           [
-            0.664,
+            0.667,
             -1.068,
             10
           ],
           [
-            0.582,
+            0.586,
             0.323,
             10
           ],
           [
-            0.564,
+            0.567,
             0.334,
             35
           ],
           [
-            0.539,
+            0.542,
             0.274,
             35
           ],
           [
-            0.618,
+            0.621,
             -1.126,
             10
           ],
           [
-            0.534,
+            0.535,
             -1.135,
             69
           ],
           [
-            0.548,
+            0.552,
             0.31,
             33
           ],
           [
-            0.578,
+            0.581,
             0.352,
             35
           ],
           [
-            0.596,
+            0.599,
             -1.184,
             35
           ],
           [
-            0.562,
+            0.561,
             0.247,
             69
           ],
           [
-            0.556,
+            0.56,
             -1.129,
             10
           ],
           [
-            0.577,
+            0.581,
             -1.121,
             2
           ],
@@ -10634,42 +10633,42 @@
             69
           ],
           [
-            0.619,
+            0.622,
             -1.144,
             10
           ],
           [
-            0.547,
+            0.546,
             0.24,
             61
           ],
           [
-            0.565,
+            0.564,
             -1.157,
             69
           ],
           [
-            0.544,
+            0.548,
             0.246,
             27
           ],
           [
-            0.584,
+            0.587,
             0.262,
             26
           ],
           [
-            0.623,
+            0.626,
             -1.127,
             2
           ],
           [
-            0.642,
+            0.645,
             0.283,
             2
           ],
           [
-            0.631,
+            0.634,
             0.524,
             2
           ],
@@ -10679,32 +10678,32 @@
             61
           ],
           [
-            0.563,
+            0.567,
             0.653,
             2
           ],
           [
-            0.602,
+            0.605,
             -1.156,
             35
           ],
           [
-            0.602,
+            0.605,
             -1.192,
             35
           ],
           [
-            0.599,
+            0.602,
             0.476,
             10
           ],
           [
-            0.572,
+            0.575,
             1.469,
             35
           ],
           [
-            0.582,
+            0.586,
             -1.152,
             10
           ]
@@ -14160,7 +14159,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1745,
-        "updatedAt": 1798471429587
+        "updatedAt": 1798472326045
       }
     },
     "champion": {
@@ -14176,7 +14175,7 @@
       "deflatedT": -4.22,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798471429585,
+      "updatedAt": 1798472326043,
       "gen": 413
     },
     "factory": {
