@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798433668993,
+  "updatedAt": 1798434552480,
   "brain": {
     "v": 1,
     "gen": 410,
-    "cycles": 2464,
+    "cycles": 2465,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1798427323997,
     "autoExecBursa": false,
@@ -6683,6 +6683,16 @@
     ],
     "journal": [
       {
+        "t": 1798434551291,
+        "type": "CYCLE",
+        "text": "[CYCLE #2465] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798434529049,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798433653368,
         "type": "CYCLE",
         "text": "[CYCLE #2464] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8171,16 +8181,6 @@
         "t": 1798302248480,
         "type": "CYCLE",
         "text": "[CYCLE #2338] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798302238959,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798301342751,
-        "type": "CYCLE",
-        "text": "[CYCLE #2337] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8477,9 +8477,9 @@
       "losses": 23,
       "be": 0,
       "tp1Hits": 39,
-      "newsIngested": 68400,
+      "newsIngested": 68430,
       "lessons": 2,
-      "backtests": 67080,
+      "backtests": 67110,
       "netR": -16.81,
       "peakEquity": 2.22,
       "maxDrawdown": 19.03,
@@ -8492,7 +8492,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798433435788,
+      "fetchedAt": 1798434529049,
       "items": [
         {
           "source": "CoinDesk",
@@ -8566,6 +8566,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+          "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-28 04:50:19",
+          "summary": "    At least 13 crypto projects and platforms were targeted over three days, while banks across Asia suspended or restricted digital banking services. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
           "link": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-28 03:28:24",
@@ -8626,13 +8633,6 @@
           "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-25 18:00:00",
           "summary": "    As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-          "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-25 16:04:58",
-          "summary": "    Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off. "
         },
         {
           "source": "Decrypt",
@@ -8834,7 +8834,7 @@
       "fearGreed": {
         "value": 13,
         "classification": "Extreme Fear",
-        "t": 1798433435788
+        "t": 1798434529049
       },
       "lastErrors": []
     },
@@ -12721,7 +12721,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1738,
-        "updatedAt": 1798433631053
+        "updatedAt": 1798434529558
       }
     },
     "champion": {
@@ -12737,7 +12737,7 @@
       "deflatedT": -2.73,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798433631052,
+      "updatedAt": 1798434529555,
       "gen": 410
     },
     "factory": {
