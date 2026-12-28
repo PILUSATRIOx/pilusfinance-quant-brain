@@ -1,6 +1,73 @@
 {
   "trades": [
     {
+      "id": "sig_LINKUSDT_1798405740334",
+      "sym": "LINKUSDT",
+      "side": "SHORT",
+      "entry": 7.829,
+      "sl": 7.627439535557706,
+      "slInit": 7.945219729694214,
+      "risk": 0.11621972969421439,
+      "rsiAtEntry": 47,
+      "tp1": 7.736024216244628,
+      "tp2": 7.643048432489257,
+      "tp3": 7.457096864978514,
+      "momentumBurst": true,
+      "lev": 10,
+      "conf": 100,
+      "techScore": 104,
+      "extScore": 0,
+      "regime": "RANGING",
+      "hurst": 0.47,
+      "kalmanPrice": 7.829,
+      "kalmanVelZ": -0.2057,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 47 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.85x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.47)",
+        "[INFO] Screen6: berita netral",
+        "[OK] Screen8 (Momentum Burst): Vol 1.45x · Body 83% -> TP3 diperluas ke 3.2R",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "wyckoff",
+          "side": "SHORT",
+          "note": "WYCKOFF UPTHRUST: sweep atas range lalu reject + volume",
+          "w": 0.53,
+          "barAge": 2
+        },
+        {
+          "strat": "statarb",
+          "side": "SHORT",
+          "note": "D.E. Shaw Z-Score (+1.85 sigma) mean-reversion deceleration (RSI 61)",
+          "w": 0.4,
+          "barAge": 2
+        }
+      ],
+      "atr": 0.06271976777885288,
+      "volPct": 0.8011210598908275,
+      "metaP": 0.531,
+      "metaEV": -0.277,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1798405740337,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.400000000000001,
+      "mfe": 3.3126905475771875,
+      "mae": -0.1462746475553594,
+      "lastBarT": 1798442100000,
+      "closedAt": 1798464989871,
+      "netR": 1.8,
+      "closeReason": "TP3 runner tercapai"
+    },
+    {
       "id": "sig_SUIUSDT_1798402128770",
       "sym": "SUIUSDT",
       "side": "SHORT",
@@ -4000,5 +4067,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1798461553784
+  "updatedAt": 1798465198357
 }
