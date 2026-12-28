@@ -1,6 +1,71 @@
 {
   "trades": [
     {
+      "id": "sig_SUIUSDT_1798402128770",
+      "sym": "SUIUSDT",
+      "side": "SHORT",
+      "entry": 0.5748,
+      "sl": 0.5625414829301387,
+      "slInit": 0.5841960839347735,
+      "risk": 0.009396083934773532,
+      "rsiAtEntry": 53,
+      "tp1": 0.5672831328521811,
+      "tp2": 0.5597662657043623,
+      "tp3": 0.5513097901630661,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 90,
+      "techScore": 90,
+      "extScore": 0,
+      "regime": "RANGING",
+      "hurst": 0.6,
+      "kalmanPrice": 0.5748,
+      "kalmanVelZ": 0.0277,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 53 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.85x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[INFO] Screen6: berita netral",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "wyckoff",
+          "side": "SHORT",
+          "note": "WYCKOFF UPTHRUST: sweep atas range lalu reject + volume",
+          "w": 0.65,
+          "barAge": 1
+        },
+        {
+          "strat": "smc",
+          "side": "SHORT",
+          "note": "SMC Swing-Failure Pattern: sweep liquidity atas, wick reject + volume",
+          "w": 0.45,
+          "barAge": 1
+        }
+      ],
+      "atr": 0.005070741465069364,
+      "volPct": 0.8821749243335708,
+      "metaP": 0.518,
+      "metaEV": -0.299,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1798402128771,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.40000000000000135,
+      "mfe": 2.532970135773225,
+      "mae": -0.0744991216403928,
+      "lastBarT": 1798440300000,
+      "closedAt": 1798440676917,
+      "netR": 1.47,
+      "closeReason": "TP3 runner tercapai"
+    },
+    {
       "id": "sig_SUIUSDT_1798318375681",
       "sym": "SUIUSDT",
       "side": "SHORT",
@@ -3935,5 +4000,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1798435466196
+  "updatedAt": 1798441054138
 }
