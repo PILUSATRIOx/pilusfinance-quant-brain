@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1798434552480,
+  "updatedAt": 1798435450711,
   "brain": {
     "v": 1,
-    "gen": 410,
-    "cycles": 2465,
+    "gen": 411,
+    "cycles": 2466,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1798427323997,
+    "lastOptAt": 1798435428298,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -35,16 +35,16 @@
       "volConfirmMult": 1.16
     },
     "weights": {
-      "elder": 0.69,
-      "donchian": 0.84,
-      "bbrev": 0.63,
-      "wyckoff": 0.74,
-      "rsidiv": 0.53,
-      "macdm": 0.76,
+      "elder": 0.7,
+      "donchian": 0.86,
+      "bbrev": 0.61,
+      "wyckoff": 0.75,
+      "rsidiv": 0.54,
+      "macdm": 0.77,
       "smc": 0.42,
-      "statarb": 0.53,
+      "statarb": 0.52,
       "tsmom": 1.004,
-      "emax": 0.68
+      "emax": 0.64
     },
     "bayesian": {
       "elder": {
@@ -6683,6 +6683,26 @@
     ],
     "journal": [
       {
+        "t": 1798435450421,
+        "type": "CYCLE",
+        "text": "[CYCLE #2466] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798435428299,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (51 trade OOS, -0.146R/trade, win 58.8%, t=-1.07) | Meta-model belum aktif (1738 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.268R)"
+      },
+      {
+        "t": 1798435428299,
+        "type": "GEN",
+        "text": "[GEN #411] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Williams Volatility Breakout (BELUM SIGNIFIKAN) (-5.57R, 82 trade, Win 61%, t=-0.58 vs hurdle 2.15)"
+      },
+      {
+        "t": 1798435427267,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798434551291,
         "type": "CYCLE",
         "text": "[CYCLE #2465] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8161,26 +8181,6 @@
         "t": 1798304026073,
         "type": "GEN",
         "text": "[GEN #390] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-20.98R, 277 trade, Win 63.5%, t=-1.39 vs hurdle 2.15)"
-      },
-      {
-        "t": 1798304025683,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798303142418,
-        "type": "CYCLE",
-        "text": "[CYCLE #2339] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798303138610,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 15 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798302248480,
-        "type": "CYCLE",
-        "text": "[CYCLE #2338] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8477,9 +8477,9 @@
       "losses": 23,
       "be": 0,
       "tp1Hits": 39,
-      "newsIngested": 68430,
+      "newsIngested": 68460,
       "lessons": 2,
-      "backtests": 67110,
+      "backtests": 67140,
       "netR": -16.81,
       "peakEquity": 2.22,
       "maxDrawdown": 19.03,
@@ -8492,7 +8492,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798434529049,
+      "fetchedAt": 1798435427267,
       "items": [
         {
           "source": "CoinDesk",
@@ -8834,15 +8834,112 @@
       "fearGreed": {
         "value": 13,
         "classification": "Extreme Fear",
-        "t": 1798434529049
+        "t": 1798435427267
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1798433093602,
-      "bias": {},
-      "positions": []
+      "fetchedAt": 1798435428027,
+      "bias": {
+        "ETH": 20,
+        "HYPE": -40,
+        "ARB": 19.09,
+        "LDO": 20,
+        "AAVE": 20,
+        "ZRO": 6.82,
+        "ETHFI": 20,
+        "ENA": -18.45,
+        "EIGEN": 20,
+        "MEGA": 20,
+        "GRASS": 20
+      },
+      "positions": [
+        {
+          "whale": "0x37b81a",
+          "coin": "ETH",
+          "side": "LONG",
+          "pct": 344.85,
+          "lev": 20
+        },
+        {
+          "whale": "0x37b81a",
+          "coin": "HYPE",
+          "side": "SHORT",
+          "pct": 586.04,
+          "lev": 10
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "ARB",
+          "side": "LONG",
+          "pct": 19.09,
+          "lev": 10
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "LDO",
+          "side": "LONG",
+          "pct": 68.21,
+          "lev": 5
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "AAVE",
+          "side": "LONG",
+          "pct": 340.31,
+          "lev": 10
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "ZRO",
+          "side": "LONG",
+          "pct": 6.82,
+          "lev": 5
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "ETHFI",
+          "side": "LONG",
+          "pct": 40.59,
+          "lev": 5
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "ENA",
+          "side": "SHORT",
+          "pct": 18.45,
+          "lev": 10
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "EIGEN",
+          "side": "LONG",
+          "pct": 59.39,
+          "lev": 5
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "MEGA",
+          "side": "LONG",
+          "pct": 94.37,
+          "lev": 3
+        },
+        {
+          "whale": "0xfdf891",
+          "coin": "GRASS",
+          "side": "LONG",
+          "pct": 243.92,
+          "lev": 3
+        },
+        {
+          "whale": "0x03ef8f",
+          "coin": "HYPE",
+          "side": "SHORT",
+          "pct": 1195.69,
+          "lev": 10
+        }
+      ]
     },
     "learnLog": [
       {
@@ -12721,7 +12818,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1738,
-        "updatedAt": 1798434529558
+        "updatedAt": 1798435428299
       }
     },
     "champion": {
@@ -12737,8 +12834,8 @@
       "deflatedT": -2.73,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798434529555,
-      "gen": 410
+      "updatedAt": 1798435428299,
+      "gen": 411
     },
     "factory": {
       "updatedAt": 1798331029360,
@@ -13033,7 +13130,7 @@
         }
       ],
       "lastError": {
-        "at": 1798433668987,
+        "at": 1798434566929,
         "message": "gagal mengambil https://fapi.binance.com/fapi/v1/klines"
       }
     }
