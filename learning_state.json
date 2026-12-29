@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798498430884,
+  "updatedAt": 1798549815160,
   "brain": {
     "v": 1,
     "gen": 418,
-    "cycles": 2511,
+    "cycles": 2512,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1798495725748,
     "autoExecBursa": false,
@@ -35,14 +35,14 @@
       "volConfirmMult": 1.16
     },
     "weights": {
-      "elder": 0.71,
+      "elder": 0.578,
       "donchian": 0.76,
       "bbrev": 0.69,
       "wyckoff": 0.73,
       "rsidiv": 0.51,
       "macdm": 0.71,
       "smc": 0.46,
-      "statarb": 0.59,
+      "statarb": 0.48,
       "tsmom": 1.004,
       "emax": 0.77
     },
@@ -54,7 +54,7 @@
         },
         "TREND_DOWN": {
           "alpha": 10,
-          "beta": 5
+          "beta": 7
         },
         "RANGING": {
           "alpha": 2,
@@ -152,7 +152,7 @@
         },
         "TREND_DOWN": {
           "alpha": 10,
-          "beta": 5
+          "beta": 7
         },
         "RANGING": {
           "alpha": 21,
@@ -188,26 +188,26 @@
         }
       }
     },
-    "lastHurst": 0.54,
+    "lastHurst": 0.53,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
-          "trades": 90,
-          "wins": 48,
-          "losses": 42,
-          "winRate": 53.333333333333336,
-          "pf": 0.6133759874890217,
-          "exp": -0.20457650754581264,
-          "netR": -18.411885679123138,
-          "maxDD": 23.01984127765467,
-          "sumR2": 82.91772044236295,
-          "grossW": 29.210313365227027,
-          "grossL": 47.62219904435016,
-          "sd": 0.9430471837111671,
-          "tStat": -2.0579915749121085,
+          "trades": 89,
+          "wins": 46,
+          "losses": 43,
+          "winRate": 51.68539325842697,
+          "pf": 0.5631502677567752,
+          "exp": -0.2394464675376577,
+          "netR": -21.310735610851534,
+          "maxDD": 23.01984127765468,
+          "sumR2": 81.95070726482497,
+          "grossW": 27.472024313072023,
+          "grossL": 48.782759923923535,
+          "sd": 0.9344901800530889,
+          "tStat": -2.4172896677839195,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -536,22 +536,22 @@
       },
       "donchian": {
         "SUIUSDT": {
-          "trades": 64,
+          "trades": 66,
           "wins": 38,
-          "losses": 26,
-          "winRate": 59.375,
-          "pf": 0.7020934012382383,
-          "exp": -0.1374956781592975,
-          "netR": -8.79972340219504,
+          "losses": 28,
+          "winRate": 57.57575757575758,
+          "pf": 0.6516738582865867,
+          "exp": -0.16795603884868512,
+          "netR": -11.085098564013219,
           "maxDD": 12.477292327906598,
-          "sumR2": 54.190165496840805,
+          "sumR2": 56.801659870051004,
           "grossW": 20.73880793202441,
-          "grossL": 29.53853133421945,
-          "sd": 0.9170366487980499,
-          "tStat": -1.1994781524992408,
+          "grossL": 31.823906496037626,
+          "sd": 0.9193630790681799,
+          "tStat": -1.4841593500581043,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -880,22 +880,22 @@
       },
       "bbrev": {
         "SUIUSDT": {
-          "trades": 44,
-          "wins": 28,
+          "trades": 45,
+          "wins": 29,
           "losses": 16,
-          "winRate": 63.63636363636363,
-          "pf": 0.8373063218616428,
-          "exp": -0.06629518206886145,
-          "netR": -2.916988011029904,
+          "winRate": 64.44444444444444,
+          "pf": 0.8518532470396177,
+          "exp": -0.05902603212549654,
+          "netR": -2.6561714456473444,
           "maxDD": 9.143074597026285,
-          "sumR2": 32.21706473114461,
-          "grossW": 15.012338096830629,
+          "sumR2": 32.28509001192256,
+          "grossW": 15.273154662213189,
           "grossL": 17.929326107860536,
-          "sd": 0.8629813450227215,
-          "tStat": -0.5095735744436551,
+          "sd": 0.8545108482587216,
+          "tStat": -0.46337464484032503,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -1224,22 +1224,22 @@
       },
       "wyckoff": {
         "SUIUSDT": {
-          "trades": 37,
-          "wins": 22,
+          "trades": 38,
+          "wins": 23,
           "losses": 15,
-          "winRate": 59.45945945945946,
-          "pf": 0.8103559334685715,
-          "exp": -0.08738400208178107,
-          "netR": -3.2332080770258997,
+          "winRate": 60.526315789473685,
+          "pf": 0.8560154588743836,
+          "exp": -0.06459912950679066,
+          "netR": -2.454766921258045,
           "maxDD": 7.527898713572647,
-          "sumR2": 32.896302866783316,
-          "grossW": 13.815614678997864,
+          "sumR2": 33.50227349977651,
+          "grossW": 14.594055834765719,
           "grossL": 17.048822756023768,
-          "sd": 0.9518078150645991,
-          "tStat": -0.558449011657342,
+          "sd": 0.949305545514096,
+          "tStat": -0.4194811463948766,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -1583,7 +1583,7 @@
           "tStat": -0.8373585827028279,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -1912,22 +1912,22 @@
       },
       "macdm": {
         "SUIUSDT": {
-          "trades": 37,
-          "wins": 22,
+          "trades": 36,
+          "wins": 21,
           "losses": 15,
-          "winRate": 59.45945945945946,
-          "pf": 0.9104357310743292,
-          "exp": -0.04117436325885851,
-          "netR": -1.5234514405777648,
+          "winRate": 58.333333333333336,
+          "pf": 0.8656885031106203,
+          "exp": -0.06346065043468413,
+          "netR": -2.284583415648629,
           "maxDD": 4.244635639101711,
-          "sumR2": 36.331460394117826,
-          "grossW": 15.48613797327736,
+          "sumR2": 35.75213851064255,
+          "grossW": 14.725005998206496,
           "grossL": 17.009589413855124,
-          "sd": 1.0037254667141067,
-          "tStat": -0.2495242796417056,
+          "sd": 1.0086363830313987,
+          "tStat": -0.37750363660662406,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -2256,22 +2256,22 @@
       },
       "smc": {
         "SUIUSDT": {
-          "trades": 26,
-          "wins": 16,
+          "trades": 27,
+          "wins": 17,
           "losses": 10,
-          "winRate": 61.53846153846154,
-          "pf": 0.9486483894508589,
-          "exp": -0.022949448733049597,
-          "netR": -0.5966856670592895,
+          "winRate": 62.96296296296296,
+          "pf": 1.0156421338513628,
+          "exp": 0.006731684766983883,
+          "netR": 0.18175548870856484,
           "maxDD": 6.141928672361783,
-          "sumR2": 24.240509838678967,
-          "grossW": 11.022923935803863,
+          "sumR2": 24.84648047167216,
+          "grossW": 11.801365091571718,
           "grossL": 11.619609602863152,
-          "sd": 0.9844148765952909,
-          "tStat": -0.11887232679857784,
+          "sd": 0.9775412041486361,
+          "tStat": 0.03578249178900295,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -2604,18 +2604,18 @@
           "wins": 55,
           "losses": 52,
           "winRate": 51.4018691588785,
-          "pf": 0.5193197302726941,
-          "exp": -0.2651047446058774,
-          "netR": -28.36620767282888,
-          "maxDD": 30.600401930145807,
-          "sumR2": 94.48821281116442,
-          "grossW": 30.646423923057668,
-          "grossL": 59.012631595886546,
-          "sd": 0.9057895366079849,
-          "tStat": -3.0274856249569333,
+          "pf": 0.5197112685210369,
+          "exp": -0.26487712905851185,
+          "netR": -28.341852809260768,
+          "maxDD": 31.492984462792172,
+          "sumR2": 94.49300669389768,
+          "grossW": 30.668177932012522,
+          "grossL": 59.01003074127328,
+          "sd": 0.9058817141825936,
+          "tStat": -3.024578468569358,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -2959,7 +2959,7 @@
           "tStat": 0,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -3303,7 +3303,7 @@
           "tStat": -0.9269987755172182,
           "atrMult": 1.846,
           "window": "OOS_40",
-          "regime": "TREND_DOWN",
+          "regime": "RANGING",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -3686,14 +3686,18 @@
         "riskMult": 0,
         "policy": "SCORE",
         "systemVerified": false,
-        "status": "OPEN",
+        "status": "LOSS",
         "createdAt": 1798492128225,
         "tp1Hit": false,
         "beActive": false,
         "lockedR": 0,
         "mfe": 0.01183079835809901,
-        "mae": -0.5205551277561778,
-        "lastBarT": 1798498200000
+        "mae": -1.0174486587961682,
+        "lastBarT": 1798501800000,
+        "closedAt": 1798549728192,
+        "netR": -1.2,
+        "closeReason": "SL 5.6465 tersentuh",
+        "lossCause": "LATE_SHORT"
       },
       {
         "id": "sig_BNBUSDT_1798470539181",
@@ -3748,14 +3752,18 @@
         "riskMult": 0,
         "policy": "SCORE",
         "systemVerified": false,
-        "status": "OPEN",
+        "status": "LOSS",
         "createdAt": 1798470539195,
         "tp1Hit": false,
         "beActive": false,
         "lockedR": 0,
         "mfe": 0.1572244943262525,
-        "mae": -0.7389551233333618,
-        "lastBarT": 1798498200000
+        "mae": -1.0621388061150847,
+        "lastBarT": 1798500900000,
+        "closedAt": 1798549728299,
+        "netR": -1.24,
+        "closeReason": "SL 463.7143 tersentuh",
+        "lossCause": "LATE_SHORT"
       },
       {
         "id": "sig_LINKUSDT_1798405740334",
@@ -8017,6 +8025,26 @@
     ],
     "journal": [
       {
+        "t": 1798549734550,
+        "type": "CYCLE",
+        "text": "[CYCLE #2512] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798549730358,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1798549728299,
+        "type": "LOSS",
+        "text": "[LOSS] BNBUSDT SHORT LOSS -1.24R — SL 463.7143 tersentuh | Akar: Entry Short di zona jenuh jual (RSI 39) — menjual di lembah. | Dicatat sebagai bukti 3/5 — parameter belum diubah (hindari overfit pada satu kejadian)."
+      },
+      {
+        "t": 1798549728192,
+        "type": "LOSS",
+        "text": "[LOSS] AVAXUSDT SHORT LOSS -1.20R — SL 5.6465 tersentuh | Akar: Entry Short di zona jenuh jual (RSI 38) — menjual di lembah. | Dicatat sebagai bukti 2/5 — parameter belum diubah (hindari overfit pada satu kejadian)."
+      },
+      {
         "t": 1798498430814,
         "type": "CYCLE",
         "text": "[CYCLE #2511] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9495,26 +9523,6 @@
         "t": 1798351742054,
         "type": "GEN",
         "text": "[GEN #398] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-34.27R, 312 trade, Win 62.5%, t=-2.14 vs hurdle 2.15)"
-      },
-      {
-        "t": 1798351740960,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 16 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798350829656,
-        "type": "CYCLE",
-        "text": "[CYCLE #2387] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798350826344,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 16 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798349928801,
-        "type": "CYCLE",
-        "text": "[CYCLE #2386] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -9817,22 +9825,32 @@
         "t": 1798475923257,
         "acc": 61.66666666666667,
         "eq": -13.1
+      },
+      {
+        "t": 1798549728192,
+        "acc": 60.65573770491803,
+        "eq": -14.3
+      },
+      {
+        "t": 1798549728299,
+        "acc": 59.67741935483871,
+        "eq": -15.54
       }
     ],
-    "equityR": -13.1,
+    "equityR": -15.54,
     "stats": {
-      "closed": 60,
+      "closed": 62,
       "wins": 37,
-      "losses": 23,
+      "losses": 25,
       "be": 0,
       "tp1Hits": 39,
-      "newsIngested": 69720,
+      "newsIngested": 69750,
       "lessons": 2,
-      "backtests": 68400,
-      "netR": -13.1,
+      "backtests": 68430,
+      "netR": -15.54,
       "peakEquity": 2.22,
       "maxDrawdown": 19.03,
-      "consecutiveLosses": 0,
+      "consecutiveLosses": 2,
       "defensiveMode": true,
       "backtestOOS": {
         "trades": 0,
@@ -9841,8 +9859,57 @@
       }
     },
     "news": {
-      "fetchedAt": 1798498425239,
+      "fetchedAt": 1798549730358,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
+          "link": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
+          "pubDate": "2026-12-29 12:58:52",
+          "summary": "The Central Asian mining hub offers participating operators long-term electricity contracts in exchange for a share of their coins after power costs."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "USDT&#39;s share of the crypto market hits a record streak and that&#39;s a bad sign for bitcoin",
+          "link": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
+          "pubDate": "2026-12-29 11:15:28",
+          "summary": "The largest stablecoin&#39;s share of the crypto market cap has held above its historical 9% ceiling for 27 straight days, clouding bitcoin&#39;s rebound."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
+          "link": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
+          "pubDate": "2026-12-29 07:05:23",
+          "summary": "What looked like an isolated mishap after a ChatGPT query in April turned out to be part of a yearlong network of fake download sites now going after login credentials for Claude Code and Cursor."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
+          "link": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
+          "pubDate": "2026-12-29 06:55:28",
+          "summary": "The 10-year yield appears on track to end the year above 5%, the first such instance since 2001."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Zcash jumps 5% as bitcoin, ether and SOL climb with Asian chip stocks",
+          "link": "https://www.coindesk.com/markets/2026/12/29/zcash-jumps-5-as-bitcoin-ether-and-sol-climb-with-asian-chip-stocks",
+          "pubDate": "2026-12-29 05:10:02",
+          "summary": "Zcash&#39;s ZEC led a crypto rebound as Asian stocks rallied and investors looked past U.S. chip-export curbs and Monday&#39;s U.S. strike on Cuba. Bitcoin rose 1% to just under $49,200, while XRP slid more than 2%."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Bitcoin&#39;s quantum upgrade needs wallet rules, and now it has a draft",
+          "link": "https://www.coindesk.com/tech/2026/12/29/bitcoin-s-quantum-upgrade-needs-wallet-rules-and-now-it-has-a-draft",
+          "pubDate": "2026-12-29 04:52:00",
+          "summary": "Developer Jean Pablo has proposed a draft standard for hardware wallets to handle BIP-360 transactions."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Crypto, tokenized assets could be coming to a brokerage account near you under SEC proposal",
+          "link": "https://www.coindesk.com/tokenization/2026/12/28/crypto-tokenized-assets-could-be-coming-to-a-brokerage-account-near-you-under-sec-proposal",
+          "pubDate": "2026-12-28 20:34:24",
+          "summary": "The agency&#39;s proposed rules could open new distribution channels for tokenized investments and put Wall Street brokers in more direct competition with crypto exchanges, industry experts said."
+        },
         {
           "source": "CoinDesk",
           "title": "Lido moves $400 million in ether after contractor breach cuts staking returns",
@@ -9865,53 +9932,67 @@
           "summary": "Perceived safe haven assets traded under pressure after Trump announced an airstrike on Cuba."
         },
         {
-          "source": "CoinDesk",
-          "title": "Trump names America&#39;s most dangerous enemy, and it&#39;s the same one early bitcoiners fought",
-          "link": "https://www.coindesk.com/markets/2026/12/28/trump-names-america-s-most-dangerous-enemy-and-it-s-the-same-one-early-bitcoiners-fought",
-          "pubDate": "2026-12-28 07:07:51",
-          "summary": "Trump called the U.S. central bank &quot;most dangerous enemy,&quot; and that&#39;s the same institution early bitcoiners set out to fight."
+          "source": "CoinTelegraph",
+          "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+          "link": "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-29 12:51:46",
+          "summary": "    The FTC said the plan could narrow the liquidity gap between small and large crypto exchanges and curb price swings when tokens begin trading. "
         },
         {
-          "source": "CoinDesk",
-          "title": "It&#39;s almost 2027, and XRP bulls still haven&#39;t solved the 2017 problem",
-          "link": "https://www.coindesk.com/markets/2026/12/28/it-s-almost-2027-and-xrp-bulls-still-haven-t-solved-the-2017-problem",
-          "pubDate": "2026-12-28 05:31:28",
-          "summary": "Years of big XRP rallies have all run into the same old wall on the annual price chart."
+          "source": "CoinTelegraph",
+          "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+          "link": "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-29 12:11:54",
+          "summary": "    Kazakhstan is adding Bitcoin from its first strategic mining project to its national crypto reserve, whose current size remains unclear. "
         },
         {
-          "source": "CoinDesk",
-          "title": "Bitcoin mining difficulty heads for its first annual decline since its 2009 launch",
-          "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-mining-difficulty-heads-for-its-first-annual-decline-since-its-2009-launch",
-          "pubDate": "2026-12-28 05:08:50",
-          "summary": "Sunday’s 5.94% cut left difficulty below its January starting point, with no further adjustment expected this year. CoinDesk’s review found annual increases even during the 2018 crash and China’s 2021 mining ban."
+          "source": "CoinTelegraph",
+          "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+          "link": "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-29 11:00:20",
+          "summary": "    Bitcoin rebounded 25% from its December low of $40,800, but investors continued to realize losses as previously purchased coins changed hands at lower prices. "
         },
         {
-          "source": "CoinDesk",
-          "title": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
-          "link": "https://www.coindesk.com/markets/2026/12/28/bitcoin-slips-under-usd48-500-as-trump-clears-way-for-china-chip-curbs",
-          "pubDate": "2026-12-28 04:04:25",
-          "summary": "Bitcoin fell about 2% as Asian tech stocks retreated after President Donald Trump said he would let tighter limits on U.S. chip sales to China become law. XRP was the weakest of the major tokens, down nearly 3%."
+          "source": "CoinTelegraph",
+          "title": "Crypto’s biggest market winners and losers of 2026",
+          "link": "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-29 11:00:00",
+          "summary": "    Buybacks and privacy propelled projects like Hyperliquid, Pump.fun, Zcash and Monero, while Bitcoin, XRP and the Trump-linked WLFI struggled throughout 2026.\n "
         },
         {
-          "source": "CoinDesk",
-          "title": "How to talk to journalists: State of Crypto",
-          "link": "https://www.coindesk.com/policy/2026/12/27/how-to-talk-to-journalists-state-of-crypto",
-          "pubDate": "2026-12-27 19:30:00",
-          "summary": "Happy holidays! Let&#39;s do some media training."
+          "source": "CoinTelegraph",
+          "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+          "link": "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-29 10:35:56",
+          "summary": "    Russia’s new crypto tax law requires intermediaries to withhold taxes from 2028, following legislation introducing progressive rates of 13% to 22%. "
         },
         {
-          "source": "CoinDesk",
-          "title": "Bitcoin’s &#39;Santa rally&#39; reputation is mostly a myth, an 11-year review finds",
-          "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
-          "pubDate": "2026-12-26 17:30:00",
-          "summary": "Bitcoin crossed $50,000 on Christmas Day, but its median holiday return since 2015 was just 0.2%. Kaiko data show this week’s rebound came with heavier trading and fewer orders near the market price."
+          "source": "CoinTelegraph",
+          "title": "Lido plans January governance vote for post-quantum staking transition",
+          "link": "https://cointelegraph.com/news/lido-january-vote-post-quantum-staking-transition?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-29 09:42:18",
+          "summary": "    Lido’s proposed migration would require node operators to register quantum-resistant keys or risk losing about 73 days of staking rewards. "
         },
         {
-          "source": "CoinDesk",
-          "title": "AI models built to catch bitcoin criminals look far better on paper than they are",
-          "link": "https://www.coindesk.com/tech/2026/12/23/ai-models-built-to-catch-bitcoin-criminals-look-far-better-on-paper-than-they-are",
-          "pubDate": "2026-12-26 12:30:00",
-          "summary": "A University of Amsterdam study found that a widely used training dataset lets models peek at the future. The top model&#39;s score fell from 0.846 to 0.291 once the leak was closed, low enough that a far simpler model beats"
+          "source": "CoinTelegraph",
+          "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+          "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-29 08:29:09",
+          "summary": "    CoinShares’ James Butterfill said the year’s withdrawals amount to just 13% of the net inflows US spot Bitcoin ETFs attracted in their first two years. "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+          "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-29 04:57:30",
+          "summary": "    Blockchain analytics firm BitOK estimates the attacker stole $87.6 million from Coinbase using just $409,000 in stablecoins. "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+          "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-29 00:20:45",
+          "summary": "    Nearly two-thirds of the loans are backed by Kelp DAO’s rsETH, the token at the center of April’s $292 million exploit. "
         },
         {
           "source": "CoinTelegraph",
@@ -9921,67 +10002,18 @@
           "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
         },
         {
-          "source": "CoinTelegraph",
-          "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
-          "link": "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-28 21:14:45",
-          "summary": "    Malicious clones of Bitget Wallet’s AI agent tools were uploaded on Christmas Day, targeting users’ private keys and attempting to redirect crypto transfers. "
+          "source": "Decrypt",
+          "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
+          "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
+          "pubDate": "2026-12-29 12:01:46",
+          "summary": "Stablecoin rules took shape and regulators stepped in, but crypto&#39;s market structure bill stalled in the Senate before the midterms."
         },
         {
-          "source": "CoinTelegraph",
-          "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
-          "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-28 20:56:12",
-          "summary": "    The contribution could reduce Aave’s treasury holdings outside its native token, raising questions about funding future growth and token buybacks. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
-          "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-28 19:40:06",
-          "summary": "    The project will retire its blockchain in February, joining a growing number of crypto projects shifting resources from network infrastructure to application development. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-          "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-28 19:17:10",
-          "summary": "    Central bank buying and ETF inflows have cushioned gold’s decline, while US spot Bitcoin ETFs face their first year of net outflows. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-          "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-28 16:43:29",
-          "summary": "    The US dollar held near a 21-month high, while Bitcoin traders faced potential short liquidations around $49,000 as geopolitical uncertainty weighed on markets. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Strategy pauses Bitcoin purchases, buys back $243M in STRC shares",
-          "link": "https://cointelegraph.com/news/strategy-skips-bitcoin-buy-243m-strc-repurchase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-28 14:17:03",
-          "summary": "    Strategy raised $300 million through common stock sales, using the proceeds to repurchase preferred shares and add $57.4 million to its cash balance. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Vietnam grants first crypto exchange license to SCEX",
-          "link": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-28 13:48:41",
-          "summary": "    Domestic investors could face penalties for trading through unlicensed platforms six months after Vietnam issued its first crypto exchange license. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "South Korea plans quantum-risk checks for crypto listings in H2 2027",
-          "link": "https://cointelegraph.com/news/south-korea-quantum-risk-checks-crypto-listings-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-28 13:02:24",
-          "summary": "    Crypto exchanges could assess how projects protect private keys and whether they are implementing plans to adopt post-quantum cryptography. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "eCash warns Cashtab breach may have exposed users’ seed phrases",
-          "link": "https://cointelegraph.com/news/ecash-warns-malicious-wallet-exposed-users-seed-phrases?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-28 12:16:09",
-          "summary": "    eCash urged users who accessed its Cashtab web wallet during a nearly five-hour window on Sunday to move their funds to newly created wallets. "
+          "source": "Decrypt",
+          "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea&#39;s Hacking Groups",
+          "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
+          "pubDate": "2026-12-29 12:01:04",
+          "summary": "Lazarus Group and TraderTraitor are names for the North Korean hackers behind crypto&#39;s biggest thefts. Here&#39;s who they are and how they work."
         },
         {
           "source": "Decrypt",
@@ -10038,26 +10070,12 @@
           "link": "https://decrypt.co/385639/the-year-in-stablecoins-2026-wall-street-moves-in-as-supply-shrinks",
           "pubDate": "2026-12-28 12:01:03",
           "summary": "Regulators finished most of the GENIUS Act rulebook and big banks lined up to issue coins, but stablecoin supply shrank over the year."
-        },
-        {
-          "source": "Decrypt",
-          "title": "The Year in Gaming 2026: AI Changes the Game",
-          "link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
-          "pubDate": "2026-12-27 18:01:03",
-          "summary": "From Minecraft mashups to unofficial GTA 6 PC ports, vibe coders used AI to do what publishers wouldn&#39;t."
-        },
-        {
-          "source": "Decrypt",
-          "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
-          "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
-          "pubDate": "2026-12-27 15:01:03",
-          "summary": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure."
         }
       ],
       "perCoin": {
         "BTC": {
-          "sentiment": "BEARISH",
-          "impact": -1,
+          "sentiment": "BULLISH",
+          "impact": 0.17,
           "sources": [
             "CoinDesk",
             "CoinTelegraph",
@@ -10069,19 +10087,21 @@
         },
         "ETH": {
           "sentiment": "BEARISH",
-          "impact": -0.33,
+          "impact": -0.67,
           "sources": [
             "CoinDesk",
             "CoinTelegraph"
           ],
           "multiSourced": true,
-          "critical": true,
-          "critHead": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum"
+          "critical": false,
+          "critHead": ""
         },
         "SOL": {
           "sentiment": "NEUTRAL",
           "impact": 0,
-          "sources": [],
+          "sources": [
+            "CoinDesk"
+          ],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
@@ -10090,9 +10110,10 @@
           "sentiment": "NEUTRAL",
           "impact": 0,
           "sources": [
-            "CoinDesk"
+            "CoinDesk",
+            "CoinTelegraph"
           ],
-          "multiSourced": false,
+          "multiSourced": true,
           "critical": false,
           "critHead": ""
         },
@@ -10161,31 +10182,26 @@
           "critHead": ""
         }
       },
-      "breaker": [
-        {
-          "coin": "ETH",
-          "head": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum"
-        }
-      ],
+      "breaker": [],
       "fearGreed": {
-        "value": 13,
+        "value": 12,
         "classification": "Extreme Fear",
-        "t": 1798498425238
+        "t": 1798549730358
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1798498426065,
+      "fetchedAt": 1798549731048,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 20,
+        "ARB": 18.45,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 7.44,
+        "ZRO": 6.6,
         "ETHFI": 20,
-        "ENA": -20,
+        "ENA": -17.84,
         "EIGEN": 20,
         "MEGA": 20,
         "GRASS": 20
@@ -10195,97 +10211,89 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 348.76,
+          "pct": 345.15,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 592.69,
+          "pct": 586.56,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 20.82,
+          "pct": 18.45,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 74.4,
+          "pct": 65.93,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 371.21,
+          "pct": 328.96,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 7.44,
+          "pct": 6.6,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 44.28,
+          "pct": 39.24,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 20.13,
+          "pct": 17.84,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 64.78,
+          "pct": 57.41,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 102.94,
+          "pct": 91.22,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 254.69,
+          "pct": 184.06,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1178.46,
+          "pct": 1224.37,
           "lev": 10
         }
       ]
     },
     "learnLog": [
-      {
-        "t": 1796877202185,
-        "cause": "OK"
-      },
-      {
-        "t": 1796877202462,
-        "cause": "OK"
-      },
       {
         "t": 1797005322855,
         "cause": "LATE_SHORT"
@@ -10397,6 +10405,14 @@
       {
         "t": 1798475923256,
         "cause": "OK"
+      },
+      {
+        "t": 1798549728192,
+        "cause": "LATE_SHORT"
+      },
+      {
+        "t": 1798549728299,
+        "cause": "LATE_SHORT"
       }
     ],
     "meta": {
@@ -10478,242 +10494,242 @@
       "oosBySym": {
         "SUIUSDT": [
           [
-            0.529,
+            0.531,
             0.159,
             90
           ],
           [
-            0.542,
+            0.544,
             -1.196,
             35
           ],
           [
-            0.601,
+            0.604,
             -1.155,
             41
           ],
           [
-            0.645,
+            0.646,
             0.85,
             10
           ],
           [
-            0.612,
+            0.614,
             0.927,
             15
           ],
           [
-            0.583,
+            0.585,
             0.167,
             69
           ],
           [
-            0.571,
+            0.573,
             0.18,
             10
           ],
           [
-            0.571,
+            0.573,
             -1.145,
             56
           ],
           [
-            0.577,
+            0.579,
             -1.129,
             61
           ],
           [
-            0.583,
+            0.587,
             0.741,
             2
           ],
           [
-            0.543,
+            0.546,
             -1.134,
             41
           ],
           [
-            0.579,
+            0.582,
             0.62,
             10
           ],
           [
-            0.624,
+            0.626,
             -1.129,
             35
           ],
           [
-            0.587,
+            0.588,
             -1.12,
             69
           ],
           [
-            0.586,
+            0.588,
             0.511,
             41
           ],
           [
-            0.525,
+            0.529,
             1.539,
             90
           ],
           [
-            0.547,
+            0.55,
             -1.111,
             46
           ],
           [
-            0.506,
+            0.509,
             -1.113,
             73
           ],
           [
-            0.582,
+            0.585,
             0.272,
             10
           ],
           [
-            0.581,
+            0.584,
             0.277,
             35
           ],
           [
-            0.619,
+            0.621,
             -1.119,
             35
           ],
           [
-            0.517,
+            0.52,
             0.307,
             69
           ],
           [
-            0.567,
+            0.57,
             1.578,
             33
           ],
           [
-            0.585,
+            0.586,
             -1.131,
             2
           ],
           [
-            0.519,
+            0.521,
             -1.124,
             69
           ],
           [
-            0.622,
+            0.624,
             0.236,
             10
           ],
           [
-            0.505,
+            0.506,
             0.718,
             61
           ],
           [
-            0.547,
+            0.549,
             0.866,
             10
           ],
           [
-            0.558,
+            0.561,
             0.232,
             90
           ],
           [
-            0.568,
+            0.571,
             1.519,
             10
           ],
           [
-            0.642,
+            0.645,
             0.272,
             2
           ],
           [
-            0.621,
+            0.623,
             -1.147,
             35
           ],
           [
-            0.549,
+            0.55,
             0.282,
             69
           ],
           [
-            0.674,
+            0.676,
             -1.068,
             10
           ],
           [
-            0.598,
+            0.602,
             0.323,
             10
           ],
           [
-            0.578,
+            0.582,
             0.334,
             35
           ],
           [
-            0.549,
+            0.55,
             0.274,
             35
           ],
           [
-            0.629,
+            0.631,
             -1.127,
             10
           ],
           [
-            0.54,
+            0.542,
             -1.135,
             69
           ],
           [
-            0.56,
+            0.563,
             0.31,
             33
           ],
           [
-            0.591,
+            0.593,
             0.352,
             35
           ],
           [
-            0.607,
+            0.608,
             -1.185,
             35
           ],
           [
-            0.565,
+            0.567,
             0.247,
             69
           ],
           [
-            0.57,
+            0.572,
             -1.129,
             10
           ],
           [
-            0.593,
+            0.597,
             -1.121,
             2
           ],
           [
-            0.527,
+            0.528,
             0.837,
             69
           ],
           [
-            0.63,
+            0.632,
             -1.144,
             10
           ],
           [
-            0.525,
+            0.526,
             1.498,
             61
           ],
@@ -10723,27 +10739,27 @@
             61
           ],
           [
-            0.556,
+            0.558,
             0.246,
             27
           ],
           [
-            0.594,
+            0.597,
             0.262,
             26
           ],
           [
-            0.636,
+            0.639,
             -1.127,
             2
           ],
           [
-            0.656,
+            0.66,
             0.283,
             2
           ],
           [
-            0.645,
+            0.648,
             0.524,
             2
           ],
@@ -10753,33 +10769,38 @@
             61
           ],
           [
-            0.578,
+            0.582,
             0.654,
             2
           ],
           [
-            0.613,
+            0.615,
             -1.156,
             35
           ],
           [
-            0.612,
+            0.614,
             -1.192,
             35
           ],
           [
-            0.609,
+            0.61,
             0.476,
             10
           ],
           [
-            0.585,
+            0.589,
             1.469,
             35
           ],
           [
-            0.595,
+            0.597,
             -1.152,
+            10
+          ],
+          [
+            0.65,
+            0.778,
             10
           ]
         ],
@@ -14183,12 +14204,12 @@
       },
       "status": {
         "all": {
-          "n": 734,
-          "mean": -0.285,
-          "sd": 0.942,
-          "t": -8.19,
-          "winRate": 51.1,
-          "sum": -209.24
+          "n": 735,
+          "mean": -0.284,
+          "sd": 0.943,
+          "t": -8.16,
+          "winRate": 51.2,
+          "sum": -208.46
         },
         "base": {
           "n": 49,
@@ -14219,7 +14240,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1752,
-        "updatedAt": 1798498428585
+        "updatedAt": 1798549732088
       }
     },
     "champion": {
@@ -14235,16 +14256,16 @@
       "deflatedT": -4.24,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798498428582,
+      "updatedAt": 1798549732087,
       "gen": 418
     },
     "factory": {
-      "updatedAt": 1798464997212,
-      "day": "2026-12-28",
-      "dataUntil": "2026-12-27",
+      "updatedAt": 1798549734728,
+      "day": "2026-12-29",
+      "dataUntil": "2026-12-28",
       "universe": 20,
-      "nTrials": 211,
-      "hurdleSharpe": 3.2,
+      "nTrials": 215,
+      "hurdleSharpe": 3.24,
       "pbo": 0.186,
       "top": [
         {
@@ -14253,7 +14274,7 @@
           "family": "CARRY",
           "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
           "sharpe": 4.81,
-          "cagr": 0.0641,
+          "cagr": 0.064,
           "mdd": -0.0111,
           "dsr": 1,
           "years": 7.01,
@@ -14288,7 +14309,7 @@
           "label": "Carry funding > 14%/th (long spot + short perpetual)",
           "family": "CARRY",
           "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
-          "sharpe": 4.58,
+          "sharpe": 4.57,
           "cagr": 0.0595,
           "mdd": -0.0083,
           "dsr": 1,
@@ -14301,7 +14322,7 @@
           "family": "CARRY",
           "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
           "sharpe": 4.4,
-          "cagr": 0.0603,
+          "cagr": 0.0602,
           "mdd": -0.0385,
           "dsr": 0.9999,
           "years": 7.01,
@@ -14312,10 +14333,22 @@
           "label": "Carry funding > 2%/th (long spot + short perpetual)",
           "family": "CARRY",
           "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
-          "sharpe": 4.35,
-          "cagr": 0.0616,
-          "mdd": -0.076,
-          "dsr": 0.9998,
+          "sharpe": 4.34,
+          "cagr": 0.0615,
+          "mdd": -0.0761,
+          "dsr": 0.9996,
+          "years": 7.01,
+          "status": "KANDIDAT"
+        },
+        {
+          "id": "CARRY|thr=0.18",
+          "label": "Carry funding > 18%/th (long spot + short perpetual)",
+          "family": "CARRY",
+          "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
+          "sharpe": 4.29,
+          "cagr": 0.055,
+          "mdd": -0.0082,
+          "dsr": 0.9994,
           "years": 7.01,
           "status": "KANDIDAT"
         },
@@ -14324,10 +14357,10 @@
           "label": "Carry funding > 19%/th (long spot + short perpetual)",
           "family": "CARRY",
           "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
-          "sharpe": 4.21,
+          "sharpe": 4.2,
           "cagr": 0.0536,
           "mdd": -0.0082,
-          "dsr": 0.9991,
+          "dsr": 0.9986,
           "years": 7.01,
           "status": "KANDIDAT"
         },
@@ -14337,9 +14370,9 @@
           "family": "CARRY",
           "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
           "sharpe": 4.17,
-          "cagr": 0.058,
-          "mdd": -0.0534,
-          "dsr": 0.9989,
+          "cagr": 0.0579,
+          "mdd": -0.0537,
+          "dsr": 0.9982,
           "years": 7.01,
           "status": "KANDIDAT"
         },
@@ -14351,19 +14384,7 @@
           "sharpe": 4.18,
           "cagr": 0.0529,
           "mdd": -0.0087,
-          "dsr": 0.9984,
-          "years": 7.01,
-          "status": "KANDIDAT"
-        },
-        {
-          "id": "CARRY|thr=0.21",
-          "label": "Carry funding > 21%/th (long spot + short perpetual)",
-          "family": "CARRY",
-          "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
-          "sharpe": 4.14,
-          "cagr": 0.0519,
-          "mdd": -0.0083,
-          "dsr": 0.9983,
+          "dsr": 0.9976,
           "years": 7.01,
           "status": "KANDIDAT"
         }
@@ -14376,11 +14397,11 @@
           "btSharpe": 4.67,
           "dsr": 1,
           "fwd": {
-            "days": 41,
-            "sharpe": -4.11,
+            "days": 42,
+            "sharpe": -4.06,
             "ret": -0.0002,
             "mdd": -0.0002,
-            "z": -2.9
+            "z": -2.92
           }
         }
       ],
@@ -14404,6 +14425,11 @@
         "maxAssetPct": 25
       },
       "log": [
+        {
+          "t": 1798549734728,
+          "type": "EXPLORE",
+          "text": "4 kandidat baru diuji: Harga vs SMA 178 hari (long/short); Carry funding > 18%/th (long spot + short perpetual); Persilangan SMA 45/182 (long/flat); Persilangan SMA 10/38 (long/short)"
+        },
         {
           "t": 1798464997212,
           "type": "EXPLORE",
@@ -14523,11 +14549,6 @@
           "t": 1796430231463,
           "type": "EXPLORE",
           "text": "4 kandidat baru diuji: Harga vs SMA 10 hari (long/short); Breakout Donchian 41 hari (long/flat); Carry funding > 4%/th (long spot + short perpetual); Trend TSMOM 124 hari (long/flat)"
-        },
-        {
-          "t": 1796387567246,
-          "type": "EXPLORE",
-          "text": "4 kandidat baru diuji: Momentum lintas koin 73 hari, 25% teratas vs terbawah (netral pasar); Carry funding > 29%/th (long spot + short perpetual); Trend TSMOM 192 hari (long/flat); Trend TSMOM 38 hari (long/flat)"
         }
       ],
       "lastError": null
