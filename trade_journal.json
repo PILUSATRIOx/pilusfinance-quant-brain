@@ -1,6 +1,139 @@
 {
   "trades": [
     {
+      "id": "sig_AVAXUSDT_1798492128224",
+      "sym": "AVAXUSDT",
+      "side": "SHORT",
+      "entry": 5.562,
+      "sl": 5.646525149506565,
+      "slInit": 5.646525149506565,
+      "risk": 0.08452514950656427,
+      "rsiAtEntry": 38,
+      "tp1": 5.494379880394749,
+      "tp2": 5.426759760789498,
+      "tp3": 5.3506871262335896,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 95,
+      "techScore": 95,
+      "extScore": 0,
+      "regime": "TREND_DOWN",
+      "hurst": 0.58,
+      "kalmanPrice": 5.562,
+      "kalmanVelZ": 0.012,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 38 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.85x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[INFO] Screen6: berita netral",
+        "[OK] Screen9 (VPIN+OBI): Order-Flow Imbalance -19.9% · VPIN 0.642",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "elder",
+          "side": "SHORT",
+          "note": "Pullback rally ke EMA20 melawan tren 4H bearish, RSI 38",
+          "w": 0.9,
+          "barAge": 0
+        },
+        {
+          "strat": "statarb",
+          "side": "LONG",
+          "note": "D.E. Shaw Z-Score (-0.86 sigma) mean-reversion deceleration (RSI 34)",
+          "w": 0.45,
+          "barAge": 2
+        }
+      ],
+      "atr": 0.04578827167202831,
+      "volPct": 0.8232339387275855,
+      "metaP": 0.569,
+      "metaEV": -0.21,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "LOSS",
+      "createdAt": 1798492128225,
+      "tp1Hit": false,
+      "beActive": false,
+      "lockedR": 0,
+      "mfe": 0.01183079835809901,
+      "mae": -1.0174486587961682,
+      "lastBarT": 1798501800000,
+      "closedAt": 1798549728192,
+      "netR": -1.2,
+      "closeReason": "SL 5.6465 tersentuh",
+      "lossCause": "LATE_SHORT"
+    },
+    {
+      "id": "sig_BNBUSDT_1798470539181",
+      "sym": "BNBUSDT",
+      "side": "SHORT",
+      "entry": 457.99,
+      "sl": 463.71429890047835,
+      "slInit": 463.71429890047835,
+      "risk": 5.724298900478366,
+      "rsiAtEntry": 39,
+      "tp1": 453.4105608796173,
+      "tp2": 448.83112175923463,
+      "tp3": 443.6792527488041,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 80,
+      "techScore": 80,
+      "extScore": 0,
+      "regime": "TREND_DOWN",
+      "hurst": 0.6,
+      "kalmanPrice": 457.99,
+      "kalmanVelZ": 0.0497,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 39 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.85x ATR",
+        "[INFO] Screen6: berita netral",
+        "[OK] Screen9 (VPIN+OBI): Order-Flow Imbalance -30.2% · VPIN 0.641",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "elder",
+          "side": "SHORT",
+          "note": "Pullback rally ke EMA20 melawan tren 4H bearish, RSI 41",
+          "w": 0.74,
+          "barAge": 1
+        },
+        {
+          "strat": "statarb",
+          "side": "LONG",
+          "note": "D.E. Shaw Z-Score (-0.91 sigma) mean-reversion deceleration (RSI 33)",
+          "w": 0.45,
+          "barAge": 2
+        }
+      ],
+      "atr": 3.097564340085696,
+      "volPct": 0.6763388589457621,
+      "metaP": 0.509,
+      "metaEV": -0.314,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "LOSS",
+      "createdAt": 1798470539195,
+      "tp1Hit": false,
+      "beActive": false,
+      "lockedR": 0,
+      "mfe": 0.1572244943262525,
+      "mae": -1.0621388061150847,
+      "lastBarT": 1798500900000,
+      "closedAt": 1798549728299,
+      "netR": -1.24,
+      "closeReason": "SL 463.7143 tersentuh",
+      "lossCause": "LATE_SHORT"
+    },
+    {
       "id": "sig_LINKUSDT_1798405740334",
       "sym": "LINKUSDT",
       "side": "SHORT",
@@ -4133,5 +4266,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1798498430884
+  "updatedAt": 1798549753724
 }
