@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798615425318,
+  "updatedAt": 1798638871758,
   "brain": {
     "v": 1,
     "gen": 429,
-    "cycles": 2578,
+    "cycles": 2579,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 12,
+    "optCursor": 15,
     "scanCursor": 0,
     "lastOptAt": 1798612157728,
     "autoExecBursa": false,
@@ -188,7 +188,7 @@
         }
       }
     },
-    "lastHurst": 0.5,
+    "lastHurst": 0.52,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
@@ -3098,9 +3098,9 @@
         "tp1Hit": false,
         "beActive": false,
         "lockedR": 0,
-        "mfe": 0.02946091486516071,
-        "mae": -0.2040237188325437,
-        "lastBarT": 1798615200000
+        "mfe": 0.4381966916626216,
+        "mae": -0.29392080951922356,
+        "lastBarT": 1798638600000
       },
       {
         "id": "sig_AVAXUSDT_1798492128224",
@@ -7495,6 +7495,21 @@
     ],
     "journal": [
       {
+        "t": 1798638871717,
+        "type": "CYCLE",
+        "text": "[CYCLE #2579] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798638863570,
+        "type": "CB",
+        "text": "[CIRCUIT BREAKER] AKTIF: SOL — Long baru diblokir (Coinbase confirms $87.5M loss from Christmas Day exploit)"
+      },
+      {
+        "t": 1798638863568,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798615425302,
         "type": "CYCLE",
         "text": "[CYCLE #2578] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8978,21 +8993,6 @@
         "t": 1798421924710,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798421042836,
-        "type": "CYCLE",
-        "text": "[CYCLE #2453] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798421041653,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798420357744,
-        "type": "CYCLE",
-        "text": "[CYCLE #2452] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -9314,9 +9314,9 @@
       "losses": 25,
       "be": 0,
       "tp1Hits": 39,
-      "newsIngested": 71460,
+      "newsIngested": 71490,
       "lessons": 2,
-      "backtests": 70350,
+      "backtests": 70380,
       "netR": -15.54,
       "peakEquity": 2.22,
       "maxDrawdown": 19.03,
@@ -9329,8 +9329,36 @@
       }
     },
     "news": {
-      "fetchedAt": 1798615422524,
+      "fetchedAt": 1798638863568,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
+          "link": "https://www.coindesk.com/policy/2026/12/30/crypto-exchanges-warn-european-users-of-trading-withdrawal-restrictions-as-tax-deadline-looms",
+          "pubDate": "2026-12-30 11:55:26",
+          "summary": "Exchanges like Bitvavo, Bybit EU, and Bitonic warned users of trading or withdrawal blocks if they failed to provide details."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "South Korea blocks Naver’s $11.3 billion takeover of crypto exchange Upbit’s parent",
+          "link": "https://www.coindesk.com/business/2026/12/30/south-korea-blocks-naver-s-usd11-3-billion-takeover-of-crypto-exchange-upbit-s-parent",
+          "pubDate": "2026-12-30 10:15:47",
+          "summary": "Regulators cited potential unfair advantages in search visibility and control over the emerging won-denominated stablecoin market."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Venice’s AI token, VVV, extends December gains to nearly 60% as AI sales fund buybacks",
+          "link": "https://www.coindesk.com/markets/2026/12/30/venice-s-ai-token-vvv-extends-december-gains-to-nearly-60-as-ai-sales-fund-buybacks",
+          "pubDate": "2026-12-30 10:14:59",
+          "summary": "The AI platform uses part of its sales to buy and destroy VVV, and plans to halve the number of new tokens it creates annually, with cuts starting Jan. 5."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
+          "link": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
+          "pubDate": "2026-12-30 09:18:02",
+          "summary": "A contributor has asked the XRP Ledger Foundation&#39;s board to review a core validator over his ties to xrp.cafe and First Ledger."
+        },
         {
           "source": "CoinDesk",
           "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
@@ -9374,39 +9402,67 @@
           "summary": "Developers are targeting January to bring the system to Ironwood, which holds about 4 million ZEC. They say it would also help wallets prepare private payments faster."
         },
         {
-          "source": "CoinDesk",
-          "title": "Kazakhstan starts adding locally mined bitcoin to state crypto reserve",
-          "link": "https://www.coindesk.com/markets/2026/12/29/kazakhstan-starts-adding-locally-mined-bitcoin-to-state-crypto-reserve",
-          "pubDate": "2026-12-29 12:58:52",
-          "summary": "The Central Asian mining hub offers participating operators long-term electricity contracts in exchange for a share of their coins after power costs."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "USDT&#39;s share of the crypto market hits a record streak and that&#39;s a bad sign for bitcoin",
-          "link": "https://www.coindesk.com/markets/2026/12/29/usdt-s-share-of-the-crypto-market-hits-a-record-streak-and-that-s-a-bad-sign-for-bitcoin",
-          "pubDate": "2026-12-29 11:15:28",
-          "summary": "The largest stablecoin&#39;s share of the crypto market cap has held above its historical 9% ceiling for 27 straight days, clouding bitcoin&#39;s rebound."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Crypto mining campaign that fooled ChatGPT now targets Claude Code and Cursor logins",
-          "link": "https://www.coindesk.com/tech/2026/12/29/crypto-mining-campaign-that-fooled-chatgpt-now-targets-claude-code-and-cursor-logins",
-          "pubDate": "2026-12-29 07:05:23",
-          "summary": "What looked like an isolated mishap after a ChatGPT query in April turned out to be part of a yearlong network of fake download sites now going after login credentials for Claude Code and Cursor."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "U.S. 10-year yield could log its first year-end above 5% since 2001",
-          "link": "https://www.coindesk.com/markets/2026/12/29/u-s-10-year-yield-is-on-track-to-end-the-year-above-5-for-the-first-time-since-2001",
-          "pubDate": "2026-12-29 06:55:28",
-          "summary": "The 10-year yield appears on track to end the year above 5%, the first such instance since 2001."
-        },
-        {
           "source": "CoinTelegraph",
           "title": "Here’s what happened in crypto today",
           "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-30 06:00:00",
+          "pubDate": "2026-12-30 13:20:30",
           "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
+          "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-30 13:07:52",
+          "summary": "    CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi. "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+          "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-30 13:03:00",
+          "summary": "    The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+          "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-30 11:44:23",
+          "summary": "    Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto. "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+          "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-30 11:00:00",
+          "summary": "    Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027. "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+          "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-30 10:25:56",
+          "summary": "    Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode. "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+          "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-30 10:01:06",
+          "summary": "    About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%. "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+          "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-30 08:09:35",
+          "summary": "    EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals. "
+        },
+        {
+          "source": "CoinTelegraph",
+          "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+          "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-30 07:44:17",
+          "summary": "    The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance. "
         },
         {
           "source": "CoinTelegraph",
@@ -9416,60 +9472,11 @@
           "summary": "    Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing. "
         },
         {
-          "source": "CoinTelegraph",
-          "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
-          "link": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-30 01:54:18",
-          "summary": "    Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "21Shares to shutter 9 US crypto ETFs in January",
-          "link": "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-29 23:02:40",
-          "summary": "    The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
-          "link": "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-29 22:12:43",
-          "summary": "    Strategy spent $1.17 billion repurchasing preferred stock in four weeks, more than 10 times its investment in Bitcoin. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Polygon’s $1T stablecoin year follows shift toward payments",
-          "link": "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-29 22:09:54",
-          "summary": "    Polygon processed a record 2.4 billion transactions in 2026 as it expanded its payments business in emerging markets and sought new sources of revenue. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-          "link": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-29 21:59:45",
-          "summary": "    Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-          "link": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-29 21:25:13",
-          "summary": "    With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Ethereum to pause attester slashing amid AI security concerns",
-          "link": "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-29 20:35:54",
-          "summary": "    The Jan. 7 upgrade aims to protect validators from mass financial penalties while Ethereum transitions to quantum-resistant signatures. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Argentina rules out crypto payments for citizenship amid economic recession",
-          "link": "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-29 19:07:10",
-          "summary": "    The decision comes as Bitcoin heads for a second consecutive annual loss and Argentina seeks foreign capital to meet its debt obligations. "
+          "source": "Decrypt",
+          "title": "The Year in Crypto ETFs 2026: Wall Street Built More Doors as Investors Headed for the Exits",
+          "link": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits",
+          "pubDate": "2026-12-30 11:01:03",
+          "summary": "Morgan Stanley, BlackRock and Bitwise all launched new crypto funds this year. Meanwhile, spot Bitcoin ETFs are all but certain to post their first year of net outflows."
         },
         {
           "source": "Decrypt",
@@ -9533,19 +9540,12 @@
           "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
           "pubDate": "2026-12-29 12:01:04",
           "summary": "Lazarus Group and TraderTraitor are names for the North Korean hackers behind crypto&#39;s biggest thefts. Here&#39;s who they are and how they work."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Google Moves to Stop Gemini From Helping Users Break Encryption",
-          "link": "https://decrypt.co/385712/google-stop-gemini-helping-users-break-encryption",
-          "pubDate": "2026-12-28 22:12:01",
-          "summary": "Google says Gemini will still help developers secure their software and students study cryptography. It offered no test results showing how well its new models can tell those requests apart."
         }
       ],
       "perCoin": {
         "BTC": {
-          "sentiment": "NEUTRAL",
-          "impact": 0,
+          "sentiment": "BULLISH",
+          "impact": 1,
           "sources": [
             "CoinDesk",
             "CoinTelegraph",
@@ -9557,15 +9557,14 @@
         },
         "ETH": {
           "sentiment": "BULLISH",
-          "impact": 0.33,
+          "impact": 0.17,
           "sources": [
             "CoinDesk",
-            "CoinTelegraph",
             "Decrypt"
           ],
           "multiSourced": true,
-          "critical": true,
-          "critHead": "Ethereum to pause attester slashing amid AI security concerns"
+          "critical": false,
+          "critHead": ""
         },
         "SOL": {
           "sentiment": "BEARISH",
@@ -9589,13 +9588,12 @@
           "critHead": ""
         },
         "DOGE": {
-          "sentiment": "BULLISH",
-          "impact": 0.17,
+          "sentiment": "BEARISH",
+          "impact": -0.17,
           "sources": [
-            "CoinDesk",
-            "CoinTelegraph"
+            "CoinDesk"
           ],
-          "multiSourced": true,
+          "multiSourced": false,
           "critical": false,
           "critHead": ""
         },
@@ -9658,10 +9656,6 @@
       },
       "breaker": [
         {
-          "coin": "ETH",
-          "head": "Ethereum to pause attester slashing amid AI security concerns"
-        },
-        {
           "coin": "SOL",
           "head": "Coinbase confirms $87.5M loss from Christmas Day exploit"
         }
@@ -9669,15 +9663,112 @@
       "fearGreed": {
         "value": 10,
         "classification": "Extreme Fear",
-        "t": 1798615422524
+        "t": 1798638863568
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1798614357387,
-      "bias": {},
-      "positions": []
+      "fetchedAt": 1798638868752,
+      "bias": {
+        "ETH": 20,
+        "HYPE": -40,
+        "ARB": 18.62,
+        "LDO": 20,
+        "AAVE": 20,
+        "ZRO": 6.65,
+        "ETHFI": 20,
+        "ENA": -18,
+        "EIGEN": 20,
+        "MEGA": 20,
+        "GRASS": 20
+      },
+      "positions": [
+        {
+          "whale": "0x37b81a",
+          "coin": "ETH",
+          "side": "LONG",
+          "pct": 348.81,
+          "lev": 20
+        },
+        {
+          "whale": "0x37b81a",
+          "coin": "HYPE",
+          "side": "SHORT",
+          "pct": 592.77,
+          "lev": 10
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "ARB",
+          "side": "LONG",
+          "pct": 18.62,
+          "lev": 10
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "LDO",
+          "side": "LONG",
+          "pct": 66.52,
+          "lev": 5
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "AAVE",
+          "side": "LONG",
+          "pct": 331.91,
+          "lev": 10
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "ZRO",
+          "side": "LONG",
+          "pct": 6.65,
+          "lev": 5
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "ETHFI",
+          "side": "LONG",
+          "pct": 39.59,
+          "lev": 5
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "ENA",
+          "side": "SHORT",
+          "pct": 18,
+          "lev": 10
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "EIGEN",
+          "side": "LONG",
+          "pct": 57.93,
+          "lev": 5
+        },
+        {
+          "whale": "0x08c14b",
+          "coin": "MEGA",
+          "side": "LONG",
+          "pct": 92.04,
+          "lev": 3
+        },
+        {
+          "whale": "0xfdf891",
+          "coin": "GRASS",
+          "side": "LONG",
+          "pct": 177.41,
+          "lev": 3
+        },
+        {
+          "whale": "0x03ef8f",
+          "coin": "HYPE",
+          "side": "SHORT",
+          "pct": 1249.32,
+          "lev": 10
+        }
+      ]
     },
     "learnLog": [
       {
@@ -13631,7 +13722,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1760,
-        "updatedAt": 1798615423446
+        "updatedAt": 1798638869136
       }
     },
     "champion": {
@@ -13647,7 +13738,7 @@
       "deflatedT": -3.72,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798615423445,
+      "updatedAt": 1798638869136,
       "gen": 429
     },
     "factory": {
