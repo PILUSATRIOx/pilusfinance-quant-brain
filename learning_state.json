@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798601028220,
+  "updatedAt": 1798601929702,
   "brain": {
     "v": 1,
     "gen": 428,
-    "cycles": 2568,
+    "cycles": 2569,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 0,
+    "optCursor": 3,
     "scanCursor": 0,
     "lastOptAt": 1798601025222,
     "autoExecBursa": false,
@@ -1781,15 +1781,15 @@
           "wins": 15,
           "losses": 15,
           "winRate": 50,
-          "pf": 0.40542881783770984,
-          "exp": -0.3470614062397369,
-          "netR": -10.411842187192107,
-          "maxDD": 12.370108498543935,
-          "sumR2": 26.639480221231064,
+          "pf": 0.40527308917806626,
+          "exp": -0.34728570312623075,
+          "netR": -10.418571093786923,
+          "maxDD": 12.370108498543937,
+          "sumR2": 26.656251906176177,
           "grossW": 7.099672833309106,
-          "grossL": 17.511515020501214,
-          "sd": 0.8910654534996961,
-          "tStat": -2.1333265731531688,
+          "grossL": 17.518243927096027,
+          "sd": 0.8912995378368979,
+          "tStat": -2.13414464415539,
           "atrMult": 1.846,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -2102,19 +2102,19 @@
           "dataStatus": "LIVE"
         },
         "ETHUSDT": {
-          "trades": 39,
-          "wins": 25,
+          "trades": 40,
+          "wins": 26,
           "losses": 14,
-          "winRate": 64.1025641025641,
-          "pf": 0.8721466635632956,
-          "exp": -0.05302228897525243,
-          "netR": -2.0678692700348447,
+          "winRate": 65,
+          "pf": 0.8947491245653486,
+          "exp": -0.04255756185591001,
+          "netR": -1.7023024742364004,
           "maxDD": 6.943660255979309,
-          "sumR2": 32.66069357986576,
-          "grossW": 14.105891444129796,
+          "sumR2": 32.7943326620561,
+          "grossW": 14.47145823992824,
           "grossL": 16.17376071416464,
-          "sd": 0.925530437070476,
-          "tStat": -0.3577668278193415,
+          "sd": 0.9159818442273494,
+          "tStat": -0.2938460581425571,
           "atrMult": 1.846,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -8025,6 +8025,16 @@
     ],
     "journal": [
       {
+        "t": 1798601929679,
+        "type": "CYCLE",
+        "text": "[CYCLE #2569] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798601924046,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798601028198,
         "type": "CYCLE",
         "text": "[CYCLE #2568] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9513,16 +9523,6 @@
         "t": 1798409326295,
         "type": "CYCLE",
         "text": "[CYCLE #2442] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798409324680,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (51 trade OOS, -0.146R/trade, win 58.8%, t=-1.07) | Meta-model belum aktif (1738 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.267R)"
-      },
-      {
-        "t": 1798409324679,
-        "type": "GEN",
-        "text": "[GEN #407] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-35.62R, 318 trade, Win 62.6%, t=-2.21 vs hurdle 2.15)"
       }
     ],
     "accuracyHistory": [
@@ -9844,9 +9844,9 @@
       "losses": 25,
       "be": 0,
       "tp1Hits": 39,
-      "newsIngested": 71220,
+      "newsIngested": 71250,
       "lessons": 2,
-      "backtests": 70110,
+      "backtests": 70140,
       "netR": -15.54,
       "peakEquity": 2.22,
       "maxDrawdown": 19.03,
@@ -9859,7 +9859,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798601024261,
+      "fetchedAt": 1798601924046,
       "items": [
         {
           "source": "CoinDesk",
@@ -10202,7 +10202,7 @@
       "fearGreed": {
         "value": 10,
         "classification": "Extreme Fear",
-        "t": 1798601024261
+        "t": 1798601924046
       },
       "lastErrors": []
     },
@@ -14256,7 +14256,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1760,
-        "updatedAt": 1798601025223
+        "updatedAt": 1798601927282
       }
     },
     "champion": {
@@ -14272,7 +14272,7 @@
       "deflatedT": -4.33,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798601025222,
+      "updatedAt": 1798601927281,
       "gen": 428
     },
     "factory": {
