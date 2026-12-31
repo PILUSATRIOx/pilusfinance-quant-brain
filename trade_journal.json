@@ -1,6 +1,74 @@
 {
   "trades": [
     {
+      "id": "sig_MSFT_1798695655895",
+      "sym": "MSFT",
+      "side": "LONG",
+      "entry": 461.760009765625,
+      "sl": 456.7113415347476,
+      "slInit": 456.7113415347476,
+      "risk": 5.048668230877424,
+      "rsiAtEntry": 52,
+      "tp1": 465.79894435032696,
+      "tp2": 469.83787893502887,
+      "tp3": 474.3816803428186,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 88,
+      "techScore": 88,
+      "extScore": 0,
+      "regime": "RANGING",
+      "hurst": 0.57,
+      "kalmanPrice": 461.760009765625,
+      "kalmanVelZ": 0.0571,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah LONG",
+        "[OK] Screen2: RSI 52 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.84x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.57)",
+        "[INFO] Screen6: berita netral",
+        "[WARN] Screen9 (VPIN Toxicity): VPIN 0.779 tinggi",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "wyckoff",
+          "side": "LONG",
+          "note": "WYCKOFF SPRING: sweep bawah range lalu reclaim + volume",
+          "w": 0.9,
+          "barAge": 1
+        },
+        {
+          "strat": "statarb",
+          "side": "LONG",
+          "note": "D.E. Shaw Z-Score (-1.19 sigma) mean-reversion deceleration (RSI 48)",
+          "w": 0.78,
+          "barAge": 1
+        }
+      ],
+      "atr": 2.7498192978635205,
+      "volPct": 0.5955083246076772,
+      "metaP": 0.543,
+      "metaEV": -0.252,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "LOSS",
+      "createdAt": 1798695655895,
+      "tp1Hit": false,
+      "beActive": false,
+      "lockedR": 0,
+      "mfe": 0.16637978561420333,
+      "mae": -1.2528080511109374,
+      "lastBarT": 1798734600000,
+      "closedAt": 1798735123413,
+      "netR": -1.27,
+      "closeReason": "SL 456.7113 tersentuh",
+      "lossCause": "REGIME_FLIP"
+    },
+    {
       "id": "sig_SUIUSDT_1798646928600",
       "sym": "SUIUSDT",
       "side": "SHORT",
@@ -4616,5 +4684,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1798734230433
+  "updatedAt": 1798735131083
 }
