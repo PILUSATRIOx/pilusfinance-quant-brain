@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1798756725109,
+  "updatedAt": 1798757627988,
   "brain": {
     "v": 1,
-    "gen": 437,
-    "cycles": 2627,
+    "gen": 438,
+    "cycles": 2628,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1798751325598,
+    "lastOptAt": 1798757625695,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -35,11 +35,11 @@
       "volConfirmMult": 1.16
     },
     "weights": {
-      "elder": 0.65,
+      "elder": 0.64,
       "donchian": 0.76,
       "bbrev": 0.75,
-      "wyckoff": 0.81,
-      "rsidiv": 0.66,
+      "wyckoff": 0.82,
+      "rsidiv": 0.67,
       "macdm": 0.67,
       "smc": 0.43,
       "statarb": 0.63,
@@ -8318,6 +8318,26 @@
     ],
     "journal": [
       {
+        "t": 1798757627958,
+        "type": "CYCLE",
+        "text": "[CYCLE #2628] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798757625696,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (53 trade OOS, -0.161R/trade, win 58.5%, t=-1.23) | Meta-model belum aktif (1766 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.261R)"
+      },
+      {
+        "t": 1798757625695,
+        "type": "GEN",
+        "text": "[GEN #438] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-45.01R, 329 trade, Win 60.8%, t=-2.7 vs hurdle 2.15)"
+      },
+      {
+        "t": 1798757624622,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798756725089,
         "type": "CYCLE",
         "text": "[CYCLE #2627] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9796,26 +9816,6 @@
         "t": 1798493029744,
         "type": "CYCLE",
         "text": "[CYCLE #2505] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798493024661,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798492129431,
-        "type": "CYCLE",
-        "text": "[CYCLE #2504] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798492128225,
-        "type": "SIGNAL",
-        "text": "[SIGNAL] SHORT AVAXUSDT @ 5.5620 | Skor 95/100 | P(menang) 57% | EV -0.21R | rezim TREND_DOWN (H=0.58) | 2 strategi: elder+statarb | PAPER"
-      },
-      {
-        "t": 1798492124155,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -10167,9 +10167,9 @@
       "losses": 26,
       "be": 0,
       "tp1Hits": 42,
-      "newsIngested": 72780,
+      "newsIngested": 72810,
       "lessons": 2,
-      "backtests": 71820,
+      "backtests": 71850,
       "netR": -12.81,
       "peakEquity": 2.22,
       "maxDrawdown": 19.03,
@@ -10182,7 +10182,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798756722255,
+      "fetchedAt": 1798757624622,
       "items": [
         {
           "source": "CoinDesk",
@@ -10514,22 +10514,22 @@
       "fearGreed": {
         "value": 19,
         "classification": "Extreme Fear",
-        "t": 1798756722255
+        "t": 1798757624622
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1798755159399,
+      "fetchedAt": 1798757625262,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 18.63,
+        "ARB": 18.48,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 6.66,
+        "ZRO": 6.61,
         "ETHFI": 20,
-        "ENA": -18.01,
+        "ENA": -17.87,
         "EIGEN": 20,
         "MEGA": 20,
         "GRASS": 20
@@ -10539,84 +10539,84 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 344.64,
+          "pct": 325.24,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 585.69,
+          "pct": 552.72,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 18.63,
+          "pct": 18.48,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 66.56,
+          "pct": 66.04,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 332.09,
+          "pct": 329.51,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 6.66,
+          "pct": 6.61,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 39.61,
+          "pct": 39.3,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 18.01,
+          "pct": 17.87,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 57.96,
+          "pct": 57.51,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 92.09,
+          "pct": 91.37,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 175.93,
+          "pct": 178.66,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1159.63,
+          "pct": 1078.5,
           "lev": 10
         }
       ]
@@ -14698,7 +14698,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1766,
-        "updatedAt": 1798756722672
+        "updatedAt": 1798757625696
       }
     },
     "champion": {
@@ -14714,8 +14714,8 @@
       "deflatedT": -4.85,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798756722671,
-      "gen": 437
+      "updatedAt": 1798757625695,
+      "gen": 438
     },
     "factory": {
       "updatedAt": 1798695656157,
