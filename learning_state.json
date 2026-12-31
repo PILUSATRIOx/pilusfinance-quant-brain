@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798646929317,
+  "updatedAt": 1798695703785,
   "brain": {
     "v": 1,
     "gen": 431,
-    "cycles": 2589,
+    "cycles": 2590,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1798644229517,
     "autoExecBursa": false,
@@ -28,28 +28,28 @@
       "maxDrawdownR": 10
     },
     "learned": {
-      "atrMult": 1.846,
-      "rsiLongMax": 61.851,
+      "atrMult": 1.836,
+      "rsiLongMax": 61.884,
       "rsiShortMin": 38,
       "tp1Ratio": 0.8,
       "volConfirmMult": 1.16
     },
     "weights": {
-      "elder": 0.66,
+      "elder": 0.717,
       "donchian": 0.74,
       "bbrev": 0.74,
-      "wyckoff": 0.79,
+      "wyckoff": 0.987,
       "rsidiv": 0.54,
       "macdm": 0.67,
-      "smc": 0.48,
-      "statarb": 0.63,
+      "smc": 0.601,
+      "statarb": 0.856,
       "tsmom": 1.004,
       "emax": 0.78
     },
     "bayesian": {
       "elder": {
         "TREND_UP": {
-          "alpha": 6,
+          "alpha": 8,
           "beta": 6
         },
         "TREND_DOWN": {
@@ -99,7 +99,7 @@
           "beta": 2
         },
         "RANGING": {
-          "alpha": 23,
+          "alpha": 26,
           "beta": 16
         }
       },
@@ -141,13 +141,13 @@
           "beta": 2
         },
         "RANGING": {
-          "alpha": 12,
+          "alpha": 15,
           "beta": 7
         }
       },
       "statarb": {
         "TREND_UP": {
-          "alpha": 5,
+          "alpha": 7,
           "beta": 5
         },
         "TREND_DOWN": {
@@ -155,7 +155,7 @@
           "beta": 7
         },
         "RANGING": {
-          "alpha": 21,
+          "alpha": 24,
           "beta": 15
         }
       },
@@ -188,26 +188,26 @@
         }
       }
     },
-    "lastHurst": 0.49,
+    "lastHurst": 0.58,
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
-          "trades": 91,
+          "trades": 94,
           "wins": 47,
-          "losses": 44,
-          "winRate": 51.64835164835166,
-          "pf": 0.5575037989348657,
-          "exp": -0.2427780498564325,
-          "netR": -22.09280253693536,
-          "maxDD": 23.562740304622356,
-          "sumR2": 83.43554010126539,
-          "grossW": 27.834863471847715,
-          "grossL": 49.92766600878305,
-          "sd": 0.9313782653530494,
-          "tStat": -2.4865890435377485,
-          "atrMult": 1.846,
+          "losses": 47,
+          "winRate": 50,
+          "pf": 0.5170356069605119,
+          "exp": -0.27440277971830435,
+          "netR": -25.79386129352061,
+          "maxDD": 25.79386129352061,
+          "sumR2": 87.27699847383832,
+          "grossW": 27.613515451563075,
+          "grossL": 53.407376745083695,
+          "sd": 0.9286311537600024,
+          "tStat": -2.8648981302715555,
+          "atrMult": 1.836,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "CHAOS",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -224,7 +224,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -243,7 +243,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -537,21 +537,21 @@
       "donchian": {
         "SUIUSDT": {
           "trades": 65,
-          "wins": 37,
-          "losses": 28,
-          "winRate": 56.92307692307692,
-          "pf": 0.6333915064967635,
-          "exp": -0.17949099104461877,
-          "netR": -11.66691441790022,
-          "maxDD": 12.477292327906596,
-          "sumR2": 56.463150182216744,
-          "grossW": 20.15699207813741,
-          "grossL": 31.823906496037626,
-          "sd": 0.9216920933034243,
-          "tStat": -1.5700499589973937,
-          "atrMult": 1.846,
+          "wins": 38,
+          "losses": 27,
+          "winRate": 58.46153846153847,
+          "pf": 0.6647225848616323,
+          "exp": -0.15829266254117255,
+          "netR": -10.289023065176217,
+          "maxDD": 11.582791271223703,
+          "sumR2": 55.22472490869468,
+          "grossW": 20.399065665554335,
+          "grossL": 30.688088730730545,
+          "sd": 0.9151165230856567,
+          "tStat": -1.394572399117223,
+          "atrMult": 1.836,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "CHAOS",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -568,7 +568,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -587,7 +587,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -884,18 +884,18 @@
           "wins": 28,
           "losses": 15,
           "winRate": 65.11627906976744,
-          "pf": 0.8933756410902557,
-          "exp": -0.04163337193151546,
-          "netR": -1.7902349930551646,
-          "maxDD": 9.143074597026285,
-          "sumR2": 30.91260227451912,
-          "grossW": 14.999877616865115,
-          "grossL": 16.79011260992028,
-          "sd": 0.8568778981085156,
-          "tStat": -0.31860814429098405,
-          "atrMult": 1.846,
+          "pf": 0.8853363411634362,
+          "exp": -0.04479845866698406,
+          "netR": -1.9263337226803143,
+          "maxDD": 9.149300493524247,
+          "sumR2": 30.85724043612458,
+          "grossW": 14.873528955921445,
+          "grossL": 16.79986267860176,
+          "sd": 0.8559448087246195,
+          "tStat": -0.34320336509774146,
+          "atrMult": 1.836,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "CHAOS",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -912,7 +912,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -931,7 +931,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -1224,22 +1224,22 @@
       },
       "wyckoff": {
         "SUIUSDT": {
-          "trades": 38,
-          "wins": 23,
+          "trades": 39,
+          "wins": 24,
           "losses": 15,
-          "winRate": 60.526315789473685,
-          "pf": 0.8560154588743836,
-          "exp": -0.06459912950679066,
-          "netR": -2.454766921258045,
-          "maxDD": 7.527898713572647,
-          "sumR2": 33.50227349977651,
-          "grossW": 14.594055834765719,
-          "grossL": 17.048822756023768,
-          "sd": 0.949305545514096,
-          "tStat": -0.4194811463948766,
-          "atrMult": 1.846,
+          "winRate": 61.53846153846154,
+          "pf": 0.9397507140930309,
+          "exp": -0.026355172521739512,
+          "netR": -1.027851728347841,
+          "maxDD": 7.541394893929802,
+          "sumR2": 35.73889088412486,
+          "grossW": 16.032130193013742,
+          "grossL": 17.05998192136158,
+          "sd": 0.9694247028996316,
+          "tStat": -0.16977904436869726,
+          "atrMult": 1.836,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "CHAOS",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -1256,7 +1256,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -1275,7 +1275,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -1568,22 +1568,22 @@
       },
       "rsidiv": {
         "SUIUSDT": {
-          "trades": 10,
+          "trades": 9,
           "wins": 5,
-          "losses": 5,
-          "winRate": 50,
-          "pf": 0.5345135478937841,
-          "exp": -0.26227784071445526,
-          "netR": -2.6227784071445526,
-          "maxDD": 3.1289495607508315,
-          "sumR2": 9.474868288841886,
-          "grossW": 3.0117108358336306,
-          "grossL": 5.634489242978184,
-          "sd": 0.9880942168045579,
-          "tStat": -0.839388939174992,
-          "atrMult": 1.846,
+          "losses": 4,
+          "winRate": 55.55555555555556,
+          "pf": 0.6707189201278222,
+          "exp": -0.16421385108610342,
+          "netR": -1.4779246597749307,
+          "maxDD": 3.131830549643807,
+          "sumR2": 8.160504495996221,
+          "grossW": 3.01041296456911,
+          "grossL": 4.488337624344041,
+          "sd": 0.9948497874050799,
+          "tStat": -0.49519189680212294,
+          "atrMult": 1.836,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "CHAOS",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -1600,7 +1600,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -1619,7 +1619,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -1912,22 +1912,22 @@
       },
       "macdm": {
         "SUIUSDT": {
-          "trades": 37,
+          "trades": 36,
           "wins": 21,
-          "losses": 16,
-          "winRate": 56.75675675675676,
-          "pf": 0.8106404477409627,
-          "exp": -0.09296355108006743,
-          "netR": -3.4396513899624948,
-          "maxDD": 4.244635639101711,
-          "sumR2": 37.08632053592809,
-          "grossW": 14.725005998206496,
-          "grossL": 18.16465738816899,
-          "sd": 1.0105905634308816,
-          "tStat": -0.5595492632283755,
-          "atrMult": 1.846,
+          "losses": 15,
+          "winRate": 58.333333333333336,
+          "pf": 0.8649517796020321,
+          "exp": -0.06383533701296479,
+          "netR": -2.2980721324667326,
+          "maxDD": 4.227436672335255,
+          "sumR2": 35.759662885958065,
+          "grossW": 14.718606248741398,
+          "grossL": 17.01667838120813,
+          "sd": 1.0087186309783878,
+          "tStat": -0.37970154442997983,
+          "atrMult": 1.836,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "CHAOS",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -1944,7 +1944,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -1963,7 +1963,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -2260,18 +2260,18 @@
           "wins": 17,
           "losses": 10,
           "winRate": 62.96296296296296,
-          "pf": 1.0156421338513628,
-          "exp": 0.006731684766983883,
-          "netR": 0.18175548870856484,
-          "maxDD": 6.141928672361783,
-          "sumR2": 24.84648047167216,
-          "grossW": 11.801365091571718,
-          "grossL": 11.619609602863152,
-          "sd": 0.9775412041486361,
-          "tStat": 0.03578249178900295,
-          "atrMult": 1.846,
+          "pf": 1.1156362295283258,
+          "exp": 0.049802515439107034,
+          "netR": 1.34466791685589,
+          "maxDD": 6.14596967820253,
+          "sumR2": 27.0079731164278,
+          "grossW": 12.973098922784743,
+          "grossL": 11.628431005928855,
+          "sd": 1.0179354156583147,
+          "tStat": 0.25422188605987583,
+          "atrMult": 1.836,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "CHAOS",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -2288,7 +2288,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -2307,7 +2307,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -2600,22 +2600,22 @@
       },
       "statarb": {
         "SUIUSDT": {
-          "trades": 107,
-          "wins": 55,
-          "losses": 52,
-          "winRate": 51.4018691588785,
-          "pf": 0.5254760828291672,
-          "exp": -0.2617940936224385,
-          "netR": -28.01196801760092,
-          "maxDD": 32.01858352955356,
-          "sumR2": 94.85409018592225,
-          "grossW": 31.01976253164422,
-          "grossL": 59.03173054924514,
-          "sd": 0.9086623094031909,
-          "tStat": -2.9802261337747344,
-          "atrMult": 1.846,
+          "trades": 109,
+          "wins": 56,
+          "losses": 53,
+          "winRate": 51.37614678899083,
+          "pf": 0.5354569802936898,
+          "exp": -0.2566331651916874,
+          "netR": -27.973015005893924,
+          "maxDD": 33.54375783161213,
+          "sumR2": 98.29248020278771,
+          "grossW": 32.24318418181276,
+          "grossL": 60.21619918770668,
+          "sd": 0.9185015817939897,
+          "tStat": -2.9170650960882463,
+          "atrMult": 1.836,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "CHAOS",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -2632,7 +2632,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -2651,7 +2651,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -2957,9 +2957,9 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "CHAOS",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -2976,7 +2976,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -2995,7 +2995,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -3288,22 +3288,22 @@
       },
       "emax": {
         "SUIUSDT": {
-          "trades": 33,
-          "wins": 18,
-          "losses": 15,
-          "winRate": 54.54545454545454,
-          "pf": 0.6952599386238686,
-          "exp": -0.1608811746516244,
-          "netR": -5.309078763503606,
-          "maxDD": 8.543464017486981,
-          "sumR2": 32.66064346277428,
-          "grossW": 12.112584602740752,
-          "grossL": 17.421663366244356,
-          "sd": 0.9969721760627247,
-          "tStat": -0.9269987755172182,
-          "atrMult": 1.846,
+          "trades": 35,
+          "wins": 19,
+          "losses": 16,
+          "winRate": 54.285714285714285,
+          "pf": 0.6728236866557499,
+          "exp": -0.17383897734192968,
+          "netR": -6.084364206967539,
+          "maxDD": 8.554866326950414,
+          "sumR2": 34.20155549707837,
+          "grossW": 12.512227168416233,
+          "grossL": 18.596591375383774,
+          "sd": 0.9873293723856243,
+          "tStat": -1.0416435367281056,
+          "atrMult": 1.836,
           "window": "OOS_40",
-          "regime": "RANGING",
+          "regime": "CHAOS",
           "dataStatus": "LIVE"
         },
         "EURUSDT": {
@@ -3320,7 +3320,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -3339,7 +3339,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.846,
+          "atrMult": 1.836,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -3633,11 +3633,74 @@
     },
     "signals": [
       {
+        "id": "sig_MSFT_1798695655895",
+        "sym": "MSFT",
+        "side": "LONG",
+        "entry": 461.760009765625,
+        "sl": 456.7113415347476,
+        "slInit": 456.7113415347476,
+        "risk": 5.048668230877424,
+        "rsiAtEntry": 52,
+        "tp1": 465.79894435032696,
+        "tp2": 469.83787893502887,
+        "tp3": 474.3816803428186,
+        "momentumBurst": false,
+        "lev": 10,
+        "conf": 88,
+        "techScore": 88,
+        "extScore": 0,
+        "regime": "RANGING",
+        "hurst": 0.57,
+        "kalmanPrice": 461.760009765625,
+        "kalmanVelZ": 0.0571,
+        "bayesProb": 0.55,
+        "factors": [
+          "[OK] Screen1 (Elder): Tren 4H selaras arah LONG",
+          "[OK] Screen2: RSI 52 zona momentum sehat",
+          "[OK] Screen3 (Williams): SL 1.84x ATR",
+          "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+          "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.57)",
+          "[INFO] Screen6: berita netral",
+          "[WARN] Screen9 (VPIN Toxicity): VPIN 0.779 tinggi",
+          "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+        ],
+        "votes": [
+          {
+            "strat": "wyckoff",
+            "side": "LONG",
+            "note": "WYCKOFF SPRING: sweep bawah range lalu reclaim + volume",
+            "w": 0.9,
+            "barAge": 1
+          },
+          {
+            "strat": "statarb",
+            "side": "LONG",
+            "note": "D.E. Shaw Z-Score (-1.19 sigma) mean-reversion deceleration (RSI 48)",
+            "w": 0.78,
+            "barAge": 1
+          }
+        ],
+        "atr": 2.7498192978635205,
+        "volPct": 0.5955083246076772,
+        "metaP": 0.543,
+        "metaEV": -0.252,
+        "riskMult": 0,
+        "policy": "SCORE",
+        "systemVerified": false,
+        "status": "OPEN",
+        "createdAt": 1798695655895,
+        "tp1Hit": false,
+        "beActive": false,
+        "lockedR": 0,
+        "mfe": 0,
+        "mae": 0
+      },
+      {
         "id": "sig_SUIUSDT_1798646928600",
         "sym": "SUIUSDT",
         "side": "SHORT",
         "entry": 0.5547,
-        "sl": 0.5660643373542201,
+        "sl": 0.5433123914996968,
         "slInit": 0.5660643373542201,
         "risk": 0.01136433735422014,
         "rsiAtEntry": 49,
@@ -3693,20 +3756,24 @@
         "riskMult": 0,
         "policy": "SCORE",
         "systemVerified": false,
-        "status": "OPEN",
+        "status": "WIN",
         "createdAt": 1798646928600,
-        "tp1Hit": false,
-        "beActive": false,
-        "lockedR": 0,
-        "mfe": 0,
-        "mae": 0
+        "tp1Hit": true,
+        "beActive": true,
+        "lockedR": 0.39999999999999764,
+        "mfe": 2.08547135317124,
+        "mae": 0,
+        "lastBarT": 1798667700000,
+        "closedAt": 1798695649911,
+        "netR": 0.75,
+        "closeReason": "Trail/BE exit di 0.5433"
       },
       {
         "id": "sig_AVAXUSDT_1798646928032",
         "sym": "AVAXUSDT",
         "side": "SHORT",
         "entry": 5.597,
-        "sl": 5.687182580417193,
+        "sl": 5.564705937613427,
         "slInit": 5.687182580417193,
         "risk": 0.09018258041719335,
         "rsiAtEntry": 54,
@@ -3762,20 +3829,24 @@
         "riskMult": 0,
         "policy": "SCORE",
         "systemVerified": false,
-        "status": "OPEN",
+        "status": "WIN",
         "createdAt": 1798646928033,
-        "tp1Hit": false,
-        "beActive": false,
-        "lockedR": 0,
-        "mfe": 0,
-        "mae": 0
+        "tp1Hit": true,
+        "beActive": true,
+        "lockedR": 0.3999999999999983,
+        "mfe": 1.44152007403878,
+        "mae": -0.5211649498447833,
+        "lastBarT": 1798668900000,
+        "closedAt": 1798695650022,
+        "netR": 0.39,
+        "closeReason": "Trail/BE exit di 5.5647"
       },
       {
         "id": "sig_BTCUSDT_1798612496479",
         "sym": "BTCUSDT",
         "side": "LONG",
         "entry": 48659.7,
-        "sl": 47933.31386779919,
+        "sl": 50154.6161081248,
         "slInit": 47933.31386779919,
         "risk": 726.3861322008106,
         "rsiAtEntry": 59,
@@ -3831,14 +3902,17 @@
         "riskMult": 0,
         "policy": "SCORE",
         "systemVerified": false,
-        "status": "OPEN",
+        "status": "WIN",
         "createdAt": 1798612496480,
-        "tp1Hit": false,
-        "beActive": false,
-        "lockedR": 0,
-        "mfe": 0.7803012404472917,
-        "mae": -0.29392080951922356,
-        "lastBarT": 1798646700000
+        "tp1Hit": true,
+        "beActive": true,
+        "lockedR": 0.400000000000002,
+        "mfe": 3.525810703792436,
+        "mae": -0.6837960940899179,
+        "lastBarT": 1798677600000,
+        "closedAt": 1798695650133,
+        "netR": 1.8,
+        "closeReason": "TP3 runner tercapai"
       },
       {
         "id": "sig_AVAXUSDT_1798492128224",
@@ -4565,14 +4639,17 @@
         "riskMult": 0,
         "policy": "SCORE",
         "systemVerified": false,
-        "status": "TP1_SECURED",
+        "status": "WIN",
         "createdAt": 1797956634184,
         "tp1Hit": true,
         "beActive": true,
         "lockedR": 0.4000000000000006,
         "mfe": 1.3675121394194623,
         "mae": -0.3531415149297408,
-        "lastBarT": 1798644600000
+        "lastBarT": 1798659000000,
+        "closedAt": 1798695650415,
+        "netR": 0.36,
+        "closeReason": "Trail/BE exit di 459.3293"
       },
       {
         "id": "sig_SPY_1797952132035",
@@ -4628,14 +4705,17 @@
         "riskMult": 0,
         "policy": "SCORE",
         "systemVerified": false,
-        "status": "TP1_SECURED",
+        "status": "WIN",
         "createdAt": 1797952132036,
         "tp1Hit": true,
         "beActive": true,
         "lockedR": 0.39999999999999886,
         "mfe": 2.3877025559926297,
         "mae": -0.24381874739368511,
-        "lastBarT": 1798644600000
+        "lastBarT": 1798648200000,
+        "closedAt": 1798695650493,
+        "netR": 0.7,
+        "closeReason": "Trail/BE exit di 733.9614"
       },
       {
         "id": "sig_SUIUSDT_1797912526873",
@@ -8233,6 +8313,66 @@
     ],
     "journal": [
       {
+        "t": 1798695656057,
+        "type": "CYCLE",
+        "text": "[CYCLE #2590] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798695655895,
+        "type": "SIGNAL",
+        "text": "[SIGNAL] LONG MSFT @ 461.7600 | Skor 88/100 | P(menang) 54% | EV -0.252R | rezim RANGING (H=0.57) | 2 strategi: wyckoff+statarb | PAPER"
+      },
+      {
+        "t": 1798695652114,
+        "type": "CB",
+        "text": "[CIRCUIT BREAKER] AKTIF: BTC, ETH, SOL — Long baru diblokir (Ethereum researcher claims AI advance that could weaken crypto wallet security)"
+      },
+      {
+        "t": 1798695652111,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1798695650493,
+        "type": "WIN",
+        "text": "[WIN] SPY LONG +0.70R — Trail/BE exit di 733.9614 (MFE 2.39R)"
+      },
+      {
+        "t": 1798695650415,
+        "type": "WIN",
+        "text": "[WIN] MSFT LONG +0.36R — Trail/BE exit di 459.3293 (MFE 1.37R)"
+      },
+      {
+        "t": 1798695650133,
+        "type": "WIN",
+        "text": "[WIN] BTCUSDT LONG +1.80R — TP3 runner tercapai (MFE 3.53R)"
+      },
+      {
+        "t": 1798695650133,
+        "type": "TP1",
+        "text": "[TP1 LOCKED] TP1 BTCUSDT tercapai -> 50% ditutup, SL digeser ke breakeven"
+      },
+      {
+        "t": 1798695650022,
+        "type": "WIN",
+        "text": "[WIN] AVAXUSDT SHORT +0.39R — Trail/BE exit di 5.5647 (MFE 1.44R)"
+      },
+      {
+        "t": 1798695650022,
+        "type": "TP1",
+        "text": "[TP1 LOCKED] TP1 AVAXUSDT tercapai -> 50% ditutup, SL digeser ke breakeven"
+      },
+      {
+        "t": 1798695649911,
+        "type": "WIN",
+        "text": "[WIN] SUIUSDT SHORT +0.75R — Trail/BE exit di 0.5433 (MFE 2.09R)"
+      },
+      {
+        "t": 1798695649911,
+        "type": "TP1",
+        "text": "[TP1 LOCKED] TP1 SUIUSDT tercapai -> 50% ditutup, SL digeser ke breakeven"
+      },
+      {
         "t": 1798646929253,
         "type": "CYCLE",
         "text": "[CYCLE #2589] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9671,66 +9811,6 @@
         "t": 1798459962728,
         "type": "CB",
         "text": "[CIRCUIT BREAKER] AKTIF: BTC, ETH — Long baru diblokir (Japan’s biggest power company sold its bitcoin miner business. An onsen may give)"
-      },
-      {
-        "t": 1798459962719,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798441041223,
-        "type": "CYCLE",
-        "text": "[CYCLE #2468] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798440704476,
-        "type": "CYCLE",
-        "text": "[CYCLE #2467] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798440688508,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798440676917,
-        "type": "WIN",
-        "text": "[WIN] SUIUSDT SHORT +1.47R — TP3 runner tercapai (MFE 2.53R)"
-      },
-      {
-        "t": 1798435450421,
-        "type": "CYCLE",
-        "text": "[CYCLE #2466] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798435428299,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (51 trade OOS, -0.146R/trade, win 58.8%, t=-1.07) | Meta-model belum aktif (1738 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.268R)"
-      },
-      {
-        "t": 1798435428299,
-        "type": "GEN",
-        "text": "[GEN #411] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Williams Volatility Breakout (BELUM SIGNIFIKAN) (-5.57R, 82 trade, Win 61%, t=-0.58 vs hurdle 2.15)"
-      },
-      {
-        "t": 1798435427267,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798434551291,
-        "type": "CYCLE",
-        "text": "[CYCLE #2465] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798434529049,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 13 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798433653368,
-        "type": "CYCLE",
-        "text": "[CYCLE #2464] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -10043,22 +10123,47 @@
         "t": 1798549728299,
         "acc": 59.67741935483871,
         "eq": -15.54
+      },
+      {
+        "t": 1798695649911,
+        "acc": 60.317460317460316,
+        "eq": -14.79
+      },
+      {
+        "t": 1798695650022,
+        "acc": 60.9375,
+        "eq": -14.4
+      },
+      {
+        "t": 1798695650133,
+        "acc": 61.53846153846154,
+        "eq": -12.6
+      },
+      {
+        "t": 1798695650415,
+        "acc": 62.121212121212125,
+        "eq": -12.24
+      },
+      {
+        "t": 1798695650493,
+        "acc": 62.68656716417911,
+        "eq": -11.54
       }
     ],
-    "equityR": -15.54,
+    "equityR": -11.54,
     "stats": {
-      "closed": 62,
-      "wins": 37,
+      "closed": 67,
+      "wins": 42,
       "losses": 25,
       "be": 0,
-      "tp1Hits": 39,
-      "newsIngested": 71760,
+      "tp1Hits": 42,
+      "newsIngested": 71790,
       "lessons": 2,
-      "backtests": 70680,
-      "netR": -15.54,
+      "backtests": 70710,
+      "netR": -11.54,
       "peakEquity": 2.22,
       "maxDrawdown": 19.03,
-      "consecutiveLosses": 2,
+      "consecutiveLosses": 0,
       "defensiveMode": true,
       "backtestOOS": {
         "trades": 0,
@@ -10067,8 +10172,50 @@
       }
     },
     "news": {
-      "fetchedAt": 1798646924011,
+      "fetchedAt": 1798695652111,
       "items": [
+        {
+          "source": "CoinDesk",
+          "title": "&#39;Rough consensus&#39; in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
+          "link": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
+          "pubDate": "2026-12-30 21:43:03",
+          "summary": "Bitcoin core developers added standalone secp256k1 to their proposed Waystone upgrade, making it essentially equivalent to the Hashtone proposal."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "FOMC minutes show Fed going full hawk; Nasdaq sinks to session low",
+          "link": "https://www.coindesk.com/markets/2026/12/30/fomc-minutes-show-fed-going-full-hawk-nasdaq-sinks-to-session-low",
+          "pubDate": "2026-12-30 19:32:04",
+          "summary": "&quot;Almost all&quot; participants said further rate hikes would be appropriate, according to the minutes of the Federal Open Market Committee&#39;s early December policy meeting."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "New York says new stablecoin regime meets GENIUS Act standards",
+          "link": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+          "pubDate": "2026-12-30 16:47:55",
+          "summary": "The state is seeking to certify its stablecoin issuer guidance as compliant with the federal law that&#39;s going into effect in 19 days."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+          "link": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+          "pubDate": "2026-12-30 15:11:40",
+          "summary": "The exchange said customer assets were untouched, and the attacker rehearsed the exploit for months."
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Crypto Long &amp;amp; Short: 10 crypto predictions for 2027 and a report card for 2026",
+          "link": "https://www.coindesk.com/coindesk-indices/2026/12/30/crypto-long-and-short-10-crypto-predictions-for-2027-and-a-report-card-for-2026",
+          "pubDate": "2026-12-30 15:00:53",
+          "summary": "AI agents are starting to pay with stablecoins, and AI models are testing the cryptography that protects blockchains. Paul Veradittakit of Pantera Capital explains what that convergence means for 2027, makes 10 predictio"
+        },
+        {
+          "source": "CoinDesk",
+          "title": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+          "link": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+          "pubDate": "2026-12-30 13:01:01",
+          "summary": "Some 91,000 TAO has reportedly been recovered, while the attacker converted tokens moved across three blockchains into more than $12 million in ether."
+        },
         {
           "source": "CoinDesk",
           "title": "Crypto exchanges warn European users of trading, withdrawal restrictions as tax deadline looms",
@@ -10098,116 +10245,109 @@
           "summary": "A contributor has asked the XRP Ledger Foundation&#39;s board to review a core validator over his ties to xrp.cafe and First Ledger."
         },
         {
-          "source": "CoinDesk",
-          "title": "India names CoinSwitch in $5 billion crypto foreign exchange investigation",
-          "link": "https://www.coindesk.com/policy/2026/12/30/india-names-coinswitch-in-usd5-billion-crypto-foreign-exchange-investigation",
-          "pubDate": "2026-12-30 06:01:00",
-          "summary": "Indian authorities allege the exchange used stablecoins to buy cryptocurrencies overseas without complying with foreign exchange laws. A parliamentary report suggests the practice is widespread among domestic exchanges."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Here&#39;s how bitcoin and XRP bear markets keep getting deeper",
-          "link": "https://www.coindesk.com/markets/2026/12/30/here-s-how-bitcoin-and-xrp-bear-markets-have-become-progressively-worse",
-          "pubDate": "2026-12-30 05:47:16",
-          "summary": "Each bear-market low in bitcoin and XRP has sunk further below the 200-week average than the one before, a sign crypto&#39;s parabolic era may be over."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-          "link": "https://www.coindesk.com/markets/2026/12/30/21shares-shuts-dogecoin-ether-and-sol-etfs-as-it-cuts-most-of-its-u-s-lineup",
-          "pubDate": "2026-12-30 05:04:37",
-          "summary": "The issuer will liquidate its ether staking, solana staking and dogecoin funds a week after pulling six others. The nine held just under $29 million combined, against more than $1 billion in its bitcoin fund."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Bitcoin and gold slide as Cuba fears lift yields, ZEC jumps 7%",
-          "link": "https://www.coindesk.com/markets/2026/12/30/bitcoin-slips-under-usd48-000-with-gold-as-cuba-fears-lift-yields-zec-jumps-7",
-          "pubDate": "2026-12-30 04:50:01",
-          "summary": "Bitcoin fell 2% and gold headed for a fourth monthly loss after worries that the U.S. strike on Cuba could turn into a long conflict pushed Treasury yields higher. ZEC bucked the slide with a 7% gain, while HYPE dropped "
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Judge blocks U.S. approval of single-stock bets on Kalshi, Coinbase and Bitnomial",
-          "link": "https://www.coindesk.com/policy/2026/12/29/judge-blocks-u-s-approval-of-single-stock-bets-on-kalshi-coinbase-and-bitnomial",
-          "pubDate": "2026-12-29 19:11:41",
-          "summary": "A Wall Street group whose members include Cboe and Citadel Securities won a preliminary injunction after Kalshi recorded $10.75 billion in trading volume in November."
-        },
-        {
-          "source": "CoinDesk",
-          "title": "Zcash unveils &#39;Hinoki&#39; upgrade to further protect private payments from quantum computers",
-          "link": "https://www.coindesk.com/tech/2026/12/29/zcash-unveils-hinoki-upgrade-to-further-protect-private-payments-from-quantum-computers",
-          "pubDate": "2026-12-29 15:36:05",
-          "summary": "Developers are targeting January to bring the system to Ironwood, which holds about 4 million ZEC. They say it would also help wallets prepare private payments faster."
+          "source": "CoinTelegraph",
+          "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+          "link": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-31 05:09:07",
+          "summary": "    Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option. "
         },
         {
           "source": "CoinTelegraph",
-          "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-          "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-30 13:48:57",
-          "summary": "    The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives. "
+          "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+          "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-31 02:14:05",
+          "summary": "    Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes. "
         },
         {
           "source": "CoinTelegraph",
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-30 13:20:30",
-          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
+          "title": "NSA names cryptographic algorithms at risk from AI advances",
+          "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-30 23:26:58",
+          "summary": "    Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures. "
         },
         {
           "source": "CoinTelegraph",
-          "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
-          "link": "https://cointelegraph.com/news/us-judge-cftc-stock-perpetual-coinbase-bitnomial-kalshi?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-30 13:07:52",
-          "summary": "    CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi. "
+          "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+          "link": "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-30 22:11:27",
+          "summary": "    Lucrative wagers on Polymarket ahead of US military strikes on Cuba have renewed insider trading concerns, highlighting the limits of the new law’s reach. "
         },
         {
           "source": "CoinTelegraph",
-          "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-          "link": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-30 13:03:00",
-          "summary": "    The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down "
+          "title": "Fed officials float larger rate hikes as inflation progress stalls",
+          "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-30 21:46:13",
+          "summary": "    Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes. "
         },
         {
           "source": "CoinTelegraph",
-          "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-          "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-30 11:44:23",
-          "summary": "    Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto. "
+          "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+          "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-30 20:04:25",
+          "summary": "    Zcash’s native token ZEC is up more than 80% this year as ETF inflows exceed $260 million and developers work to improve network security. "
         },
         {
           "source": "CoinTelegraph",
-          "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
-          "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-30 11:00:00",
-          "summary": "    Tokenized financial assets, institutional Bitcoin investments and prediction markets emerging as new financial data tools are some of the crypto trends that may shape the sector’s adoption in 2027. "
+          "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
+          "link": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-30 19:38:27",
+          "summary": "    The state updated its regulatory framework as it seeks federal certification to continue supervising stablecoin issuers. "
         },
         {
           "source": "CoinTelegraph",
-          "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
-          "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-30 10:25:56",
-          "summary": "    Buyers could propel Bitcoin past $50,000 amid relatively weak selling pressure near the top of its trading range, according to Glassnode. "
+          "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+          "link": "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-30 19:09:45",
+          "summary": "    Researchers claim to have developed a faster method for attacking two elliptic curves using conventional computers, though Bitcoin and Ethereum face no immediate threat. "
         },
         {
           "source": "CoinTelegraph",
-          "title": "Bittensor stops producing blocks amid suspected crypto exploit",
-          "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-30 10:01:06",
-          "summary": "    About $39 million worth of TAO left five Bittensor accounts before block production stopped, while Wrapped TAO plunged 77%. "
+          "title": "Bittensor co-founder pledges to repay users after $39M hack",
+          "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-30 18:25:50",
+          "summary": "    Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations. "
         },
         {
           "source": "CoinTelegraph",
-          "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
-          "link": "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-30 08:09:35",
-          "summary": "    EU crypto platforms face a Friday deadline to collect tax residency details from existing users, with missing information potentially blocking withdrawals. "
+          "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+          "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2026-12-30 16:21:32",
+          "summary": "    A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US. "
         },
         {
-          "source": "CoinTelegraph",
-          "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
-          "link": "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-30 07:44:17",
-          "summary": "    The FTC warned that the deal could restrict competition in eight markets, including crypto trading, online payments and won-denominated stablecoin issuance. "
+          "source": "Decrypt",
+          "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
+          "link": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
+          "pubDate": "2026-12-30 20:56:52",
+          "summary": "Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative"
+        },
+        {
+          "source": "Decrypt",
+          "title": "An Anonymous GitHub User May Have Solved One of Math’s Biggest Problems With Claude",
+          "link": "https://decrypt.co/385827/anonymous-github-user-solved-math-biggest-problems-claude",
+          "pubDate": "2026-12-30 18:46:04",
+          "summary": "An MIT mathematician has already run eight checks on the mysterious submission, with six passing and none failing. Some clues point to Anthropic’s Claude having a hand in the proof."
+        },
+        {
+          "source": "Decrypt",
+          "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
+          "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
+          "pubDate": "2026-12-30 17:46:32",
+          "summary": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well."
+        },
+        {
+          "source": "Decrypt",
+          "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
+          "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+          "pubDate": "2026-12-30 17:01:02",
+          "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand."
+        },
+        {
+          "source": "Decrypt",
+          "title": "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+          "link": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+          "pubDate": "2026-12-30 16:36:58",
+          "summary": "An attacker exploited a bug in the company&#39;s Solana deposit software to withdraw the funds, Coinbase says."
         },
         {
           "source": "Decrypt",
@@ -10243,76 +10383,43 @@
           "link": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
           "pubDate": "2026-12-29 19:16:03",
           "summary": "Under Kazakhstan&#39;s new &quot;strategic mining&quot; program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country&#39;s year-long push to build a national crypto reserve."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Would You Let an AI Agent Trade Without Asking? One in Eight Brits Say Yes",
-          "link": "https://decrypt.co/385758/fca-uk-adults-ai-agents-invest-without-approving-trade",
-          "pubDate": "2026-12-29 18:31:02",
-          "summary": "A Financial Conduct Authority survey shows some Britons are ready to hand AI agents investing decisions, while many expect no protection or don&#39;t know what would apply to losses."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Anthropic Admits &#39;Spyware&#39; in Claude Desktop Was on Your Smartphone Too",
-          "link": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
-          "pubDate": "2026-12-29 17:30:20",
-          "summary": "Anthropic detailed what Claude Desktop collected from users’ computers, down to whether they ran antivirus software. It hasn’t said how many phones it checked or what data they sent back."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-          "link": "https://decrypt.co/385752/bitmine-buybacks-yield-ethereum-buying-streak-ends",
-          "pubDate": "2026-12-29 16:34:37",
-          "summary": "Having hit its self-imposed 5% cap on Ethereum&#39;s supply, the Tom Lee-led treasury company ended a 76-week buying streak—pivoting to share buybacks and staking yield."
-        },
-        {
-          "source": "Decrypt",
-          "title": "The Year in Crypto Policy 2026: Clarity Act Stalls as Washington Braces for Change",
-          "link": "https://decrypt.co/384816/the-year-in-crypto-policy-2026-clarity-act-stalls-as-washington-braces-for-change",
-          "pubDate": "2026-12-29 12:01:46",
-          "summary": "Stablecoin rules took shape and regulators stepped in, but crypto&#39;s market structure bill stalled in the Senate before the midterms."
-        },
-        {
-          "source": "Decrypt",
-          "title": "Who Are Lazarus Group and TraderTraitor? Inside North Korea&#39;s Hacking Groups",
-          "link": "https://decrypt.co/resources/who-are-lazarus-group-and-tradertraitor-inside-north-koreas-hacking-groups",
-          "pubDate": "2026-12-29 12:01:04",
-          "summary": "Lazarus Group and TraderTraitor are names for the North Korean hackers behind crypto&#39;s biggest thefts. Here&#39;s who they are and how they work."
         }
       ],
       "perCoin": {
         "BTC": {
-          "sentiment": "BULLISH",
-          "impact": 1,
+          "sentiment": "BEARISH",
+          "impact": -1,
           "sources": [
             "CoinDesk",
             "CoinTelegraph",
             "Decrypt"
           ],
           "multiSourced": true,
-          "critical": false,
-          "critHead": ""
+          "critical": true,
+          "critHead": "Ethereum researcher claims AI advance that could weaken crypto wallet security"
         },
         "ETH": {
-          "sentiment": "BULLISH",
-          "impact": 0.17,
+          "sentiment": "BEARISH",
+          "impact": -0.58,
+          "sources": [
+            "CoinDesk",
+            "CoinTelegraph",
+            "Decrypt"
+          ],
+          "multiSourced": true,
+          "critical": true,
+          "critHead": "Ethereum researcher claims AI advance that could weaken crypto wallet security"
+        },
+        "SOL": {
+          "sentiment": "BEARISH",
+          "impact": -1,
           "sources": [
             "CoinDesk",
             "Decrypt"
           ],
           "multiSourced": true,
-          "critical": false,
-          "critHead": ""
-        },
-        "SOL": {
-          "sentiment": "BEARISH",
-          "impact": -0.17,
-          "sources": [
-            "CoinDesk"
-          ],
-          "multiSourced": false,
-          "critical": false,
-          "critHead": ""
+          "critical": true,
+          "critHead": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds"
         },
         "XRP": {
           "sentiment": "NEUTRAL",
@@ -10325,10 +10432,10 @@
           "critHead": ""
         },
         "DOGE": {
-          "sentiment": "BEARISH",
-          "impact": -0.17,
+          "sentiment": "BULLISH",
+          "impact": 0.17,
           "sources": [
-            "CoinDesk"
+            "Decrypt"
           ],
           "multiSourced": false,
           "critical": false,
@@ -10391,26 +10498,39 @@
           "critHead": ""
         }
       },
-      "breaker": [],
+      "breaker": [
+        {
+          "coin": "BTC",
+          "head": "Ethereum researcher claims AI advance that could weaken crypto wallet security"
+        },
+        {
+          "coin": "ETH",
+          "head": "Ethereum researcher claims AI advance that could weaken crypto wallet security"
+        },
+        {
+          "coin": "SOL",
+          "head": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds"
+        }
+      ],
       "fearGreed": {
-        "value": 10,
+        "value": 19,
         "classification": "Extreme Fear",
-        "t": 1798646924011
+        "t": 1798695652111
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1798646924645,
+      "fetchedAt": 1798695652806,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
-        "ARB": 18.61,
+        "ARB": 15.61,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 6.65,
+        "ZRO": 5.58,
         "ETHFI": 20,
-        "ENA": -17.99,
+        "ENA": -15.09,
         "EIGEN": 20,
         "MEGA": 20,
         "GRASS": 20
@@ -10420,109 +10540,89 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 347.24,
+          "pct": 320.16,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 590.11,
+          "pct": 544.09,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 18.61,
+          "pct": 15.61,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 66.49,
+          "pct": 55.76,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 331.73,
+          "pct": 278.2,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 6.65,
+          "pct": 5.58,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 39.57,
+          "pct": 33.18,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 17.99,
+          "pct": 15.09,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 57.89,
+          "pct": 48.55,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 91.99,
+          "pct": 77.15,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 194.2,
+          "pct": 171.91,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1224.68,
+          "pct": 1108.52,
           "lev": 10
         }
       ]
     },
     "learnLog": [
-      {
-        "t": 1797005322855,
-        "cause": "LATE_SHORT"
-      },
-      {
-        "t": 1797061120311,
-        "cause": "OK"
-      },
-      {
-        "t": 1797125022148,
-        "cause": "OK"
-      },
-      {
-        "t": 1797131321443,
-        "cause": "OK"
-      },
-      {
-        "t": 1797132222025,
-        "cause": "OK"
-      },
       {
         "t": 1797152937531,
         "cause": "OK"
@@ -10622,6 +10722,26 @@
       {
         "t": 1798549728299,
         "cause": "LATE_SHORT"
+      },
+      {
+        "t": 1798695649911,
+        "cause": "OK"
+      },
+      {
+        "t": 1798695650022,
+        "cause": "OK"
+      },
+      {
+        "t": 1798695650133,
+        "cause": "OK"
+      },
+      {
+        "t": 1798695650415,
+        "cause": "OK"
+      },
+      {
+        "t": 1798695650493,
+        "cause": "OK"
       }
     ],
     "meta": {
@@ -10704,77 +10824,77 @@
         "SUIUSDT": [
           [
             0.537,
-            0.159,
+            0.157,
             90
           ],
           [
             0.532,
-            -1.196,
+            -1.197,
             35
           ],
           [
             0.593,
-            -1.155,
+            -1.156,
             41
           ],
           [
             0.637,
-            0.85,
+            0.853,
             10
           ],
           [
             0.603,
-            0.927,
+            0.93,
             15
           ],
           [
-            0.599,
-            0.167,
+            0.598,
+            0.166,
             69
           ],
           [
             0.559,
-            0.18,
+            0.179,
             10
           ],
           [
             0.59,
-            -1.145,
+            -1.146,
             56
           ],
           [
-            0.592,
-            -1.129,
+            0.591,
+            -1.13,
             61
           ],
           [
             0.583,
-            0.741,
+            0.743,
             2
           ],
           [
             0.535,
-            -1.134,
+            -1.135,
             41
           ],
           [
             0.567,
-            0.62,
+            0.621,
             10
           ],
           [
             0.615,
-            -1.129,
+            -1.13,
             35
           ],
           [
             0.604,
-            -1.12,
+            -1.121,
             69
           ],
           [
             0.577,
-            0.511,
+            0.589,
             41
           ],
           [
@@ -10789,67 +10909,67 @@
           ],
           [
             0.516,
-            -1.113,
+            -1.114,
             73
           ],
           [
             0.571,
-            0.272,
+            0.271,
             10
           ],
           [
             0.572,
-            0.277,
+            0.276,
             35
           ],
           [
             0.609,
-            -1.119,
+            -1.12,
             35
           ],
           [
             0.537,
-            0.307,
+            0.306,
             69
           ],
           [
             0.557,
-            1.578,
+            1.577,
             33
           ],
           [
             0.574,
-            -1.131,
+            -1.132,
             2
           ],
           [
-            0.537,
-            -1.124,
+            0.536,
+            -1.125,
             69
           ],
           [
             0.621,
-            0.236,
+            0.235,
             10
           ],
           [
             0.519,
-            0.718,
+            0.72,
             61
           ],
           [
             0.536,
-            0.866,
+            0.869,
             10
           ],
           [
             0.566,
-            0.232,
+            0.231,
             90
           ],
           [
             0.557,
-            1.519,
+            1.518,
             10
           ],
           [
@@ -10874,17 +10994,17 @@
           ],
           [
             0.597,
-            0.323,
+            0.322,
             10
           ],
           [
             0.58,
-            0.334,
+            0.333,
             35
           ],
           [
             0.539,
-            0.274,
+            0.273,
             35
           ],
           [
@@ -10894,52 +11014,52 @@
           ],
           [
             0.556,
-            -1.135,
+            -1.136,
             69
           ],
           [
-            0.552,
+            0.551,
             0.31,
             33
           ],
           [
             0.592,
-            0.352,
+            0.351,
             35
           ],
           [
             0.598,
-            -1.185,
+            -1.186,
             35
           ],
           [
             0.582,
-            0.247,
+            0.246,
             69
           ],
           [
             0.558,
-            -1.129,
+            -1.13,
             10
           ],
           [
             0.592,
-            -1.121,
+            -1.122,
             2
           ],
           [
             0.532,
-            0.837,
+            0.839,
             69
           ],
           [
             0.62,
-            -1.144,
+            -1.145,
             10
           ],
           [
             0.538,
-            1.498,
+            1.497,
             61
           ],
           [
@@ -10949,22 +11069,22 @@
           ],
           [
             0.545,
-            0.246,
+            0.245,
             27
           ],
           [
             0.591,
-            0.262,
+            0.261,
             26
           ],
           [
             0.634,
-            -1.127,
+            -1.128,
             2
           ],
           [
             0.654,
-            0.283,
+            0.282,
             2
           ],
           [
@@ -10974,43 +11094,53 @@
           ],
           [
             0.46,
-            0.339,
+            0.338,
             61
           ],
           [
             0.576,
-            0.654,
+            0.655,
             2
           ],
           [
             0.604,
-            -1.156,
+            -1.157,
             35
           ],
           [
             0.603,
-            -1.192,
+            -1.194,
             35
           ],
           [
             0.598,
-            0.476,
+            0.477,
             10
           ],
           [
             0.587,
-            1.469,
+            1.468,
             35
           ],
           [
             0.583,
-            -1.152,
+            -1.153,
             10
           ],
           [
             0.64,
-            0.778,
+            0.781,
             10
+          ],
+          [
+            0.561,
+            1.497,
+            35
+          ],
+          [
+            0.563,
+            0.28,
+            73
           ]
         ],
         "EURUSDT": [],
@@ -14433,12 +14563,12 @@
       },
       "status": {
         "all": {
-          "n": 739,
-          "mean": -0.279,
-          "sd": 0.942,
-          "t": -8.06,
-          "winRate": 51.4,
-          "sum": -206.32
+          "n": 741,
+          "mean": -0.276,
+          "sd": 0.943,
+          "t": -7.97,
+          "winRate": 51.6,
+          "sum": -204.49
         },
         "base": {
           "n": 50,
@@ -14469,32 +14599,32 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1760,
-        "updatedAt": 1798646926606
+        "updatedAt": 1798695653782
       }
     },
     "champion": {
       "id": "emax",
       "name": "EMA Cross Naive (CONTROL)",
       "book": "Baseline Penelitian",
-      "netR": -36.57,
-      "trades": 315,
-      "winRate": 61.9,
+      "netR": -37.35,
+      "trades": 317,
+      "winRate": 61.8,
       "pf": 0.74,
-      "expPerTrade": -0.116,
-      "tStat": -2.24,
-      "deflatedT": -4.39,
+      "expPerTrade": -0.118,
+      "tStat": -2.28,
+      "deflatedT": -4.43,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798646926606,
+      "updatedAt": 1798695653781,
       "gen": 431
     },
     "factory": {
-      "updatedAt": 1798590225393,
-      "day": "2026-12-30",
-      "dataUntil": "2026-12-29",
+      "updatedAt": 1798695656157,
+      "day": "2026-12-31",
+      "dataUntil": "2026-12-30",
       "universe": 20,
-      "nTrials": 219,
-      "hurdleSharpe": 3.22,
+      "nTrials": 223,
+      "hurdleSharpe": 3.24,
       "pbo": 0.186,
       "top": [
         {
@@ -14506,7 +14636,7 @@
           "cagr": 0.064,
           "mdd": -0.0111,
           "dsr": 1,
-          "years": 7.01,
+          "years": 7.02,
           "status": "KANDIDAT"
         },
         {
@@ -14518,7 +14648,7 @@
           "cagr": 0.0621,
           "mdd": -0.0095,
           "dsr": 1,
-          "years": 7.01,
+          "years": 7.02,
           "status": "KANDIDAT"
         },
         {
@@ -14530,7 +14660,7 @@
           "cagr": 0.063,
           "mdd": -0.0311,
           "dsr": 1,
-          "years": 7.01,
+          "years": 7.02,
           "status": "INKUBASI"
         },
         {
@@ -14539,10 +14669,10 @@
           "family": "CARRY",
           "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
           "sharpe": 4.57,
-          "cagr": 0.0595,
+          "cagr": 0.0594,
           "mdd": -0.0083,
           "dsr": 1,
-          "years": 7.01,
+          "years": 7.02,
           "status": "KANDIDAT"
         },
         {
@@ -14551,10 +14681,10 @@
           "family": "CARRY",
           "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
           "sharpe": 4.39,
-          "cagr": 0.0602,
+          "cagr": 0.0601,
           "mdd": -0.0385,
-          "dsr": 0.9999,
-          "years": 7.01,
+          "dsr": 0.9998,
+          "years": 7.02,
           "status": "KANDIDAT"
         },
         {
@@ -14565,8 +14695,8 @@
           "sharpe": 4.34,
           "cagr": 0.0615,
           "mdd": -0.0761,
-          "dsr": 0.9997,
-          "years": 7.01,
+          "dsr": 0.9996,
+          "years": 7.02,
           "status": "KANDIDAT"
         },
         {
@@ -14577,8 +14707,8 @@
           "sharpe": 4.29,
           "cagr": 0.055,
           "mdd": -0.0082,
-          "dsr": 0.9995,
-          "years": 7.01,
+          "dsr": 0.9994,
+          "years": 7.02,
           "status": "KANDIDAT"
         },
         {
@@ -14589,8 +14719,8 @@
           "sharpe": 4.2,
           "cagr": 0.0536,
           "mdd": -0.0082,
-          "dsr": 0.9987,
-          "years": 7.01,
+          "dsr": 0.9985,
+          "years": 7.02,
           "status": "KANDIDAT"
         },
         {
@@ -14600,9 +14730,9 @@
           "source": "Schmeling, Schrimpf & Todorov (2023), \"Crypto Carry\", BIS Working Paper",
           "sharpe": 4.17,
           "cagr": 0.0579,
-          "mdd": -0.0537,
-          "dsr": 0.9984,
-          "years": 7.01,
+          "mdd": -0.0539,
+          "dsr": 0.9981,
+          "years": 7.02,
           "status": "KANDIDAT"
         },
         {
@@ -14613,8 +14743,8 @@
           "sharpe": 4.18,
           "cagr": 0.0529,
           "mdd": -0.0087,
-          "dsr": 0.9978,
-          "years": 7.01,
+          "dsr": 0.9975,
+          "years": 7.02,
           "status": "KANDIDAT"
         }
       ],
@@ -14626,11 +14756,11 @@
           "btSharpe": 4.67,
           "dsr": 1,
           "fwd": {
-            "days": 43,
-            "sharpe": -4.01,
+            "days": 44,
+            "sharpe": -3.96,
             "ret": -0.0002,
             "mdd": -0.0002,
-            "z": -2.94
+            "z": -2.95
           }
         }
       ],
@@ -14654,6 +14784,11 @@
         "maxAssetPct": 25
       },
       "log": [
+        {
+          "t": 1798695656157,
+          "type": "EXPLORE",
+          "text": "4 kandidat baru diuji: Momentum lintas koin 56 hari, 20% teratas (long-only); Breakout Donchian 109 hari (long/flat); Momentum lintas koin 71 hari, 33% teratas vs terbawah (netral pasar); Carry funding > 36%/th (long spot + short perpetual)"
+        },
         {
           "t": 1798590225393,
           "type": "EXPLORE",
@@ -14773,11 +14908,6 @@
           "t": 1796603047591,
           "type": "EXPLORE",
           "text": "4 kandidat baru diuji: Breakout Donchian 146 hari (long/short); Harga vs SMA 179 hari (long/short); Harga vs SMA 193 hari (long/short); Carry funding > 7%/th (long spot + short perpetual)"
-        },
-        {
-          "t": 1796516629043,
-          "type": "EXPLORE",
-          "text": "4 kandidat baru diuji: Trend TSMOM 75 hari (long/flat); Trend TSMOM 155 hari (long/short); Breakout Donchian 83 hari (long/short); Breakout Donchian 137 hari (long/flat)"
         }
       ],
       "lastError": null
