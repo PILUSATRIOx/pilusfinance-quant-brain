@@ -66,6 +66,73 @@
       "closeReason": "Trail/BE exit di 0.7478"
     },
     {
+      "id": "sig_BNBUSDT_1798794283392",
+      "sym": "BNBUSDT",
+      "side": "SHORT",
+      "entry": 463.34,
+      "sl": 457.05743663497054,
+      "slInit": 468.25812683090294,
+      "risk": 4.918126830902963,
+      "rsiAtEntry": 45,
+      "tp1": 459.4054985352776,
+      "tp2": 455.47099707055526,
+      "tp3": 451.0446829227426,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 100,
+      "techScore": 101,
+      "extScore": 0,
+      "regime": "TREND_DOWN",
+      "hurst": 0.57,
+      "kalmanPrice": 463.34,
+      "kalmanVelZ": -0.0366,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 45 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.84x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[OK] Screen7 (Kalman+Hurst): Fair-Value velocity searah (H=0.57)",
+        "[INFO] Screen6: berita netral",
+        "[OK] Screen9 (VPIN+OBI): Order-Flow Imbalance -36.1% · VPIN 0.703",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "elder",
+          "side": "SHORT",
+          "note": "Pullback rally ke EMA20 melawan tren 4H bearish, RSI 47",
+          "w": 0.54,
+          "barAge": 2
+        },
+        {
+          "strat": "emax",
+          "side": "SHORT",
+          "note": "EMA20/50 death cross (baseline kontrol)",
+          "w": 0.65,
+          "barAge": 1
+        }
+      ],
+      "atr": 2.678718317485274,
+      "volPct": 0.5781323256108417,
+      "metaP": 0.534,
+      "metaEV": -0.269,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1798794283420,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.39999999999999886,
+      "mfe": 3.092640861644359,
+      "mae": -0.6425210468636597,
+      "lastBarT": 1798843500000,
+      "closedAt": 1798844022097,
+      "netR": 1.37,
+      "closeReason": "TP3 runner tercapai"
+    },
+    {
       "id": "sig_MSFT_1798695655895",
       "sym": "MSFT",
       "side": "LONG",
@@ -4749,5 +4816,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1798843137054
+  "updatedAt": 1798844036558
 }
