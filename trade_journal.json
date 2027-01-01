@@ -1,6 +1,71 @@
 {
   "trades": [
     {
+      "id": "sig_XRPUSDT_1798809184589",
+      "sym": "XRPUSDT",
+      "side": "SHORT",
+      "entry": 0.7478,
+      "sl": 0.7478,
+      "slInit": 0.7561068139463855,
+      "risk": 0.008306813946385461,
+      "rsiAtEntry": 53,
+      "tp1": 0.7411545488428917,
+      "tp2": 0.7345090976857833,
+      "tp3": 0.7270329651340364,
+      "momentumBurst": false,
+      "lev": 10,
+      "conf": 90,
+      "techScore": 90,
+      "extScore": 0,
+      "regime": "TREND_DOWN",
+      "hurst": 0.55,
+      "kalmanPrice": 0.7478,
+      "kalmanVelZ": 0.1099,
+      "bayesProb": 0.55,
+      "factors": [
+        "[OK] Screen1 (Elder): Tren 4H selaras arah SHORT",
+        "[OK] Screen2: RSI 53 zona momentum sehat",
+        "[OK] Screen3 (Williams): SL 1.84x ATR",
+        "[OK] Screen4: Entry di area of value (dekat mid-BB)",
+        "[INFO] Screen6: berita netral",
+        "[INFO] Sistem belum terverifikasi: sinyal dipantau (paper), tidak dieksekusi otomatis"
+      ],
+      "votes": [
+        {
+          "strat": "elder",
+          "side": "SHORT",
+          "note": "Pullback rally ke EMA20 melawan tren 4H bearish, RSI 53",
+          "w": 0.68,
+          "barAge": 0
+        },
+        {
+          "strat": "statarb",
+          "side": "SHORT",
+          "note": "D.E. Shaw Z-Score (+2.04 sigma) mean-reversion deceleration (RSI 55)",
+          "w": 0.55,
+          "barAge": 1
+        }
+      ],
+      "atr": 0.004524408467530207,
+      "volPct": 0.6050292147004823,
+      "metaP": 0.541,
+      "metaEV": -0.258,
+      "riskMult": 0,
+      "policy": "SCORE",
+      "systemVerified": false,
+      "status": "WIN",
+      "createdAt": 1798809184590,
+      "tp1Hit": true,
+      "beActive": true,
+      "lockedR": 0.3999999999999989,
+      "mfe": 0.9269498570327961,
+      "mae": -0.5537622522533483,
+      "lastBarT": 1798817100000,
+      "closedAt": 1798817921026,
+      "netR": 0.13,
+      "closeReason": "Trail/BE exit di 0.7478"
+    },
+    {
       "id": "sig_MSFT_1798695655895",
       "sym": "MSFT",
       "side": "LONG",
@@ -4684,5 +4749,5 @@
       "closeReason": "SL 349.3928 tersentuh"
     }
   ],
-  "updatedAt": 1798816136211
+  "updatedAt": 1798818837285
 }
