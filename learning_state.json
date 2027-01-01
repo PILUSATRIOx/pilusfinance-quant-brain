@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798832344718,
+  "updatedAt": 1798833234610,
   "brain": {
     "v": 1,
     "gen": 449,
-    "cycles": 2697,
+    "cycles": 2698,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1798829633657,
     "autoExecBursa": false,
@@ -196,15 +196,15 @@
           "wins": 45,
           "losses": 48,
           "winRate": 48.38709677419355,
-          "pf": 0.48989611225464486,
-          "exp": -0.29889987979956456,
-          "netR": -27.797688821359504,
-          "maxDD": 27.797688821359504,
-          "sumR2": 87.95591827574987,
+          "pf": 0.4898326328129027,
+          "exp": -0.29897581663439127,
+          "netR": -27.804750946998386,
+          "maxDD": 27.804750946998386,
+          "sumR2": 87.97223668900362,
           "grossW": 26.696482834976056,
-          "grossL": 54.49417165633557,
-          "sd": 0.9304463189684585,
-          "tStat": -3.0979606179596137,
+          "grossL": 54.50123378197445,
+          "sd": 0.930516970433225,
+          "tStat": -3.098512389583163,
           "atrMult": 1.834,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -3288,19 +3288,19 @@
       },
       "emax": {
         "SUIUSDT": {
-          "trades": 37,
-          "wins": 19,
+          "trades": 38,
+          "wins": 20,
           "losses": 18,
-          "winRate": 51.35135135135135,
-          "pf": 0.6009863969618646,
-          "exp": -0.22451875950197686,
-          "netR": -8.307194101573144,
+          "winRate": 52.63157894736842,
+          "pf": 0.6129551935280173,
+          "exp": -0.21205294287866797,
+          "netR": -8.058011829389383,
           "maxDD": 8.569396062509279,
-          "sumR2": 36.67223479572867,
-          "grossW": 12.512131451042643,
+          "sumR2": 36.73432660049933,
+          "grossW": 12.761313723226404,
           "grossL": 20.819325552615787,
-          "sd": 0.9832925680971238,
-          "tStat": -1.3888992370709823,
+          "sd": 0.9729531734840068,
+          "tStat": -1.3435200851148963,
           "atrMult": 1.834,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -3759,7 +3759,7 @@
         "lockedR": 0,
         "mfe": 0.675053758097256,
         "mae": -0.6425210468636597,
-        "lastBarT": 1798832100000
+        "lastBarT": 1798833000000
       },
       {
         "id": "sig_MSFT_1798695655895",
@@ -8447,6 +8447,16 @@
     ],
     "journal": [
       {
+        "t": 1798833234581,
+        "type": "CYCLE",
+        "text": "[CYCLE #2698] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798833231235,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798832344507,
         "type": "CYCLE",
         "text": "[CYCLE #2697] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9935,16 +9945,6 @@
         "t": 1798612496480,
         "type": "SIGNAL",
         "text": "[SIGNAL] LONG BTCUSDT @ 48659.7000 | Skor 89/100 | P(menang) 53% | EV -0.273R | rezim RANGING (H=0.55) | 3 strategi: wyckoff+smc+statarb | PAPER"
-      },
-      {
-        "t": 1798612493643,
-        "type": "CB",
-        "text": "[CIRCUIT BREAKER] AKTIF: ETH, SOL — Long baru diblokir (Ethereum to pause attester slashing amid AI security concerns)"
-      },
-      {
-        "t": 1798612493638,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -10301,9 +10301,9 @@
       "losses": 26,
       "be": 0,
       "tp1Hits": 43,
-      "newsIngested": 74430,
+      "newsIngested": 74450,
       "lessons": 2,
-      "backtests": 73710,
+      "backtests": 73740,
       "netR": -12.68,
       "peakEquity": 2.22,
       "maxDrawdown": 19.03,
@@ -10316,7 +10316,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798832339230,
+      "fetchedAt": 1798833231235,
       "items": [
         {
           "source": "CoinDesk",
@@ -10390,73 +10390,11 @@
         },
         {
           "source": "CoinTelegraph",
-          "title": "Where crypto’s biggest predictions went wrong in 2026",
-          "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2027-01-01 17:13:39",
-          "summary": "    Rising interest rates, political setbacks and emerging security threats upended some of the industry’s most optimistic forecasts. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
-          "link": "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2027-01-01 16:14:13",
-          "summary": "    Lower mining difficulty offers relief to remaining Bitcoin miners, but long-term AI contracts could make a recovery in hashrate more challenging. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
-          "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2027-01-01 13:33:03",
-          "summary": "    US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Here’s what happened in crypto today",
-          "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2027-01-01 13:31:03",
-          "summary": "    Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
-          "link": "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2027-01-01 12:20:41",
-          "summary": "    Bitcoin fell below $50,000 just hours before the end of 2026, closing the year down 43.6% after losing 17.2% in December alone. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
-          "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2027-01-01 11:43:13",
-          "summary": "    Relay said no user funds were at risk and that it was working on a fix after identifying the source of the incident. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
-          "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-31 18:00:00",
-          "summary": "    From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.\n "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-          "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-31 17:32:01",
-          "summary": "    Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
-          "link": "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-31 16:59:29",
-          "summary": "    Justin Drake warned that pools relying on the BN254 elliptic curve could be drained within days or weeks, though he provided no publicly verifiable proof. "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
-          "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-31 12:40:29",
-          "summary": "    Arisk traced funds to wallets linked to 19 incidents since September, with proceeds from earlier exploits helping finance subsequent attacks. "
+          "title": "[OFFLINE] CoinTelegraph feed tidak terjangkau",
+          "link": "",
+          "pubDate": "",
+          "summary": "Periksa koneksi — engine tetap jalan dengan sumber lain.",
+          "offline": true
         },
         {
           "source": "Decrypt",
@@ -10532,10 +10470,9 @@
       "perCoin": {
         "BTC": {
           "sentiment": "BEARISH",
-          "impact": -0.17,
+          "impact": -0.33,
           "sources": [
             "CoinDesk",
-            "CoinTelegraph",
             "Decrypt"
           ],
           "multiSourced": true,
@@ -10546,10 +10483,9 @@
           "sentiment": "BULLISH",
           "impact": 0.17,
           "sources": [
-            "CoinTelegraph",
             "Decrypt"
           ],
-          "multiSourced": true,
+          "multiSourced": false,
           "critical": false,
           "critHead": ""
         },
@@ -10642,7 +10578,7 @@
       "fearGreed": {
         "value": 19,
         "classification": "Extreme Fear",
-        "t": 1798832339229
+        "t": 1798833231235
       },
       "lastErrors": []
     },
@@ -10950,32 +10886,32 @@
       "oosBySym": {
         "SUIUSDT": [
           [
-            0.574,
+            0.566,
             -1.156,
             41
           ],
           [
-            0.618,
+            0.612,
             0.853,
             10
           ],
           [
-            0.58,
+            0.573,
             0.93,
             15
           ],
           [
-            0.593,
+            0.592,
             0.166,
             69
           ],
           [
-            0.54,
+            0.53,
             0.179,
             10
           ],
           [
-            0.582,
+            0.581,
             -1.146,
             56
           ],
@@ -10985,167 +10921,167 @@
             61
           ],
           [
-            0.571,
+            0.563,
             0.743,
             2
           ],
           [
-            0.517,
+            0.508,
             -1.135,
             41
           ],
           [
-            0.548,
+            0.537,
             0.621,
             10
           ],
           [
-            0.593,
+            0.586,
             -1.13,
             35
           ],
           [
-            0.595,
+            0.596,
             -1.121,
             69
           ],
           [
-            0.557,
+            0.549,
             0.589,
             41
           ],
           [
-            0.531,
+            0.525,
             1.539,
             90
           ],
           [
-            0.522,
+            0.512,
             -1.112,
             46
           ],
           [
-            0.511,
+            0.506,
             -1.114,
             73
           ],
           [
-            0.553,
+            0.542,
             0.271,
             10
           ],
           [
-            0.553,
+            0.543,
             0.276,
             35
           ],
           [
-            0.587,
+            0.58,
             -1.12,
             35
           ],
           [
-            0.537,
+            0.535,
             0.306,
             69
           ],
           [
-            0.54,
+            0.531,
             1.577,
             33
           ],
           [
-            0.552,
+            0.545,
             -1.132,
             2
           ],
           [
-            0.535,
+            0.533,
             -1.125,
             69
           ],
           [
-            0.603,
+            0.599,
             0.235,
             10
           ],
           [
-            0.519,
+            0.517,
             0.72,
             61
           ],
           [
-            0.517,
+            0.508,
             0.869,
             10
           ],
           [
-            0.561,
+            0.558,
             0.231,
             90
           ],
           [
-            0.54,
+            0.53,
             1.518,
             10
           ],
           [
-            0.624,
+            0.619,
             0.272,
             2
           ],
           [
-            0.59,
+            0.584,
             -1.148,
             35
           ],
           [
-            0.561,
+            0.562,
             0.282,
             69
           ],
           [
-            0.65,
+            0.644,
             -1.068,
             10
           ],
           [
-            0.585,
+            0.578,
             0.322,
             10
           ],
           [
-            0.567,
+            0.56,
             0.333,
             35
           ],
           [
-            0.523,
+            0.516,
             0.273,
             35
           ],
           [
-            0.598,
+            0.591,
             -1.127,
             10
           ],
           [
-            0.553,
+            0.55,
             -1.136,
             69
           ],
           [
-            0.533,
+            0.523,
             0.31,
             33
           ],
           [
-            0.574,
+            0.569,
             0.351,
             35
           ],
           [
-            0.575,
+            0.568,
             -1.186,
             35
           ],
@@ -11155,107 +11091,107 @@
             69
           ],
           [
-            0.539,
+            0.529,
             -1.13,
             10
           ],
           [
-            0.578,
+            0.571,
             -1.122,
             2
           ],
           [
-            0.52,
+            0.518,
             0.84,
             69
           ],
           [
-            0.598,
+            0.592,
             -1.145,
             10
           ],
           [
-            0.538,
+            0.537,
             1.497,
             61
           ],
           [
-            0.547,
+            0.548,
             -1.161,
             61
           ],
           [
-            0.527,
+            0.517,
             0.245,
             27
           ],
           [
-            0.567,
+            0.559,
             0.261,
             26
           ],
           [
-            0.62,
+            0.615,
             -1.128,
             2
           ],
           [
-            0.638,
+            0.632,
             0.282,
             2
           ],
           [
-            0.629,
+            0.624,
             0.525,
             2
           ],
           [
-            0.45,
+            0.447,
             0.338,
             61
           ],
           [
-            0.563,
+            0.555,
             0.655,
             2
           ],
           [
-            0.582,
+            0.575,
             -1.157,
             35
           ],
           [
-            0.581,
+            0.574,
             -1.194,
             35
           ],
           [
-            0.576,
+            0.569,
             0.477,
             10
           ],
           [
-            0.573,
+            0.567,
             1.468,
             35
           ],
           [
-            0.563,
+            0.555,
             -1.153,
             10
           ],
           [
-            0.623,
+            0.616,
             0.781,
             10
           ],
           [
-            0.548,
+            0.54,
             1.497,
             35
           ],
           [
-            0.552,
+            0.548,
             0.279,
             73
           ]
@@ -14696,23 +14632,23 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1794,
-        "updatedAt": 1798832341702
+        "updatedAt": 1798833232254
       }
     },
     "champion": {
       "id": "emax",
       "name": "EMA Cross Naive (CONTROL)",
       "book": "Baseline Penelitian",
-      "netR": -52.78,
-      "trades": 336,
-      "winRate": 59.8,
+      "netR": -52.54,
+      "trades": 337,
+      "winRate": 59.9,
       "pf": 0.67,
-      "expPerTrade": -0.157,
-      "tStat": -3.15,
-      "deflatedT": -5.29,
+      "expPerTrade": -0.156,
+      "tStat": -3.13,
+      "deflatedT": -5.28,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798832341702,
+      "updatedAt": 1798833232254,
       "gen": 449
     },
     "factory": {
