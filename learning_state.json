@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1798834135010,
+  "updatedAt": 1798835037468,
   "brain": {
     "v": 1,
-    "gen": 449,
-    "cycles": 2699,
+    "gen": 450,
+    "cycles": 2700,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1798829633657,
+    "lastOptAt": 1798835034932,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -35,11 +35,11 @@
       "volConfirmMult": 1.16
     },
     "weights": {
-      "elder": 0.65,
+      "elder": 0.64,
       "donchian": 0.76,
       "bbrev": 0.77,
       "wyckoff": 0.84,
-      "rsidiv": 0.71,
+      "rsidiv": 0.7,
       "macdm": 0.68,
       "smc": 0.44,
       "statarb": 0.63,
@@ -3759,7 +3759,7 @@
         "lockedR": 0,
         "mfe": 0.675053758097256,
         "mae": -0.6425210468636597,
-        "lastBarT": 1798833900000
+        "lastBarT": 1798834800000
       },
       {
         "id": "sig_MSFT_1798695655895",
@@ -8447,6 +8447,26 @@
     ],
     "journal": [
       {
+        "t": 1798835037391,
+        "type": "CYCLE",
+        "text": "[CYCLE #2700] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798835034933,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (50 trade OOS, -0.172R/trade, win 58%, t=-1.3) | Meta-model belum aktif (1794 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.263R)"
+      },
+      {
+        "t": 1798835034933,
+        "type": "GEN",
+        "text": "[GEN #450] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-52.54R, 337 trade, Win 59.9%, t=-3.13 vs hurdle 2.15)"
+      },
+      {
+        "t": 1798835034414,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798834134938,
         "type": "CYCLE",
         "text": "[CYCLE #2699] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9925,26 +9945,6 @@
         "t": 1798615422524,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798614709421,
-        "type": "CYCLE",
-        "text": "[CYCLE #2577] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798614704557,
-        "type": "CB",
-        "text": "[CIRCUIT BREAKER] AKTIF: ETH, SOL — Long baru diblokir (Ethereum to pause attester slashing amid AI security concerns)"
-      },
-      {
-        "t": 1798614704553,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798614357458,
-        "type": "CYCLE",
-        "text": "[CYCLE #2576] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -10301,9 +10301,9 @@
       "losses": 26,
       "be": 0,
       "tp1Hits": 43,
-      "newsIngested": 74470,
+      "newsIngested": 74490,
       "lessons": 2,
-      "backtests": 73770,
+      "backtests": 73800,
       "netR": -12.68,
       "peakEquity": 2.22,
       "maxDrawdown": 19.03,
@@ -10316,7 +10316,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798834131768,
+      "fetchedAt": 1798835034414,
       "items": [
         {
           "source": "CoinDesk",
@@ -10578,7 +10578,7 @@
       "fearGreed": {
         "value": 19,
         "classification": "Extreme Fear",
-        "t": 1798834131768
+        "t": 1798835034414
       },
       "lastErrors": []
     },
@@ -14632,7 +14632,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1794,
-        "updatedAt": 1798834132906
+        "updatedAt": 1798835034933
       }
     },
     "champion": {
@@ -14648,8 +14648,8 @@
       "deflatedT": -5.28,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798834132905,
-      "gen": 449
+      "updatedAt": 1798835034933,
+      "gen": 450
     },
     "factory": {
       "updatedAt": 1798762329105,
