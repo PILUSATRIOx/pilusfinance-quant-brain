@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798842238750,
+  "updatedAt": 1798843137054,
   "brain": {
     "v": 1,
     "gen": 451,
-    "cycles": 2708,
+    "cycles": 2709,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 6,
+    "optCursor": 9,
     "scanCursor": 0,
     "lastOptAt": 1798840435967,
     "autoExecBursa": false,
@@ -477,19 +477,19 @@
           "dataStatus": "LIVE"
         },
         "ADAUSDT": {
-          "trades": 102,
+          "trades": 104,
           "wins": 53,
-          "losses": 49,
-          "winRate": 51.9607843137255,
-          "pf": 0.5860101080202073,
-          "exp": -0.2266895736311146,
-          "netR": -23.12233651037369,
-          "maxDD": 23.12233651037369,
-          "sumR2": 96.4300085890172,
-          "grossW": 32.73008152765492,
-          "grossL": 55.85241803802861,
-          "sd": 0.9501871414638393,
-          "tStat": -2.4094753217093117,
+          "losses": 51,
+          "winRate": 50.96153846153846,
+          "pf": 0.5601908073218016,
+          "exp": -0.24597612144272496,
+          "netR": -25.581516630043396,
+          "maxDD": 25.806898634839477,
+          "sumR2": 99.01752642589993,
+          "grossW": 32.58351733449449,
+          "grossL": 58.16503396453788,
+          "sd": 0.948811643991052,
+          "tStat": -2.6438061780914475,
           "atrMult": 1.834,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -515,19 +515,19 @@
           "dataStatus": "LIVE"
         },
         "LINKUSDT": {
-          "trades": 76,
-          "wins": 37,
-          "losses": 39,
-          "winRate": 48.68421052631579,
-          "pf": 0.5538052693726063,
-          "exp": -0.26368651784697605,
-          "netR": -20.04017535637018,
-          "maxDD": 20.04017535637018,
-          "sumR2": 78.54287338325908,
-          "grossW": 24.873343295433973,
-          "grossL": 44.91351865180415,
-          "sd": 0.9883221426673595,
-          "tStat": -2.3259276190393963,
+          "trades": 77,
+          "wins": 39,
+          "losses": 38,
+          "winRate": 50.649350649350644,
+          "pf": 0.5884606536883936,
+          "exp": -0.23360047043403587,
+          "netR": -17.987236223420762,
+          "maxDD": 18.196736329653795,
+          "sumR2": 77.5378598936819,
+          "grossW": 25.71997278254707,
+          "grossL": 43.707209005967826,
+          "sd": 0.9823175674345652,
+          "tStat": -2.0867343483330876,
           "atrMult": 1.834,
           "window": "OOS_40",
           "regime": "RANGING",
@@ -3759,7 +3759,7 @@
         "lockedR": 0.39999999999999886,
         "mfe": 2.3667547422445985,
         "mae": -0.6425210468636597,
-        "lastBarT": 1798842000000
+        "lastBarT": 1798842900000
       },
       {
         "id": "sig_MSFT_1798695655895",
@@ -8447,6 +8447,16 @@
     ],
     "journal": [
       {
+        "t": 1798843137014,
+        "type": "CYCLE",
+        "text": "[CYCLE #2709] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798843132098,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798842238664,
         "type": "CYCLE",
         "text": "[CYCLE #2708] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9935,16 +9945,6 @@
         "t": 1798644232396,
         "type": "CYCLE",
         "text": "[CYCLE #2586] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798644229519,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (50 trade OOS, -0.207R/trade, win 56%, t=-1.51) | Meta-model belum aktif (1760 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.281R)"
-      },
-      {
-        "t": 1798644229519,
-        "type": "GEN",
-        "text": "[GEN #431] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-35.62R, 313 trade, Win 62%, t=-2.19 vs hurdle 2.15)"
       }
     ],
     "accuracyHistory": [
@@ -10301,9 +10301,9 @@
       "losses": 26,
       "be": 0,
       "tp1Hits": 44,
-      "newsIngested": 74650,
+      "newsIngested": 74670,
       "lessons": 2,
-      "backtests": 74040,
+      "backtests": 74070,
       "netR": -12.68,
       "peakEquity": 2.22,
       "maxDrawdown": 19.03,
@@ -10316,7 +10316,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798842232595,
+      "fetchedAt": 1798843132098,
       "items": [
         {
           "source": "CoinDesk",
@@ -10574,7 +10574,7 @@
       "fearGreed": {
         "value": 19,
         "classification": "Extreme Fear",
-        "t": 1798842232595
+        "t": 1798843132098
       },
       "lastErrors": []
     },
@@ -14633,7 +14633,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1794,
-        "updatedAt": 1798842235647
+        "updatedAt": 1798843134392
       }
     },
     "champion": {
@@ -14649,7 +14649,7 @@
       "deflatedT": -5.41,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798842235647,
+      "updatedAt": 1798843134392,
       "gen": 451
     },
     "factory": {
