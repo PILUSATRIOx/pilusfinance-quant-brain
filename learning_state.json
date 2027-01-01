@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798843137054,
+  "updatedAt": 1798844036558,
   "brain": {
     "v": 1,
     "gen": 451,
-    "cycles": 2709,
+    "cycles": 2710,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 9,
+    "optCursor": 12,
     "scanCursor": 0,
     "lastOptAt": 1798840435967,
     "autoExecBursa": false,
@@ -28,14 +28,14 @@
       "maxDrawdownR": 10
     },
     "learned": {
-      "atrMult": 1.834,
-      "rsiLongMax": 61.89,
+      "atrMult": 1.832,
+      "rsiLongMax": 61.896,
       "rsiShortMin": 38,
       "tp1Ratio": 0.8,
       "volConfirmMult": 1.16
     },
     "weights": {
-      "elder": 0.64,
+      "elder": 0.71,
       "donchian": 0.76,
       "bbrev": 0.77,
       "wyckoff": 0.84,
@@ -44,7 +44,7 @@
       "smc": 0.44,
       "statarb": 0.63,
       "tsmom": 1.004,
-      "emax": 0.71
+      "emax": 0.788
     },
     "bayesian": {
       "elder": {
@@ -53,7 +53,7 @@
           "beta": 6
         },
         "TREND_DOWN": {
-          "alpha": 11,
+          "alpha": 12,
           "beta": 7
         },
         "RANGING": {
@@ -179,7 +179,7 @@
           "beta": 2
         },
         "TREND_DOWN": {
-          "alpha": 2,
+          "alpha": 3,
           "beta": 2
         },
         "RANGING": {
@@ -192,20 +192,20 @@
     "leaderboard": {
       "elder": {
         "SUIUSDT": {
-          "trades": 95,
+          "trades": 94,
           "wins": 45,
-          "losses": 50,
-          "winRate": 47.368421052631575,
-          "pf": 0.4699181846051977,
-          "exp": -0.3169940405400914,
-          "netR": -30.114433851308682,
-          "maxDD": 30.114433851308682,
-          "sumR2": 90.63960120072935,
-          "grossW": 26.696482834976056,
-          "grossL": 56.810916686284735,
-          "sd": 0.9288147625576126,
-          "tStat": -3.3264713764523735,
-          "atrMult": 1.834,
+          "losses": 49,
+          "winRate": 47.87234042553192,
+          "pf": 0.4795700389836957,
+          "exp": -0.3081862739620153,
+          "netR": -28.969509752429442,
+          "maxDD": 28.969509752429442,
+          "sumR2": 89.32544944364939,
+          "grossW": 26.69505978130245,
+          "grossL": 55.66456953373191,
+          "sd": 0.9297788161912944,
+          "tStat": -3.213642570902532,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -224,7 +224,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -243,7 +243,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -540,16 +540,16 @@
           "wins": 38,
           "losses": 29,
           "winRate": 56.71641791044776,
-          "pf": 0.6185866389416659,
-          "exp": -0.18769865578255746,
-          "netR": -12.57580993743135,
-          "maxDD": 12.815571997799548,
-          "sumR2": 57.83037814181765,
-          "grossW": 20.395793109028205,
-          "grossL": 32.97160304645955,
-          "sd": 0.9167623822302581,
-          "tStat": -1.675875605463713,
-          "atrMult": 1.834,
+          "pf": 0.6184058472213623,
+          "exp": -0.18781232015617066,
+          "netR": -12.583425450463434,
+          "maxDD": 12.823012578583127,
+          "sumR2": 57.837285586458385,
+          "grossW": 20.392513407182168,
+          "grossL": 32.9759388576456,
+          "sd": 0.9167958304903356,
+          "tStat": -1.6768292833093477,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -568,7 +568,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -587,7 +587,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -880,20 +880,20 @@
       },
       "bbrev": {
         "SUIUSDT": {
-          "trades": 43,
+          "trades": 44,
           "wins": 28,
-          "losses": 15,
-          "winRate": 65.11627906976744,
-          "pf": 0.8852279537297352,
-          "exp": -0.0448460439101354,
-          "netR": -1.9283798881358223,
-          "maxDD": 9.1505538201257,
-          "sumR2": 30.862710391718082,
-          "grossW": 14.87344556328885,
-          "grossL": 16.801825451424676,
-          "sd": 0.8560183323384539,
-          "tStat": -0.3435384090379376,
-          "atrMult": 1.834,
+          "losses": 16,
+          "winRate": 63.63636363636363,
+          "pf": 0.8319137897507447,
+          "exp": -0.0683309437751768,
+          "netR": -3.006561526107779,
+          "maxDD": 9.540931183150583,
+          "sumR2": 32.046125576789855,
+          "grossW": 14.880459197658594,
+          "grossL": 17.887020723766376,
+          "sd": 0.8605120756445341,
+          "tStat": -0.5267284643353439,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -912,7 +912,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -931,7 +931,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -1224,20 +1224,20 @@
       },
       "wyckoff": {
         "SUIUSDT": {
-          "trades": 38,
-          "wins": 23,
+          "trades": 39,
+          "wins": 24,
           "losses": 15,
-          "winRate": 60.526315789473685,
-          "pf": 0.9246682842456162,
-          "exp": -0.033824393072687566,
-          "netR": -1.2853269367621274,
-          "maxDD": 7.544111791305936,
-          "sumR2": 35.679743817949344,
-          "grossW": 15.776901420718705,
-          "grossL": 17.062228357480837,
-          "sd": 0.9813981809534498,
-          "tStat": -0.21245969917799562,
-          "atrMult": 1.834,
+          "winRate": 61.53846153846154,
+          "pf": 1.0123462214934065,
+          "exp": 0.005402098616082147,
+          "netR": 0.21068184602720375,
+          "maxDD": 7.546834620772431,
+          "sumR2": 37.929651530023634,
+          "grossW": 17.275161544509658,
+          "grossL": 17.064479698482454,
+          "sd": 0.9990589441268531,
+          "tStat": 0.03376787249932293,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -1256,7 +1256,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -1275,7 +1275,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -1572,16 +1572,16 @@
           "wins": 5,
           "losses": 4,
           "winRate": 55.55555555555556,
-          "pf": 0.6705811446608919,
-          "exp": -0.1643020523050269,
-          "netR": -1.478718470745242,
-          "maxDD": 3.132410517527826,
-          "sumR2": 8.161587055914717,
-          "grossW": 3.0101516919023403,
-          "grossL": 4.488870162647583,
-          "sd": 0.9949014132308489,
-          "tStat": -0.49543216077502017,
-          "atrMult": 1.834,
+          "pf": 0.6704431011674636,
+          "exp": -0.164390446103032,
+          "netR": -1.479514014927288,
+          "maxDD": 3.1329917517172694,
+          "sumR2": 8.162672443601155,
+          "grossW": 3.009889848771224,
+          "grossL": 4.489403863698512,
+          "sd": 0.9949531694175089,
+          "tStat": -0.4956729155381464,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -1600,7 +1600,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -1619,7 +1619,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -1916,16 +1916,16 @@
           "wins": 21,
           "losses": 14,
           "winRate": 60,
-          "pf": 0.9255383195942429,
-          "exp": -0.03382977083218571,
-          "netR": -1.1840419791264998,
-          "maxDD": 4.228829733046635,
-          "sumR2": 34.51512431048339,
-          "grossW": 14.717317924039907,
-          "grossL": 15.901359903166405,
-          "sd": 1.006962065435288,
-          "tStat": -0.19875587190136196,
-          "atrMult": 1.834,
+          "pf": 0.9250773951234699,
+          "exp": -0.0340531526205947,
+          "netR": -1.1918603417208145,
+          "maxDD": 4.230225835375285,
+          "sumR2": 34.528527573975516,
+          "grossW": 14.716026786402397,
+          "grossL": 15.907887128123212,
+          "sd": 1.0071500409842626,
+          "tStat": -0.20003093836209648,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -1944,7 +1944,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -1963,7 +1963,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -2260,16 +2260,16 @@
           "wins": 16,
           "losses": 10,
           "winRate": 61.53846153846154,
-          "pf": 1.093613467054773,
-          "exp": 0.04187476861362934,
-          "netR": 1.088743983954363,
-          "maxDD": 6.1467831674917255,
-          "sumR2": 26.948563162502012,
-          "grossW": 12.718950814317157,
-          "grossL": 11.630206830362795,
-          "sd": 1.037361504203707,
-          "tStat": 0.20583013869594072,
-          "atrMult": 1.834,
+          "pf": 1.0935699316537726,
+          "exp": 0.04186169941577673,
+          "netR": 1.0884041848101949,
+          "maxDD": 6.147598432958431,
+          "sumR2": 26.954492823712485,
+          "grossW": 12.720390716952881,
+          "grossL": 11.631986532142687,
+          "sd": 1.03747636840335,
+          "tStat": 0.20574311733162748,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -2288,7 +2288,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -2307,7 +2307,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -2604,16 +2604,16 @@
           "wins": 55,
           "losses": 54,
           "winRate": 50.45871559633027,
-          "pf": 0.5231425805994234,
-          "exp": -0.26855782862378913,
-          "netR": -29.272803319993013,
-          "maxDD": 33.55362016294436,
-          "sumR2": 99.7798321794399,
-          "grossW": 32.114106328576064,
-          "grossL": 61.38690964856906,
-          "sd": 0.9225487625478793,
-          "tStat": -3.0392171774815147,
-          "atrMult": 1.834,
+          "pf": 0.5230207934598765,
+          "exp": -0.26867859239417335,
+          "netR": -29.2859665709649,
+          "maxDD": 33.56736290828628,
+          "sumR2": 99.80683902948525,
+          "grossW": 32.1128662699828,
+          "grossL": 61.398832840947726,
+          "sd": 0.922648797365777,
+          "tStat": -3.040254173621123,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -2632,7 +2632,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -2651,7 +2651,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -2957,7 +2957,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -2976,7 +2976,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -2995,7 +2995,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -3292,16 +3292,16 @@
           "wins": 20,
           "losses": 18,
           "winRate": 52.63157894736842,
-          "pf": 0.6129551935280173,
-          "exp": -0.21205294287866797,
-          "netR": -8.058011829389383,
-          "maxDD": 8.569396062509279,
-          "sumR2": 36.73432660049933,
-          "grossW": 12.761313723226404,
-          "grossL": 20.819325552615787,
-          "sd": 0.9729531734840068,
-          "tStat": -1.3435200851148963,
-          "atrMult": 1.834,
+          "pf": 0.6128520753315767,
+          "exp": -0.2121407965855564,
+          "netR": -8.061350270251143,
+          "maxDD": 8.572419420656104,
+          "sumR2": 36.741490668747474,
+          "grossW": 12.761053148688442,
+          "grossL": 20.822403418939583,
+          "sd": 0.9730330040909726,
+          "tStat": -1.343966434411646,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "RANGING",
           "dataStatus": "LIVE"
@@ -3320,7 +3320,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -3339,7 +3339,7 @@
           "grossL": 0,
           "sd": 0,
           "tStat": 0,
-          "atrMult": 1.834,
+          "atrMult": 1.832,
           "window": "OOS_40",
           "regime": "UNKNOWN",
           "dataStatus": "LIVE"
@@ -3752,14 +3752,17 @@
         "riskMult": 0,
         "policy": "SCORE",
         "systemVerified": false,
-        "status": "TP1_SECURED",
+        "status": "WIN",
         "createdAt": 1798794283420,
         "tp1Hit": true,
         "beActive": true,
         "lockedR": 0.39999999999999886,
-        "mfe": 2.3667547422445985,
+        "mfe": 3.092640861644359,
         "mae": -0.6425210468636597,
-        "lastBarT": 1798842900000
+        "lastBarT": 1798843500000,
+        "closedAt": 1798844022097,
+        "netR": 1.37,
+        "closeReason": "TP3 runner tercapai"
       },
       {
         "id": "sig_MSFT_1798695655895",
@@ -8447,6 +8450,21 @@
     ],
     "journal": [
       {
+        "t": 1798844036521,
+        "type": "CYCLE",
+        "text": "[CYCLE #2710] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798844031769,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1798844022097,
+        "type": "WIN",
+        "text": "[WIN] BNBUSDT SHORT +1.37R — TP3 runner tercapai (MFE 3.09R)"
+      },
+      {
         "t": 1798843137014,
         "type": "CYCLE",
         "text": "[CYCLE #2709] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -9930,21 +9948,6 @@
         "t": 1798646026470,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798645189457,
-        "type": "CYCLE",
-        "text": "[CYCLE #2587] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798645183403,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 10 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798644232396,
-        "type": "CYCLE",
-        "text": "[CYCLE #2586] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -10292,19 +10295,24 @@
         "t": 1798817921027,
         "acc": 62.31884057971014,
         "eq": -12.68
+      },
+      {
+        "t": 1798844022097,
+        "acc": 62.857142857142854,
+        "eq": -11.31
       }
     ],
-    "equityR": -12.68,
+    "equityR": -11.31,
     "stats": {
-      "closed": 69,
-      "wins": 43,
+      "closed": 70,
+      "wins": 44,
       "losses": 26,
       "be": 0,
       "tp1Hits": 44,
-      "newsIngested": 74670,
+      "newsIngested": 74690,
       "lessons": 2,
-      "backtests": 74070,
-      "netR": -12.68,
+      "backtests": 74100,
+      "netR": -11.31,
       "peakEquity": 2.22,
       "maxDrawdown": 19.03,
       "consecutiveLosses": 0,
@@ -10316,7 +10324,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798843132098,
+      "fetchedAt": 1798844031769,
       "items": [
         {
           "source": "CoinDesk",
@@ -10574,20 +10582,20 @@
       "fearGreed": {
         "value": 19,
         "classification": "Extreme Fear",
-        "t": 1798843132098
+        "t": 1798844031769
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1798841333936,
+      "fetchedAt": 1798844032411,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
         "ARB": 20,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 13.33,
+        "ZRO": 14.46,
         "ETHFI": 20,
         "ENA": -20,
         "EIGEN": 20,
@@ -10599,93 +10607,89 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 330.31,
+          "pct": 337.35,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 561.33,
+          "pct": 573.29,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 37.29,
+          "pct": 40.45,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 133.23,
+          "pct": 144.5,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 664.73,
+          "pct": 720.99,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 13.33,
+          "pct": 14.46,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 79.29,
+          "pct": 86,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 36.05,
+          "pct": 39.1,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 116.01,
+          "pct": 125.83,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 184.33,
+          "pct": 199.94,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 244.38,
+          "pct": 258.04,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1121.37,
+          "pct": 1145.69,
           "lev": 10
         }
       ]
     },
     "learnLog": [
-      {
-        "t": 1797194319736,
-        "cause": "OK"
-      },
       {
         "t": 1797229171797,
         "cause": "REGIME_FLIP"
@@ -10801,6 +10805,10 @@
       {
         "t": 1798817921027,
         "cause": "OK"
+      },
+      {
+        "t": 1798844022097,
+        "cause": "OK"
       }
     ],
     "meta": {
@@ -10883,12 +10891,12 @@
         "SUIUSDT": [
           [
             0.612,
-            0.853,
+            0.854,
             10
           ],
           [
             0.573,
-            0.93,
+            0.931,
             15
           ],
           [
@@ -10993,7 +11001,7 @@
           ],
           [
             0.599,
-            0.235,
+            0.234,
             10
           ],
           [
@@ -11003,12 +11011,12 @@
           ],
           [
             0.508,
-            0.869,
+            0.87,
             10
           ],
           [
             0.558,
-            0.231,
+            0.23,
             90
           ],
           [
@@ -11018,7 +11026,7 @@
           ],
           [
             0.619,
-            0.272,
+            0.271,
             2
           ],
           [
@@ -11033,7 +11041,7 @@
           ],
           [
             0.644,
-            -1.068,
+            -1.069,
             10
           ],
           [
@@ -11053,17 +11061,17 @@
           ],
           [
             0.591,
-            -1.127,
+            -1.128,
             10
           ],
           [
             0.55,
-            -1.136,
+            -1.137,
             69
           ],
           [
             0.523,
-            0.31,
+            0.309,
             33
           ],
           [
@@ -11103,7 +11111,7 @@
           ],
           [
             0.537,
-            1.497,
+            1.496,
             61
           ],
           [
@@ -11143,7 +11151,7 @@
           ],
           [
             0.555,
-            0.655,
+            0.656,
             2
           ],
           [
@@ -11178,7 +11186,7 @@
           ],
           [
             0.54,
-            1.497,
+            1.496,
             35
           ],
           [
@@ -14602,7 +14610,7 @@
           "sd": 0.942,
           "t": -7.54,
           "winRate": 51.9,
-          "sum": -192.7
+          "sum": -192.71
         },
         "base": {
           "n": 50,
@@ -14633,14 +14641,14 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1794,
-        "updatedAt": 1798843134392
+        "updatedAt": 1798844033594
       }
     },
     "champion": {
       "id": "emax",
       "name": "EMA Cross Naive (CONTROL)",
       "book": "Baseline Penelitian",
-      "netR": -54.92,
+      "netR": -54.93,
       "trades": 339,
       "winRate": 59.6,
       "pf": 0.66,
@@ -14649,7 +14657,7 @@
       "deflatedT": -5.41,
       "hurdle": 2.15,
       "significant": false,
-      "updatedAt": 1798843134392,
+      "updatedAt": 1798844033593,
       "gen": 451
     },
     "factory": {
