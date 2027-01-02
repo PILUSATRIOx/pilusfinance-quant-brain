@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1798898064167,
+  "updatedAt": 1798899071560,
   "brain": {
     "v": 1,
-    "gen": 460,
-    "cycles": 2765,
+    "gen": 461,
+    "cycles": 2767,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 3,
     "scanCursor": 0,
-    "lastOptAt": 1798891774666,
+    "lastOptAt": 1798898092758,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -35,14 +35,14 @@
       "volConfirmMult": 1.16
     },
     "weights": {
-      "elder": 0.63,
-      "donchian": 0.76,
-      "bbrev": 0.69,
-      "wyckoff": 0.72,
+      "elder": 0.85,
+      "donchian": 0.84,
+      "bbrev": 0.63,
+      "wyckoff": 1.1,
       "rsidiv": 0.54,
-      "macdm": 0.72,
+      "macdm": 0.75,
       "smc": 0.39,
-      "statarb": 0.57,
+      "statarb": 0.64,
       "tsmom": 1.004,
       "emax": 0.72
     },
@@ -6750,6 +6750,31 @@
     ],
     "journal": [
       {
+        "t": 1798899071506,
+        "type": "CYCLE",
+        "text": "[CYCLE #2767] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798898924080,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
+        "t": 1798898223068,
+        "type": "CYCLE",
+        "text": "[CYCLE #2766] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798898092760,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (51 trade OOS, -0.142R/trade, win 58.8%, t=-1.07) | Meta-model belum aktif (1795 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.268R)"
+      },
+      {
+        "t": 1798898092758,
+        "type": "GEN",
+        "text": "[GEN #461] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Belum ada strategi yang lolos uji"
+      },
+      {
         "t": 1798898041261,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
@@ -8223,31 +8248,6 @@
         "t": 1798769323505,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798768426062,
-        "type": "CYCLE",
-        "text": "[CYCLE #2640] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798768423862,
-        "type": "GEN",
-        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (51 trade OOS, -0.166R/trade, win 58.8%, t=-1.28) | Meta-model belum aktif (1771 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.261R)"
-      },
-      {
-        "t": 1798768423860,
-        "type": "GEN",
-        "text": "[GEN #440] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-45.01R, 329 trade, Win 60.8%, t=-2.7 vs hurdle 2.15)"
-      },
-      {
-        "t": 1798768423411,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798767525990,
-        "type": "CYCLE",
-        "text": "[CYCLE #2639] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
       }
     ],
     "accuracyHistory": [
@@ -8609,7 +8609,7 @@
       "losses": 26,
       "be": 0,
       "tp1Hits": 44,
-      "newsIngested": 76020,
+      "newsIngested": 76050,
       "lessons": 2,
       "backtests": 75100,
       "netR": -11.31,
@@ -8624,7 +8624,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798898041261,
+      "fetchedAt": 1798898924080,
       "items": [
         {
           "source": "CoinDesk",
@@ -8698,6 +8698,13 @@
         },
         {
           "source": "CoinTelegraph",
+          "title": "Washington judge holds Kalshi in contempt, levies fines for breaching betting injunction",
+          "link": "https://cointelegraph.com/news/washington-judge-holds-kalshi-in-contempt-levies-fines-for-breaching-betting-injunction?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+          "pubDate": "2027-01-02 13:38:00",
+          "summary": "    Washington’s attorney general said the ruling shows that Kalshi must take Washington’s laws seriously. "
+        },
+        {
+          "source": "CoinTelegraph",
           "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
           "link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2027-01-02 08:51:00",
@@ -8758,13 +8765,6 @@
           "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
           "pubDate": "2026-12-31 18:00:00",
           "summary": "    From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.\n "
-        },
-        {
-          "source": "CoinTelegraph",
-          "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
-          "link": "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-          "pubDate": "2026-12-31 17:32:01",
-          "summary": "    Bitcoin sought to close the yearly candle above a key psychological level while stocks slumped into the year’s last Wall Street trading session. "
         },
         {
           "source": "Decrypt",
@@ -8949,7 +8949,7 @@
       "fearGreed": {
         "value": 12,
         "classification": "Extreme Fear",
-        "t": 1798898041261
+        "t": 1798898924080
       },
       "lastErrors": []
     },
@@ -13058,7 +13058,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1795,
-        "updatedAt": 1798897232224
+        "updatedAt": 1798898935532
       }
     },
     "champion": {
@@ -13073,8 +13073,8 @@
       "tStat": 0,
       "deflatedT": 0,
       "significant": false,
-      "updatedAt": 1798897232221,
-      "gen": 460
+      "updatedAt": 1798898935530,
+      "gen": 461
     },
     "factory": {
       "updatedAt": 1798849434511,
