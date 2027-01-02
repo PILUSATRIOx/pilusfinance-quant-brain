@@ -1,13 +1,13 @@
 {
   "version": "2.5",
-  "updatedAt": 1798899071560,
+  "updatedAt": 1798899986806,
   "brain": {
     "v": 1,
     "gen": 461,
-    "cycles": 2767,
+    "cycles": 2768,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 3,
+    "optCursor": 6,
     "scanCursor": 0,
     "lastOptAt": 1798898092758,
     "autoExecBursa": false,
@@ -6750,6 +6750,16 @@
     ],
     "journal": [
       {
+        "t": 1798899986479,
+        "type": "CYCLE",
+        "text": "[CYCLE #2768] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798899824469,
+        "type": "NEWS",
+        "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
+      },
+      {
         "t": 1798899071506,
         "type": "CYCLE",
         "text": "[CYCLE #2767] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
@@ -8238,16 +8248,6 @@
         "t": 1798770221972,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798769328984,
-        "type": "CYCLE",
-        "text": "[CYCLE #2641] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798769323505,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -8609,7 +8609,7 @@
       "losses": 26,
       "be": 0,
       "tp1Hits": 44,
-      "newsIngested": 76050,
+      "newsIngested": 76080,
       "lessons": 2,
       "backtests": 75100,
       "netR": -11.31,
@@ -8624,7 +8624,7 @@
       }
     },
     "news": {
-      "fetchedAt": 1798898924080,
+      "fetchedAt": 1798899824469,
       "items": [
         {
           "source": "CoinDesk",
@@ -8768,6 +8768,13 @@
         },
         {
           "source": "Decrypt",
+          "title": "Is AI Progress Actually Slowing Down? The Year&#39;s Biggest Tech Debate, Explained",
+          "link": "https://decrypt.co/385849/ai-progress-slowing-down-biggest-tech-debate-explained",
+          "pubDate": "2027-01-02 14:01:03",
+          "summary": "In 2026, &quot;AI is slowing down&quot; meant three different things: what the models can do, what investors will pay for them, and whether the labs should hit the brakes. Here&#39;s where each one stands."
+        },
+        {
+          "source": "Decrypt",
           "title": "Satoshi-Era Wallets Keep Waking Up. Here&#39;s Who Moved Their Bitcoin in 2026",
           "link": "https://decrypt.co/385838/satoshi-era-wallets-waking-up-who-moved-bitcoin-2026",
           "pubDate": "2027-01-01 18:01:03",
@@ -8828,13 +8835,6 @@
           "link": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
           "pubDate": "2026-12-30 17:46:32",
           "summary": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well."
-        },
-        {
-          "source": "Decrypt",
-          "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-          "link": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-          "pubDate": "2026-12-30 17:01:02",
-          "summary": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand."
         }
       ],
       "perCoin": {
@@ -8851,21 +8851,17 @@
           "critHead": ""
         },
         "ETH": {
-          "sentiment": "BULLISH",
-          "impact": 0.17,
-          "sources": [
-            "Decrypt"
-          ],
+          "sentiment": "NEUTRAL",
+          "impact": 0,
+          "sources": [],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
         },
         "SOL": {
-          "sentiment": "BULLISH",
-          "impact": 0.17,
-          "sources": [
-            "Decrypt"
-          ],
+          "sentiment": "NEUTRAL",
+          "impact": 0,
+          "sources": [],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
@@ -8879,11 +8875,9 @@
           "critHead": ""
         },
         "DOGE": {
-          "sentiment": "BULLISH",
-          "impact": 0.17,
-          "sources": [
-            "Decrypt"
-          ],
+          "sentiment": "NEUTRAL",
+          "impact": 0,
+          "sources": [],
           "multiSourced": false,
           "critical": false,
           "critHead": ""
@@ -8949,20 +8943,20 @@
       "fearGreed": {
         "value": 12,
         "classification": "Extreme Fear",
-        "t": 1798898924080
+        "t": 1798899824469
       },
       "lastErrors": []
     },
     "derivatives": {},
     "whale": {
-      "fetchedAt": 1798897177650,
+      "fetchedAt": 1798899825065,
       "bias": {
         "ETH": 20,
         "HYPE": -40,
         "ARB": 20,
         "LDO": 20,
         "AAVE": 20,
-        "ZRO": 9.78,
+        "ZRO": 10.51,
         "ETHFI": 20,
         "ENA": -20,
         "EIGEN": 20,
@@ -8974,84 +8968,84 @@
           "whale": "0x37b81a",
           "coin": "ETH",
           "side": "LONG",
-          "pct": 362.08,
+          "pct": 361.9,
           "lev": 20
         },
         {
           "whale": "0x37b81a",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 615.34,
+          "pct": 615.03,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ARB",
           "side": "LONG",
-          "pct": 27.36,
+          "pct": 29.42,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "LDO",
           "side": "LONG",
-          "pct": 97.75,
+          "pct": 105.1,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "AAVE",
           "side": "LONG",
-          "pct": 487.7,
+          "pct": 524.39,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "ZRO",
           "side": "LONG",
-          "pct": 9.78,
+          "pct": 10.51,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ETHFI",
           "side": "LONG",
-          "pct": 58.17,
+          "pct": 62.55,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "ENA",
           "side": "SHORT",
-          "pct": 26.45,
+          "pct": 28.44,
           "lev": 10
         },
         {
           "whale": "0x08c14b",
           "coin": "EIGEN",
           "side": "LONG",
-          "pct": 85.11,
+          "pct": 91.52,
           "lev": 5
         },
         {
           "whale": "0x08c14b",
           "coin": "MEGA",
           "side": "LONG",
-          "pct": 135.24,
+          "pct": 145.42,
           "lev": 3
         },
         {
           "whale": "0xfdf891",
           "coin": "GRASS",
           "side": "LONG",
-          "pct": 259.45,
+          "pct": 254.71,
           "lev": 3
         },
         {
           "whale": "0x03ef8f",
           "coin": "HYPE",
           "side": "SHORT",
-          "pct": 1170.46,
+          "pct": 1182.73,
           "lev": 10
         }
       ]
@@ -13058,7 +13052,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1795,
-        "updatedAt": 1798898935532
+        "updatedAt": 1798899835049
       }
     },
     "champion": {
@@ -13073,7 +13067,7 @@
       "tStat": 0,
       "deflatedT": 0,
       "significant": false,
-      "updatedAt": 1798898935530,
+      "updatedAt": 1798899835048,
       "gen": 461
     },
     "factory": {
