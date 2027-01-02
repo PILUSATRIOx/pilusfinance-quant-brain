@@ -1,15 +1,15 @@
 {
   "version": "2.5",
-  "updatedAt": 1798891746602,
+  "updatedAt": 1798891902485,
   "brain": {
     "v": 1,
-    "gen": 459,
-    "cycles": 2759,
+    "gen": 460,
+    "cycles": 2760,
     "firstBootAt": 1793623210734,
     "running": false,
-    "optCursor": 15,
+    "optCursor": 0,
     "scanCursor": 0,
-    "lastOptAt": 1798886376052,
+    "lastOptAt": 1798891774666,
     "autoExecBursa": false,
     "engineV": 2,
     "params": {
@@ -6650,6 +6650,21 @@
     ],
     "journal": [
       {
+        "t": 1798891902423,
+        "type": "CYCLE",
+        "text": "[CYCLE #2760] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
+      },
+      {
+        "t": 1798891774667,
+        "type": "GEN",
+        "text": "[SISTEM] Sistem SCORE BELUM SIGNIFIKAN (51 trade OOS, -0.142R/trade, win 58.8%, t=-1.07) | Meta-model belum aktif (1795 sampel latih, 0 trade OOS lolos filter, +0R/trade vs semua -0.268R)"
+      },
+      {
+        "t": 1798891774667,
+        "type": "GEN",
+        "text": "[GEN #460] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: Belum ada strategi yang lolos uji"
+      },
+      {
         "t": 1798891723275,
         "type": "NEWS",
         "text": "[MACRO] Fear & Greed: 12 (Extreme Fear) — makro sentiment riil."
@@ -8133,21 +8148,6 @@
         "t": 1798763023980,
         "type": "GEN",
         "text": "[GEN #439] Universe penuh di-backtest out-of-sample (net fee+slippage) | Champion: EMA Cross Naive (CONTROL) (BELUM SIGNIFIKAN) (-45.01R, 329 trade, Win 60.8%, t=-2.7 vs hurdle 2.15)"
-      },
-      {
-        "t": 1798763023503,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
-      },
-      {
-        "t": 1798762328632,
-        "type": "CYCLE",
-        "text": "[CYCLE #2633] Evaluasi sinyal vs harga riil, berita tier-1, Kalman+Hurst, & 10 strategi selesai."
-      },
-      {
-        "t": 1798762315715,
-        "type": "NEWS",
-        "text": "[MACRO] Fear & Greed: 19 (Extreme Fear) — makro sentiment riil."
       }
     ],
     "accuracyHistory": [
@@ -12958,7 +12958,7 @@
         "significant": false,
         "symbols": 18,
         "nTrain": 1795,
-        "updatedAt": 1798890874450
+        "updatedAt": 1798891774667
       }
     },
     "champion": {
@@ -12973,8 +12973,8 @@
       "tStat": 0,
       "deflatedT": 0,
       "significant": false,
-      "updatedAt": 1798890874449,
-      "gen": 459
+      "updatedAt": 1798891774667,
+      "gen": 460
     },
     "factory": {
       "updatedAt": 1798849434511,
